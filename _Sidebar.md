@@ -1,5 +1,5 @@
 # Table of Contents
-* Home
+* [Home](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki)
 
 ### Extracting
 * Overview
