@@ -1,4 +1,5 @@
 # Table of Contents
+* Home
 
 ### Extracting
 * Overview
