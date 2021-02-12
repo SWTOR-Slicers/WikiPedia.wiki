@@ -1,6 +1,6 @@
 # Table of Contents
 * [Home](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki)
-* File Formats
+* [File Formats](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats)
 * Getting Help
 * TorCommunity
 * Jedipedia
