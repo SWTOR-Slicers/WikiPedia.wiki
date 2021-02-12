@@ -4,11 +4,11 @@ EasyMYP is a game assets extracting tool. There is an specific SWTOR-compatible 
 
 EasyMYP can be downloaded from [this repository](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP).
 
-<img align="left" src="https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_010.png">
-
 To be of use, we'll need to download the most current hashes file (a file holding the list of currently identified game objects and their IDs) from [here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT). *hashes\_filename.zip* is the one meant for EasyMYP. Decompress the .zip file to get the *hashes\_filename.txt* file.
 
 (it might be convenient to download *hashes\_filename.bin.gz*, too, as it is used in other tools we'll see about later on when assembling the assets in 3D apps).
+
+<img align="left" src="https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_010.png">
 
 EasyMYP, once unzipped, appears as a single folder that can be placed anywhere in our computers (such as, for example, the desktop folder), no installation process needed. Its interesting bits are:
 
