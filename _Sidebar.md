@@ -8,7 +8,7 @@
 ### Extracting
 * Overview
 * Tools
-* `.Tor` Extraction
+* [Game assets' extraction](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/game-assets-extraction)
 * Locating Files
 
 ### Modding
