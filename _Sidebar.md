@@ -3,7 +3,7 @@
 * [File Formats](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats)
 * Getting Help
 * TorCommunity
-* Jedipedia
+* [Jedipedia](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/JediPedia)
 
 ### Extracting
 * Overview
