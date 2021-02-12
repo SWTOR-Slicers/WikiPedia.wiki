@@ -19,7 +19,8 @@ Below is a list of all of the know formats used in the game
 | .mat | xml | stores texture data |
 | .dds | image | texture maps |
 | .xml | xml | LUTs*/indices |
-*LUT stands for Look Up Table
+
+*LUT: Look Up Table
 
 ## File Structures
 
