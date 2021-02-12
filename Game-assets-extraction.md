@@ -45,11 +45,11 @@ There, we'll find a lot of files with the .tor extension and fairly informative 
 
 Some hints at what's what:
 
-- Filenames starting with “swtor\_main\_art\_dynamic\_”: those contain body parts and armor parts the game builds our characters and companions out of. These are the ones we will be most interested in if we want to do character-related stuff.
+- Filenames starting with "swtor\_main\_art\_dynamic\_”: those contain body parts and armor parts the game builds our characters and companions out of. These are the ones we will be most interested in if we want to do character-related stuff.
 
 - Filenames containing the "\_creature\_" word: those refer to beasts, characters and others that are built as full body single meshes: say, an early Darth Malgus, an Akk dog.
  
-- Filenames starting with “swtor\_main\_area\_” and “swtor\_main\_art\_area\_”: they contain terrain and buildings’ parts: whole mountains, bridges, buildings and empty rooms; or “construction sets” involving walls, furniture, road parts, etc. It holds spaceship interiors and exteriors, too. Don't confuse them with the ones starting with "swtor\_en-us\_area\_" without the "\_art\_", as those don't contain any such asset.
+- Filenames starting with "swtor\_main\_area\_” and "swtor\_main\_art\_area\_”: they contain terrain and buildings’ parts: whole mountains, bridges, buildings and empty rooms; or "construction sets” involving walls, furniture, road parts, etc. It holds spaceship interiors and exteriors, too. Don't confuse them with the ones starting with "swtor\_en-us\_area\_" without the "\_art\_", as those don't contain any such asset.
 
 - Other filenames containing the "\_art\_" word: we can find in them weapons, ships, vehicles, "farming" items (crystals, crates, etc.).
 
@@ -73,7 +73,7 @@ It’s that lone folder where the really interesting stuff starts:
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_090.png)
 
-What we see here are folders where models (.gr2 archives) and textures (.dds archives) are stored. We can begin to get a feel of how things are organized: the “dynamic” folder contains all elements that are animated in the game. The “materials” one contains text files describing what textures correspond to which models, etc.
+What we see here are folders where models (.gr2 archives) and textures (.dds archives) are stored. We can begin to get a feel of how things are organized: the "dynamic” folder contains all elements that are animated in the game. The "materials” one contains text files describing what textures correspond to which models, etc.
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_100.png)
 
@@ -114,7 +114,7 @@ How do we separate the .tor files we want to process from the ones we don’t? B
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_160.png)
 
-So, we click on “Extract All from Folder”. TorMYP will ask us where that folder is, and we point it at it.
+So, we click on "Extract All from Folder”. TorMYP will ask us where that folder is, and we point it at it.
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_170.png)
 
@@ -122,11 +122,11 @@ Then it asks us a curious question:
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_180.png)
 
-What does this mean? EasyMYP is offering us to extract everything (“No” option 🤨) or only the XML text files describing how the assets are organized (“Yes” option): those .xml files tell us, for example, which objects are used to build, say, a chest armor piece, and where they are and what material file is associated with them… which in turn will tell us which texture files it uses and where they are, and what color scheme file is applicable… which in turn will describe what colors the armor will use because oftentimes a same armor object shows up as different items just by changing some colors…
+What does this mean? EasyMYP is offering us to extract everything ("No” option 🤨) or only the XML text files describing how the assets are organized ("Yes” option): those .xml files tell us, for example, which objects are used to build, say, a chest armor piece, and where they are and what material file is associated with them… which in turn will tell us which texture files it uses and where they are, and what color scheme file is applicable… which in turn will describe what colors the armor will use because oftentimes a same armor object shows up as different items just by changing some colors…
 
 So, we choose "no".
 
-(That said, maybe afterwards we might want to do a second, .xml files-only extraction, from all .tor files, saying “Yes”. These don’t ocuppy much space, help build the whole subfolder organization, and you get the certainty that you have all the .XML information about all the game assets at your fingertips just in case)
+(That said, maybe afterwards we might want to do a second, .xml files-only extraction, from all .tor files, saying "Yes”. These don’t ocuppy much space, help build the whole subfolder organization, and you get the certainty that you have all the .XML information about all the game assets at your fingertips just in case)
 
 Before proceeding, EasyMYP will show a dialog window telling us what’s about to do, giving us a chance to backtrack. Then it’ll start going .tor file by .tor file. They’ll accumulate in the left side pane, which is a way to measure its progress.
 
@@ -150,6 +150,6 @@ Another measure to free storage space (and to ease browsing through the folders)
 
 ".tiny.dds" ext:dds
 
-The "ext:" bit makes sure that you are selecting the mesh and texture files and not any text file that could have been mentioning them. A warning: Windows can take its sweet time to select them all and to make a deletion: we are talking thousands of files. It's better to directly delete them instead of first moving them to the trashcan and then emptying it.
+(The "ext:" bit makes sure that you are selecting the mesh and texture files and not any text file that could have been mentioning them. A warning: Windows can take its sweet time to select them all and to make a deletion: we are talking thousands of files. It's better to directly delete them instead of first moving them to the trashcan and then emptying it)
 
 Now that we have the game assets extracted, it's time to learn how to find the ones we need to assemble characters, armor, weapons, vehicles, and environments.
