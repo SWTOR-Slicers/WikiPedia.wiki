@@ -8,3 +8,9 @@ SWTOR uses a number of different file formats to store data. These are interesti
 | Formats |
 | File Structures |
 | Reading a file |
+
+## Formats
+
+Below is a list of all of the know formats used in the game
+| Format | Content Type | Typical usage |
+| :---: | :---: | :---: |
