@@ -18,7 +18,8 @@ Below is a list of all of the know formats used in the game
 | .jba | binary| animation data |
 | .mat | xml | stores texture data |
 | .dds | image | texture maps |
-| .xml | xml | LUTs/indices |
+| .xml | xml | LUTs*/indices |
+*LUT stands for Look Up Table
 
 ## File Structures
 
