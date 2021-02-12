@@ -19,3 +19,19 @@ Below is a list of all of the know formats used in the game
 | .mat | xml | stores texture data |
 | .dds | image | texture maps |
 | .xml | xml | LUTs/indices |
+
+## File Structures
+
+### .gr2
+
+
+### .jba
+
+
+### .mat
+
+
+### .dds
+
+
+### .xml
