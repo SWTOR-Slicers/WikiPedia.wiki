@@ -1,8 +1,18 @@
 # Table of Contents
 * [Home](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki)
+* File Formats
+* Getting Help
 
 ### Extracting
 * Overview
 * Tools
 * `.Tor` Extraction
 * Locating Files
+
+### Modding
+* Overview
+* Tools
+
+### Datamining
+* Overview
+* Tools
