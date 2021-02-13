@@ -14,17 +14,25 @@ SWTOR uses a number of different file formats to store data. These are interesti
 Below is a list of all of the know formats used in the game
 | Format | Content Type | Typical usage |
 | :---: | :---: | :---: |
-| .gr2 | binary | models, skeletons |
-| .jba | binary| animation data |
-| .mat | xml | stores texture data |
-| .dds | image | texture maps |
-| .xml | xml | LUTs*/indices |
+| [.gr2](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | binary | models, skeletons |
+| [.jba](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | binary| animation data |
+| [.mat](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | xml | stores texture data |
+| [.dds](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | image | texture maps |
+| [.xml](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | xml | LUTs*/indices |
 
 *LUT: Look Up Table
 
 ## File Structures
 
 ### .gr2
+
+#### Variations
+The `.gr2` format has **3** variations:
+* **GAWB**: This is your typical model file. The file extension is `.gr2`
+* **Skeleton**: This is the skeleton (or armature) for animated models. The file extension is `.gr2`
+* **clo**: This is a `.clo` file, it contains data for cloth animations. The file extension is `.clo.gr2`
+
+#### Structure
 
 
 ### .jba
