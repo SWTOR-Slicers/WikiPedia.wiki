@@ -1,4 +1,4 @@
-# Overview of the extraction process
+# Overview of the extraction process (WIP)
 
 There are basically three methods to get the game's 3D objects you are interested in:
 
