@@ -4,7 +4,7 @@ In this section we'll present ways to extract SWTOR's game assets, determine the
 
 There are basically three methods to get the game's 3D objects we might be interested in:
 
-1. Searching for the parts's names in websites such as [Jedipedia.net](https://swtor.jedipedia.net/) or [TorCommunity.com](https://torcommunity.com/)'s databases, annotating the models and materials' identifiers, and then locating and extracting them with the EasyMYP tool. Depending on the capabilities of the 3D apps we'll use to assemble the assets, we might use them in their native formats or converting them to common 3D and 2D formats first, through tools such as Noesis.
+1. Searching for the parts's names in websites such as [Jedipedia.net](https://swtor.jedipedia.net/) or [TorCommunity.com](https://torcommunity.com/), annotating the models and materials' identifiers shown there, and then locating and extracting them with the EasyMYP tool. Depending on the capabilities of the 3D apps we'll use to assemble the assets, we might use them in their native formats or converting them to common 3D and 2D formats first, through tools such as Noesis.
 
     The advantage of this method is that, once one knows their way around it, it is the most precise and efficient one, and has the potential to being semi-automated. 
 
