@@ -6,7 +6,7 @@ There are basically three methods to get the game's 3D objects we might be inter
 
 1. Searching for the parts's names in websites such as [Jedipedia.net](https://swtor.jedipedia.net/) or [TorCommunity.com](https://torcommunity.com/), annotating the models and materials' identifiers shown there, and then locating and extracting them with the EasyMYP tool. Depending on the capabilities of the 3D apps we'll use to assemble the assets, we might use them in their native formats or converting them to common 3D and 2D formats first, through tools such as Noesis.
 
-    The advantage of this method is that, once we get to know our way around it, it is the most precise and efficient one, and has the potential to being semi-automated. 
+    The advantage of this method is that, once we get to know our way around it, it is the most precise and efficient one, and has the potential to being semi-automated. New tools are being developed that will save us from most of the work described in these pages.
 
 2. Using ripping tools like Ninja Ripper to take a "3D snapshot" of all the assets present in a given scene of the game while it's running (such as, for example, the ones showing up while at a Characters Selection screen), then loading the resulting files into a 3D app to isolate the parts we are interested in.
 
