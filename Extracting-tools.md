@@ -5,24 +5,27 @@
 For the first approach (finding the relevant objects through Jedipedia or TorCommunity's databases):
 * **EasyMYP** for extracting the game's assets (imprescindible):
 
-    Sometimes called "TorMYP", this is a SWTOR-aware version of EasyMYP, a popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets you extract a specific file, set of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this specific version of EasyMYP, because all variants use the same name.
+    Sometimes called "TorMYP", this is a SWTOR-aware version of EasyMYP, a popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets us extract a specific file, sets of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this specific version of EasyMYP, because all variants use the same name.
 
-    EasyMYP can be downloaded from this GitHub [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP) or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP [here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing).
+    EasyMYP can be downloaded from this GitHub's repositories [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP) or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP [here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing).
 
 * **Hash File** for extracting the game's assets (imprescindible):
 
-    A hash file is a text file holding a list that associates the game assets' IDs (numbers) with human-readable descriptions (for example, "head_human_bmn_caucasian_a02.gr2"). TorMYP comes with one, but a benefit of joining Xentax' forums is being notified of new posts containing updated hash files from a game update or an incoming one being tested in SWTOR's Public Test Server. Without dataminers such as RealymanLP and Jedipedia analyzing the game to find those associations, this whole approach wouldn't be viable.
+    A hash file is a text file holding a list that associates the game assets' IDs (reference numbers) with human-readable filenames (for example, "head_human_bmn_caucasian_a02.gr2"). EasyMYP comes with one already, but a benefit of keeping an eye on Xentax' forums, this GitHub, or the Discord server, is being notified of new posts linking updated hash files from a game update or an incoming one being tested in SWTOR's Public Test Server. Without dataminers such as RealymanLP analyzing the game to find those associations, this whole approach wouldn't be viable.
+
+    RealymanLP hosts up-to-date hash files [here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT). From the files shown there, the ones we are interested are: "hashes_filename.zip" (to be used with EasyMYP) and "hashes_filename.bin.gz" (to be used in PugTools).
 
 * **Noesis** for converting the assets (optional):
 
     This is a viewer and converter of (lots of) specific games' asset file formats, be it 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png). In certain cases, it can group both an object and its associated textures for you. For the rest, you have to know what goes with what and locate them. If you are a Blender or 3DS Max user you might not need to use it (there are .gr2 importers for both apps), but it's good to know how it works.
 (If you are a Mac user, there's a way to make it work directly on macOS through Wine).
 
-    Noesis can be downloaded from this GitHub [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/NOESIS) or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP [here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing).
+    Noesis can be downloaded from this GitHub's repositories [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/NOESIS) or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP [here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing).
 
 For the second approach (taking a 3D "snapshot"):
-* **Ninja Ripper**: this a well-known 3D game objects extractor. To facilitate the handling of the extracted files, it comes with importer plug-ins for popular 3D apps such as Blender or 3DS Max.	
-http://cgig.ru/ninjaripper/
+* **Ninja Ripper**: this a well-known 3D game objects extractor. To facilitate the handling of the extracted files, it comes with importer plug-ins for popular 3D apps such as Blender or 3DS Max.
+
+    NinjaRipper is hosted at [http://cgig.ru/ninjaripper/](cgig.ru/ninjaripper/). There are importers [for Blender 2.8x](https://github.com/xpawelsky/RipImport) and [for 2.7x](https://github.com/Akaito/blender-ninjaripper-importer) (they are able to import whole folders of NinjaRipper results. Warning: the importing process can take minutes depending on the scene's amount of objects).
 
 ## Asset search and location tools:
 
