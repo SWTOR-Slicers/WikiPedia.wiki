@@ -10,26 +10,26 @@ For the first approach we described in the previous section (finding the relevan
 
     Sometimes called "TorMYP", this is a SWTOR-aware version of EasyMYP, a popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets us extract a specific file, sets of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this specific version of EasyMYP, because all variants use the same name.
 
-    EasyMYP can be downloaded from this GitHub's repositories [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP) or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP [here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing).
+    EasyMYP can be downloaded from this GitHub's repositories **[here](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP)** or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP **[here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing)**.
 
 * **Hash File** for EasyMYP to work with (required):
 
     A hash file is a text file holding a list that associates the game assets' IDs (reference numbers) with human-readable filenames (for example, "head_human_bmn_caucasian_a02.gr2"). EasyMYP comes with one already, but a benefit of keeping an eye on Xentax' forums, this GitHub, or the Discord server, is being notified of new posts linking updated hash files from a game update or an incoming one being tested in SWTOR's Public Test Server. Without dataminers such as RealymanLP analyzing the game to find those associations, this whole approach wouldn't be viable.
 
-    RealymanLP hosts up-to-date hash files [here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT). From the files shown there, the ones we are interested in are: "hashes_filename.zip" (to be used with EasyMYP) and "hashes_filename.bin.gz" (to be used in PugTools).
+    RealymanLP hosts up-to-date hash files **[here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT)**. From the files shown there, the ones we are interested in are: "hashes_filename.zip" (to be used with EasyMYP) and "hashes_filename.bin.gz" (to be used in PugTools).
 
 * **Noesis** for converting the assets (optional):
 
-    This is a viewer and converter of a whole lot of games' specific asset file formats, be them 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png). In certain cases, it can group both an object and its associated textures (converted to more standard types) for you. For the rest, you have to know what goes with what and locate them. If you are a Blender or 3DS Max user you might not need to use it (there are .gr2 importers for both apps), but still it's good to know how it works.
+    This is a viewer and converter of a whole lot of games' specific asset file formats, be them 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png). In certain cases, it can group both an object and its associated textures (converted to more standard types) for us. For the rest, you have to know what goes with what and locate them. If you are a Blender or 3DS Max user you might not need to use it (there are .gr2 importers for both apps), but still it's good to know how it works.
 (If you are a Mac user, you can make it work directly on macOS through Wine).
 
-    Noesis can be downloaded from this GitHub's repositories [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/NOESIS) or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP [here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing).
+    Noesis can be downloaded from this GitHub's repositories **[here](https://github.com/SWTOR-Extractors-Modders-Dataminers/NOESIS)** or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP **[here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing)**.
 
 For the second approach (taking a 3D "snapshot"):
 
 * **Ninja Ripper**: this a well-known 3D game objects extractor. To facilitate the handling of the extracted files, it comes with importer plug-ins for popular 3D apps such as Blender or 3DS Max.
 
-    NinjaRipper is hosted at [http://cgig.ru/ninjaripper/](cgig.ru/ninjaripper/). There are importers [for Blender 2.8x](https://github.com/xpawelsky/RipImport) and [for 2.7x](https://github.com/Akaito/blender-ninjaripper-importer) (they are able to import whole folders of NinjaRipper results. Warning: the importing process can take minutes depending on the scene's amount of objects).
+    NinjaRipper is hosted at **[http://cgig.ru/ninjaripper/](cgig.ru/ninjaripper/)**. There are importers **[for Blender 2.8x or higher](https://github.com/xpawelsky/RipImport)** and **[for Blender 2.7x](https://github.com/Akaito/blender-ninjaripper-importer)** (they are able to import whole folders of NinjaRipper results. Warning: the importing process can take minutes depending on the scene's amount of objects).
 
 ## Asset search and location tools:
 
@@ -37,13 +37,15 @@ For the second approach (taking a 3D "snapshot"):
 
     This is a tool that lets you explore SWTOR's internal database of the game's elements and their relationships, be them objects and materials, weapon values, character creator settings, etc. As it lets us export data in spreadsheet-compatible .csv format, we can keep its use down to a minimum by exporting the most useful data to have it more immediately at our fingertips (it's easier to search so).
 
+    NodeViewer can be downloaded from this GitHub's repositories **[here](https://github.com/SWTOR-Extractors-Modders-Dataminers/NodeViewer)** or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP **[here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing)**.
+
 * **NodeBrowser** (part of **PugTools**): alternative to NodeViewer:
 
     PugTools is a set of tools used by dataminers to explore SWTOR's internal database. It has powerful *viewers* (for example, one of them lets the user do flybys through whole game locations), and one of those is NodeBrowser, to all effects a better NodeViewer: NodeBrowser has global search, while NodeViewer only lets us search through the selected node tree. Also, NodeBrowser is able to export in .xml format.
 
     The PugTools version we have access to is an older one graciously offered by Swtor_Miner. Its NodeBrowser component has the limitation of being able to export one node at a time instead of whole subtrees. The rest of the viewer tools don't work, mostly. The biggest value of NodeBrowser is the global search, as that's crucial to quickly obtain exact asset material data (such as a skin color's palette data).
 
-    PugTools has a code repository [here](https://github.com/swtor-miner/pug_tools).
+    PugTools has a code repository **[here](https://github.com/swtor-miner/pug_tools)**.
 
 
 ## Asset-assembling tools (3D Apps)
@@ -55,7 +57,8 @@ For those who download prebuilt models from websites and forums:
 Xna Posing Studio (XPS) is the latest incarnation of the original XNALara. it's a free tool, kind of an extremely barebones version of the popular character posing and animation apps Poser or Daz Studio. It was born out of the creators' desire to do 3D fanart of Tomb Raider's Lara Croft and grew from that.
 
     You could load, say, a Darth Malgus in .xps format, move his limbs this way and that, same with the lights and the camera, and render a picture with an alpha channel to further massage it in Photoshop or the like. Same goes with other formats and associated 3D apps such as Garry's Mod or Valve's Source Filmmaker (SFM). All those are popular apps in the world of machinima (virtual filmmaking with game assets).
-https://www.deviantart.com/xnalara
+
+    You can find download links and installation guides **[here](https://xnamall.jimdofree.com/tutorials/setting-up-the-programmes/installing-xps/)**.
 
 For just everybody:
 * **Blender**:
@@ -63,15 +66,15 @@ This is a free, gratis, open source, multiplatform (Windows, Mac, Linux), fully 
 
     Regarding SWTOR: Blender directly understands its textures' .dds image format (typical of most PC games), and a **[SWTOR .gr2 model format importer/exporter add-on](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x)** has been released by LeeThorogood (AKA Darth Atroxa), which makes the use of Noesis this bit superfluous (it's still useful as a model viewer).
 
-    There's also a [XNALara .xps importer add-on](http://johnzero7.github.io/XNALaraMesh/)that understands the format's animation rigs and material definitions.
+    There's also a **[XNALara .xps importer add-on](http://johnzero7.github.io/XNALaraMesh/)** that understands the format's animation rigs and material definitions.
 
-    You can download Blender for free at [blender.org](https://www.blender.org/)
+    You can download Blender for free at **[blender.org](https://www.blender.org/)**.
 
 * **Autodesk 3DS Max**:
 A commercial package. It used to offer a three years-free, fully featured version through its education channel, which everybody used as it didn't require hard proof of belonging to a learning institution. That changed: now it requires proof, and the free period is one year.
-3DS Max has been a popular option for importing and assembling SWTOR assets thanks to a [SWTOR .gr2 model import Max Script](https://www.blender.org/) able to import both SWTOR's .gr2 model format and its animation rigs. Most of those prebuilt characters for XNALara are based on 3DS Max conversions.
+3DS Max has been a popular option for importing and assembling SWTOR assets thanks to a **[SWTOR .gr2 model import Max Script](https://www.blender.org/)** able to import both SWTOR's .gr2 model format and its animation rigs. Most of those prebuilt characters for XNALara are based on 3DS Max conversions.
 
-    Autodesk's educational licenses are available [here]( https://www.autodesk.com/education/free-software/3ds-max).
+    Autodesk's educational licenses are available **[here]( https://www.autodesk.com/education/free-software/3ds-max)**.
 
 * And, of course, other commercial 3D apps such as **Maya**, **Cinema 4D**, etc.
 
