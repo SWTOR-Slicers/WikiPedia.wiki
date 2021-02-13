@@ -8,7 +8,7 @@
 ### Extracting
 * [Overview](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-overview)
 * [Tools](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-tools)
-* [Game assets extraction](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/game-assets-extraction)
+* [Game assets extraction](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)
 * Locating Files
 
 ### Modding
