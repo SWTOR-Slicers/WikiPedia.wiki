@@ -1,8 +1,11 @@
-# TOOLS (WIP)
+# TOOLS
+
+The tools we are going to use are fairly easy to handle: all have graphic user interfaces, and we'll offer step by step examples of their usage. The most complex ones, that is, the generalist 3D apps where the models are assembled and rendered, certainly are rather complex, but luckily there are literally thousands of videotutorials available on YouTube, from introductory to covering very specialized matters, and, anyway, only a narrow subset of their capabilities are required to obtain nice results. 
 
 ## Asset extraction and conversion tools
 
-For the first approach (finding the relevant objects through Jedipedia or TorCommunity's databases):
+For the first approach we described in the previous section (finding the relevant objects through Jedipedia or TorCommunity's databases), we'll need:
+
 * **EasyMYP** for extracting the game's assets (required):
 
     Sometimes called "TorMYP", this is a SWTOR-aware version of EasyMYP, a popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets us extract a specific file, sets of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this specific version of EasyMYP, because all variants use the same name.
