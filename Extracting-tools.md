@@ -1,6 +1,6 @@
 # TOOLS
 
-The tools we are going to use are fairly easy to handle: all have graphic user interfaces, and we offer step by step examples of their usage. The most complex ones, that is, the generalist 3D apps where the models are assembled and rendered, certainly are rather complex, but luckily there are literally thousands of videotutorials available on YouTube, from introductory to covering very specialized matters, and, anyway, only a narrow subset of their capabilities are required to obtain nice results. 
+The tools we are going to use are fairly easy to handle: all have graphic user interfaces, and we offer step by step examples of their usage. The most complex ones, that is, the generalist 3D apps where the models are assembled and rendered, certainly are more intimidating, but luckily there are literally thousands of videotutorials available on YouTube, from introductory to covering very specialized matters, and, anyway, only a narrow subset of their capabilities are required to obtain nice results. 
 
 ## Asset extraction and conversion tools
 
