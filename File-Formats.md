@@ -33,7 +33,7 @@ The `.gr2` format has **3** variations:
 * **clo**: This is a `.clo` file, it contains data for cloth animations. The file extension is `.clo.gr2`
 
 #### Structure
-
+The structure of a `.gr2` file will vary slightly depending on which of the **3** variations it is (listed above). The structure of a `.gr2` is useful if you are looking to create something such as a model viewer, or are just interested in the unique file format!
 
 ### .jba
 
