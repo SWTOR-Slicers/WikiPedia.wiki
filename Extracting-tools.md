@@ -30,9 +30,9 @@ For the second approach (taking a 3D "snapshot"):
 
 ## Asset search and location tools:
 
-* **NodeViewer** to locate reference data that EasyMYP can't extract (optional):
+* **NodeViewer** to locate reference data that EasyMYP can't extract (required-ish):
 
-    This is a tool that lets you explore SWTOR's internal database of the game's elements and their relationships, be them objects and materials, weapon values, character creator settings, etc. Depending on our focus, we might completely disregard this tool or thank some deity that it exists. As it lets us export data in spreadsheet-compatible .csv format, we can keep its use down to a minimum by exporting the most useful data to have it more immediately at our fingertips.
+    This is a tool that lets you explore SWTOR's internal database of the game's elements and their relationships, be them objects and materials, weapon values, character creator settings, etc. As it lets us export data in spreadsheet-compatible .csv format, we can keep its use down to a minimum by exporting the most useful data to have it more immediately at our fingertips (it's easier to search so).
 
 * **NodeBrowser** (part of **PugTools**): alternative to NodeViewer:
 
