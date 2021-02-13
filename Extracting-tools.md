@@ -2,7 +2,7 @@
 
 ## Asset extraction tools
 
-For the first approach (finding the relevant objects through Jedipedia's database):
+For the first approach (finding the relevant objects through Jedipedia or TorCommunity's databases):
 * **EasyMYP** for extracting the game's assets (imprescindible):
 Sometimes called "TorMYP", this is a SWTOR-aware version of EasyMYP, a popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets you extract a specific file, set of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this specific version of EasyMYP, because all variants use the same name.
 
