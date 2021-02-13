@@ -16,6 +16,8 @@ There are basically three methods to get the game's 3D objects we might be inter
 
     Interestingly enough, Ninja Ripper can rip 3D models from web browsers, too, and there are a few websites with 3D visors for SWTOR objects such as creatures, bosses, armor, weapons. That could be the best fit for this method, as clean-up ought to be minimal.
 
+   Here there is a guide about this tool's usage: [Exporting a Player Model to Blender (The NinjaRipper Method)](https://www.reddit.com/r/swtor/comments/iby5fs/exporting_a_player_model_to_blender_the/).
+
 3. Looking for preassembled models posted in sites such as [DeviantArt.com](https://www.deviantart.com/search?q=swtor%203d%20download) or Steam's forums, mostly non-player characters: companions, popular characters such as a Darth Marr or a Darth Revan (I know, I know 😅 )… They usually are in XNALara format, a popular game characters free posing app, which might suffice for producing the artwork out of them. There is an excellent importer/exporter for 3D apps like Blender if one wants to go beyond that. There are also Garry's Mod, Valve's Source Filmmaker and other apps.
 
 Of those methods, the first is the most flexible and the one we are going to focus on most, as knowing what is what and where it is allows us to experiment. Say, use a body type 3's skin relief map (its normal map) on a body type 1 model to make them shredded 😀 , combine or edit hair styles, use armor sets that we don't own yet, export the results to other apps such as Tabletop Simulator, or even 'mod' SWTOR with retouched versions of the assets!
