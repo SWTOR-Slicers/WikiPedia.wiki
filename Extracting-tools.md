@@ -4,17 +4,21 @@
 
 For the first approach (finding the relevant objects through Jedipedia or TorCommunity's databases):
 * **EasyMYP** for extracting the game's assets (imprescindible):
-Sometimes called "TorMYP", this is a SWTOR-aware version of EasyMYP, a popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets you extract a specific file, set of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this specific version of EasyMYP, because all variants use the same name.
+
+    Sometimes called "TorMYP", this is a SWTOR-aware version of EasyMYP, a popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets you extract a specific file, set of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this specific version of EasyMYP, because all variants use the same name.
 
 * **Hash File** for extracting the game's assets (imprescindible):
-A hash file is a text file holding a list that associates the game assets' IDs (numbers) with human-readable descriptions (for example, "head_human_bmn_caucasian_a02.gr2"). TorMYP comes with one, but a benefit of joining Xentax' forums is being notified of new posts containing updated hash files from a game update or an incoming one being tested in SWTOR's Public Test Server. Without dataminers such as RealymanLP and Jedipedia analyzing the game to find those associations, this whole approach wouldn't be viable.
+
+    A hash file is a text file holding a list that associates the game assets' IDs (numbers) with human-readable descriptions (for example, "head_human_bmn_caucasian_a02.gr2"). TorMYP comes with one, but a benefit of joining Xentax' forums is being notified of new posts containing updated hash files from a game update or an incoming one being tested in SWTOR's Public Test Server. Without dataminers such as RealymanLP and Jedipedia analyzing the game to find those associations, this whole approach wouldn't be viable.
 
 * **Noesis** for converting the assets (optional):
-This is a viewer and converter of (lots of) specific games' asset file formats, be it 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png). In certain cases, it can group both an object and its associated textures for you. For the rest, you have to know what goes with what and locate them. If you are a Blender or 3DS Max user you might not need to use it (there are .gr2 importers for both apps), but it's good to know how it works.
+
+    This is a viewer and converter of (lots of) specific games' asset file formats, be it 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png). In certain cases, it can group both an object and its associated textures for you. For the rest, you have to know what goes with what and locate them. If you are a Blender or 3DS Max user you might not need to use it (there are .gr2 importers for both apps), but it's good to know how it works.
 (If you are a Mac user, there's a way to make it work directly on macOS through Wine)
 
 * **NodeViewer** (or, alternatively, **NodeBrowser**) for using Player Character Creator settings (optional):
-This is a tool that lets you explore the organization of the game's elements and their relationships, be it weapon values, text translations, etc. Depending on your focus, you might completely disregard this tool (if you are only interested in exporting NPCs, creatures, ships, etc.) or thank some deity that it exists (if you want to build your player characters out of their Character Creator sliders' values). As it lets you export data in spreadsheet-compatible format, you'll probably use it once to do so and never use the tool again unless Bioware adds newer packs of character's head-related stuff: make-up sets, hairs sets… or new species such as the recent Nautolan PCs.
+
+    This is a tool that lets you explore the organization of the game's elements and their relationships, be it weapon values, text translations, etc. Depending on your focus, you might completely disregard this tool (if you are only interested in exporting NPCs, creatures, ships, etc.) or thank some deity that it exists (if you want to build your player characters out of their Character Creator sliders' values). As it lets you export data in spreadsheet-compatible format, you'll probably use it once to do so and never use the tool again unless Bioware adds newer packs of character's head-related stuff: make-up sets, hairs sets… or new species such as the recent Nautolan PCs.
 
 For the second approach (taking a 3D "snapshot"):
 * **Ninja Ripper**: this a well-known 3D game objects extractor. To facilitate the handling of the extracted files, it comes with importer plug-ins for popular 3D apps such as Blender or 3DS Max.	
