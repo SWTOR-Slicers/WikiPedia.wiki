@@ -20,7 +20,7 @@ For the second approach (taking a 3D "snapshot"):
 * **Ninja Ripper**: this a well-known 3D game objects extractor. To facilitate the handling of the extracted files, it comes with importer plug-ins for popular 3D apps such as Blender or 3DS Max.	
 http://cgig.ru/ninjaripper/
 
-## 3D App tools
+## Asset-assembling tools (3D Apps)
 
 Once you have your models and textures extracted, there's the matter of which 3D app to use to assemble, texture, light, even animate, and render them.
 
