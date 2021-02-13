@@ -2,7 +2,7 @@
 
 There are basically three methods to get the game's 3D objects you are interested in:
 
-1. Searching for the parts you are interested in swtor.jedipedia.net or torcommunity.com's databases, annotating the models and materials' references, and then locating and extracting them with EasyMYP and, if needed, converting them to common 3D and 2D formats through Noesis. Or even just browsing around the results of an extraction with Noesis' model viewer to see what looks cool.
+1. Searching for the parts you are interested in in websites such as [Jedipedia.net](https://swtor.jedipedia.net/) or [TorCommunity.com](https://torcommunity.com/)'s databases, annotating the models and materials' references, and then locating and extracting them with EasyMYP and, if needed, converting them to common 3D and 2D formats through Noesis. Or even just browsing around the results of an extraction with Noesis' model viewer to see what looks cool.
 
     The advantage is that, once you know your way around that, this is probably the most efficient way to build your player characters and their gear. 
 
