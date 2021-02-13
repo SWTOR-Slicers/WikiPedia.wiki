@@ -1,0 +1,51 @@
+# TOOLS
+
+## Asset extraction tools
+
+For the first approach (taking a 3D "snapshot"):
+* **Ninja Ripper**: this a well-known 3D game objects extractor. To facilitate the handling of the extracted files, it comes with importer plug-ins for popular 3D apps such as Blender or 3DS Max.	
+http://cgig.ru/ninjaripper/
+
+For the second approach (finding the relevant objects through Jedipedia's database):
+* **EasyMYP** for extracting the game's assets (imprescindible):
+Sometimes called "TorMYP", this is a SWTOR-aware version of EasyMYP, a popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets you extract a specific file, set of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this specific version of EasyMYP, because all variants use the same name.
+
+* **Hash File** for extracting the game's assets (imprescindible):
+A hash file is a text file holding a list that associates the game assets' IDs (numbers) with human-readable descriptions (for example, "head_human_bmn_caucasian_a02.gr2"). TorMYP comes with one, but a benefit of joining Xentax' forums is being notified of new posts containing updated hash files from a game update or an incoming one being tested in SWTOR's Public Test Server. Without dataminers such as RealymanLP and Jedipedia analyzing the game to find those associations, this whole approach wouldn't be viable.
+
+* **Noesis** for converting the assets (optional):
+This is a viewer and converter of (lots of) specific games' asset file formats, be it 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png). In certain cases, it can group both an object and its associated textures for you. For the rest, you have to know what goes with what and locate them. If you are a Blender or 3DS Max user you might not need to use it (there are .gr2 importers for both apps), but it's good to know how it works.
+(If you are a Mac user, there's a way to make it work directly on macOS through Wine)
+
+* **NodeViewer** (or, alternatively, **NodeBrowser**) for using Player Character Creator settings (optional):
+This is a tool that lets you explore the organization of the game's elements and their relationships, be it weapon values, text translations, etc. Depending on your focus, you might completely disregard this tool (if you are only interested in exporting NPCs, creatures, ships, etc.) or thank some deity that it exists (if you want to build your player characters out of their Character Creator sliders' values). As it lets you export data in spreadsheet-compatible format, you'll probably use it once to do so and never use the tool again unless Bioware adds newer packs of character's head-related stuff: make-up sets, hairs sets… or new species such as the recent Nautolan PCs.
+
+
+## 3D App tools
+
+Once you have your models and textures extracted, there's the matter of which 3D app to use to assemble, texture, light, even animate, and render them.
+
+For those who download prebuilt models from websites and forums:
+* **XPS/XNALara**:
+Xna Posing Studio (XPS) is the latest incarnation of the original XNALara. it's a free tool, kind of an extremely barebones version of the popular character posing and animation apps Poser or Daz Studio. It was born out of the creators' desire to do 3D fanart of Tomb Raider's Lara Croft and grew from that.
+
+    You could load, say, a Darth Malgus in .xps format, move his limbs this way and that, same with the lights and the camera, and render a picture with an alpha channel to further massage it in Photoshop or the like. Same goes with other formats and associated 3D apps such as Garry's Mod or Valve's Source Filmmaker (SFM). All those are popular apps in the world of machinima (virtual filmmaking with game assets).
+https://www.deviantart.com/xnalara
+
+For just everybody:
+* **Blender**:
+This is a free, gratis, open source, multiplatform (Windows, Mac, Linux), fully featured, complete 3D production environment. It does not only 3D (including modeling, rigging, animation, simulation, 3D-painting, sculpting, etc.) but video editing and compositing, too. Because of all that, it's a rather imposing app at a first glance, but the amount of teaching materials in YouTube is equally astounding. Also, it's extensible through the use of addons programmed in Python, many of which are free or dirt-cheap. Blender is almost its own rabbit hole, out of its community's enthusiasm and accelerating development.
+
+    Regarding SWTOR: Blender directly understands its textures' .dds image format (typical of most PC games), and very recently a **SWTOR .gr2 model format importer/exporter** has been released by LeeThorogood, which makes the use of Noesis this bit superfluous (still, one might want to convert the objects to .obj format for certain reasons). There's also a XNALara .xps importer addon that understands the format's animation rigs and material definitions.
+https://www.blender.org/
+
+* **Autodesk 3DS Max**:
+A commercial package. It used to offer a three years-free, fully featured version through its education channel, which everybody used as it didn't require hard proof of belonging to a learning institution. That changed: now it requires proof, and the free period is one year.
+The reason why 3DS Max is a very convenient option is the existence of a Max Script add-on able to not just import SWTOR's .gr2 model format but its animation rigs, too, letting you assemble a fully posable and animatable character without the need for having to rig it, as you would have to in Blender. Most of those prebuilt characters for XNALara come from previous imports into 3DS Max.
+https://www.autodesk.com/education/free-software/3ds-max
+
+* And, of course, other commercial 3D apps such as **Maya**, **Cinema 4D**, etc.
+
+## Other tools
+
+Complementary utilities to make your life easier: mostly, we are talking Photoshop plugins to import/export the .dds image format, or apps and utilities that directly understand it, such as XnViewMP, GIMP, Kryta, etc., that will allow us to retouch them if we wish to. Also, if we choose to convert SWTOR's 3D objects to the popular .obj format, Windows 10's 3D Paint app is able to open them, and File Explorer shows them in its preview pane.
