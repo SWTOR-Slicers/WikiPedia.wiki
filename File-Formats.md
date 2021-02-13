@@ -49,4 +49,5 @@ The structure of a `.gr2` file will vary slightly depending on which of the **3*
 
 ## Reading a file
 This section covers good conventions and the process for reading the file formats that are stored as binary.
+
 **Note**: a good an efficient file reader will read the headers, and use that data to find the corresponding data, versus parsing the whole file (more on that later)
