@@ -12,7 +12,7 @@
 * Locating specific assets (characters, armor gear, etc.)
 * [Assembling the assets in Blender](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
 * Exporting the models to other apps ("baking")
-* A look at SWTOR's 3D materials' system
+* A look at SWTOR's 3D materials
 
 ### Modding
 * Overview
