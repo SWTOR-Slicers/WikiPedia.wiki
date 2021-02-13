@@ -1,4 +1,4 @@
-# Overview (WIP)
+# Overview
 
 In this section we'll present ways to extract SWTOR's game assets, determine the ones we are interested in, and see how to assemble, texture and render them, or maybe modify them.
 
