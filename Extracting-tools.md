@@ -9,7 +9,7 @@ For the first approach (finding the relevant objects through Jedipedia or TorCom
 
     EasyMYP can be downloaded from this GitHub's repositories [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP) or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP [here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing).
 
-* **Hash File** for extracting the game's assets (required):
+* **Hash File** for EasyMYP to work with (required):
 
     A hash file is a text file holding a list that associates the game assets' IDs (reference numbers) with human-readable filenames (for example, "head_human_bmn_caucasian_a02.gr2"). EasyMYP comes with one already, but a benefit of keeping an eye on Xentax' forums, this GitHub, or the Discord server, is being notified of new posts linking updated hash files from a game update or an incoming one being tested in SWTOR's Public Test Server. Without dataminers such as RealymanLP analyzing the game to find those associations, this whole approach wouldn't be viable.
 
