@@ -14,11 +14,12 @@ SWTOR uses a number of different file formats to store data. These are interesti
 Below is a list of all of the know formats used in the game
 | Format | Content Type | Typical usage |
 | :---: | :---: | :---: |
-| [.gr2](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | binary | models, skeletons |
-| [.jba](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | binary| animation data |
-| [.mat](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | xml | stores texture data |
-| [.dds](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | image | texture maps |
-| [.xml](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats/_edit#gr2) | xml | LUTs*/indices |
+| [.gr2](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats#gr2) | binary | models, skeletons |
+| [.jba](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats#jba) | binary| animation data |
+| [.clo](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats#clo) | binary| cloth animations |
+| [.mat](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats#mat) | xml | stores texture data |
+| [.dds](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats#dds) | image | texture maps |
+| [.xml](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats#xml) | xml | LUTs*/indices |
 
 *LUT: Look Up Table
 
@@ -30,7 +31,6 @@ Below is a list of all of the know formats used in the game
 The `.gr2` format has **3** variations:
 * **GAWB**: This is your typical model file. The file extension is `.gr2`
 * **Skeleton**: This is the skeleton (or armature) for animated models. The file extension is `.gr2`
-* **clo**: This is a `.clo` file, it contains data for cloth animations. The file extension is `.clo.gr2`
 * **lod**: This is a `.lod` file, it contains level of detail data. The file extension is `.lod.gr2`
 
 #### Structure
