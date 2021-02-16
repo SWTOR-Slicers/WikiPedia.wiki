@@ -78,7 +78,7 @@ These textures aren't modern physically based rendering-type (PBR) ones but old-
 
 ---
 
-### facepaint\_ / pattern\_ / tattoo\_ / makeup\_ ("FacepaintMap"): NPCs skin aging and markings, Twi'lek lekku and Cathar fur patterns, tattoos and make-ups.
+### facepaint\_ / pattern\_ / tattoo\_ / makeup\_ ("FacepaintMap"): tattoos and make-ups, Twi'lek lekku and Cathar fur patterns, NPCs skin aging and markings.
 
 * RGB: Diffuse color.
 * Alpha: Alpha.
