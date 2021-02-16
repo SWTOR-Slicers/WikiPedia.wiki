@@ -17,8 +17,6 @@ We are using here Bioware's naming conventions for the maps. Typically, there is
 * RGB: diffuse color.
 * Alpha: unknown, ignored.
 
-Comments: 
-
 Many characters' facial diffuse maps hold information in their alpha channels (they mask the areas around the eyes, nostrils, and mouth), but no shader seems to do anything with it (they certainly are not Dark Side Corruption effects-related, as those are handled through other maps). It could be a remnant of the original Hero Engine's material system.
 
 The diffuse color texture is shown in full in objects that use the Creature and Uber shader material (creatures, furniture, architectural and landscape objects, mainly). For objects that are recolorable (either pre-colored or dyeable), the game masks areas of the object and uses a more complicated system to color them, leaving the DiffuseMap show in the unmasked areas if any.
@@ -31,8 +29,6 @@ The diffuse color texture is shown in full in objects that use the Creature and 
 * G: Hue.
 * B: Saturation.
 * Alpha: Lightness.
-
-Comments:
 
 These HSL+AO textures constitute the base colors for all the "dyeable" areas of the game objects (be it preset by default or applied through player-adquired dyes). Non dyeable areas in an object show the \_d DiffuseMap texture colors instead.
 
@@ -51,8 +47,6 @@ The alpha's Lightness defines most of the object's soft shadowing: it is very mu
         0 -> Specular color. VERIFY THIS
 * Alpha: unused.
 
-Comments:
-
 The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap and use the \_h PaletteMap's HSL+AO coloring system, instead. The rest shows the original \_d DiffuseMask's RGB colors (for example, the insides of a character's mouth, or a piece of armor's non-dyeable areas).
 
 ---
@@ -70,8 +64,6 @@ Conversely, to build a conventional "blue" Normal Map out of that data, one woul
 * G: RotationMap's inverted Green channel.
 * B: 1.0 value.
 
-Comments:
-
 The reason SWTOR's normal maps are "green" instead of the conventional "blue" is actually out of common Windows DirectX game development practices regarding the DDS image format: as the specific .dds variant used in SWTOR uses lossy compression with different degrees of compression per channel (it takes advantage of our eyes' different sensitivity to red, green and blue color resolution), it's typical to rearrange the normal map's channels to avoid the ones where compression is most damaging. See: http://wiki.polycount.com/wiki/Normal\_Map\_Compression
 
 Also, DirectX's normals differ from OpenGL's ones (typical in 3D DCC apps such as Blender) in having the green channel inverted. See: https://docs.substance3d.com/bake/what-is-the-difference-between-the-opengl-and-directx-normal-format-182256965.html
@@ -82,8 +74,6 @@ Also, DirectX's normals differ from OpenGL's ones (typical in 3D DCC apps such a
 * RGB: specular color.
 * Alpha: shininess.
 
-Comments:
-
 These textures aren't modern physically based rendering-type (PBR) ones but old-style glossiness ones and require some massaging before being fed to modern shaders such as the typical Principled BSDF Shader. VERIFY THIS.
 
 ---
@@ -93,8 +83,6 @@ These textures aren't modern physically based rendering-type (PBR) ones but old-
 * RGB: Diffuse color.
 * Alpha: Alpha.
 
-Comments:
-
 Image with an opacity map. Even if the game only has facepaint maps for the characters' heads, one could easily create maps for the rest of the body parts and apply them in the same manner in order to have, say, full body tattoos and the like.
 
 ---
@@ -103,8 +91,6 @@ Image with an opacity map. Even if the game only has facepaint maps for the char
 
 * RGB: Diffuse color.
 * Alpha: none.
-
-Comments:
 
 Image applied as a Photoshop-like Multiply layer transfer mode over the results of other textures.
 
@@ -119,15 +105,11 @@ Note that even if the game only has complexion maps for the characters' heads, o
 * B: mask to avoid showing the ComplexionMap on the scar area.
 * Alpha: Normal map's R channel.
 
-Comments:
-
 Normal map meant to be blended with the \_n RotationMap one. Such blending isn't a simple crossfade of RGB images: its math can become a bit involved. Luckily, there are premade examples around for apps such as Blender.
 
 ---
 
 ### facehair\_ ("FaceHair"): The folder contains only a single pair of DiffuseMap and RotationMap with flat values in their channels.
-
-Comments:
 
 Actually useful in any way? VERIFY THIS
 
@@ -138,8 +120,6 @@ Actually useful in any way? VERIFY THIS
 * \_w  ("AnimatedWrinkleMap"): Each channel holds what looks like four traditional bump maps or maybe two pairs of normal map channels for compressed and stretched versions of facial wrinkles. VERIFY THIS.
 
 * \_wm: ("AnimatedWrinkleMask"): UNKNOWN. Each channel holds what looks like masks for different areas of the face, but they show as white and black areas over neutral grey backgrounds, so they might act as bump or normal map values instead. VERIFY THIS
-
-Comments:
 
 The .mat files include animatedWrinkleIntensity values and animatedWrinkleMult1 and animatedWrinkleMult2 vector4 values. INVESTIGATE
 
