@@ -12,7 +12,7 @@ We are using here Bioware's naming conventions for the maps. Typically, there is
 
 ---
 
-### \_d ("DiffuseMap"): object's diffuse color.
+### \_d ("DiffuseMap"): object's diffuse color as RGB.
 
 * RGB: diffuse color.
 * Alpha: unknown, ignored.
@@ -25,7 +25,7 @@ The diffuse color texture is shown in full in objects that use the Creature and 
 
 ---
 
-### \_h ("PaletteMap"): Hue / Saturation / Lightness + Ambient Occlusion.
+### \_h ("PaletteMap"): object's diffuse color as Hue/Saturation/Lightness + Ambient Occlusion.
 
 * R: Ambient Occlusion.
 * G: Hue.
