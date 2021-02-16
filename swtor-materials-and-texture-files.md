@@ -25,18 +25,18 @@ The diffuse color texture is shown in full in objects that use the Creature and 
 
 ---
 
-### \_h ("PaletteMap"): Hue / Saturation / Brightness + Ambient Occlusion.
+### \_h ("PaletteMap"): Hue / Saturation / Lightness + Ambient Occlusion.
 
 * R: Ambient Occlusion.
 * G: Hue.
 * B: Saturation.
-* Alpha: Brightness.
+* Alpha: Lightness.
 
 Comments:
 
-These AO/HSB textures constitute the base colors for all the "dyeable" areas of the game objects (be it preset by default or applied through player-adquired dyes). Non dyeable areas in an object show the \_d DiffuseMap texture colors instead.
+These HSL+AO textures constitute the base colors for all the "dyeable" areas of the game objects (be it preset by default or applied through player-adquired dyes). Non dyeable areas in an object show the \_d DiffuseMap texture colors instead.
 
-The alpha's brightness defines most of the object's soft shadowing: it is very much like a grayscale version of the \_d diffuse map. A very simplistic but fairly effective approach to SWTOR's re-coloring system could be implemented by multiplying this alpha channel by a color (the skin color, dyes's ones, etc.).
+The alpha's Lightness defines most of the object's soft shadowing: it is very much like a grayscale version of the \_d diffuse map. A very simplistic but fairly effective approach to SWTOR's re-coloring system could be implemented by multiplying this alpha channel by a color (the skin color, dyes's ones, etc.).
 
 ---
 
@@ -45,6 +45,7 @@ The alpha's brightness defines most of the object's soft shadowing: it is very m
 * R: Palette1 mask for hue/spec/brightness/contrast changes.
 * G: Palette2 mask for hue/spec/brightness/contrast changes.
 * B: MetallicMask:
+
         1 -> Metallic specular color (reflecting the location's cubic map).
         0.5 -> White specular color.
         0 -> Specular color. VERIFY THIS
@@ -52,7 +53,7 @@ The alpha's brightness defines most of the object's soft shadowing: it is very m
 
 Comments:
 
-The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap and use the \_h PaletteMap's HSB+AO coloring system, instead. The rest shows the original \_d DiffuseMask's RGB colors (for example, the insides of a character's mouth, or a piece of armor's non-dyeable areas).
+The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap and use the \_h PaletteMap's HSL+AO coloring system, instead. The rest shows the original \_d DiffuseMask's RGB colors (for example, the insides of a character's mouth, or a piece of armor's non-dyeable areas).
 
 ---
 
