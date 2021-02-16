@@ -101,7 +101,7 @@ Note that even if the game only has complexion maps for the characters' heads, o
 ### age\_ ("AgeMap"): scars' normal maps (see RotationMap).
 
 * R: 0.0 value.
-* G: normal map's G channel.
+* G: normal map's inverted G channel.
 * B: mask to avoid showing the ComplexionMap on the scar area.
 * Alpha: Normal map's R channel.
 
