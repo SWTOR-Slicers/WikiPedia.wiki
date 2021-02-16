@@ -10,7 +10,7 @@ All texture map files are meant to be used as non-color corrected images, and mu
 
 We are using here Bioware's naming conventions for the maps. Typically, there is a suffix before the extension (quite useful when doing searches) such as "_d.dds", "_n.dds", etc. In other cases there isn't any such and the naming scheme is more self-explanatory than technically rigorous: for example, although there are files prefixed with "pattern_", "facepaint_", "makeup_" and "tattoo_" they are all used in the same way.
 
-
+---
 
 ### _d ("DiffuseMap"): object's diffuse color.
 
@@ -23,9 +23,40 @@ Many characters' facial diffuse maps hold information in their alpha channels (t
 
 The diffuse color texture is shown in full in objects that use the Creature and Uber shader material (creatures, furniture, architectural and landscape objects, mainly). For objects that are recolorable (either pre-colored or dyeable), the game masks areas of the object and uses a more complicated system to color them, leaving the DiffuseMap show in the unmasked areas if any.
 
+---
 
+### _h ("PaletteMap"): Hue/Saturation/Brightness/Ambient Occlusion.
 
+* R: Ambient Occlusion.
+* G: Hue.
+* B: Saturation.
+* Alpha: Brightness.
 
+Comments:
+
+These HSB+AO textures constitute the base colors for all the "dyeable" areas of the game objects (be it preset by default or applied through player-adquired dyes). Non dyeable areas in an object show the _d DiffuseMap texture colors instead.
+
+The alpha's brightness defines most of the object's soft shadowing, not unlike an occlusion map (it is very much like a grayscale version of the _d diffuse map). A simplistic approach to SWTOR's re-coloring system can be done by multiplying this alpha channel by a color (the skin color, dyes's ones, etc.).
+
+---
+
+### _m ("PaletteMaskMap"): primary and secondary hueing masks plus reflectiveness.
+
+* R: Palette1 mask for hue/spec/brightness/contrast changes.
+* G: Palette2 mask for hue/spec/brightness/contrast changes.
+* B: MetallicMask:
+* * 1 -> Metallic specular color (reflecting the location's cubic map).
+
+* * 0.5 -> White specular color.
+
+* * 0 -> Specular color. VERIFY THIS
+* Alpha: unused.
+
+Comments:
+
+The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap and use the _h PaletteMap's HSB+AO coloring system, instead. The rest shows the original _d DiffuseMask's RGB colors (for example, the insides of a character's mouth, or a piece of armor's non-dyeable areas).
+
+---
 
 ### _n ("RotationMap"): object's normal map (plus emissiveness and opacity maps).
 
@@ -52,46 +83,7 @@ See: https://docs.substance3d.com/bake/what-is-the-difference-between-the-opengl
 
 Most DCC apps such as Blender expect OpenGL-type ones, I don't know if that's being taken into account in the .gr2 importer add-on's maths. VERIFY THIS)
 
-
-
-
-
-### _h ("PaletteMap"): Hue/Saturation/Brightness/Ambient Occlusion.
-
-* R: Ambient Occlusion.
-* G: Hue.
-* B: Saturation.
-* Alpha: Brightness.
-
-Comments:
-
-These HSB+AO textures constitute the base colors for all the "dyeable" areas of the game objects (be it preset by default or applied through player-adquired dyes). Non dyeable areas in an object show the _d DiffuseMap texture colors instead.
-
-The alpha's brightness defines most of the object's soft shadowing, not unlike an occlusion map (it is very much like a grayscale version of the _d diffuse map). A simplistic approach to SWTOR's re-coloring system can be done by multiplying this alpha channel by a color (the skin color, dyes's ones, etc.).
-
-
-
-
-
-### _m ("PaletteMaskMap"): primary and secondary hueing masks plus reflectiveness.
-
-* R: Palette1 mask for hue/spec/brightness/contrast changes.
-* G: Palette2 mask for hue/spec/brightness/contrast changes.
-* B: MetallicMask:
-* * 1 -> Metallic specular color (reflecting the location's cubic map).
-
-* * 0.5 -> White specular color.
-
-* * 0 -> Specular color. VERIFY THIS
-* Alpha: unused.
-
-Comments:
-
-The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap and use the _h PaletteMap's HSB+AO coloring system, instead. The rest shows the original _d DiffuseMask's RGB colors (for example, the insides of a character's mouth, or a piece of armor's non-dyeable areas).
-
-
-
-
+---
 
 ### _s ("GlossMap"): object's glossiness.
 * RGB: specular color.
@@ -101,7 +93,7 @@ Comments:
 
 These textures aren't modern physically based rendering-type (PBR) ones but old-style glossiness ones and require some massaging before being fed to modern shaders such as the typical Principled BSDF Shader. VERIFY THIS.
 
- 
+---
 
 ### facepaint_ / pattern_ / tattoo_ / makeup_ ("FacepaintMap"): NPCs skin aging and markings, Twi'lek lekku and Cathar fur patterns, tattoos and make-ups.
 
@@ -112,9 +104,7 @@ Comments:
 
 Image with an opacity map. Even if the game only has facepaint maps for the characters' heads, one could easily create maps for the rest of the body parts and apply them in the same manner in order to have, say, full body tattoos and the like.
 
-
-
-
+---
 
 ### complexion_ ("ComplexionMap"): 
 
@@ -127,9 +117,7 @@ Image applied as a Photoshop-like Multiply layer transfer mode over the results 
 
 Note that even if the game only has complexion maps for the characters' heads, one could easily create maps for the rest of the body parts and apply them in the same manner.
 
-
-
-
+---
 
 ### age_ ("AgeMap"): scars' normal maps (see RotationMap).
 
@@ -142,9 +130,7 @@ Comments:
 
 Normal map meant to be blended with the _n RotationMap one. Such blending isn't a simple crossfade of RGB images: its math can become a bit involved. Luckily, there are premade examples around for apps such as Blender.
 
-
-
-
+---
 
 ### facehair_ ("FaceHair"): The folder contains only a single pair of DiffuseMap and RotationMap with flat values in their channels.
 
@@ -152,9 +138,7 @@ Comments:
 
 Actually useful in any way? VERIFY THIS
 
-
-
- 
+---
 
 ### wrinkles_: maps for facial wrinkle animations. Two types of files:
 
@@ -166,17 +150,13 @@ Comments:
 
 The .mat files include animatedWrinkleIntensity values and animatedWrinkleMult1 and animatedWrinkleMult2 vector4 values. INVESTIGATE
 
-
-
-
+---
 
 ### Other maps that need determining their functioning:
 
 LookupTables: hairs use them as "DirectionMap".
 
-
-
-
+---
 
 ### Miscellanea:
 
