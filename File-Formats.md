@@ -114,16 +114,18 @@ _position_: **offsetMeshHeader** = 0x70
 #### **Mesh piece information**
 This section contains information on which faces of the mesh display which material/texture. Keep in mind that the number of faces given here stands for the faces; if you need the number of vertices for your model viewer, you'll have to multiple the values by 3. To get the material names, you also need to read the Material offsets section.
 
-LOOP (FOR EACH mesh IN numMeshes) {
-position: mesh.offsetMeshPieces
-LOOP (FOR EACH piece IN mesh.numPieces) {
-uint32: The starting index where the faces for this piece start, values range from 0 to mesh.numFaces/3 - 1
-uint32: The number of faces that this piece is made up of
-int32: If this piece is textured, this field specifies the id (related to the Material offsets section) for this material, otherwise -1
-int32: This field is just an enumerator/loop index. It starts with 0 for each mesh and increases by 1 for each piece, or is set to -1, if it is not textured
-BoundingBox: The bounding box for this mesh piece
-} END LOOP
-} END LOOP
+* LOOP (FOR EACH mesh IN numMeshes) {
+    _position_: **mesh.offsetMeshPieces**
+  * LOOP (FOR EACH piece IN mesh.numPieces) {
+    * uint32: The starting index where the faces for this piece start, values range from 0 to mesh.numFaces/3 - 1
+    * uint32: The number of faces that this piece is made up of
+    * int32: If this piece is textured, this field specifies the id (related to the Material offsets section) for this material, otherwise -1
+    * int32: This field is just an enumerator/loop index. It starts with 0 for each mesh and increases by 1 for each piece, or is set to -1, if it is not textured
+    * **BoundingBox**: The bounding box for this mesh piece
+  * } END LOOP
+* } END LOOP
+
+
 Material name offsets
 This section contains a list of the offsets to the material names.
 
