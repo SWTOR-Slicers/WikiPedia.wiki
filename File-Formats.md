@@ -34,7 +34,7 @@ The `.gr2` format has **3** variations:
 * **lod**: This is a `.lod` file, it contains level of detail data. The file extension is `.lod.gr2`
 
 #### Structure
-Check out the gr2 structure [here]()
+Check out the gr2 structure [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/GR2-File-Structure)
 
 ### .jba
 
