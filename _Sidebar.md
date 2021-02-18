@@ -23,4 +23,4 @@
 
 ### File Formats
 * [Overview](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats)
-* gr2 Structure
+* [gr2 Structure](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/GR2-File-Structure)
