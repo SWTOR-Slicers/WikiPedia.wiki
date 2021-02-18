@@ -129,11 +129,13 @@ This section contains information on which faces of the mesh display which mater
 Material name offsets
 This section contains a list of the offsets to the material names.
 
-position: offsetMaterialNameOffsets
-LOOP (FOR EACH texture IN numTextures) {
-uint32 offsetMaterialName: The offset where the material name is stored, terminated by a 00 byte
-} END LOOP
-(zero padding bytes to next 16-byte block)
+_position_: **offsetMaterialNameOffsets**
+* LOOP (FOR EACH texture IN numTextures) {
+  * uint32 **offsetMaterialName**: The offset where the material name is stored, terminated by a 00 byte
+* } END LOOP
+* (zero padding bytes to next 16-byte block)
+
+
 Attached objects
 This section is optional. It contains a list of objects that are attached to certain bones.
 
