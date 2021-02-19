@@ -60,7 +60,7 @@ _position_: **offsetMeshHeader** = 0x70
   * float32: unknown
   * uint16 numPieces: The number of pieces this mesh is made up, equal to the number of materials used by this mesh (required for reading mesh piece information section)
   * uint16 **numUsedBones**: The number of bones from the whole skeleton that are connected to this mesh
-  * uint16: bitFlag (not sure what this is)
+  * uint16: **bitFlag1**: value is 0 if this mesh has bone names, otherwise value is 128
   * uint16 **vertexSize**: The number of bytes used for storing a vertex (required for reading vertex section)
     * 12 = just the X/Y/Z coordinates of this vertex (e.g. for collision meshes)
     * 24 = X/Y/Z coordinates and texture positions of this vertex (e.g. for static models)
