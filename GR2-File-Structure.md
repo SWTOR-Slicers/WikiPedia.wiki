@@ -1,6 +1,6 @@
 The structure of a `.gr2` file will vary slightly depending on which of the **3** variations it is (listed above). The structure of a `.gr2` is useful if you are looking to create something such as a model viewer, or are just interested in the unique file format!
 
-#### **Header**
+## **Header**
 
 _position_: 0x00
 
@@ -24,7 +24,7 @@ _position_: 0x10
 
 _position_: 0x30
 
-#### **BoundingBox** 
+## **BoundingBox** 
 The global bounding box, the whole model is contained inside it
 
 _position_: 0x50
@@ -37,7 +37,7 @@ _position_: 0x50
 * (zero padding bytes to next 16-byte block)
 
 
-#### **Skeleton structure**
+## **Skeleton structure**
 This section is only contained if the file is a skeleton file (the number of bones is given in numBones). Each bone takes up 0x88 = 136 bytes.
 
 _position_: **offsetBoneStructure** = 0x70
@@ -50,7 +50,7 @@ _position_: **offsetBoneStructure** = 0x70
 * (zero padding bytes to next 16-byte block)
 
 
-#### **Mesh information**
+## **Mesh information**
 The mesh headers contain information on each mesh (the number of meshes is given in numMeshes). Each mesh takes up 0x28 = 40 bytes.
 
 _position_: **offsetMeshHeader** = 0x70
@@ -65,6 +65,8 @@ _position_: **offsetMeshHeader** = 0x70
     * 12 = just the X/Y/Z coordinates of this vertex (e.g. for collision meshes)
     * 24 = X/Y/Z coordinates and texture positions of this vertex (e.g. for static models)
     * 32 = X/Y/Z coordinates, texture positions and bone connections of this vertex (e.g. for dynamic, animated models)
+    * 36 = X/Y/Z coordinates, texture positions and bone connections of this vertex (e.g. for dynamic, animated models), plus second set of UVs
+    * 40 = X/Y/Z coordinates, texture positions and bone connections of this vertex (e.g. for dynamic, animated models), plus second and third set of UVs
   * uint32 **numVertices**: The total number of vertices used by this mesh (not required for reading model since this information is also given in mesh piece information)
   * uint32 **numIndices**: The total number of vertex indices used by this mesh. Divide this number by 3 to get number of faces (not required for reading model since this information is also given in mesh piece information)
   * uint32 **offsetMeshVertices**: The start address (offset) of the vertices of this mesh (required for reading vertices)
@@ -75,7 +77,7 @@ _position_: **offsetMeshHeader** = 0x70
 * (zero padding bytes to next 16-byte block)
 
 
-#### **Mesh piece information**
+## **Mesh piece information**
 This section contains information on which faces of the mesh display which material/texture. Keep in mind that the number of faces given here stands for the faces; if you need the number of vertices for your model viewer, you'll have to multiple the values by 3. To get the material names, you also need to read the Material offsets section.
 
 * LOOP (FOR EACH mesh IN numMeshes) {
@@ -90,7 +92,7 @@ This section contains information on which faces of the mesh display which mater
 * } END LOOP
 
 
-Material name offsets
+## **Material name offsets**
 This section contains a list of the offsets to the material names.
 
 _position_: **offsetMaterialNameOffsets**
@@ -100,52 +102,95 @@ _position_: **offsetMaterialNameOffsets**
 * (zero padding bytes to next 16-byte block)
 
 
-Attached objects
+## **Attached objects**
 This section is optional. It contains a list of objects that are attached to certain bones.
 
-position: offsetAttachments
-LOOP (FOR EACH attachedObject IN numAttachs) {
-uint32: offset where the name of the attached object is stored, string of variable length, terminated by a 00 byte
-uint32: offset where the name of the bone the object attaches to is stored, string of variable length, terminated by a 00 byte
-float32[16]: 16 floats for a 4x4 matrix
-} END LOOP
-(zero padding bytes to next 16-byte block)
-Vertices
+_position_: **offsetAttachments**
+* LOOP (FOR EACH attachedObject IN numAttachs) {
+  * uint32: offset where the name of the attached object is stored, string of variable length, terminated by a 00 byte
+  * uint32: offset where the name of the bone the object attaches to is stored, string of variable length, terminated by a 00 byte
+  * float32[16]: 16 floats for a 4x4 matrix
+* } END LOOP
+* (zero padding bytes to next 16-byte block)
+
+
+## **Vertices**
 Depending on the vertex length (given in numVertexBytes), each vertex takes up 12, 24 and 32 bytes. This section contains not only the x/y/z positions, but also (for textured meshes) the texture u/v coordinates as well as the normals and tangents.
 
-LOOP (FOR EACH mesh IN numMeshes) {
-position: mesh.offsetVertices
-LOOP (FOR EACH vertex IN mesh.numVertices) {
-IF (mesh.vertexSize == 12) {
-float32: a float value specifying the x coordinate of the vertex
-float32: a float value specifying the y coordinate of the vertex
-float32: a float value specifying the z coordinate of the vertex
-} ELSE IF (mesh.vertexSize == 24) {
-float32: a float value specifying the x coordinate of the vertex
-float32: a float value specifying the y coordinate of the vertex
-float32: a float value specifying the z coordinate of the vertex
-byte[8]: possibly normals and tangents in an unknown encoding
-float16: specifying the u coordinate for the texture
-float16: specifying the v coordinate for the texture
-} ELSE IF (mesh.vertexSize == 32) {
-float32: a float value specifying the x coordinate of the vertex
-float32: a float value specifying the y coordinate of the vertex
-float32: a float value specifying the z coordinate of the vertex
-byte: weight of the first bone joint (0 to 255)
-byte: weight of the second bone joint (0 to 255)
-byte: weight of the third bone joint (0 to 255)
-byte: weight of the fourth bone joint (0 to 255)
-byte: index of the first bone joint that influences the vertex's position
-byte: index of the second bone joint that influences the vertex's position
-byte: index of the third bone joint that influences the vertex's position
-byte: index of the fourth bone joint that influences the vertex's position
-byte[8]: possibly normals and tangents in an unknown encoding
-float16: specifying the u coordinate for the texture
-float16: specifying the v coordinate for the texture
-} END IF
-} END LOOP
-} END LOOP
-(zero padding bytes to next 16-byte block)
+* LOOP (FOR EACH mesh IN numMeshes) {
+  * _position_: mesh.offsetVertices
+  * LOOP (FOR EACH vertex IN mesh.numVertices) {
+    * IF (mesh.vertexSize == 12) {
+      * float32: a float value specifying the x coordinate of the vertex
+      * float32: a float value specifying the y coordinate of the vertex
+      * float32: a float value specifying the z coordinate of the vertex
+    * } ELSE IF (mesh.vertexSize == 24) {
+      * float32: a float value specifying the x coordinate of the vertex
+      * float32: a float value specifying the y coordinate of the vertex
+      * float32: a float value specifying the z coordinate of the vertex
+      * byte[8]: possibly normals and tangents in an unknown encoding
+      * float16: specifying the u coordinate for the texture
+      * float16: specifying the v coordinate for the texture
+    * } ELSE IF (mesh.vertexSize == 32) {
+      * float32: a float value specifying the x coordinate of the vertex
+      * float32: a float value specifying the y coordinate of the vertex
+      * float32: a float value specifying the z coordinate of the vertex
+      * byte: weight of the first bone joint (0 to 255)
+      * byte: weight of the second bone joint (0 to 255)
+      * byte: weight of the third bone joint (0 to 255)
+      * byte: weight of the fourth bone joint (0 to 255)
+      * byte: index of the first bone joint that influences the vertex's position
+      * byte: index of the second bone joint that influences the vertex's position
+      * byte: index of the third bone joint that influences the vertex's position
+      * byte: index of the fourth bone joint that influences the vertex's position
+      * uint8: normals (4 values, X, Y, Z, W)
+      * uint8: tangents (4 values, X, Y, Z, W)
+      * float16: specifying the u coordinate for the texture
+      * float16: specifying the v coordinate for the texture
+    * } ELSE IF (mesh.vertexSize == 36) {
+      * float32: a float value specifying the x coordinate of the vertex
+      * float32: a float value specifying the y coordinate of the vertex
+      * float32: a float value specifying the z coordinate of the vertex
+      * byte: weight of the first bone joint (0 to 255)
+      * byte: weight of the second bone joint (0 to 255)
+      * byte: weight of the third bone joint (0 to 255)
+      * byte: weight of the fourth bone joint (0 to 255)
+      * byte: index of the first bone joint that influences the vertex's position
+      * byte: index of the second bone joint that influences the vertex's position
+      * byte: index of the third bone joint that influences the vertex's position
+      * byte: index of the fourth bone joint that influences the vertex's position
+      * uint8: normals (4 values, X, Y, Z, W)
+      * uint8: tangents (4 values, X, Y, Z, W)
+      * float16: specifying the u coordinate for the texture
+      * float16: specifying the v coordinate for the texture
+      * float16: specifying the second u coordinate for the texture
+      * float16: specifying the second v coordinate for the texture
+    * } ELSE IF (mesh.vertexSize == 40) {
+      * float32: a float value specifying the x coordinate of the vertex
+      * float32: a float value specifying the y coordinate of the vertex
+      * float32: a float value specifying the z coordinate of the vertex
+      * byte: weight of the first bone joint (0 to 255)
+      * byte: weight of the second bone joint (0 to 255)
+      * byte: weight of the third bone joint (0 to 255)
+      * byte: weight of the fourth bone joint (0 to 255)
+      * byte: index of the first bone joint that influences the vertex's position
+      * byte: index of the second bone joint that influences the vertex's position
+      * byte: index of the third bone joint that influences the vertex's position
+      * byte: index of the fourth bone joint that influences the vertex's position
+      * uint8: normals (4 values, X, Y, Z, W)
+      * uint8: tangents (4 values, X, Y, Z, W)
+      * float16: specifying the u coordinate for the texture
+      * float16: specifying the v coordinate for the texture
+      * float16: specifying the second u coordinate for the texture
+      * float16: specifying the second v coordinate for the texture
+      * float16: specifying the third u coordinate for the texture
+      * float16: specifying the third v coordinate for the texture
+    * } END IF
+  * } END LOOP
+* } END LOOP
+* (zero padding bytes to next 16-byte block)
+
+
 Faces
 This section contains the faces, that is the number of surfaces of the model. Three vertices (= three point) generate one face, so for each face you will have to read three integers to get the index for each point.
 
