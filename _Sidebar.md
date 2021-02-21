@@ -8,7 +8,7 @@
 * [Overview](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-overview)
 * [Tools](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-tools)
 * [Extracting SWTOR assets with EasyMYP](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)
-* Viewing and converting assets with Noesis (optional) 
+* Viewing and converting assets with Noesis (optional).
 * Locating Player Characters' assets.
 * Locating armor pieces' assets.
 * Locating weapons' assets.
