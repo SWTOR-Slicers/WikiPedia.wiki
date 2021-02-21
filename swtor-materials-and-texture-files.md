@@ -102,7 +102,7 @@ Note that even if the game only has complexion maps for the characters' heads, o
 
 * R: 0.0 value.
 * G: normal map's inverted G channel.
-* B: mask to avoid showing the ComplexionMap on the scar area.
+* B: mask to avoid showing the ComplexionMap on the scar area (probably incorrect. To be revised)
 * Alpha: Normal map's R channel.
 
 Normal map meant to be blended with the \_n RotationMap one. Such blending isn't a simple crossfade of RGB images: its math can become a bit involved. Luckily, there are premade examples around for apps such as Blender.
