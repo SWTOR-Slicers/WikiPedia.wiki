@@ -8,7 +8,11 @@
 * [Overview](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-overview)
 * [Tools](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-tools)
 * [Extracting SWTOR assets with EasyMYP](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)
-* Locating specific assets (characters, armor gear, etc.)
+* Locating Player Characters' assets.
+* Locating armor pieces' assets.
+* Locating weapons' assets.
+* Locating NPCs' assets.
+* Locating vehicles and environmental assets.
 * [Assembling the assets in Blender](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
 * Exporting the models to other apps ("baking")
 * [A look at SWTOR's materials and texture files](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files)
