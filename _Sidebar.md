@@ -18,6 +18,13 @@
 * Exporting the models to other apps ("baking")
 * [A look at SWTOR's materials and texture files](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files)
 
+### Using Blender
+* Overview
+* Posing Characters
+  * Forward Kinematics (FK)
+  * Inverse Kinematics (IK)
+* Lighting
+
 ### Modding
 * Overview
 * Tools
