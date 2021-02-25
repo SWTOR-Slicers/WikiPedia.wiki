@@ -2,7 +2,7 @@
 
 1. [SWTOR's texture map types](#swtors-texture-map-types)
 
-2. [SWTOR's material types and how they use the texture maps (WIP)](##swtors-material-types-and-how-they-use-the-texture-maps)
+2. [SWTOR's material types and how they use the texture maps (WIP)](#swtors-material-types-and-how-they-use-the-texture-maps)
 
 
 ## SWTOR'S TEXTURE MAP TYPES
