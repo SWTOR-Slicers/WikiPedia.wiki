@@ -145,21 +145,21 @@ Blender doesn't understand the typical "cross"-style cubic sky maps formats, so 
 ## SWTOR'S MATERIAL TYPES AND HOW THEY USE THE TEXTURE MAPS
 ## (WIP)
 
-As far as we are concerned, grosso modo, SWTOR has two types of materials: those that have a fixed color and those that are re-colorable.
+Grosso modo, SWTOR has two types of materials: those that have a fixed color and those that are re-colorable.
 
-* The fixed color ones are usually applied to architectural and landscape elements (buildings, roads, walls, mountains, rocks…), furniture, NPC creatures and creatures, etc.
+* Fixed color ones are usually applied to architectural and landscape elements (buildings, roads, walls, mountains, rocks…), furniture, NPCs (characters and creatures), etc.
 
-* The re-colorable ones are all those whose textures' colors can be changed, such as our characters (their skin, hair, eye, etc.), armor pieces (variations created by BioWare, or by us through the application of dyes), etc.
+* Re-colorable ones are all those whose textures' colors can be changed, such as our characters (their skin, hair, eye, etc.), armor pieces (variations created by BioWare, or by us through the application of dyes), etc.
 
 Once again, we are following BioWare's terminology for them, as that helps when determining which model uses what material type. SWTOR's basic materials (basic shaders, actually, although it's more useful to think about them at the materials level when implementing and using them in a 3D app such as Blender) are:
 
-Non-re-colorable shaders:
+Fixed color materials:
 
 * **Uber**: tipically used in single mesh, non-animated assets such as building parts, landscape parts, weapons, vehicles, etc. It uses the DiffuseMap, RotationMap, and GlossMap.
 
 * **Creature**: typically used in single mesh, animatable assets such as most non player characters. It uses the DiffuseMap, RotationMap and GlossMap, plus the PaletteMaskMap's MetallicMask data.
 
-Re-colorable shaders:
+Re-colorable materials:
 
 * **Garment**: typically used in armor gear parts. In addition to the DiffuseMap, RotationMap, and GlossMap, for the recoloring process it uses the PaletteMask and the PaletteMaskMap. 
 
@@ -169,3 +169,14 @@ Re-colorable shaders:
 
 * **HairC**: used for characters' hairs: it uses the same texture map types as the Garment shader. It seems to use some kind of DirectionMap look-up table
 
+How does the re-coloring work? Skipping for now the precise details, it goes like this:
+
+* The re-colorable shaders use the DiffuseMap as a base color. The areas to re-color are determined by the masks stored in the PaletteMaskMap.
+
+* The important part is that the re-coloring doesn't try to modify the DiffuseMap's data, at all: instead, it takes the information stored in the PaletteMask, alters it, and "pastes it on top" through the masks, so to say.
+
+* If there are areas not covered by the PaletteMaskMap's masks, the DiffuseMap whill show up there.
+
+While the DiffuseMap stores the diffuse color in RGB format, the PaletteMap stores what amounts to the same color information in HSL+AO format (Hue Saturation Lightness plus Ambient Occlusion). That makes the diffuse color easier to manipulate and in a more exact manner: the color modification information is stored in the game as changes in hue, saturation, contrast and brightness, omitting the properties that don't vary.
+
+(By the way: alongside the color modification information for each PaletteMaskMap area there is also glossiness's specular and metallic strength values)
