@@ -1,22 +1,8 @@
 # A look at SWTOR's 3D materials and their texture files (WIP)
 
+1. [SWTOR's texture map types](#swtors-texture-map-types)
 
-
-[SWTOR'S TEXTURE MAP TYPES](#swtors-texture-map-types)
-
-* [_d ("DiffuseMap").](#_d-diffusemap-objects-diffuse-color-as-rgb)
-* [_h ("PaletteMap").](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)
-* [_m ("PaletteMaskMap").](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-reflectiveness)
-* [_n ("RotationMap").](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)
-* [_s ("GlossMap").](#_s-glossmap-objects-glossiness)
-* [facepaint_ / pattern_ / tattoo_ / makeup_ ("FacepaintMap").](#facepaint_--pattern_--tattoo_--makeup_-facepaintmap-tattoos-and-make-ups-twilek-lekku-and-cathar-fur-patterns-npcs-skin-aging-and-markings)
-* [complexion_ ("ComplexionMap").](#complexion_-complexionmap)
-* [age_ ("AgeMap").](#age_-agemap-scars-normal-maps-see-rotationmap)
-* [facehair_ ("FaceHair").](#facehair_-facehair-the-folder-contains-only-a-single-pair-of-diffusemap-and-rotationmap-with-flat-values-in-their-channels)
-* [wrinkles_.](#wrinkles_-maps-for-facial-wrinkle-animations-two-types-of-files)
-* [Maps as yet to analyze.](#other-maps-that-need-determining-their-functioning)
-
-[SWTOR'S MATERIAL TYPES AND HOW THEY USE THE TEXTURE MAPS (WIP)](##swtors-material-types-and-how-they-use-the-texture-maps)
+2. [SWTOR's material types and how they use the texture maps (WIP)](##swtors-material-types-and-how-they-use-the-texture-maps)
 
 
 ## SWTOR'S TEXTURE MAP TYPES
