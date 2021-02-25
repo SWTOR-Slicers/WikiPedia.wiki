@@ -16,7 +16,7 @@ We are using here Bioware's naming conventions for the maps. Typically, there is
 
 ---
 
-### \_d ("DiffuseMap"): object's diffuse color as RGB.
+#### \_d ("DiffuseMap"): object's diffuse color as RGB.
 
 * RGB: diffuse color.
 * Alpha: unknown, ignored.
@@ -27,7 +27,7 @@ The diffuse color texture is shown in full in objects that use the Creature and 
 
 ---
 
-### \_h ("PaletteMap"): object's diffuse color as Hue/Saturation/Lightness + Ambient Occlusion.
+#### \_h ("PaletteMap"): object's diffuse color as Hue/Saturation/Lightness + Ambient Occlusion.
 
 * R: Ambient Occlusion.
 * G: Hue.
@@ -40,7 +40,7 @@ The alpha's Lightness defines most of the object's soft shadowing: it is very mu
 
 ---
 
-### \_m ("PaletteMaskMap"): primary and secondary hueing masks plus reflectiveness.
+#### \_m ("PaletteMaskMap"): primary and secondary hueing masks plus reflectiveness.
 
 * R: Palette1 mask for hue/spec/brightness/contrast changes.
 * G: Palette2 mask for hue/spec/brightness/contrast changes.
@@ -55,7 +55,7 @@ The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap an
 
 ---
 
-### \_n ("RotationMap"): object's normal map (plus emissiveness and opacity maps).
+#### \_n ("RotationMap"): object's normal map (plus emissiveness and opacity maps).
 
 * R: opacity mask (0.0 = opaque, 1.0= transparent).
 * G: normal map's inverted G channel.
@@ -74,7 +74,7 @@ Also, DirectX's normals differ from OpenGL's ones (typical in 3D DCC apps such a
 
 ---
 
-### \_s ("GlossMap"): object's glossiness.
+#### \_s ("GlossMap"): object's glossiness.
 * RGB: specular color.
 * Alpha: shininess.
 
@@ -82,7 +82,7 @@ These textures aren't modern physically based rendering-type (PBR) ones but old-
 
 ---
 
-### facepaint\_ / pattern\_ / tattoo\_ / makeup\_ ("FacepaintMap"): tattoos and make-ups, Twi'lek lekku and Cathar fur patterns, NPCs skin aging and markings.
+#### facepaint\_ / pattern\_ / tattoo\_ / makeup\_ ("FacepaintMap"): tattoos and make-ups, Twi'lek lekku and Cathar fur patterns, NPCs skin aging and markings.
 
 * RGB: Diffuse color.
 * Alpha: Alpha.
@@ -91,7 +91,7 @@ Image with an opacity map. Even if the game only has facepaint maps for the char
 
 ---
 
-### complexion\_ ("ComplexionMap"): 
+#### complexion\_ ("ComplexionMap"): 
 
 * RGB: Diffuse color.
 * Alpha: none.
@@ -102,7 +102,7 @@ Note that even if the game only has complexion maps for the characters' heads, o
 
 ---
 
-### age\_ ("AgeMap"): scars' normal maps (see RotationMap).
+#### age\_ ("AgeMap"): scars' normal maps (see RotationMap).
 
 * R: 0.0 value.
 * G: normal map's inverted G channel.
@@ -113,13 +113,13 @@ Normal map meant to be blended with the \_n RotationMap one. Such blending isn't
 
 ---
 
-### facehair\_ ("FaceHair"): The folder contains only a single pair of DiffuseMap and RotationMap with flat values in their channels.
+#### facehair\_ ("FaceHair"): The folder contains only a single pair of DiffuseMap and RotationMap with flat values in their channels.
 
 Actually useful in any way? VERIFY THIS
 
 ---
 
-### wrinkles\_: maps for facial wrinkle animations. Two types of files:
+#### wrinkles\_: maps for facial wrinkle animations. Two types of files:
 
 * \_w  ("AnimatedWrinkleMap"): Each channel holds what looks like four traditional bump maps or maybe two pairs of normal map channels for compressed and stretched versions of facial wrinkles. VERIFY THIS.
 
@@ -129,12 +129,12 @@ The .mat files include animatedWrinkleIntensity values and animatedWrinkleMult1 
 
 ---
 
-### Other maps that need determining their functioning:
+#### Other maps that need determining their functioning:
 
 LookupTables: hairs use them as "DirectionMap".
 
 
-### Miscellanea:
+#### Miscellanea:
 
 Eyecubemap.dds seems to be the cubic environment map Bioware is currently using for the eyes' main catchlights, mixed in some manner and to some degree with the environment maps corresponding to each locale in the game.
 
