@@ -145,6 +145,8 @@ Blender doesn't understand the typical "cross"-style cubic sky maps formats, so 
 ## SWTOR'S MATERIAL TYPES AND HOW THEY USE THE TEXTURE MAPS
 ## (WIP)
 
+### Types of materials
+
 Grosso modo, SWTOR has two types of materials: those that have a fixed color and those that are re-colorable.
 
 * Fixed color ones are usually applied to architectural and landscape elements (buildings, roads, walls, mountains, rocks…), furniture, NPCs (characters and creatures), etc.
@@ -169,14 +171,20 @@ Re-colorable materials:
 
 * **HairC**: used for characters' hairs: it uses the same texture map types as the Garment shader. It seems to use some kind of DirectionMap look-up table
 
-How does the re-coloring work? Skipping for now the precise details, it goes like this:
+### How does the re-coloring work?
 
-* The re-colorable shaders use the DiffuseMap as a base color. The areas to re-color are determined by the masks stored in the PaletteMaskMap.
+Skipping the precise details for now, it goes like this:
 
-* The important part is that the re-coloring doesn't try to modify the DiffuseMap's data, at all: instead, it takes the information stored in the PaletteMask, alters it, and "pastes it on top" through the masks, so to say.
+* The re-colorable shaders use the DiffuseMap as a base color.
 
-* If there are areas not covered by the PaletteMaskMap's masks, the DiffuseMap whill show up there.
+* The areas to re-color are determined by the masks stored in the PaletteMaskMap.
 
-While the DiffuseMap stores the diffuse color in RGB format, the PaletteMap stores what amounts to the same color information in HSL+AO format (Hue Saturation Lightness plus Ambient Occlusion). That makes the diffuse color easier to manipulate and in a more exact manner: the color modification information is stored in the game as changes in hue, saturation, contrast and brightness, omitting the properties that don't vary.
+    The important part is that the re-coloring doesn't try to modify the DiffuseMap's data, at all: instead, it takes the information stored in the PaletteMap, alters it, and "pastes it on top" through the masks, so to say.
+
+    While the DiffuseMap stores the diffuse color in RGB format, the PaletteMap stores what amounts to the same color information in HSL+AO format (Hue Saturation Lightness plus Ambient Occlusion). That makes the diffuse color easier to manipulate and in a more exact manner: the color modification information is stored in the game as changes in hue, saturation, contrast and brightness, omitting the properties that don't vary.
+
+
+* So, if there are areas in the model not covered by the PaletteMaskMap's masks, the DiffuseMap will show up in them.
+
 
 (By the way: alongside the color modification information for each PaletteMaskMap area there is also glossiness's specular and metallic strength values)
