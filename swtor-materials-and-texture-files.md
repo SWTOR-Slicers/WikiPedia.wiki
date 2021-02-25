@@ -159,8 +159,26 @@ Blender doesn't understand the typical "cross"-style cubic sky maps formats, so 
 ## SWTOR'S MATERIAL TYPES AND HOW THEY USE THE TEXTURE MAPS
 ## (WIP)
 
-Grosso modo, SWTOR has two types of materials: those that are re-colorable and those that are not.
+As far as we are concerned, grosso modo, SWTOR has two types of materials: those that are re-colorable and those that are not.
 
-The "fixed color" ones are usually applied to architectural and landscape elements (buildings, roads, walls, mountains, rocks…), furniture, NPC creatures and creatures, etc.
+* The "fixed color" ones are usually applied to architectural and landscape elements (buildings, roads, walls, mountains, rocks…), furniture, NPC creatures and creatures, etc.
 
-The re-colorable ones are all those whose texture's colors can be changed, such as our characters (their skin, hair, eye, etc.), armor pieces (variations created by BioWare, or by applying dyes), etc.
+* The re-colorable ones are all those whose textures' colors can be changed, such as our characters (their skin, hair, eye, etc.), armor pieces (variations created by BioWare, or by applying dyes), etc.
+
+Once again, we are following BioWare's terminology for them, as that helps when determining which model uses what material type. SWTOR's basic materials (basic shaders, actually, although it's more useful to think about them at the materials level when implementing and using them in a 3D app such as Blender) are:
+
+Non-re-colorable shaders:
+
+### Uber: tipically used in single mesh, non-animated assets such as building parts, landscape parts, weapons, vehicles, etc. It uses the DiffuseMap, RotationMap, and GlossMap.
+
+### **Creature**: typically used in single mesh, animatable assets such as most non player characters. It uses the DiffuseMap, RotationMap and GlossMap, plus the PaletteMaskMap's MetallicMask data.
+
+Re-colorable shaders:
+
+### **Garment**: typically used in armor gear parts. In addition to the DiffuseMap, RotationMap, and GlossMap, for the recoloring process it uses the PaletteMask and the PaletteMaskMap. 
+
+### **SkinB**: used for characters with re-colorable skin. It uses the same texture map types as the Garment shader, but when dealing with head bodyparts it may add to those a ComplexionMap, a FacePaintMap, an AgeMap, and a WrinkleMap pair (for the rest of the body, default "neutral" maps are applied for those).
+
+### **Eye**: used for characters' eyes. It uses the same texture map types as the Garment shader. It happens to use, too, an specific cubic sky map, "eyecubemap.dds", for the eyes' catchlights, which it mixes with the scene's general cubic sky map.
+
+### **HairC**: used for characters' hairs: it uses the same texture map types as the Garment shader. It seems to use some kind of DirectionMap look-up table
