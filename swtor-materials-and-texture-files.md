@@ -159,11 +159,11 @@ Blender doesn't understand the typical "cross"-style cubic sky maps formats, so 
 ## SWTOR'S MATERIAL TYPES AND HOW THEY USE THE TEXTURE MAPS
 ## (WIP)
 
-As far as we are concerned, grosso modo, SWTOR has two types of materials: those that are re-colorable and those that are not.
+As far as we are concerned, grosso modo, SWTOR has two types of materials: those that have a fixed color and those that are re-colorable.
 
-* The "fixed color" ones are usually applied to architectural and landscape elements (buildings, roads, walls, mountains, rocks…), furniture, NPC creatures and creatures, etc.
+* The fixed color ones are usually applied to architectural and landscape elements (buildings, roads, walls, mountains, rocks…), furniture, NPC creatures and creatures, etc.
 
-* The re-colorable ones are all those whose textures' colors can be changed, such as our characters (their skin, hair, eye, etc.), armor pieces (variations created by BioWare, or by applying dyes), etc.
+* The re-colorable ones are all those whose textures' colors can be changed, such as our characters (their skin, hair, eye, etc.), armor pieces (variations created by BioWare, or by us through the application of dyes), etc.
 
 Once again, we are following BioWare's terminology for them, as that helps when determining which model uses what material type. SWTOR's basic materials (basic shaders, actually, although it's more useful to think about them at the materials level when implementing and using them in a 3D app such as Blender) are:
 
