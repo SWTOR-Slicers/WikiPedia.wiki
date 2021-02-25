@@ -2,6 +2,23 @@
 
 
 
+[SWTOR'S TEXTURE MAP TYPES](#swtors-texture-map-types)
+
+* [_d ("DiffuseMap").](#_d-diffusemap-objects-diffuse-color-as-rgb)
+* [_h ("PaletteMap").](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)
+* [_m ("PaletteMaskMap").](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-reflectiveness)
+* [_n ("RotationMap").](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)
+* [_s ("GlossMap").](#_s-glossmap-objects-glossiness)
+* [facepaint_ / pattern_ / tattoo_ / makeup_ ("FacepaintMap").](#facepaint_--pattern_--tattoo_--makeup_-facepaintmap-tattoos-and-make-ups-twilek-lekku-and-cathar-fur-patterns-npcs-skin-aging-and-markings)
+* [complexion_ ("ComplexionMap").](#complexion_-complexionmap)
+* [age_ ("AgeMap").](#age_-agemap-scars-normal-maps-see-rotationmap)
+* [facehair_ ("FaceHair").](#facehair_-facehair-the-folder-contains-only-a-single-pair-of-diffusemap-and-rotationmap-with-flat-values-in-their-channels)
+* [wrinkles_.](#wrinkles_-maps-for-facial-wrinkle-animations-two-types-of-files)
+* [Maps as yet to analyze.](#other-maps-that-need-determining-their-functioning)
+
+[SWTOR'S MATERIAL TYPES AND HOW THEY USE THE TEXTURE MAPS (WIP)](##swtors-material-types-and-how-they-use-the-texture-maps)
+
+
 ## SWTOR'S TEXTURE MAP TYPES
 
 These are the types of texture maps SWTOR uses. Its handling by the game's materials system can get to be fairly complex. Darth Atroxa's implementation of the game's material system for Blender (through his .gr2 importer add-on) hides that complexity. Still, it's good to know what's what (especially if one works in a different 3D app and wants to build an approximation to the game's workings).
@@ -9,6 +26,7 @@ These are the types of texture maps SWTOR uses. Its handling by the game's mater
 All texture map files are meant to be used as non-color corrected images, and must be handled so in Blender and other DCC apps (using "raw", "non color" or equivalent settings). This is especially critical for files that contain actual non-color data such as normal maps. This means that, at some point in the shading and rendering process, some sort of colorspace correction becomes necessary (conversion to sRGB, gamma adjustments, etc.). The Blender add-on's materials include a gamma correction.
 
 We are using here Bioware's naming conventions for the maps. Typically, there is a suffix before the extension (quite useful when doing searches) such as "\_d.dds", "\_n.dds", etc. In other cases there isn't any such and the naming scheme is more self-explanatory than technically rigorous: for example, although there are files prefixed with "pattern\_", "facepaint\_", "makeup\_" and "tattoo\_" they all are used in the same way and in the same material input.
+
 
 ---
 
@@ -40,11 +58,11 @@ The alpha's Lightness defines most of the object's soft shadowing: it is very mu
 
 * R: Palette1 mask for hue/spec/brightness/contrast changes.
 * G: Palette2 mask for hue/spec/brightness/contrast changes.
-* B: MetallicMask:
+* B: MetallicMask: not a simple range of reflectivity (VERIFY THIS)
 
         1 -> Metallic specular color (reflecting the location's cubic map).
         0.5 -> White specular color.
-        0 -> Specular color. VERIFY THIS
+        0 -> Specular color.
 * Alpha: unused.
 
 The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap and use the \_h PaletteMap's HSL+AO coloring system, instead. The rest shows the original \_d DiffuseMask's RGB colors (for example, the insides of a character's mouth, or a piece of armor's non-dyeable areas).
@@ -133,9 +151,17 @@ LookupTables: hairs use them as "DirectionMap".
 
 ### Miscellanea:
 
+---
+
 Eyecubemap.dds seems to be the cubic environment map Bioware is currently using for the eyes' main catchlights, mixed in some manner and to some degree with the environment maps corresponding to each locale in the game.
 
 Blender doesn't understand the typical "cross"-style cubic sky maps formats, so their use requires conversion.
 
+## SWTOR'S MATERIAL TYPES AND HOW THEY USE THE TEXTURE MAPS
+## (WIP)
 
+Grosso modo, SWTOR has two types of materials: those that are re-colorable and those that are not.
 
+The "fixed color" ones are usually applied to architectural and landscape elements (buildings, roads, walls, mountains, rocks…), furniture, NPC creatures and creatures, etc.
+
+The re-colorable ones are all those whose texture's colors can be changed, such as our characters (their skin, hair, eye, etc.), armor pieces (variations created by BioWare, or by applying dyes), etc.
