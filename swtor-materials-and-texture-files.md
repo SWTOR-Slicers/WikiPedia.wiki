@@ -147,15 +147,14 @@ The .mat files include animatedWrinkleIntensity values and animatedWrinkleMult1 
 
 LookupTables: hairs use them as "DirectionMap".
 
----
 
 ### Miscellanea:
-
----
 
 Eyecubemap.dds seems to be the cubic environment map Bioware is currently using for the eyes' main catchlights, mixed in some manner and to some degree with the environment maps corresponding to each locale in the game.
 
 Blender doesn't understand the typical "cross"-style cubic sky maps formats, so their use requires conversion.
+
+---
 
 ## SWTOR'S MATERIAL TYPES AND HOW THEY USE THE TEXTURE MAPS
 ## (WIP)
