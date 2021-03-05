@@ -191,32 +191,36 @@ Depending on the vertex length (given in numVertexBytes), each vertex takes up 1
 * (zero padding bytes to next 16-byte block)
 
 
-Faces
+## **Faces**
 This section contains the faces, that is the number of surfaces of the model. Three vertices (= three point) generate one face, so for each face you will have to read three integers to get the index for each point.
 
-Note that mesh.numFaces given under Mesh information stands for the number of indices, so you'll have to divide it by 3 if you want to get the number of faces. In the Mesh piece information section howver, mesh.piece.numFaces stands for the number of the faces. To get the number of indices, multiply it by three.
+Note that **mesh.numFaces** given under Mesh information stands for the number of indices, so you'll have to divide it by 3 if you want to get the number of faces. In the Mesh piece information section howver, **mesh.piece.numFaces** stands for the number of the faces. To get the number of indices, multiply it by three.
 
 Please note that the vertex indices are zero-based (that is, the first vertex is numbered 0 and not 1). Some programs (for example Wavefront .obj files) start counting the index at 1, so you'll have to increase the indices by one if you are using such a program.
 
-LOOP (FOR EACH mesh IN numMeshes) {
-position: mesh.offsetFaces
-LOOP (FOR EACH face in mesh.numFaces/3) {
-uint16: index of first vertex
-uint16: index of second vertex
-uint16: index of third vertex
-} END LOOP
-(zero padding bytes to next 16-byte block)
-} END LOOP
-Bone list
+* LOOP (FOR EACH mesh IN **numMeshes**) {
+  * position: **mesh.offsetFaces**
+  * LOOP (FOR EACH face in **mesh.numFaces**/3) {
+    * uint16: index of first vertex
+    * uint16: index of second vertex
+    * uint16: index of third vertex
+  * } END LOOP
+  * (zero padding bytes to next 16-byte block)
+* } END LOOP
+
+
+## **Bone list**
 If this file is a normal file, not a skeleton file, but is animated (like humans or creatures), the file will contain a list of the bones used by the current model.
 
-position: offsetBones
-LOOP (FOR EACH bone IN numBones) {
-uint32: offset of bone name as string, terminated by 00
-float32[6]: six unknown floats, maybe related to position/rotation of bone
-} END LOOP
-(zero padding bytes to next 16-byte block)
-List of strings
+* position: **offsetBones**
+* LOOP (FOR EACH bone IN **numBones**) {
+  * uint32: offset of bone name as string, terminated by 00
+  * float32[6]: six unknown floats, maybe related to position/rotation of bone
+* } END LOOP
+* (zero padding bytes to next 16-byte block)
+
+
+## **List of strings**
 This section contains multiple strings. It is not necessary to try and read this whole section by itself; instead, it is best to just seek here whenever you encounter a string offset.
 
 LOOP (FOR EACH string) {
