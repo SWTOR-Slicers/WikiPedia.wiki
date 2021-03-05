@@ -223,24 +223,28 @@ If this file is a normal file, not a skeleton file, but is animated (like humans
 ## **List of strings**
 This section contains multiple strings. It is not necessary to try and read this whole section by itself; instead, it is best to just seek here whenever you encounter a string offset.
 
-LOOP (FOR EACH string) {
-position: different for each string
-string of variable length, but always terminated by a 00 byte
-the 00 byte
-} END LOOP
-(zero padding bytes to next 16-byte block)
-Cached offsets section
+* LOOP (FOR EACH string) {
+  * position: different for each string
+  * string of variable length, but always terminated by a 00 byte
+  * the 00 byte
+* } END LOOP
+* (zero padding bytes to next 16-byte block)
+
+
+## **Cached offsets section**
 This section contains a list of offset addresses along with the value that is found at that address. Each of these values is in turn an offset again. The first offset is always 50 00 00 00, which is the offset of this section.
 
 This section may be important for reading the bones, but right now it appears to be redundant to me.
 
-position: offsetCachedOffsets
-LOOP (for each tmpOffset in numCachedOffsets) {
-uint32 offsetAddress: An offset in the value
-uint32 offsetValue: The value that is stored at that offset, always another offset
-} END LOOP
-(zero padding bytes to next 16-byte block)
-BNRY / LTLE section
+* position: **offsetCachedOffsets**
+* LOOP (for each tmpOffset in **numCachedOffsets**) {
+  * uint32 **offsetAddress**: An offset in the value
+  * uint32 **offsetValue**: The value that is stored at that offset, always another offset
+* } END LOOP
+* (zero padding bytes to next 16-byte block)
+
+
+## **BNRY / LTLE section**
 This section is only present if the model contains a collision mesh. To be on the safe side, read the first length field. If it is zero, you can ignore this section, otherwise you can read it.
 
 This section is completely unknown to me. The specification will allow you to parse the BNRY section without errors, but there is not much to do with the data yet, so you can just as well skip this section.
