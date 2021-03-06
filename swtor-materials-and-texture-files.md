@@ -19,11 +19,11 @@ We are using here Bioware's naming conventions for the maps. Typically, there is
 #### \_d ("DiffuseMap"): object's diffuse color as RGB.
 
 * RGB: diffuse color.
-* Alpha: unknown, ignored.
-
-Many characters' facial diffuse maps hold information in their alpha channels (they mask the areas around the eyes, nostrils, and mouth), but no shader seems to do anything with it (they certainly are not Dark Side Corruption effects-related, as those are handled through other maps). It could be a remnant of the original Hero Engine's material system.
+* Alpha: sometimes not present or empty. Multiple uses.
 
 The diffuse color texture is shown in full in objects that use the Creature and Uber shader material (creatures, furniture, architectural and landscape objects, mainly). For objects that are recolorable (either pre-colored or dyeable), the game masks areas of the object and uses a more complicated system to color them, leaving the DiffuseMap show in the unmasked areas if any.
+
+Regarding the alpha channel (if present), it seems to have different uses depending on the object it belongs to and the shader which will use it. In the case of the Skin shader and characters' head objects, it masks the areas around the eyes, nostrils, and mouth to keep them from being affected by SWTOR's simulated rim lighting (an effect not yet implemented in Blender but already tested in Unreal).
 
 ---
 
