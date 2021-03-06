@@ -17,7 +17,7 @@ EasyMYP, once unzipped, appears as a single folder that can be placed anywhere i
 - **Hash**: this folder is were we place the hashes\_filename.txt file, which contains a list of all the game assets that have been identified to date. This file is usually posted by fellow dataminers every time there is a new game update (not just the major ones but minor ones that introduce new Cartel Market armor gear and the like, too). There are hash file releases for the Public Test Server, too.
 We can simply drop the file inside the folder and overwrite any older hash file without care.
 
-- **EasyMYP.config**: a human-readable XML file where the app stores its preferences settings. It can be useful to read at times, because it stores the destination folder where the extracted files will be placed, and the app is this bit inconsistent in setting that (there's two ways of doing it, and sometimes I have seen TorMYP show different information for each).
+- **EasyMYP.config**: it's generated when one sets things such as the destination folder where the extracted files will be placed. A human-readable XML file, it can be examined and modified manually.
 
 - **README.txt**: the app's instructions. They show up inside the app through the help menu, too.
 
