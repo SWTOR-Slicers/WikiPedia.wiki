@@ -1,38 +1,38 @@
 # Table of Contents
-* [Home](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki)
-* Getting Help
-* [TORCommunity](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/TORCommunity)
-* [Jedipedia](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/JediPedia)
+* [Home.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki)
+* Getting Help.
+* [TORCommunity.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/TORCommunity)
+* [Jedipedia.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/JediPedia)
 
 ### Extracting
-* [Overview](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-overview)
-* [Tools](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-tools)
-* [Extracting SWTOR assets with EasyMYP](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)
+* [Overview.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-overview)
+* [Tools.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-tools)
+* [Extracting SWTOR assets with EasyMYP.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)
 * Viewing and converting assets with Noesis (optional).
 * Locating Player Characters' assets.
-* [Locating armor pieces' assets](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/locating-armor-pieces-assets)
+* [Locating armor pieces' assets.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/locating-armor-pieces-assets)
 * Locating weapons' assets.
 * Locating NPCs' assets.
 * Locating vehicles and environmental assets.
-* [Assembling the assets in Blender](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
-* Exporting the models to other apps ("baking")
-* [A look at SWTOR's materials and texture files](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files)
+* [Assembling the assets in Blender.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
+* Exporting the models to other apps ("baking").
+* [A look at SWTOR's materials and texture files.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files)
 
 ### Using Blender
-* Overview
-* Posing Characters
-  * Forward Kinematics (FK)
-  * Inverse Kinematics (IK)
-* Lighting
+* Overview.
+* Posing Characters.
+  * Forward Kinematics (FK).
+  * Inverse Kinematics (IK).
+* Lighting.
 
 ### Modding
-* Overview
-* Tools
+* Overview.
+* Tools.
 
 ### Datamining
-* Overview
-* Tools
+* Overview.
+* Tools.
 
 ### File Formats
-* [Overview](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats)
-* [gr2 Structure](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/GR2-File-Structure)
+* [Overview.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats)
+* [gr2 Structure.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/GR2-File-Structure)
