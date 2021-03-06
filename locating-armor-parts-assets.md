@@ -39,7 +39,7 @@ The bit that interests us is the Appearance panel and the data shown there:
 
 * FQN: the "Fully Qualified Name" of the armor part. We'll need it because, sadly, the EasyMYP-extracted data doesn't include any way to relate it or any of the other identifying data to the color palette data necessary to correctly re-color the gear. We'll use the FQN to find the color palette's ID through tools such as NodeViewer or NodeBrowser.
 
-This is necessary in order to give the gear its correct colors. Most of SWTOR's 3D assets are re-colorable: they come with a default color, and then BioWare changes its colors (and other attributes such as their glossiness) to produce variations, or lets us apply Dyes that are a special type of color palette presets. We have posted more information about the way it works [here]().
+This is necessary in order to give the gear its correct colors. Most of SWTOR's 3D assets are re-colorable: they come with a default color, and then BioWare changes its colors (and other attributes such as their glossiness) to produce variations, or lets us apply Dyes that are a special type of color palette presets. We have posted more information about the way it works [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files).
 
 If you are afraid this is going to be a slow, laborious process, fear not: by using Windows' desktop search and any text editor with a text search shortcut we might happen to be agile with (Windows' Notepad, Notepad++, etc.) we can zip through this in less than five minutes.
 
