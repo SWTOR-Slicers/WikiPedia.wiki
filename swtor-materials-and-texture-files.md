@@ -23,7 +23,7 @@ We are using here Bioware's naming conventions for the maps. Typically, there is
 
 The diffuse color texture is shown in full in objects that use the Creature and Uber shader material (creatures, furniture, architectural and landscape objects, mainly). For objects that are recolorable (either pre-colored or dyeable), the game masks areas of the object and uses a more complicated system to color them, leaving the DiffuseMap show in the unmasked areas if any.
 
-Regarding the alpha channel (if present), it seems to have different uses depending on the object it belongs to and the shader which will use it. In the case of the Skin shader and characters' head objects, it masks the areas around the eyes, nostrils, and mouth to keep them from being affected by SWTOR's simulated rim lighting (an effect not yet implemented in Blender but already tested in Unreal).
+Regarding the alpha channel (if present), it seems to have different uses depending on the object it belongs to and the shader which will use it. In the case of the Skin shader and characters' head objects, it masks the eyes, nostrils, and mouth areas to keep them from being affected by SWTOR's simulated rim lighting (an effect not yet implemented in Blender but already tested in Unreal).
 
 ---
 
