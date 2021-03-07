@@ -64,7 +64,7 @@ We open that file, and do a search for the very same ID, 2687044.
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/extracting-armor/extracting_armor_060.png)
 
-…Which leads us to a block of code headed by that ID, enclosed between the <Asset> and the </Asset> tags.
+…Which leads us to a block of code headed by that ID, enclosed between the `<Asset>` and the `</Asset>` tags.
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/extracting-armor/extracting_armor_070.png)
 
