@@ -160,7 +160,7 @@ The important parts are:
 
 * The `<Derived>Garment</Derived>`element that tells us the name of the shader this material uses. We are using those same names for their replicas in Blender, Unreal and other apps they might get implemented into.
 
-* The `<AlphaMode>Test</AlphaMode>` and `<AlphaTestValue>0.5</AlphaTestValue>` tells us if the material tests for the existence of an opacity map (it usually uses an unused channel in the normal map ("RotationMap") and what's the criteria for determining what's opaque and what's transparent (in this case, if a pixel in the map is above or below 0.5 gray in a scale from 0 to 1). The Blender versions of these materials are set to that regardless of this information.
+* The `<AlphaMode>Test</AlphaMode>` and `<AlphaTestValue>0.5</AlphaTestValue>` tells us if the material tests for the existence of an opacity map, usually a channel in the normal map ("RotationMap") file, and what's the criteria for determining what's opaque and what's transparent (in this case, if a pixel in the map is above or below 0.5 gray in a scale of 0 to 1). The Blender versions of these materials are set to that regardless of this information, so it's not something we need to care about.
 
 * The filepaths of the texture files involved in the material and their roles. We have explanations for each type elsewhere in the wiki. For now, we simply gotta have them all!
 
