@@ -117,7 +117,7 @@ There it is! We can copy the file to some folder where to group everything conce
 
 After the BaseFile, we meet the Attachments block. It contains lines with ids and filepaths. Sometimes an object has no attachments because the base mesh is all it needs, oftentimes there are more attachments than what the specific armor part needs (to cover for other, more busy versions).
 
-To know which ones we need, we'll use the ids listed in Jedipedia's Appearance panel: it says they are 1002402, 1002403, and 1002398. In this particular case, they coincide with the .xml information. If there would have happened to be more of them, we would discard the ones not mentioned by Jedipedia (or, why not, get them and play with them, too 🙂)
+To know which ones we need, we'll use the ids listed in Jedipedia's Appearance panel: it says they are 1002402, 1002403, and 1002398. In this particular case, they coincide with the .xml information. If there would have happened to be more of them, we would discard the ones not mentioned by Jedipedia (or, why not, get them and play with them, too 🙂 )
 
 Just as before, we can either navigate to the directory (it's the same one as before) or do a search for them (there is a ton of files in that directory, by the way, so…). And we can be a bit smart about it. Notice the pattern in the files' names:
 
