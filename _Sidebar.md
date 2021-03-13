@@ -18,11 +18,10 @@
   * Locating weapons' assets.
   * Locating NPCs' assets.
   * Locating vehicles and environmental assets.
-* [A look at SWTOR's materials and texture files.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files)
+
 
 ### Assembling the Assets
-
-#### In Blender
+#### In Blender:
 * Overview.
 * [Using the .gr2 Importer Add-on.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
 * Posing Characters.
@@ -30,10 +29,9 @@
   * Inverse Kinematics (IK).
 * Lighting.
 * Exporting the models to other apps ("baking").
-
-#### In Unreal Engine
-
-#### In Tabletop Simulator
+#### In Unreal Engine:
+#### In Tabletop Simulator:
+#### 3D-Printing:
 
 ### Modding
 * Overview.
@@ -46,3 +44,4 @@
 ### File Formats
 * [Overview.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/File-Formats)
 * [gr2 Structure.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/GR2-File-Structure)
+* [A look at SWTOR's materials and texture files.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files)
