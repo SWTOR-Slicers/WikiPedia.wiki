@@ -18,16 +18,20 @@
   * Locating weapons' assets.
   * Locating NPCs' assets.
   * Locating vehicles and environmental assets.
-* Exporting the models to other apps ("baking").
 * [A look at SWTOR's materials and texture files.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files)
 
-### Using Blender
+### Assembling the Assets in Blender
 * Overview.
 * [Assembling the assets in Blender.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
 * Posing Characters.
   * Forward Kinematics (FK).
   * Inverse Kinematics (IK).
 * Lighting.
+* Exporting the models to other apps ("baking").
+
+### Assembling the Assets in Unreal Engine
+
+### Assembling the Assets in Tabletop Simulator
 
 ### Modding
 * Overview.
