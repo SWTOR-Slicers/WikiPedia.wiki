@@ -4,7 +4,7 @@ In this section we'll present ways to extract SWTOR's game assets, determine the
 
 There are basically three methods to get the game's 3D objects we might be interested in:
 
-1. Using online tools at websites such as [Jedipedia.net](https://swtor.jedipedia.net/) or [TORCommunity.com](https://torcommunity.com/) to obtain identifying information, then using that information to collect the assets among those extracted through the EasyMYP tool. Depending on the capabilities of the 3D apps we'll use to assemble the assets, we might use them in their native formats or converting them to common 3D and 2D formats first, through applications such as Noesis or Blender.
+1. Using online tools at websites such as [Jedipedia.net](https://swtor.jedipedia.net/) or [TORCommunity.com](https://torcommunity.com/) to obtain identifying information, then using that information to collect the assets among those extracted through the EasyMYP tool. Depending on the capabilities of the 3D apps where we'll assemble the assets, we might use them in their native formats, or convert them to common 3D and 2D formats first through applications such as Noesis or Blender.
 
     The advantage of this method is that it can be automated to some extent. The recently released [Character Designer](https://torcommunity.com/tools/character-designer) at TORCommunity.com is able to produce files describing all the objects and texture files, and materials' attributes needed for a combination of player character features and armor gear, out of a replica of both SWTOR's Character Creator screen and Outfit Designer window. In this Github there is a repository with a tool that can take those files and collect all the assets from an EasyMYP extraction.
 
