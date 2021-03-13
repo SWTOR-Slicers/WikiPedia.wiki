@@ -9,10 +9,10 @@
 * [Tools.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-tools)
 * [Extracting SWTOR assets with EasyMYP.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)
 * Viewing and converting assets with Noesis (optional).
-* Locating Assets (Easy Mode):
+* Locating Assets Automatically:
   * Using TORCommunity's Character Designer.
   * Using its complementary PC tool.
-* Locating Assets (Hard Mode):
+* Locating Assets Manually:
   * SWTOR's Assets' Organization.
   * Locating Player Characters' assets.
   * [Locating armor parts' assets.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/locating-armor-parts-assets)
