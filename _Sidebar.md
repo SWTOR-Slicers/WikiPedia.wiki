@@ -24,7 +24,7 @@
 ### Assembling the Assets
 #### In Blender:
 * Overview.
-* [Using the .gr2 Importer Add-on.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
+* [Importing Objects and Assigning Materials.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
 * Posing Characters.
   * Forward Kinematics (FK).
   * Inverse Kinematics (IK).
