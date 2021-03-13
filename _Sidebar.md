@@ -13,7 +13,7 @@
   * Using TORCommunity's Character Designer.
   * Using its complementary PC tool.
 * Locating Assets (Hard Mode):
-  * SWTOR's Assets' organization.
+  * SWTOR's Assets' Organization.
   * Locating Player Characters' assets.
   * [Locating armor parts' assets.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/locating-armor-parts-assets)
   * Locating weapons' assets.
