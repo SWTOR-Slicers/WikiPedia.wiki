@@ -4,7 +4,7 @@ The tools we are going to use are fairly easy to handle: all have graphic user i
 
 ## Asset extraction and conversion tools
 
-For the first approach we described in the previous section (finding the relevant objects through Jedipedia or TorCommunity's databases), we'll need:
+For the first approach we described in the previous section (finding the relevant objects through Jedipedia or TorCommunity's tools), we'll need:
 
 * **EasyMYP** for extracting the game's assets (required):
 
