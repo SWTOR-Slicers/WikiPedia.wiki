@@ -4,7 +4,7 @@
 * [TORCommunity.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/TORCommunity)
 * [Jedipedia.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/JediPedia)
 
-### Extracting
+### Extracting Assets
 * [Overview.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-overview)
 * [Tools.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-tools)
 * [Extracting SWTOR assets with EasyMYP.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)
@@ -20,18 +20,20 @@
   * Locating vehicles and environmental assets.
 * [A look at SWTOR's materials and texture files.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files)
 
-### Assembling the Assets in Blender
+### Assembling the Assets
+
+#### In Blender
 * Overview.
-* [Assembling the assets in Blender.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
+* [Using the .gr2 Importer Add-on.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
 * Posing Characters.
   * Forward Kinematics (FK).
   * Inverse Kinematics (IK).
 * Lighting.
 * Exporting the models to other apps ("baking").
 
-### Assembling the Assets in Unreal Engine
+#### In Unreal Engine
 
-### Assembling the Assets in Tabletop Simulator
+#### In Tabletop Simulator
 
 ### Modding
 * Overview.
