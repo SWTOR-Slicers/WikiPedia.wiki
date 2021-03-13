@@ -18,12 +18,12 @@
   * Locating weapons' assets.
   * Locating NPCs' assets.
   * Locating vehicles and environmental assets.
-* [Assembling the assets in Blender.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
 * Exporting the models to other apps ("baking").
 * [A look at SWTOR's materials and texture files.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files)
 
 ### Using Blender
 * Overview.
+* [Assembling the assets in Blender.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/assembling-game-assets-blender)
 * Posing Characters.
   * Forward Kinematics (FK).
   * Inverse Kinematics (IK).
