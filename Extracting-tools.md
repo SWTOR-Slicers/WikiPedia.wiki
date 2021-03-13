@@ -33,7 +33,13 @@ For the second approach (taking a 3D "snapshot"):
 
 ## Asset search and location tools:
 
-* **NodeViewer** to locate reference data that EasyMYP can't extract (required-ish):
+* **TORCommunity.com's Character Designer** to easily obtain all the assets related to a Player Character and their armor gear (MUST HAVE!).
+
+    This online tool simulates a combination of SWTOR's Character Creator screen and Outfit Designer panel, and lets us replicate our character and gear it with any of SWTOR's outfits, no matter if we own them in the game or not. Once done, we can export a .zip file that contains all the data necessary to collect the assets (either manually or through an script on our PCs) and adjust their materials.
+
+    Generally speaking, with this tool we can solve our characters and armor gear without needing any other one. You can access it [**here**](https://torcommunity.com/tools/character-designer).
+
+* **NodeViewer** to manually locate reference data that EasyMYP can't extract (required-ish):
 
     This is a tool that lets you explore SWTOR's internal database of the game's elements and their relationships, be them objects and materials, weapon values, character creator settings, etc. As it lets us export data in spreadsheet-compatible .csv format, we can keep its use down to a minimum by exporting the most useful data to have it more immediately at our fingertips (it's easier to search so).
 
