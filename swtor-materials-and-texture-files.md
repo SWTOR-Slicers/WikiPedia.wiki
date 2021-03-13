@@ -42,9 +42,9 @@ The alpha's Lightness defines most of the object's soft shadowing: it is very mu
 
 #### \_m ("PaletteMaskMap"): primary and secondary hueing masks plus reflectiveness.
 
-* R: Palette1 mask for hue/spec/brightness/contrast changes.
-* G: Palette2 mask for hue/spec/brightness/contrast changes.
-* B: MetallicMask: not a simple range of reflectivity (VERIFY THIS)
+* R: Palette1 mask for hue/saturation/specularity/brightness/contrast adjustments.
+* G: Palette2 mask for hue/saturation/specularity/brightness/contrast adjustments.
+* B: MetallicMask: reflectivity control (VERIFY THIS):
 
         1 -> Metallic specular color (reflecting the location's cubic map).
         0.5 -> White specular color.
