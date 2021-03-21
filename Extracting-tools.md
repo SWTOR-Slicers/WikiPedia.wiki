@@ -16,7 +16,7 @@ For the first approach we described in the previous section (finding the relevan
 
     A hash file is a text file holding a list that associates the game assets' IDs (reference numbers) with human-readable filenames (for example, "head_human_bmn_caucasian_a02.gr2"). EasyMYP comes with one already, but a benefit of keeping an eye on Xentax' forums, this GitHub, or the Discord server, is being notified of new posts linking updated hash files from a game update or an incoming one being tested in SWTOR's Public Test Server. Without dataminers such as RealymanLP analyzing the game to find those associations, this whole approach wouldn't be viable.
 
-    RealymanLP hosts up-to-date hash files **[here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT)**. From the files shown there, the ones we are interested in are: "hashes_filename.zip" (to be used with EasyMYP) and "hashes_filename.bin.gz" (to be used in PugTools).
+    RealymanLP hosts up-to-date hash files **[here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT)**. From the files shown there, the one we are interested in is "hashes_filename.zip" (to be used with EasyMYP).
 
 * **Noesis** for converting the assets (optional):
 
