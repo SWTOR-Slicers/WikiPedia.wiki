@@ -20,8 +20,7 @@ For the first approach we described in the previous section (finding the relevan
 
 * **Noesis** for converting the assets (optional):
 
-    This is a viewer and converter of a whole lot of games' specific asset file formats, be them 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png). In certain cases, it can group both an object and its associated textures (converted to more standard types) for us. For the rest, you have to know what goes with what and locate them. If you are a Blender or 3DS Max user you might not need to use it (there are .gr2 importers for both apps), but still it's good to know how it works.
-(If you are a Mac user, you can make it work directly on macOS through Wine).
+    This is a viewer and converter of a whole lot of games' specific asset file formats, be them 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png). In certain cases, it can group both an object and its associated textures (converted to more standard types) for us. If you are a Blender or 3DS Max user you might not need to use it (there are .gr2 importers for both apps), but still it's good to know how it works, because it can help us locate objects and textures visually if there are no other means.
 
     Noesis can be downloaded from this GitHub's repositories **[here](https://github.com/SWTOR-Extractors-Modders-Dataminers/NOESIS)** or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP **[here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing)**.
 
