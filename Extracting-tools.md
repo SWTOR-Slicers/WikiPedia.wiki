@@ -83,6 +83,11 @@ A commercial package. It used to offer a three years-free, fully featured versio
 
 * And, of course, other commercial 3D apps such as **Maya**, **Cinema 4D**, etc.
 
+* **Unreal Engine**:
+A commercial package with very generous free tiers. SWTOR's materials are being implemented and, so far, models can be imported by converting them to FBX through Blender. We look forward to adding the relevant tutorials.
+
+    More information about the product and download links can be found [here](https://www.unrealengine.com/).
+
 ## Other tools
 
-Complementary utilities to make your life easier: mostly, we are talking Photoshop plugins to import/export the .dds image format, or apps and utilities that directly understand it, such as XnViewMP, GIMP, Kryta, etc., that will allow us to retouch them if we wish to. Also, if we choose to convert SWTOR's 3D objects to the popular .obj format, Windows 10's 3D Paint app is able to open them, and File Explorer shows them in its preview pane.
+Complementary utilities to make your life easier: mostly, we are talking Photoshop plugins to import/export the .dds image format, or apps and utilities that directly understand it, such as XnViewMP, GIMP, Kryta, etc., that will allow us to retouch them if we wish to.
