@@ -9,7 +9,7 @@
 * [Tools.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-tools)
 * [Extracting SWTOR assets with EasyMYP (required).](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)
 * Viewing and converting assets with Noesis (optional).
-* Locating Assets Automatically:
+* [Locating Assets Automatically:](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/locating-assets-automatically-overview)
   * Using TORCommunity's Character Designer.
   * Using its complementary PC tool.
 * Locating Assets Manually:
