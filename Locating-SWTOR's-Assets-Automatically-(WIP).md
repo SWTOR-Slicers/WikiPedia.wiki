@@ -1,5 +1,3 @@
-# Locating SWTOR's Assets Automatically
-
 Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier:
 
 There is an online tool, [TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer), that simulates both SWTOR's Character Creator screen and the Outfit Designer panel, allowing us to build our player characters with their gear in a 3D view quite faithful to the game's own. This tool is able to export (and import, too) a .zip file containing a hierarchy of empty folders for each body and gear part and a set of JSON files describing all the assets needed to replicate the character: meshes, textures, related .xml files, and materials' properties values.
