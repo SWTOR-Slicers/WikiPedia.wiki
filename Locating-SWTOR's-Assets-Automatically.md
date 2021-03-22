@@ -6,7 +6,7 @@ To fill those folders, in this Github we have a [Python script](https://github.c
 
 The typical process would be:
 
-1. First, we need to have used [EasyMYP](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) (with a recent hash file) to extract all the assets from the game's .tor files related to characters, armor gear, and animation (to get the armature files, for now), and keep them at hand for this sort of tasks. The process is relatively quick, but the results will fill about 40 GB of storage.
+1. First, we need to have used [EasyMYP](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) (with a recent hash file) to extract all the assets from the game's .tor files related to characters, armor gear, and animation (those contain the armature files), and keep them at hand for this sort of tasks. The process is relatively quick, but the results will fill about 40 GB of storage.
 
 2. Then we go to [TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer) to simulate a character with their armor and export their data (as a .zip file).
 
