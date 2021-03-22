@@ -2,11 +2,11 @@ Until very recently, the workflow to extract, assemble, texture, and pose SWTOR'
 
 There is an online tool, [TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer), that simulates both SWTOR's Character Creator screen and the Outfit Designer panel, allowing us to build our player characters with their gear in a 3D view quite faithful to the game's own. This tool is able to export (and import, too) a .zip file containing a hierarchy of empty folders for each body and gear part and a set of JSON files describing all the assets needed to replicate the character: meshes, textures, related .xml files, and materials' properties values.
 
-To fill those folders, in this Github we have a Python script [Python script](https://github.com/SWTOR-Extractors-Modders-Dataminers/File-Locator-and-Populator) that reads those JSON files' data to find and copy the relevant assets (from an [EasyMYP game assets extraction](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)).
+To fill those folders, in this Github we have a [Python script](https://github.com/SWTOR-Extractors-Modders-Dataminers/File-Locator-and-Populator) that reads those JSON files' data to find and copy the relevant assets (from an [EasyMYP game assets extraction](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets)).
 
 The typical process would be:
 
-1. First, we need to have used [EasyMYP](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) (with a recent hash file) to extract all the assets from the game's .tor files related to characters, armor gear, and animation (to get the armature files, for now), and keep them at hand for this sort of tasks.
+1. First, we need to have used [EasyMYP](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) (with a recent hash file) to extract all the assets from the game's .tor files related to characters, armor gear, and animation (to get the armature files, for now), and keep them at hand for this sort of tasks. The process is relatively quick, but the results will fill about 40 GB of storage.
 
 2. Then we go to [TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer) to simulate a character with their armor and export their data (as a .zip file).
 
