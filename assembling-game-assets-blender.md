@@ -94,9 +94,11 @@ As the SkinB shader works for head body parts too, it includes nodes for Complex
 
 (Currently, the SkinB Shader material doesn't support scar or wrinkles maps. We are looking into that)
 
-## The problem with character's color data
+## The problem with manually finding the character's color data
 
-Now that we have all the texture files assigned, we can see about filling the big node group's fields with the data necessary to reproduce the colors and finish of the character. Most of it is in the .mat files, and its labelling matches the one in the node, but some of it isn't, most specifically the skin color (which happens to be the most important one, isn't it?). We'll see to it.
+Now that we have all the texture files assigned, we can see about filling the big node group's fields with the data necessary to reproduce the colors and finish of the character.
+
+If we used TORCommunity.com's Character Designer, all the data necessary to fill the following fields is already there, so, you can dismiss the discussion on how to obtain it. If you are doing a manual gathering, the situation is more complex because, yes, most of it is in the .mat files, and its labelling matches the one in the node, but some of it isn't, most specifically the skin color (which happens to be the most important one, isn't it?). We'll see to it.
 
 <img align="left" width="250" border-color="white" src="https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/gr2-addon/gr2_addon_guide_150.png">
 
