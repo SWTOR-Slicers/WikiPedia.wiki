@@ -11,7 +11,7 @@
 * Viewing and converting assets with Noesis (optional).
 * [Locating Assets Automatically:](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/locating-swtor-assets-automatically)
   * Using TORCommunity's Character Designer.
-  * Using its complementary PC tool.
+  * [Using its complementary PC tool.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/Using-the-File-Locator-and-Populator)
 * Locating Assets Manually:
   * SWTOR's Assets' Organization.
   * Locating Player Characters' assets.
