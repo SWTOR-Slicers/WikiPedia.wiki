@@ -51,6 +51,8 @@ Some hints at what's what:
 
 - Other filenames containing the "\_art\_" word: we can find in them weapons, ships, vehicles, "farming" items (crystals, crates, etc.).
 
+- There is a specific file, "swtor_main_anim_misc_1.tor", which contains the armatures necessary for posing the game's characters and NPCs. This one is a must!
+
 The rest of the stuff relates to game audio and conversations ("\_bnk\_"), animation and FX scripts ("\_anim\_"), user interface art ("\_gfx\_") such as all the Galactic Trade Network and Cartel Market images, abilities icons, maps, etc. They are quite interesting, actually, but we can omit them and save a lot of hard disk space.
 
 Let's see how the app works with these files. Let’s say we open "swtor\_main\_art\_creature\_b\_1.tor", which ought to contain a few animals from the game. Get to Archive > Open Archive, navigate to SWTOR’s Assets folder and open that file.
