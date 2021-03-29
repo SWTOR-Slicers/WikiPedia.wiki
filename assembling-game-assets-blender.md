@@ -11,7 +11,7 @@ So, Noesis is no longer necessary, although it still is useful as a model visor 
 
 ## Installation
 
-This add-on's installation follows Blender's coventions for such a thing: download the add-on .ZIP file, DON'T decompress it, and install it via Edit menu > Preferences > Add-ons > Install. Activate it by clicking on its checkbox (no need to relaunch Blender) and it'll show up in the File menu >Import and Export submenus:
+This add-on's installation follows Blender's conventions for such a thing: download the add-on .ZIP file, DON'T decompress it, and install it via Edit menu > Preferences > Add-ons > Install. Activate it by clicking on its checkbox (no need to relaunch Blender) and it'll show up in the File menu >Import and Export submenus:
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/gr2-addon/gr2_addon_guide_010.png)
 
