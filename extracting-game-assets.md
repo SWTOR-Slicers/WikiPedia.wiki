@@ -126,7 +126,7 @@ What does this mean? EasyMYP is offering us to extract everything ("No” option
 
 So, we choose "no".
 
-(That said, maybe afterwards we might want to do a second, .xml files-only extraction, from all .tor files, saying "Yes”. These don’t ocuppy much space, help build the whole subfolder organization, and you get the certainty that you have all the .XML information about all the game assets at your fingertips just in case)
+(That said, maybe afterwards we might want to do a second, .xml files-only extraction, from all the .tor files in the game, saying "Yes”. These don’t ocuppy much space, help build the whole subfolder organization, and you get the certainty that you have all the .XML information about all the game assets at your fingertips just in case)
 
 Before proceeding, EasyMYP will show a dialog window telling us what’s about to do, giving us a chance to backtrack. Then it’ll start going .tor file by .tor file. They’ll accumulate in the left side pane, which is a way to measure its progress.
 
