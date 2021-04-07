@@ -122,7 +122,7 @@ EasyMYP has an option to extract the stuff inside all the .tor files contained i
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_150.png)
 
-A batch extraction of all the 3D models and related files will fill some 40-50 GB. An extraction of just *everything*, including audio files, GTN items’ icons, maps, etc. will fill about 100 GB.
+A batch extraction of only the player character-related models will occupy around 22 GB. All the 3D models (characters, creatures, environments, spaceships, etc.) and related files will fill some 40-50 GB. An extraction of just *everything*, including audio files, GTN items’ icons, maps, etc. will fill about 100 GB.
 
 How do we separate the .tor files we want to process from the ones we don’t? By temporarily putting them inside a folder (inside Assets or somewhere else), processing them, and putting them back into Assets afterwards.<u><br></u>
 
@@ -146,7 +146,7 @@ Before proceeding, EasyMYP will show a dialog window telling us what’s about t
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_190.png)
 
-A warning, though: sometimes EasyMYP crashes while processing the biggest of those files, so, it's good to keep an eye on its progress. If it happens to crash, we can move the files it already processed out of the temporary folder and back to the Assets one, then relaunch the operation. If we didn’t happen to see in which one the crash occurred, a trick to know it is to look at the contents of the folder storing the results: there ought to be subfolders with the same names as the .tor files it has processed. Just check which was the last one, and restart from there.
+A warning, though: sometimes EasyMYP crashes while processing the biggest of those files, so, it's good to keep an eye on its progress. If it happens to crash, we can move the files it already processed out of the temporary folder and back to the Assets one, then relaunch the operation. If we didn’t happen to see in which one the crash occurred, a trick to know it is to look at the contents of the folder storing the results: there ought to be subfolders with the same names as the .tor files it has processed (although some might not appear because there are no unknown files left in them). Check which was the last one, and restart from there.
 
 This might be a memory issue. We've seen it happen in PCs with 16 GB. of RAM, and the crash usually happens when extracting the first of the big files holding the game's audio ("swtor\_main\_bnk\_audio\_1.tor"), so, it might be prudent to move those to another temporary folder to process them as a second batch job or just dismiss them.
 
