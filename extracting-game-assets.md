@@ -2,7 +2,7 @@
 
 EasyMYP is a game assets extracting tool. There is a specific SWTOR-compatible version, sometimes alluded to as "TorMYP", which allows us to inspect SWTOR's .tor asset files, extract specific items or groups of items from them, and even extract the assets of a whole folder of .tor files in one go.
 
-EasyMYP can be downloaded from [this repository](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP).
+EasyMYP can be downloaded from this GitHub's repositories **[here](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP)** or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP **[here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing)**.
 
 To be of use, we'll need to download the most current hashes file (a file holding the list of currently identified game objects and their IDs) from [here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT). *hashes\_filename.zip* is the one meant for EasyMYP. Decompress the .zip file to get the *hashes\_filename.txt* file.
 
