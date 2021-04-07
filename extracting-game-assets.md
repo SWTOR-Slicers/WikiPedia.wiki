@@ -65,6 +65,8 @@ As a recommendation: if all you are interested in so far is extracting and assem
 
 * And the one named "swtor_main_art_misc_1.tor".
 
+The results of those ought to fill about 22 GB. of storage space.
+
 (We can always add new ones later on. EasyMYP will insert their extracted contents among the others)
 
 Let's see how the app works with these files. Let’s say we open "swtor\_main\_art\_creature\_b\_1.tor", which ought to contain a few animals from the game. Get to Archive > Open Archive, navigate to SWTOR’s Assets folder and open that file.
