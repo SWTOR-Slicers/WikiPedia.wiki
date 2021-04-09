@@ -44,7 +44,7 @@ The alpha's Lightness defines most of the object's soft shadowing: it is very mu
 
 * R: Palette1 mask for hue/saturation/specularity/brightness/contrast adjustments.
 * G: Palette2 mask for hue/saturation/specularity/brightness/contrast adjustments.
-* B: MetallicMask: reflectivity control (VERIFY THIS):
+* B: MetallicMask: reflectivity control (YET TO BE VERIFIED):
 
         1 -> Metallic specular color (reflecting the location's cubic map).
         0.5 -> White specular color.
@@ -78,7 +78,7 @@ Also, DirectX's normals differ from OpenGL's ones (typical in 3D DCC apps such a
 * RGB: specular color.
 * Alpha: shininess.
 
-These textures aren't modern physically based rendering-type (PBR) ones but old-style glossiness ones and require some massaging before being fed to modern shaders such as the typical Principled BSDF Shader. VERIFY THIS.
+These textures aren't modern physically based rendering-type (PBR) ones but old-style glossiness ones and require some massaging before being fed to modern shaders such as the typical Principled BSDF Shader (YET TO BE VERIFIED).
 
 ---
 
@@ -115,7 +115,7 @@ Normal map meant to be blended with the \_n RotationMap one. Such blending isn't
 
 #### facehair\_ ("FaceHair"): The folder contains only a single pair of DiffuseMap and RotationMap with flat values in their channels.
 
-Actually useful in any way? VERIFY THIS
+Actually useful in any way? (YET TO BE VERIFIED).
 
 ---
 
@@ -123,7 +123,7 @@ Actually useful in any way? VERIFY THIS
 
 * \_w  ("AnimatedWrinkleMap"): Each channel holds what looks like four traditional bump maps or maybe two pairs of normal map channels for compressed and stretched versions of facial wrinkles. VERIFY THIS.
 
-* \_wm: ("AnimatedWrinkleMask"): UNKNOWN. Each channel holds what looks like masks for different areas of the face, but they show as white and black areas over neutral grey backgrounds, so they might act as bump or normal map values instead. VERIFY THIS
+* \_wm: ("AnimatedWrinkleMask"): UNKNOWN. Each channel holds what looks like masks for different areas of the face, but they show as white and black areas over neutral grey backgrounds, so they might act as bump or normal map values instead (YET TO BE VERIFIED).
 
 The .mat files include animatedWrinkleIntensity values and animatedWrinkleMult1 and animatedWrinkleMult2 vector4 values. INVESTIGATE
 
