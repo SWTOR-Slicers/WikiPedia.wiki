@@ -98,6 +98,8 @@ Image with an opacity map. Even if the game only has facepaint maps for the char
 
 Image applied as a Photoshop-like Multiply layer transfer mode over the results of other textures.
 
+There are two Dark Side Corruption variants for each Dark Side character's complexion.
+
 Note that even if the game only has complexion maps for the characters' heads, one could easily create maps for the rest of the body parts and apply them in the same manner.
 
 ---
