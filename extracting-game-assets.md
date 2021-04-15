@@ -27,7 +27,7 @@ Every time we launch EasyMYP.exe, we'll see first a brief progress bar showing t
 
 An important decision to take is where to store the results of its usage, for the following reason: when exporting assets, EasyMYP won't simply ask us where to save them and then leave the files there. What it'll do is recreate the game's internal assets organization inside the folder we choose, which can easily become six or more sublevels deep. For example, the player characters' eye textures will end up located at: *your chosen folder > resources > art > dynamic > player\_character > face\_customization > eye*.
 
-(Don't let that scare you into thinking that finding the extracted material inside that mess will be difficult. On the contrary: Windows and macOS' instant desktop search is our most excellent friend, and most of times we won't have to care for the directory path at all)
+Don't let that scare you into thinking that finding the extracted material inside that mess will be difficult. On the contrary: Windows (and, if you happen to prefer it, macOS') instant desktop search is our most excellent friend, and most of times we won't have to care for the directory path at all)
 
 So, we start by telling EasyMYP where we want to store all the extracted stuff through File > Select Extraction Folder. If we would happen to forget to do it, the app will ask us the first time we do an extraction, anyway. It can be set through the Options menu, too. Ultimately, it can even be set by opening the EasyMYP.config file in Notepad and typing the folder's directory path.
 
