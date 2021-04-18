@@ -14,4 +14,4 @@
 
 ## Going beyond SWTOR's materials' features.
 
-## Rendering in layers for easier photomanipulation.
+## Rendering in layers for easy further manipulation in art apps.
