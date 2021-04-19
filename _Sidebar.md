@@ -15,7 +15,7 @@
 * Locating Assets Manually:
   * SWTOR's Assets' Organization.
   * Locating Player Characters' assets.
-  * [Locating armor parts' assets.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/locating-armor-parts-assets)
+  * [Locating armor parts' assets.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/Locating-Armor-Parts's-Assets)
   * Locating weapons' assets.
   * Locating NPCs' assets.
   * Locating vehicles and environmental assets.
