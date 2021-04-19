@@ -1,6 +1,4 @@
-# How to locate armor parts' assets
-
-We are going to show how to go about locating SWTOR's armor gear parts' assets (meshes, texture files, and material information) manually. We expect to have soon new tools to automate this process, but for the time being this is what we have.
+We are going to show how to find SWTOR's armor gear assets (meshes, texture files, and material information) manually. We expect to have soon new tools to automate this process, but for the time being this is what we have.
 
 The steps involved are:
 
