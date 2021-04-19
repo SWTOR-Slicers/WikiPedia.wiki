@@ -1,4 +1,4 @@
-# Blender and SWTOR: Tips and Tricks (WIP)
+# (WIP)
 
 ## Merging duplicate vertices to facilitate the use of Modifiers.
 
