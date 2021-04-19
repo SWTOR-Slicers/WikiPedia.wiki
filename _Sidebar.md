@@ -24,7 +24,7 @@
 ### Assembling the Assets
 #### In Blender: 
 * Overview.
-* [Importing Objects and Assigning Materials.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/assembling-game-assets-blender)
+* [Importing Objects and Assigning Materials.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
 * Posing Characters.
   * Forward Kinematics (FK).
   * Inverse Kinematics (IK).
