@@ -1,5 +1,7 @@
 1. Select a body part by clicking.
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_10.png)
+
 2. Enter Shading tab and add an Image Texture node (not connected to anything).
 
 3. In the Image Texture node press New and enter Name, Width and Height of the baked texture. make sure this node is selected (has a white border)!
