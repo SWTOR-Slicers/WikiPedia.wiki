@@ -30,7 +30,7 @@
   * Inverse Kinematics (IK).
 * Lighting.
 * Exporting the models to other apps ("baking").
-* [Tips and Tricks.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/Blender-and-SWTOR:-Tips-and-Tricks)
+* [Blender and SWTOR: Tips and Tricks.](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/Blender-and-SWTOR:-Tips-and-Tricks)
 #### In Unreal Engine:
 #### In Tabletop Simulator:
 #### 3D-Printing:
