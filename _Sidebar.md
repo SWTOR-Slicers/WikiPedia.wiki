@@ -22,14 +22,14 @@
 
 
 ### Assembling the Assets
-#### In Blender:
+#### In Blender: 
 * Overview.
 * [Importing Objects and Assigning Materials.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/assembling-game-assets-blender)
 * Posing Characters.
   * Forward Kinematics (FK).
   * Inverse Kinematics (IK).
 * Lighting.
-* ["Baking" the Models for Exporting to other Apps.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/"Baking"-the-models-to-export-them-to-other-apps)
+* ["Baking" the Models to Export them to other Apps.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/"Baking"-the-models-to-export-them-to-other-apps)
 * [Blender and SWTOR: Tips and Tricks.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Blender-and-SWTOR:-Tips-and-Tricks)
 #### In Unreal Engine:
 #### In Tabletop Simulator:
