@@ -2,7 +2,7 @@
 
 1. Select a body part by clicking.
 
-[ ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_10.png) Full Size](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_10.png)
+[ ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_10.jpg) Full Size](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_10.jpg)
 
 2. Enter Shading tab and add an Image Texture node (not connected to anything).
 
@@ -14,7 +14,7 @@
 
 4. Select Cycles render engine and Diffuse bake type, tick only Color contribution and press Bake.
 
-[ ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_40.png) Full Size](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_40.png)
+[ ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_40.jpg) Full Size](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_40.jpg)
 
   The image you created on step 2 should now be baked.
 
