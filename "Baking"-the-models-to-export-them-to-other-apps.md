@@ -2,7 +2,7 @@
 
 1. Select a body part by clicking.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_10.png)
+[ ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_10.png)](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/baking/blender_baking_10.png)
 
 2. Enter Shading tab and add an Image Texture node (not connected to anything).
 
