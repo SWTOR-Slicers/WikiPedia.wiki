@@ -5,7 +5,7 @@ Some of the tips and tricks shown in this section involve the application of Mod
 
 For some technical reasons, SWTOR's objects' single meshes contain separate groups of polygons whose edges match each other, and Blender's Modifiers interpret them as separate surfaces. The result is those artifacts.
 
-The solution is to apply an Edit Mode > Mesh > Merge By Distance operation on the meshes. The results won't affect any of the objects' properties (UVs, vertex groups, weight maps, etc.) that could affect animation or texturing, and will solve those Modifiers problems.
+The solution is to apply an **`Edit Mode > Mesh > Merge By Distance`** operation on the meshes. The results won't affect any of the objects' properties (UVs, vertex groups, weight maps, etc.) that could affect animation or texturing, and will solve those Modifiers problems.
 
 The steps are the following ones:
 
@@ -51,8 +51,8 @@ Applied to a head object, we would see that everything is working OK, too:
 
 Two additional tips regarding this operation:
 
-* Blender 2.8 onwards allows us to select multiple objects and  edit them at once. Theoretically we could select all the objects of a character and their full set of armor gear and apply Merge By Distance in one go, instead of going part by part, but there is a danger of this operation merging bits of different objects unintendedly- Maybe the chance is small, but just in case better go object by object.
+* Blender 2.8 onwards allows us to select multiple objects and  edit them at once. Theoretically we could select all the objects of a character and their full set of armor gear and apply **`Merge By Distance`** in one go, instead of going part by part, but there is a danger of this operation merging bits of different objects unintendedly- Maybe the chance is small, but just in case better go object by object.
 
-* If we join a character's body parts (nude or with underwear) into a single mesh, we'll need a Merge By Distance pass no matter if we had previously applied it to the separate parts. The seams between parts such as the one at the neck would artifact otherwise. So, if we intend to use this operation, we can just as well do it just once, after joining the parts.
+* If we join a character's body parts (nude or with underwear) into a single mesh, we'll need a **`Merge By Distance`** pass no matter if we had previously applied it to the separate parts. The seams between parts such as the one at the neck would artifact otherwise. So, if we intend to use this operation, we can just as well do it just once, after joining the parts.
 
-* The Quick Favorites contextual menu (**`q`** shortcut) is our friend 🙂 . Add Merge By Distance to it.
+* The **`Quick Favorites`** contextual menu (**`q`** shortcut) is our friend 🙂 . Add **`Merge By Distance`** to it.
