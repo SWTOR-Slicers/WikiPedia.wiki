@@ -49,7 +49,7 @@ Applied to a head object, we would see that everything is working OK, too:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_140.jpg)
 
-Two additional tips regarding this operation:
+A few additional tips regarding this operation:
 
 * Blender 2.8 onwards allows us to select multiple objects and  edit them at once. Theoretically we could select all the objects of a character and their full set of armor gear and apply **`Merge By Distance`** in one go, instead of going part by part, but there is a danger of this operation merging bits of different objects unintendedly. Maybe the chance is small, but just in case better go object by object.
 
