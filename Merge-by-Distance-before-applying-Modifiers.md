@@ -13,7 +13,7 @@ While in Object Mode, select the object you want to use and switch to Edit Mode.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_030.jpg)
 
-Use the **`Merge By Distance`** tool (Mesh menu). **Important: don't confirm the operation just yet, because we need to adjust a setting.**
+Use the **`Merge By Distance`** tool (Mesh menu). **Important: don't confirm the results of this operation just yet, because we need to adjust a setting.**
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_040.jpg)
 
