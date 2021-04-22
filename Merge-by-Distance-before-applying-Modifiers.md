@@ -9,11 +9,11 @@ The solution is to apply an Edit Mode > Mesh > Merge By Distance operation on th
 
 The steps are the following ones:
 
-1. While in Object Mode, select the object you want to use and switch to Edit Mode. Once there, select all the polygons (**`a`** shortcut).
+While in Object Mode, select the object you want to use and switch to Edit Mode. Once there, select all the polygons (**`a`** shortcut).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_030.jpg)
 
-2. Use the Merge By Distance tool (Mesh menu). **Important: don't confirm the operation just yet, because we need to adjust a setting.**
+Use the **`Merge By Distance`** tool (Mesh menu). **Important: don't confirm the operation just yet, because we need to adjust a setting.**
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_040.jpg)
 
@@ -21,15 +21,15 @@ That setting is the Merge Distance. By default, it is too big: "just" 0.0001.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_050.jpg)
 
-As SWTOR's objects have their vertices' coordinates set in a range from 0 to 1, even four decimals can be too coarse. That default value could lead to the merging of vertices that are simply close. This is an example of the problem when merging by distance in a character's head: parts of the teeth, lips and tongue get fused, which shows when attempting to pose them.
+As SWTOR's objects have their vertices' coordinates set in a range from 0 to 1, even four decimals can be too coarse. That default value could lead to the merging of vertices that are simply close. See this example of the problem when merging by distance in a character's head: parts of the teeth, lips and tongue get fused, which shows up when attempting to pose them.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_100.jpg)
 
-What we want is to merge vertices that are truly coincidental. As we don't have so specific a tool, the solution is to add decimals to this one's settings. Luckily, we have a way to check how many we need before committing: if you click or type in the Merge Distance field and then press **`Tab`**, Blender will preview and also produce a report of the result in numerical terms:
+What we want is to merge vertices that are truly coincident instead of just close. As we don't have such a specific tool, the solution is to add decimals to this one's settings. Luckily, we have a way to know how many decimals we need before committing: if we click or type in the Merge Distance field and then press **`Tab`**, Blender will preview the operation and also produce a report of the results in numerical terms:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_090.jpg)
 
-The trick to check that the Merging Distance is so small that is only getting the coincidental vertices is to add zeros to the figure and tab to check the results until they don't change any more.
+The trick is to add zeros to the Merge Distance figure and tab to check the results until they don't change any more.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_120.jpg)
 
@@ -48,3 +48,11 @@ So, we can leave **`Edit Mode`** and treat other objects if needed.
 Applied to a head object, we would see that everything is working OK, too:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_140.jpg)
+
+Two additional tips regarding this operation:
+
+* Blender 2.8 onwards allows us to select multiple objects and  edit them at once. Theoretically we could select all the objects of a character and their full set of armor gear and apply Merge By Distance in one go, instead of going part by part, but there is a danger of this operation merging bits of different objects unintendedly- Maybe the chance is small, but just in case better go object by object.
+
+* If we join a character's body parts (nude or with underwear) into a single mesh, we'll need a Merge By Distance pass no matter if we had previously applied it to the separate parts. The seams between parts such as the one at the neck would artifact otherwise. So, if we intend to use this operation, we can just as well do it just once, after joining the parts.
+
+* The Quick Favorites contextual menu (**`q`** shortcut) is our friend 🙂 . Add Merge By Distance to it.
