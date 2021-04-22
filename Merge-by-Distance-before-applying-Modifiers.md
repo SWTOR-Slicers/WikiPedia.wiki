@@ -35,7 +35,7 @@ The trick is to add zeros to the Merge Distance figure and tab to check the resu
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_130.jpg)
 
-The count isn't getting any lower. It's safe to commit now.
+The count isn't getting any lower. It's safe to commit now (in general, 0.000001 seems bulletproof so far).
 
 If we'd had the modifiers applied, we could see them working as expected already, no holes or other weird artifacts.
 
