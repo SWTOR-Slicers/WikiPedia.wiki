@@ -1,17 +1,23 @@
 # (WIP)
 
-## Merging duplicate vertices to facilitate the use of Modifiers.
+* Merging duplicate vertices to facilitate the use of Modifiers.
 
-## Replacing body parts with gear vs. putting gear on top of body parts.
+    Some of the tips and tricks shown in this section involve the application of Modifiers (reversible, adjustable, stackable operations) such as Displace, Solidify or Subdivision Surface. The problem is that, upon application, it's easy to see problems in the results: a chest piece's hems floating away from the edge of the sleeve, weird holes in the nape of the neck, etc.
 
-## Using the Subdivision Modifier to smooth out models' edges.
+    For some technical reasons, SWTOR's objects' single meshes contain separate groups of polygons whose edges match each other and Blender's Modifiers interpret as separate surfaces. The result is those artifacts. 
 
-## Eevee vs. Cycles.
+    The solution is to apply a Mesh > Merge By Distance operation on the meshes. The results won't affect any of the objects' properties (UVs, vertex groups, weight maps, etc.) that could affect animation or texturing, and will solve those Modifiers problems.
 
-## Scaling models x10 to reach "real world" sizes.
+* Replacing body parts with gear vs. putting gear on top of body parts.
 
-## The trouble with Twi'lek.
+* Using the Subdivision Modifier to smooth out models' edges.
 
-## Going beyond SWTOR's materials' features.
+* Eevee vs. Cycles.
 
-## Rendering in layers for easy further manipulation in art apps.
+* Scaling models x10 to reach "real world" sizes.
+
+* The trouble with Twi'lek.
+
+* Going beyond SWTOR's materials' features.
+
+* Rendering in layers for easy further manipulation in art apps.
