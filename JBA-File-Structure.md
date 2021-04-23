@@ -80,11 +80,9 @@ Keyframes are stored according to this layout:
 
 ### Keyframe Encoding <a name="pd-keyframe-encoding"></a>
 
-Orientation (on disk): X(16)-Y(16)-Z(16)
+Orientation (on disk): Sign(1)-X(15)-Y(16)-Z(16)
 
 Translation (on disk): Z(10)-Y(11)-X(11)
-
-Exact order of components is unknown. Highest bit of each component is most likely a sign bit.
 
 ## Keyframes <a name="keyframes"></a>
 
