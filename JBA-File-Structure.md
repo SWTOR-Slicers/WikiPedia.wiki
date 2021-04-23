@@ -1,17 +1,16 @@
-1. [Animation Format](#anim-format)
-    1. [File Layout](#af-file-layout)
-    2. [File Header](#af-file-header)
-    3. [Part Header](#af-part-header)
-    4. [Bone Data](#af-bone-data)
-    5. [Part Data](#af-part-data)
-        1. [Keyframe Layout](#af-pd-keyframe-layout)
-        2. [Keyframe Encoding](#af-pd-keyframe-encoding)
-    6. [Keyframes](#af-keyframes)
-    7. [Bones](#af-bones)
+1. [File Layout](#file-layout)
+2. [File Header](#file-header)
+3. [Part Header](#part-header)
+4. [Bone Data](#bone-data)
+5. [Part Data](#part-data)
+    1. [Keyframe Layout](#pd-keyframe-layout)
+    2. [Keyframe Encoding](#pd-keyframe-encoding)
+6. [Keyframes](#keyframes)
+7. [Bones](#bones)
 
 Here and below, "aligned at 128-byte boundary" means that the section in question must start at offsets like 80h, 100h, 180h and so on.
 
-## File Layout <a name="af-file-layout"></a>
+## File Layout <a name="file-layout"></a>
 
 1. File Header
 2. Part Header, one per part
@@ -21,7 +20,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 6. Keyframes
 7. Bones
 
-## File Header <a name="af-file-header"></a>
+## File Header <a name="file-header"></a>
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
@@ -35,24 +34,24 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 |20|uint32|1|Pointer to keyframes (run-time initialized)|0FFFFFFFh|
 |24|uint32|1|Unknown|0|
 
-## Part Header <a name="af-part-header"></a>
+## Part Header <a name="part-header"></a>
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Index into the timestamps|N/A|
 |04|uint32|1|Size of the data structure|N/A|
 
-## Bone Data<a name="af-bone-data"></a>
+## Bone Data<a name="bone-data"></a>
 
 This section is aligned at 128-byte boundary. It contains exactly 12 float values per bone.
 
 It is very likely that these values are minimum/maximum translation and minimum/maximum orientation of each bone (orientations are represented as quaternions minus the W component). Translations are probably scaled (multiplied by a 1000?).
 
-## Part Data <a name="af-part-data"></a>
+## Part Data <a name="part-data"></a>
 
 This section is aligned at 128-byte boundary.
 
-### Keyframe Layout <a name="af-pd-keyframe-layout"></a>
+### Keyframe Layout <a name="pd-keyframe-layout"></a>
 
 Keyframe layout contains four integer values per bone, where the first value represents a number of orientation poses and the third value represents a number of translation poses (optional).
 
@@ -74,7 +73,7 @@ Keyframes are stored according to this layout:
 |08|uint32|4 * number of bones|Keyframe layout|N/A|
 |N/A|uint16|N/A|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
 
-### Keyframe Encoding <a name="af-pd-keyframe-encoding"></a>
+### Keyframe Encoding <a name="pd-keyframe-encoding"></a>
 
 Orientation (on disk): X(16)-Y(16)-Z(16)
 
@@ -82,7 +81,7 @@ Translation (on disk): Z(10)-Y(11)-X(11)
 
 Exact order of components is unknown. Highest bit of each component is most likely a sign bit.
 
-## Keyframes <a name="af-keyframes"></a>
+## Keyframes <a name="keyframes"></a>
 
 This section is aligned at 128-byte boundary.
 
@@ -103,7 +102,7 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 |48|uint16|3 * number of keyframes|Compressed orientations (run-time initialized?)|N/A|
 |N/A|uint32|Number of keyframes|Compressed translations|N/A|
 
-## Bones <a name="af-bones"></a>
+## Bones <a name="bones"></a>
 
 When two animations target the same skeleton, they have identical values at 04h, 08h and 0Ch. 
 
