@@ -1,6 +1,6 @@
 1. [File Layout](#file-layout)
 2. [File Header](#file-header)
-3. [Part Header](#part-header)
+3. [Block Header](#block-header)
 4. [Bone Data](#bone-data)
 5. [Block Data](#block-data)
     1. [Keyframe Layout](#pd-keyframe-layout)
