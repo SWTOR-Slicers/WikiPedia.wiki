@@ -38,6 +38,8 @@ Check out the gr2 structure [here](https://github.com/SWTOR-Extractors-Modders-D
 
 ### .jba
 
+#### Structure
+Check out the jba structure [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/JBA-File-Structure)
 
 ### .mat
 
