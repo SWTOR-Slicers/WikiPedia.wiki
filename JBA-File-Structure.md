@@ -2,7 +2,7 @@
 2. [File Header](#file-header)
 3. [Part Header](#part-header)
 4. [Bone Data](#bone-data)
-5. [Part Data](#part-data)
+5. [Block Data](#block-data)
     1. [Keyframe Layout](#pd-keyframe-layout)
     2. [Keyframe Encoding](#pd-keyframe-encoding)
 6. [Keyframes](#keyframes)
@@ -13,10 +13,10 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 ## File Layout <a name="file-layout"></a>
 
 1. File Header
-2. Part Header, one per part
+2. Block Header, one per block
 3. Run-time initialized values, 4 bytes per part
 4. Bone Data
-5. Part Data, one per part
+5. Block Data, one per block
 6. Keyframes
 7. Bones
 
@@ -27,14 +27,14 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 |00|uint32|1|Run-time initialized value|0|
 |04|float|1|Animation length|N/A|
 |08|float|1|FPS|15.0,30.0|
-|0C|uint32|1|Number of parts|1-20|
+|0C|uint32|1|Number of blocks|1-20|
 |10|uint32|2|Run-time initialized values|0|
 |18|uint32|1|Number of bones|N/A|
 |1C|uint32|1|Unknown|0|
 |20|uint32|1|Pointer to keyframes (run-time initialized)|0FFFFFFFh|
 |24|uint32|1|Unknown|0|
 
-## Part Header <a name="part-header"></a>
+## Block Header <a name="block-header"></a>
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
@@ -47,7 +47,7 @@ This section is aligned at 128-byte boundary. It contains exactly 12 float value
 
 It is very likely that these values are minimum/maximum translation and minimum/maximum orientation of each bone (orientations are represented as quaternions minus the W component). Translations are probably scaled (multiplied by a 1000?).
 
-## Part Data <a name="part-data"></a>
+## Block Data <a name="block-data"></a>
 
 This section is aligned at 128-byte boundary.
 
