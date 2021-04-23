@@ -84,7 +84,7 @@ Orientation (on disk): Sign(1)-X(15)-Y(16)-Z(16)
 
 Translation (on disk): Z(10)-Y(11)-X(11)
 
-## World Space <a name="worldspace"></a>
+## World Space <a name="world-space"></a>
 
 This section is aligned at 128-byte boundary.
 
