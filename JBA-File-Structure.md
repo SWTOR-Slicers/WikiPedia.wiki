@@ -9,10 +9,6 @@
     6. [Keyframes](#af-keyframes)
     7. [Bones](#af-bones)
 
-# Animation Format <a name="anim-format"></a>
-
-SWTOR animations are stored in JBA files, one animation per file. Each animation consists of one or more parts.
-
 Here and below, "aligned at 128-byte boundary" means that the section in question must start at offsets like 80h, 100h, 180h and so on.
 
 ## File Layout <a name="af-file-layout"></a>
