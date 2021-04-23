@@ -14,7 +14,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 1. File Header
 2. Block Header, one per block
-3. Run-time initialized values, 4 bytes per part
+3. Run-time initialized values, 4 bytes per block
 4. Bone Data
 5. Block Data, one per block
 6. Keyframes
