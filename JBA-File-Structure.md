@@ -38,7 +38,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
-|00|uint32|1|Index into the timestamps|N/A|
+|00|uint32|1|Starting frame|N/A|
 |04|uint32|1|Size of the data structure|N/A|
 
 ## Bone Data<a name="bone-data"></a>
