@@ -56,6 +56,13 @@ This section is aligned at 128-byte boundary.
 
 This section is aligned at 128-byte boundary.
 
+|Offset (h)|Type|Count|Description|Values|
+|-|-|-|-|-|
+|00|uint32|1|Number of bones|N/A|
+|04|uint32|1|Unknown|0|
+|08|uint32|4 * number of bones|Keyframe layout|N/A|
+|N/A|uint16|N/A|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
+
 ### Keyframe Layout <a name="pd-keyframe-layout"></a>
 
 Keyframe layout contains four integer values per bone, where the first value represents a number of orientation poses and the third value represents a number of translation poses (optional).
@@ -70,13 +77,6 @@ Keyframes are stored according to this layout:
 - Bone 1: keyframe 1 orientation
 - Bone 1: keyframe 0 translation (optional)
 - Bone 1: keyframe 1 translation (optional)
-
-|Offset (h)|Type|Count|Description|Values|
-|-|-|-|-|-|
-|00|uint32|1|Number of bones|N/A|
-|04|uint32|1|Unknown|0|
-|08|uint32|4 * number of bones|Keyframe layout|N/A|
-|N/A|uint16|N/A|Keyframes (48-bit quaternion + optional 32-bit translation)|N/A|
 
 ### Keyframe Encoding <a name="pd-keyframe-encoding"></a>
 
