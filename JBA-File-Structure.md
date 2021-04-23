@@ -15,7 +15,7 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 1. File Header
 2. Block Header, one per block
 3. Run-time initialized values, 4 bytes per block
-4. Bone Data
+4. Bone Data, one per bone
 5. Block Data, one per block
 6. Keyframes
 7. Bones
@@ -43,9 +43,14 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 ## Bone Data<a name="bone-data"></a>
 
-This section is aligned at 128-byte boundary. It contains exactly 12 float values per bone.
+This section is aligned at 128-byte boundary.
 
-It is very likely that these values are minimum/maximum translation and minimum/maximum orientation of each bone (orientations are represented as quaternions minus the W component). Translations are probably scaled (multiplied by a 1000?).
+|Offset (h)|Type|Count|Description|Values|
+|-|-|-|-|-|
+|00|float|3|Translation stride|N/A|
+|0C|float|3|Translation base|N/A|
+|18|float|3|Rotation stride|N/A|
+|2A|float|3|Rotation base|N/A|
 
 ## Block Data <a name="block-data"></a>
 
