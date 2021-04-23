@@ -5,7 +5,7 @@
 5. [Block Data](#block-data)
     1. [Keyframe Layout](#pd-keyframe-layout)
     2. [Keyframe Encoding](#pd-keyframe-encoding)
-6. [Keyframes](#keyframes)
+6. [World Space](#world-space)
 7. [Bones](#bones)
 
 Here and below, "aligned at 128-byte boundary" means that the section in question must start at offsets like 80h, 100h, 180h and so on.
@@ -84,7 +84,7 @@ Orientation (on disk): Sign(1)-X(15)-Y(16)-Z(16)
 
 Translation (on disk): Z(10)-Y(11)-X(11)
 
-## Keyframes <a name="keyframes"></a>
+## World Space <a name="worldspace"></a>
 
 This section is aligned at 128-byte boundary.
 
