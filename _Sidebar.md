@@ -47,6 +47,7 @@
 ### File Formats
 * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/File-Formats)
 * [gr2 Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GR2-File-Structure)
+* [jba Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JBA-File-Structure)
 * [A look at SWTOR's Materials and Texture Files.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
 
 ### Other Resources
