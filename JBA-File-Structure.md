@@ -1,5 +1,3 @@
-Table of contents:
-
 1. [Animation Format](#anim-format)
     1. [File Layout](#af-file-layout)
     2. [File Header](#af-file-header)
