@@ -6,7 +6,7 @@
     1. [Keyframe Layout](#pd-keyframe-layout)
     2. [Keyframe Encoding](#pd-keyframe-encoding)
 6. [World Space](#world-space)
-7. [Bones](#bones)
+7. [Bone Names](#bone-names)
 
 Here and below, "aligned at 128-byte boundary" means that the section in question must start at offsets like 80h, 100h, 180h and so on.
 
@@ -105,7 +105,7 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 |48|uint16|3 * number of rotations|Compressed rotations (run-time initialized?)|N/A|
 |N/A|uint32|Number of translations|Compressed translations|N/A|
 
-## Bones <a name="bones"></a>
+## Bone Names <a name="bone-names"></a>
 
 When two animations target the same skeleton, they have identical values at 04h, 08h and 0Ch. 
 
