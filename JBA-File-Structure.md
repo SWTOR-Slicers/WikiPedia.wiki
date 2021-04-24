@@ -110,10 +110,10 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Number of names|N/A|
-|04|uint32|1|Offset to indices|N/A|
-|08|uint32|1|Offset to offsets|00000014h|
-|0C|uint32|1|Offset to names|N/A|
-|10|uint32|1|Unknown|N/A|
+|04|uint32|1|Unknown|N/A|
+|08|uint32|1|Offset to indices|20|
+|0C|uint32|1|Offset to offsets|20+4*(number of names)|
+|10|uint32|1|Offset to names|20+8*(number of names)|
 |14|uint32|number of names|Indices|0-N|
 |N/A|uint32|number of names|Offsets into the names array|N/A|
 |N/A|char|N/A|Null-terminated names|N/A|
