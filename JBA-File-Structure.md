@@ -17,8 +17,8 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 3. Run-time initialized values, 4 bytes per block
 4. Bone Data, one per bone
 5. Block Data, one per block
-6. Keyframes
-7. Bones
+6. World Space
+7. Bone Names
 
 ## File Header <a name="file-header"></a>
 
