@@ -107,8 +107,6 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 
 ## Bone Names <a name="bone-names"></a>
 
-When two animations target the same skeleton, they have identical values at 04h, 08h and 0Ch. 
-
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Number of names|N/A|
