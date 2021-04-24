@@ -65,22 +65,22 @@ This section is aligned at 128-byte boundary.
 
 ### Keyframe Layout <a name="pd-keyframe-layout"></a>
 
-Keyframe layout contains four integer values per bone, where the first value represents a number of orientation poses and the third value represents a number of translation poses (optional).
+Keyframe layout contains four integer values per bone, where the first value represents a number of rotation poses and the third value represents a number of translation poses (optional).
 
 Keyframes are stored according to this layout:
 
-- Bone 0: keyframe 0 orientation
-- Bone 0: keyframe 1 orientation
+- Bone 0: keyframe 0 rotation
+- Bone 0: keyframe 1 rotation
 - Bone 0: keyframe 0 translation (optional)
 - Bone 0: keyframe 1 translation (optional)
-- Bone 1: keyframe 0 orientation
-- Bone 1: keyframe 1 orientation
+- Bone 1: keyframe 0 rotation
+- Bone 1: keyframe 1 rotation
 - Bone 1: keyframe 0 translation (optional)
 - Bone 1: keyframe 1 translation (optional)
 
 ### Keyframe Encoding <a name="pd-keyframe-encoding"></a>
 
-Orientation (on disk): Sign(1)-X(15)-Y(16)-Z(16)
+Rotation (on disk): Sign(1)-X(15)-Y(16)-Z(16)
 
 Translation (on disk): Z(10)-Y(11)-X(11)
 
