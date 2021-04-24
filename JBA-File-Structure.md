@@ -94,10 +94,10 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 |-|-|-|-|-|
 |00|uint32|1|Unknown|0|
 |04|float|1|FPS|15.0/30.0|
-|08|float|3|Translation maximum|N/A|
-|14|float|3|Translation minimum|N/A|
-|20|float|3|Orientation maximum (run-time initialized?)|N/A|
-|2C|float|3|Orientation minimum (run-time initialized?)|N/A|
+|08|float|3|Translation stride|N/A|
+|14|float|3|Translation base|N/A|
+|20|float|3|Rotation stride|N/A|
+|2C|float|3|Rotation base|N/A|
 |38|uint32|1|Number of rotations|N/A|
 |3C|uint32|1|Pointer to rotations (run-time initialized)|0|
 |40|uint32|1|Number of translations|N/A|
