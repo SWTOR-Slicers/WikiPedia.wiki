@@ -114,7 +114,8 @@ When two animations target the same skeleton, they have identical values at 04h,
 |00|uint32|1|Number of names|N/A|
 |04|uint32|1|Offset to indices|N/A|
 |08|uint32|1|Offset to offsets|00000014h|
-|0C|uint32|2|Offset to names|N/A|
+|0C|uint32|1|Offset to names|N/A|
+|10|uint32|1|Unknown|N/A|
 |14|uint32|number of names|Indices|0-N|
 |N/A|uint32|number of names|Offsets into the names array|N/A|
 |N/A|char|N/A|Null-terminated names|N/A|
