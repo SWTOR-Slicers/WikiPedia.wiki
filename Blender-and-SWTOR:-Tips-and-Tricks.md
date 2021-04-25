@@ -18,7 +18,7 @@
 
 * **Scaling models x10 to reach "real world" sizes.**
 
-    SWTOR's models have their polygon coordinates set in a range that goes from 0.0 to 1.0. Many features in 3D apps such as Blender (subsurface scattering shading, simulations, etc.) are meant to be applied with real world-sized objects, though.
+    SWTOR's models have their polygon coordinates set in a range that goes from 0.0 to 1.0. Many features in 3D apps such as Blender (subsurface scattering shading, simulations, etc.) are meant to be applied to real world-sized objects, though.
 
 * **The trouble with Twi'lek.**
 
