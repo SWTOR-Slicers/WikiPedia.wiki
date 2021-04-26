@@ -16,7 +16,7 @@
   * SWTOR's Assets' Organization.
   * Locating Player Characters' assets.
   * [Locating armor parts' assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-Armor-Parts's-Assets)
-  * Locating weapons' assets.
+  * [Locating weapons' assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets)
   * Locating NPCs' assets.
   * Locating vehicles and environmental assets.
 
