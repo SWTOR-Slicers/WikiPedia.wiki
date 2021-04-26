@@ -1,0 +1,41 @@
+This is a guide on how to find the objects and materials for the game's weapons. It works most of the time.
+
+Let's start by getting the in-game name of the weapon we are interested in. For example, the Eternal Champion's Saberstaff, which here we see featured in Swtorista.com 🙂 .
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_05.jpg)
+
+The first thing we need to know is the name of the object asset. For that we'll use [TORCommunity.com](https://torcommunity.com/)'s database. We could just click on the webpage's database menu and use the search form there, but for certain things it would result in too many disparate results, so it's better to try to narrow down things first: **Weapons** are a subsection of **Items**, and there are **Melee Weapons** (close range) and **Ranged Weapons**.
+
+Lightsabers are Melee Weapons, so we click that
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_10.jpg)
+
+And in the form we launch a search by "Champion's Saberstaff". If it would fail to find anything, we'd try "Champion Saberstaff" without the 's, instead. Sometimes there are grammatical inconsistencies in the in-game names.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_20.jpg)
+
+There we are. We click on the entry and get the record on the item. The part that interests us is in the **DETAILED DATA** tab, though.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_30.jpg)
+
+We click on it… and a lot of gibberish appears 😄 . Fear not: what we need is very easy to find.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_40.png)
+
+We need to locate the mesh file associated to this weapon. For that, we only need to search this page for text ending with ".gr2" (that is, the extension of SWTOR's 3D object file format). Use your web browser in-page search function, typically by typing CTRL-F or CMD-F…
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_50.png)
+
+…And there you have it (there might be more than one entry but most of times it refers to the same file).
+
+Now we can find the mesh file in our EasyMYP-extracted assets folder. The entry is telling us where inside the extraction's resources folder is: \art\dynamic\weapon\model\dualsaber_high35_a02_v02.gr2, but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_53.png)
+
+But we need to know its associated material description (.mat) file, too. There is a simple trick to that, but it requires that we first import the object into Blender.
+
+It happens that most single material objects have the name of the associated .mat file somewhere inside the object's .gr2 file. One could try finding it with a Hex Editor, but instead we are taking advantage of the .gr2 import/export add-on's ability to find that name and automatically assign it to the object's default Blender material (the one we usually discard in order to apply the add-on's SWTOR material templates.
+
+You can find the material name's
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_60.png)
