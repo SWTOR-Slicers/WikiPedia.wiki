@@ -8,9 +8,9 @@ Let's start by getting the in-game name of the weapon we are interested in. For 
 
 The first thing we need to know is the name of the object asset. For that we'll use [TORCommunity.com](https://torcommunity.com/)'s database. We could just click directly on the webpage's database menu button without drilling further in and use the search form there, but for certain things it would result in too many disparate results, so it's better to try to narrow down things first: **Weapons** are a subsection of **Items**, and there are **Melee Weapons** (close range) and **Ranged Weapons**.
 
-Lightsabers are Melee Weapons, so we click on that:
-
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_10.jpg)
+
+Lightsabers are **Melee Weapons**, so we click on that:
 
 And in the form we launch a search by "Champion's Saberstaff". If that would fail to find anything, we'd try "Champion Saberstaff" without the 's, instead. Sometimes there are grammatical inconsistencies in the in-game names.
 
