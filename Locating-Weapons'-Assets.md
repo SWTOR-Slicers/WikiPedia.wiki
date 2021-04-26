@@ -1,6 +1,6 @@
 This is a guide on how to find the objects and materials for the game's weapons. It works most of the time.
 
-Let's start by getting the in-game name of the weapon we are interested in. For example, the Eternal Champion's Saberstaff, which here we see featured in Swtorista.com 🙂 .
+Let's start by getting the in-game name of the weapon we are interested in. For example, the Eternal Champion's Saberstaff:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_05.jpg)
 
@@ -28,7 +28,7 @@ We need to locate the mesh file associated to this weapon. For that, we only nee
 
 …And there you have it (there might be more than one entry but most of times it refers to the same file).
 
-Now we can find the mesh file in our EasyMYP-extracted assets folder. The entry is telling us where inside the extraction's resources folder is: \art\dynamic\weapon\model\dualsaber_high35_a02_v02.gr2, but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
+Now we can find the mesh file in our EasyMYP-extracted assets folder. The entry is telling us where inside the extraction's resources folder is: \\art\\dynamic\\weapon\\model\\dualsaber_high35_a02_v02.gr2, but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_53.png)
 
@@ -36,6 +36,38 @@ But we need to know its associated material description (.mat) file, too. There 
 
 It happens that most single material objects have the name of the associated .mat file somewhere inside the object's .gr2 file. One could try finding it with a Hex Editor, but instead we are taking advantage of the .gr2 import/export add-on's ability to find that name and automatically assign it to the object's default Blender material (the one we usually discard in order to apply the add-on's SWTOR material templates.
 
-You can find the material name's
+You can find the material name's by either twirling the arrow besides the item in the Outliner…
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_60.png)
+
+…or by looking at it in the Shader View.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_70.png)
+
+We copy the name and search for it (all .mat files are stored in resources\\art\\shaders, but there are so many in there that still is faster to use instant search:
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_57.png)
+
+And there is our .mat file. Opening it, we can see all we need to texture our object: type of material template to use is Creature (`<Derived>Creature</Derived>`), texture files (need a .dds extension added when searching for them), etc.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_80.png)
+
+## Gotchas
+
+One thing that seems kind of evident is the relationship between the names of the assets:
+
+* Object's name: dualsaber_high35_a02_v02.gr2
+* Material's name: saber_high35_a01_v02.mat
+* Texture files' names: saber_high35_a01_v02_d, _n, _s…
+
+So, one might assume that everything must follow that logic. It can work at times and might be a timesaver.
+
+But there are exceptions: BioWare recycles models in at times unexpected ways. For example, there are lightsabers whose hilts are made of rifle parts. Take the Imperial E-1 Enforcer Lightsaber:
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_90.jpg)
+
+* Object's name: saber_mtx22_a01_v01.gr2 (so far so good).
+* Material's name: mtx_blaster_mtx22_a01_v01.mat (uh oh!).
+* Texture files' names: saber_high35_a01_v02_d, _n, _s… (argh!)
+
+BioWare took a part of the rifle and saved it as a separate object, but they kept the UV mapping and the rifle's material assignation, which is clever but makes our lives this bit difficult 😅 .
