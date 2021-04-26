@@ -4,7 +4,7 @@ Let's start by getting the in-game name of the weapon we are interested in. For 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_05.jpg)
 
-The first thing we need to know is the name of the object asset. For that we'll use [TORCommunity.com](https://torcommunity.com/)'s database. We could just click on the webpage's database menu and use the search form there, but for certain things it would result in too many disparate results, so it's better to try to narrow down things first: **Weapons** are a subsection of **Items**, and there are **Melee Weapons** (close range) and **Ranged Weapons**.
+The first thing we need to know is the name of the object asset. For that we'll use [TORCommunity.com](https://torcommunity.com/)'s database. We could just click directly on the webpage's database menu button without drilling further in and use the search form there, but for certain things it would result in too many disparate results, so it's better to try to narrow down things first: **Weapons** are a subsection of **Items**, and there are **Melee Weapons** (close range) and **Ranged Weapons**.
 
 Lightsabers are Melee Weapons, so we click that
 
