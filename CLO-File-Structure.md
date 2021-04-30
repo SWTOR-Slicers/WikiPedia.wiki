@@ -31,7 +31,7 @@ Offset (h)|Type|Count|Description|Values
 40|uint32|1|Number of "cloth" bones|N/A
 44|uint32|1|Unknown|N/A
 48|uint32|1|Number of "cloth" bones|N/A
-4c|uint32|1|Offset to bottom bone data - 10|N/A
+4c|uint32|1|Offset to bottom bone data from 10h|N/A
 50|uint32|3|Unknown|0
 5c|uint32|1|Unknown|0, 2, 137
 60|uint32|1|Unknown|0, 800, 13288
