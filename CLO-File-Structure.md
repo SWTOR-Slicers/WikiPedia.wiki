@@ -19,4 +19,4 @@ Offset (h)|Type|Count|Description|Values
 5c|uint32|1|Unknown|0, 2, 137
 60|uint32|1|Unknown|0, 800, 13288
 64|uint32|1|Unknown|0, 9
-68|uint32|1|Unknown|16576
+68|uint32|1|Unknown|0, 16576
