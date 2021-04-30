@@ -4,6 +4,8 @@
 1. [Top Bone Data](#top-bone-data)
 1. [Bottom Bone Data](#bottom-bone-data)
 
+Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and "reference" bones respectively.
+
 ## File Layout <a name="file-layout"></a>
 
 1. File Header
@@ -24,7 +26,7 @@ Offset (h)|Type|Count|Description|Values
 18|float|3|Unknown|0.0
 24|float|1|Unknown|N/A
 28|float|4|Unknown|-1.0
-38|uint32|1|Number of bones|N/A
+38|uint32|1|Total number of bones|N/A
 3c|uint32|1|Unknown|70
 40|uint32|1|Unknown count|N/A
 44|uint32|1|Unknown|N/A
