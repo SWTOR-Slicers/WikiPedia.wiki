@@ -57,3 +57,4 @@ Offset (h)|Type|Count|Description|Values
 30|uint32|1|Unknown|N/A
 34|float|1|Unknown|N/A
 38|uint32|5|Unknown|N/A
+4c|float|2|Unknown|N/A
