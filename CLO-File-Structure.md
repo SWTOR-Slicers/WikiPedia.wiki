@@ -28,9 +28,9 @@ Offset (h)|Type|Count|Description|Values
 28|float|4|Unknown|-1.0
 38|uint32|1|Total number of bones|N/A
 3c|uint32|1|Unknown|70
-40|uint32|1|Unknown count|N/A
+40|uint32|1|Number of "cloth" bones|N/A
 44|uint32|1|Unknown|N/A
-48|uint32|1|Unknown count (same as 40h)|N/A
+48|uint32|1|Number of "cloth" bones|N/A
 4c|uint32|1|Unknown|N/A
 50|uint32|3|Unknown|0
 5c|uint32|1|Unknown|0, 2, 137
