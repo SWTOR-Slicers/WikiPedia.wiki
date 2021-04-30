@@ -64,7 +64,7 @@ Offset (h)|Type|Count|Description|Values
 10|float|6|Constraints (max/min)|N/A
 28|float|6|Constraints (max/min)|N/A
 40|float|4|Unknown|N/A
-50|uint32|2|Unknown|N/A
+50|uint32|2|Unknown indices|N/A
 54|uint32|1|Bone Index (Cloth)|0 to total number of bones - 1
 58|uint32|1|Parent Bone Index (Reference)|0 to total number of bones - 1
 
