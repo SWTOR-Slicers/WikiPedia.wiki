@@ -2,7 +2,7 @@
 
 1. File Header
 2. Bone Names
-3. ?
+3. Bone Data
 
 ## File Header
 
@@ -36,3 +36,6 @@ Offset (h)|Type|Count|Description|Values
 ## Bone Names
 
 This section is 128-byte aligned. It contains an array of bone names (length equals number of bones), each name being 32-char long.
+
+## Bone Data
+
