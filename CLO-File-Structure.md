@@ -89,5 +89,7 @@ Offset (h)|Type|Count|Description|Values
 
 ## Bone Data 4 <a name="bone-data-4"></a>
 
+Total size: 16 bytes
+
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
