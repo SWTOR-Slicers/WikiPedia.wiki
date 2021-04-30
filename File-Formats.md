@@ -36,9 +36,12 @@ The `.gr2` format has **3** variations:
 #### Structure
 Check out the gr2 structure [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/GR2-File-Structure)
 
+### .clo
+
+Check out the clo structure [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/CLO-File-Structure)
+
 ### .jba
 
-#### Structure
 Check out the jba structure [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/JBA-File-Structure)
 
 ### .mat
