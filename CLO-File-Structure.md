@@ -1,9 +1,9 @@
 1. [File Layout](#file-layout)
 1. [File Header](#file-header)
 1. [Data Header](#data-header)
-1. [Top Bone Data](#top-bone-data)
-1. [Bottom Bone Data](#bottom-bone-data)
-1. [Footer](#footer)
+1. [Bone Data 1](#bone-data-1)
+1. [Bone Data 2](#bone-data-2)
+1. [Bone Data 3](#bone-data-3)
 
 Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and "reference" bones respectively.
 
@@ -12,9 +12,10 @@ Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and
 1. File Header
 1. Data Header
 1. Bone Names: 128-byte aligned array of 32-char bone names, length equals total number of bones
-1. Top Bone Data: array, length equals number of "cloth" bones
-1. Bottom Bone Data: array, length equals number of "cloth" bones
-1. Footer (optional)
+1. Bone Data 1: array, length equals number of "cloth" bones
+1. Bone Data 2: array, length equals number of "cloth" bones
+1. Bone Data 3
+1. Bone Data 4
 
 ## File Header <a name="file-header"></a>
 
@@ -45,8 +46,8 @@ Offset (h)|Type|Count|Description|Values
 38|uint32|1|Number of "cloth" bones|N/A
 3c|uint32|1|Offset to bottom bone data - 10h|N/A
 40|uint32|3|Unknown|0
-4c|uint32|1|Unknown|N/A
-50|uint32|1|Unknown|N/A
+4c|uint32|1|Number of elements in Bone Data 3|N/A
+50|uint32|1|Offset to Bone Data 3 - 10h|N/A
 54|uint32|1|Unknown|N/A
 58|uint32|1|Unknown|N/A
 5c|uint32|2|Unknown|0
@@ -54,7 +55,7 @@ Offset (h)|Type|Count|Description|Values
 68|uint32|1|Unknown|N/A
 6c|uint32|1|Unknown|0
 
-## Top Bone Data <a name="top-bone-data"></a>
+## Bone Data 1 <a name="bone-data-1"></a>
 
 Total size: 96 bytes
 
@@ -66,7 +67,7 @@ Offset (h)|Type|Count|Description|Values
 54|uint32|1|Bone Index|0 to total number of bones - 1
 58|uint32|1|Reference Bone Index|0 to total number of bones - 1
 
-## Bottom Bone Data <a name="bottom-bone-data"></a>
+## Bone Data 2 <a name="bone-data-2"></a>
 
 Struct size is variable, but it always ends with FFFFFFFFh.
 
@@ -78,7 +79,7 @@ Offset (h)|Type|Count|Description|Values
 10|uint32|2|Unknown|N/A
 18|uint32|2|Unknown|0
 
-## Footer <a name="footer"></a>
+## Bone Data 3 <a name="bone-data-3"></a>
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
