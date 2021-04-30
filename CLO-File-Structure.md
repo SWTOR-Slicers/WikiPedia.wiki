@@ -6,12 +6,15 @@ Offset (h)|Type|Count|Description|Values
 0c|uint32|1|Data Size|Filesize - 16
 10|uint32|1|Unknown|0
 14|float|1|Unknown|-0.98, -2.5
-18|float|3|Unknown|0
+18|float|3|Unknown|0.0
 24|float|1|Unknown|N/A
-28|float|4|Unknown|-1
+28|float|4|Unknown|-1.0
 38|uint32|1|Number of bones|N/A
 3c|uint32|1|Unknown|70
 40|uint32|1|Unknown count|N/A
 44|uint32|1|Unknown|N/A
 48|uint32|1|Unknown count (same as 40h)|N/A
-5c|uint32|1|Unknown|N/A
+4c|uint32|1|Unknown|N/A
+50|uint32|3|Unknown|0
+5c|uint32|1|Unknown count|0, 2, 137
+60|uint32|1|Unknown|0, 800, 13288
