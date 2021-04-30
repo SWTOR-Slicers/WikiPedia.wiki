@@ -9,3 +9,5 @@ Offset (h)|Type|Count|Description|Values
 18|float|3|Unknown|0
 24|float|1|Unknown|N/A
 28|float|4|Unknown|-1
+38|uint32|1|Number of bones|N/A
+3c|uint32|1|Unknown|70
