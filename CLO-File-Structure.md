@@ -50,8 +50,8 @@ Offset (h)|Type|Count|Description|Values
 4c|uint32|1|Number of elements in Bone Data 3|N/A
 50|uint32|1|Offset to Bone Data 3 - 10h|N/A
 54|uint32|4|Unknown|0
-64|uint32|1|Unknown|N/A
-68|uint32|1|Unknown|N/A
+64|uint32|1|Number of elements in Bone Data 4|N/A
+68|uint32|1|Offset to Bone Data 4 - 10h|N/A
 6c|uint32|1|Unknown|0
 
 ## Bone Data 1 <a name="bone-data-1"></a>
