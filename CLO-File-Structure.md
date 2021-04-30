@@ -60,7 +60,7 @@ Total size: 96 bytes
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
-00|float|16|Rotations OR transformation matrix|N/A
+00|float|16|Rotations/translations|N/A
 40|float|4|Unknown|N/A
 50|uint32|2|Unknown|N/A
 54|uint32|1|Cloth Bone Index|0 to total number of bones - 1
