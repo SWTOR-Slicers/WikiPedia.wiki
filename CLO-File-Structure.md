@@ -73,7 +73,8 @@ Offset (h)|Type|Count|Description|Values
 00|float|2|Unknown|N/A
 08|uint32|1|Unknown|N/A
 0c|float|1|Unknown|N/A
-10|uint32|1|Unknown|N/A
+10|uint32|2|Unknown|N/A
+18|uint32|2|Unknown|0
 
 ## Footer <a name="footer"></a>
 
