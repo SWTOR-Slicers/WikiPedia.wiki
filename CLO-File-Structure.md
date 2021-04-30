@@ -1,3 +1,11 @@
+## File Layout
+
+1. File Header
+2. Bone Names
+3. ?
+
+## File Header
+
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|char|4|Signature|OLCB
@@ -20,4 +28,11 @@ Offset (h)|Type|Count|Description|Values
 60|uint32|1|Unknown|0, 800, 13288
 64|uint32|1|Unknown|0, 9
 68|uint32|1|Unknown|0, 16576
-6c|uint32|1|Unknown|0
+6c|uint32|2|Unknown|0
+74|uint32|1|Unknown|N/A
+78|uint32|1|Unknown|N/A
+7c|uint32|1|Unknown|0
+
+## Bone Names
+
+This section is 128-byte aligned. It contains an array of bone names (length equals number of bones), each name being 32-char long.
