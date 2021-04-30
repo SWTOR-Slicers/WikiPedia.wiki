@@ -26,8 +26,8 @@ Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|char|4|Signature|OLCB
 04|uint32|1|Unknown|1
-08|uint32|1|Unknown|16
-0c|uint32|1|Data Size|Filesize - 16
+08|uint32|1|Offset to data|10h
+0c|uint32|1|Size of data|Filesize - 16
 
 ## Data Header <a name="data-header"></a>
 
