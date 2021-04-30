@@ -84,7 +84,7 @@ Rotation (on disk): Sign(1)-X(15)-Y(16)-Z(16)
 
 Translation (on disk): Z(10)-Y(11)-X(11)
 
-Decoding (Python):
+Decoding in Python:
 
 ```python
 val = ruint32(file)
