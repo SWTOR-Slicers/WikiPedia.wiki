@@ -1,7 +1,6 @@
 1. [File Layout](#file-layout)
 1. [File Header](#file-header)
 1. [Data Header](#data-header)
-1. [Bone Names](#bone-names)
 1. [Top Bone Data](#top-bone-data)
 1. [Bottom Bone Data](#bottom-bone-data)
 
@@ -11,7 +10,7 @@ Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and
 
 1. File Header
 1. Data Header
-1. Bone Names
+1. Bone Names, array of 32-char bone names, length equals total number of bones, 128-byte aligned
 1. Top Bone Data, array of (number of bones - 1) elements
 1. Bottom Bone Data, array of (number of bones - 1) elements
 
@@ -48,10 +47,6 @@ Offset (h)|Type|Count|Description|Values
 64|uint32|1|Unknown|N/A
 68|uint32|1|Unknown|N/A
 6c|uint32|1|Unknown|0
-
-## Bone Names <a name="bone-names"></a>
-
-This section is 128-byte aligned. It contains an array of bone names (length equals number of bones), each name being 32-char long.
 
 ## Top Bone Data <a name="top-bone-data"></a>
 
