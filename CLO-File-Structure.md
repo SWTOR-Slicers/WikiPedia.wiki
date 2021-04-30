@@ -6,7 +6,7 @@
 1. [Bone Data 3](#bone-data-3)
 1. [Bone Data 4](#bone-data-4)
 
-CLO files contain two sets of bones: "cloth" bones and "reference" bones. Each bone references a bone within a sibling GR2 file. Apparently, only cloth bones are used for cloth simulation. 
+CLO files contain two sets of bones: "cloth" bones and "reference" bones. Each bone has a match within a sibling GR2 file. Apparently, only cloth bones are used for cloth simulation. 
 
 ## File Layout <a name="file-layout"></a>
 
