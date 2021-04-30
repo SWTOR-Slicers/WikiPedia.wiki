@@ -51,5 +51,5 @@ N/A|uint32|4|Unknown|N/A
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|float|4|Unknown|N/A
-10|uint32|5|Unknown|N/A
+10|uint32|4|Unknown|N/A
 24|uint32|1|Unknown|FFFFFFFFh
