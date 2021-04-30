@@ -93,3 +93,4 @@ Total size: 16 bytes
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
+00|uint32|4|Unknown indices|N/A
