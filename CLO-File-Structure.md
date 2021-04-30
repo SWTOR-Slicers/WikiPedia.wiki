@@ -62,7 +62,9 @@ Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|float|16|Rotations OR transformation matrix|N/A
 40|float|4|Unknown|N/A
-50|uint32|4|Unknown|N/A
+50|uint32|2|Unknown|N/A
+54|uint32|1|Bone Index|0-N
+58|uint32|1|Unknown|1
 
 ## Bottom Bone Data <a name="bottom-bone-data"></a>
 
