@@ -39,6 +39,8 @@ This section is 128-byte aligned. It contains an array of bone names (length equ
 
 ## Bone Data
 
+Offset (h)|Type|Count|Description|Values
+-|-|-|-|-
 00|float|4*number of bones|Rotations|N/A
 
 ?
