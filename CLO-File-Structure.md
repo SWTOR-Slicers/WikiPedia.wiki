@@ -4,6 +4,7 @@
 1. [Bone Data 1](#bone-data-1)
 1. [Bone Data 2](#bone-data-2)
 1. [Bone Data 3](#bone-data-3)
+1. [Bone Data 4](#bone-data-4)
 
 Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and "reference" bones respectively.
 
@@ -11,11 +12,11 @@ Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and
 
 1. File Header
 1. Data Header
-1. Bone Names: 128-byte aligned array of 32-char bone names, length equals total number of bones
-1. Bone Data 1: array, length equals number of "cloth" bones
-1. Bone Data 2: array, length equals number of "cloth" bones
-1. Bone Data 3
-1. Bone Data 4
+1. 128-byte aligned array of 32-char bone names, length equals total number of bones
+1. Array of Bone Data 1 structs, length equals number of "cloth" bones
+1. Array of Bone Data 2 structs, length equals number of "cloth" bones
+1. Array of Bone Data 3 structs
+1. Array of Bone Data 4 structs
 
 ## File Header <a name="file-header"></a>
 
@@ -80,6 +81,15 @@ Offset (h)|Type|Count|Description|Values
 18|uint32|2|Unknown|0
 
 ## Bone Data 3 <a name="bone-data-3"></a>
+
+Total size: 24 bytes
+
+Offset (h)|Type|Count|Description|Values
+-|-|-|-|-
+00|uint32|1|Unknown index|N/A
+04|uint32|1|Unknown index|N/A
+
+## Bone Data 4 <a name="bone-data-4"></a>
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
