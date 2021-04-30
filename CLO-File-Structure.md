@@ -6,7 +6,7 @@
 1. [Bone Data 3](#bone-data-3)
 1. [Bone Data 4](#bone-data-4)
 
-Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and "reference" bones respectively.
+CLO files contain two set of bones: "cloth" bones and "reference" bones. Bones from each set match bones found in respective GR2 models.
 
 ## File Layout <a name="file-layout"></a>
 
