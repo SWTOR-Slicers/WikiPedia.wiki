@@ -43,8 +43,8 @@ This section is 128-byte aligned. It contains an array of bone names (length equ
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|float|16|Rotations OR transformation matrix|N/A
-N/A|float|4|Unknown|N/A
-N/A|uint32|4|Unknown|N/A
+40|float|4|Unknown|N/A
+50|uint32|4|Unknown|N/A
 
 ## Bottom Bone Data
 
