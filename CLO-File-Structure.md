@@ -3,6 +3,7 @@
 1. [Data Header](#data-header)
 1. [Top Bone Data](#top-bone-data)
 1. [Bottom Bone Data](#bottom-bone-data)
+1. [Footer](#footer)
 
 Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and "reference" bones respectively.
 
@@ -75,3 +76,10 @@ Offset (h)|Type|Count|Description|Values
 2c|uint32|1|Unknown|N/A
 30|float|1|Unknown|N/A
 34|uint32|3|Unknown|N/A
+
+## Footer <a name="footer"></a>
+
+
+Offset (h)|Type|Count|Description|Values
+-|-|-|-|-
+00|float|4|Unknown|N/A
