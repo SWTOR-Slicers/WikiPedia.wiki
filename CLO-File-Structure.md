@@ -64,7 +64,7 @@ Offset (h)|Type|Count|Description|Values
 40|float|4|Unknown|N/A
 50|uint32|2|Unknown|N/A
 54|uint32|1|Bone Index (Cloth)|0 to total number of bones - 1
-58|uint32|1|Parent Bone Index (Reference)|0 to total number of bones - 1
+58|int32|1|Parent Bone Index (Reference)|0 to total number of bones - 1
 
 ## Bone Data 2 <a name="bone-data-2"></a>
 
