@@ -6,3 +6,4 @@ Offset (h)|Type|Count|Description|Values
 0c|uint32|1|Data Size|Filesize - 16
 10|uint32|1|Unknown|0
 14|float|1|Unknown|-0.98, -2.5
+18|float|3|Unknown|0
