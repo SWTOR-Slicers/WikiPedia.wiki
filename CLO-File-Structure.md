@@ -86,6 +86,8 @@ Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|uint32|1|Unknown index|N/A
 04|uint32|1|Unknown index|N/A
+08|float|3|Unknown|N/A
+14|uint32|1|Unknown|N/A
 
 ## Bone Data 4 <a name="bone-data-4"></a>
 
