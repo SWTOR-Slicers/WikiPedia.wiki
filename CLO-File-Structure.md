@@ -16,6 +16,8 @@ Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and
 
 ## File Header <a name="file-header"></a>
 
+Total size: 16 bytes
+
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|char|4|Signature|OLCB
@@ -24,6 +26,8 @@ Offset (h)|Type|Count|Description|Values
 0c|uint32|1|Data Size|Filesize - 16
 
 ## Data Header <a name="data-header"></a>
+
+Total size: 112 bytes
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
@@ -50,6 +54,8 @@ Offset (h)|Type|Count|Description|Values
 
 ## Top Bone Data <a name="top-bone-data"></a>
 
+Total size: 96 bytes
+
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|float|16|Rotations OR transformation matrix|N/A
@@ -57,6 +63,8 @@ Offset (h)|Type|Count|Description|Values
 50|uint32|4|Unknown|N/A
 
 ## Bottom Bone Data <a name="bottom-bone-data"></a>
+
+Total size: 64 bytes
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
