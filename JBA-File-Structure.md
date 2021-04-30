@@ -84,6 +84,24 @@ Rotation (on disk): Sign(1)-X(15)-Y(16)-Z(16)
 
 Translation (on disk): Z(10)-Y(11)-X(11)
 
+Decoding (Python):
+
+```python
+val = ruint32(file)
+pos_x = base.x + (val >> 21) * stride.x
+pos_y = base.y + ((val >> 10) & 0x7ff) * stride.y
+pos_z = base.z + (val & 0x3ff) * stride.z
+
+rot_x_raw = ruint16(file)
+rot_x = base.x + (rot_x_raw & 0x7fff) * stride.x
+rot_y = base.y + ruint16(file) * stride.y
+rot_z = base.z + ruint16(file) * stride.z
+rot_dot = rot_x * rot_x + rot_y * rot_y + rot_z * rot_z
+rot_w = 0.0 if rot_dot > 1.0 else math.sqrt(1.0 - rot_dot)
+if rot_x_raw & 0x8000:
+    rot_w *= -1.0
+```
+
 ## World Space <a name="world-space"></a>
 
 This section is aligned at 128-byte boundary.
