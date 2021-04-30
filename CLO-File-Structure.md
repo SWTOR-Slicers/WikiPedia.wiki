@@ -49,9 +49,7 @@ Offset (h)|Type|Count|Description|Values
 40|uint32|3|Unknown|0
 4c|uint32|1|Number of elements in Bone Data 3|N/A
 50|uint32|1|Offset to Bone Data 3 - 10h|N/A
-54|uint32|1|Unknown|N/A
-58|uint32|1|Unknown|N/A
-5c|uint32|2|Unknown|0
+54|uint32|4|Unknown|0
 64|uint32|1|Unknown|N/A
 68|uint32|1|Unknown|N/A
 6c|uint32|1|Unknown|0
