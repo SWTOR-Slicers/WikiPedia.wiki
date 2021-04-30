@@ -79,7 +79,6 @@ Offset (h)|Type|Count|Description|Values
 
 ## Footer <a name="footer"></a>
 
-
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|float|4|Unknown|N/A
