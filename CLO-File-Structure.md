@@ -3,6 +3,7 @@
 1. File Header
 2. Bone Names
 3. Bone Data, array of (number of bones - 1) elements
+4. Footer
 
 ## File Header
 
@@ -45,3 +46,9 @@ Offset (h)|Type|Count|Description|Values
 N/A|float|4|Unknown|N/A
 N/A|uint32|4|Unknown|N/A
 
+## Footer
+
+Offset (h)|Type|Count|Description|Values
+-|-|-|-|-
+00|float|4|Unknown|N/A
+10|uint32|5|Unknown|N/A
