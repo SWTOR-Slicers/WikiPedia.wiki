@@ -13,3 +13,4 @@ Offset (h)|Type|Count|Description|Values
 3c|uint32|1|Unknown|70
 40|uint32|1|Unknown count|N/A
 44|uint32|1|Unknown|N/A
+48|uint32|1|Unknown count (same as 40h)|N/A
