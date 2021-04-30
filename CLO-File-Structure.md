@@ -25,7 +25,7 @@ Total size: 16 bytes
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|char|4|Signature|OLCB
-04|uint32|1|Unknown|1
+04|uint32|1|Unknown|0,1
 08|uint32|1|Offset to data|10h
 0c|uint32|1|Size of data|Filesize - 16
 
