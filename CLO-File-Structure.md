@@ -43,5 +43,6 @@ Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
 00|float|16|Rotations OR transformation matrix|N/A
 N/A|float|4|Unknown|N/A
+N/A|uint32|4|Unknown|N/A
 
 ?
