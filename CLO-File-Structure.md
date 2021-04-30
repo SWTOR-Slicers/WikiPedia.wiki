@@ -1,11 +1,17 @@
-## File Layout
+1. [File Layout](#file-layout)
+1. [File Header](#file-header)
+1. [Bone Names](#bone-names)
+1. [Top Bone Data](#top-bone-data)
+1. [Bottom Bone Data](#bottom-bone-data)
+
+## File Layout <a name="file-layout"></a>
 
 1. File Header
 2. Bone Names
 3. Top Bone Data, array of (number of bones - 1) elements
 4. Bottom Bone Data, array of (number of bones - 1) elements
 
-## File Header
+## File Header <a name="file-header"></a>
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
@@ -34,11 +40,11 @@ Offset (h)|Type|Count|Description|Values
 78|uint32|1|Unknown|N/A
 7c|uint32|1|Unknown|0
 
-## Bone Names
+## Bone Names <a name="bone-names"></a>
 
 This section is 128-byte aligned. It contains an array of bone names (length equals number of bones), each name being 32-char long.
 
-## Top Bone Data
+## Top Bone Data <a name="top-bone-data"></a>
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
@@ -46,7 +52,7 @@ Offset (h)|Type|Count|Description|Values
 40|float|4|Unknown|N/A
 50|uint32|4|Unknown|N/A
 
-## Bottom Bone Data
+## Bottom Bone Data <a name="bottom-bone-data"></a>
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
