@@ -104,13 +104,13 @@ if rot_x_raw & 0x8000:
 rot = Quaternion((rot_w, rot_x, rot_y, rot_z))
 ```
 
-Rotations and translations are in the "morpheme" space:
+Rotations and translations are in the "morpheme" space. Below is its transformation matrix:
 
 ```
-1000.0    0.0     0.0 0.0
-   0.0    0.0 -1000.0 0.0
-   0.0 1000.0     0.0 0.0
-   0.0    0.0     0.0 1.0
+1000.0    0.0     0.0   0.0
+   0.0    0.0 -1000.0   0.0
+   0.0 1000.0     0.0   0.0
+   0.0    0.0     0.0   1.0
 ```
 
 ## World Space <a name="world-space"></a>
