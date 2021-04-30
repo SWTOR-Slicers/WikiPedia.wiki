@@ -70,6 +70,10 @@ Struct size is variable, but it always ends with FFFFFFFFh.
 
 Offset (h)|Type|Count|Description|Values
 -|-|-|-|-
+00|float|2|Unknown|N/A
+08|uint32|1|Unknown|N/A
+0c|float|1|Unknown|N/A
+10|uint32|1|Unknown|N/A
 
 ## Footer <a name="footer"></a>
 
