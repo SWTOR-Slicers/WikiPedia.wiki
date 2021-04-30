@@ -91,6 +91,7 @@ val = ruint32(file)
 pos_x = base.x + (val >> 21) * stride.x
 pos_y = base.y + ((val >> 10) & 0x7ff) * stride.y
 pos_z = base.z + (val & 0x3ff) * stride.z
+pos = Vector((pos_x, pos_y, pos_z))
 
 rot_x_raw = ruint16(file)
 rot_x = base.x + (rot_x_raw & 0x7fff) * stride.x
@@ -100,6 +101,16 @@ rot_dot = rot_x * rot_x + rot_y * rot_y + rot_z * rot_z
 rot_w = 0.0 if rot_dot > 1.0 else math.sqrt(1.0 - rot_dot)
 if rot_x_raw & 0x8000:
     rot_w *= -1.0
+rot = Quaternion((rot_w, rot_x, rot_y, rot_z))
+```
+
+Rotations and translations are in the "morpheme" space:
+
+```
+1000.0    0.0     0.0 0.0
+   0.0    0.0 -1000.0 0.0
+   0.0 1000.0     0.0 0.0
+   0.0    0.0     0.0 1.0
 ```
 
 ## World Space <a name="world-space"></a>
