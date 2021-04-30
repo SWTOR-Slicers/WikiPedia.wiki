@@ -10,7 +10,7 @@ Apparently, CLO files contain two set of bones. I'll call them "cloth" bones and
 
 1. File Header
 1. Data Header
-1. Bone Names, array of 32-char bone names, length equals total number of bones, 128-byte aligned
+1. Bone Names, 128-byte aligned array of 32-char bone names, length equals total number of bones
 1. Top Bone Data, array of (number of bones - 1) elements
 1. Bottom Bone Data, array of (number of bones - 1) elements
 
