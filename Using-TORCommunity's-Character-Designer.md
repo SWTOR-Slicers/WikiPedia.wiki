@@ -67,4 +67,4 @@ As we said, TORC's Character Designer exports the characters as they appear. As 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_60.png)
 
 The Light Gradient is more of a demonstration of the tool's faithfulness to SWTOR's rendering system. It reproduces the game's "color gradient lighting" and only acts on the tool's 3D view (if you want to know more about it, check [Game Developers Conference 2011: Cinematic Character Lighting in SWTOR.
-](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Game-Developers-Conference-2011:-Cinematic-Character-Lighting-in-SWTOR)
+](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Game-Developers-Conference-2011:-Cinematic-Character-Lighting-in-SWTOR))
