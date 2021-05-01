@@ -29,7 +29,7 @@ TORC's Character Designer exports the information describing exactly what we bui
 
 They can be recalled through the exported data, too, by using the tool's **`File > Import`** menu option and importing the file named "IMPORT_THIS.json", but the URLs are faster to use by just double-clicking them).
 
-### Don't skip on selecting the class of your character!
+### Don't skip on selecting the class of your character!!!
 
 ![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_10.jpg)
 
