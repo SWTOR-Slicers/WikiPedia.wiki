@@ -6,7 +6,7 @@ The way it works is simple: we play with the controls until we have our characte
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_40.png)
 
-The tool asks us for a character's name. We enter it and confirm.
+The tool asks us for a character's name. We enter it 😛  and confirm.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_50.png)
 
