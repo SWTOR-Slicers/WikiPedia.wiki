@@ -5,17 +5,22 @@ So, the process for using the tool is relatively straightforward. You will need 
 * A text editor (I normally use VSCode, but something as simple as notepad will work just fine)
 
 ### Step 1
-Make sure both folders are unzipped and (for simplicity's sake) on your desktop
+Make sure both folders are unzipped and (for simplicity's sake) on your desktop:
+
 ![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_1.png)
 
+
 ### Step 2
-Next, you are going to want to open the file locator folder, and open the config.json file
+Next, you are going to want to open the file locator folder, and open the config.json file:
+
 ![Step 2.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_2.png)
+
 
 ### Step 3
 Now that you have opened it, you are going to want to set the path to 2 things:
-1. Your asset extraction folder (haven't done that? check out [this](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets) guide)
-2. Your toon folder (its the folder you downloaded from the character designer)
+1. Your asset extraction folder (haven't done that? check out [this](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets) guide).
+2. Your toon folder (its the folder you downloaded from the character designer).
+
 ![Step 3.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_3.png)
 
 
