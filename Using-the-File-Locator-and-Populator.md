@@ -6,30 +6,30 @@ So, the process for using the tool is relatively straightforward. You will need 
 
 ### Step 1
 Make sure both folders are unzipped and (for simplicity's sake) on your desktop
-![Step 1.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator%20and%20populator/Step%201.png)
+![Step 1.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step%201.png)
 
 ### Step 2
 Next, you are going to want to open the file locator folder, and open the config.json file
-![Step 2.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator%20and%20populator/Step%202.png)
+![Step 2.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step%202.png)
 
 ### Step 3
 Now that you have opened it, you are going to want to set the path to 2 things:
 1. Your asset extraction folder (haven't done that? check out [this](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) guide)
 2. Your toon folder (its the folder you downloaded from the character designer)
-![Step 3.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator%20and%20populator/Step%203.png)
+![Step 3.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step%203.png)
 
 
 ### Step 4
 Now that you have done that, make sure to save (ctrl + S), and then run the _run.bat_ file!
-![Step 4.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator%20and%20populator/Step%204.png)
+![Step 4.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step%204.png)
 
 ### Step 5
 You should see a popup like this:
-![Step 5-1.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator%20and%20populator/Step%205_1.png)
+![Step 5-1.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step%205_1.png)
 
 
 give it a few seconds, and u will see this:
-![Step 5-2.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator%20and%20populator/Step%205_2.png)
+![Step 5-2.png](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step%205_2.png)
 
 
 and now your done! go into your toon folder, and under assets -> model -> slot you should find models, and under assets -> material-> slot you should find materials! Happy modeling!
