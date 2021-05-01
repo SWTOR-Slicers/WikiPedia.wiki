@@ -25,12 +25,11 @@ Now, as simple as this is, there are a few tips and recommendations to keep in m
 
 ### Export several versions of your character if you need them.
 
-TORC's Character Designer exports the information describing exactly what we build in it. If we want variations, we need to export each separately, repeating the aforementioned process.
+TORC's Character Designer exports the information describing exactly what we build in it. If we want variations, we need to export each as a separate .zip file by repeating the aforementioned process.
 
-Given that, it's useful to save them as URLs with the Sharing URL option, as they are a very quick way to recall a variant to further modify it.
+Given that, it's useful to save them as URLs, too, with the Sharing URL option, as they are a very quick way to recall a variant to further modify it.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_80.png)
-
 
 They can be recalled through the exported data, too, by using the tool's **`File > Import`** menu option and importing the file named "IMPORT_THIS.json", but the URLs are faster to use by just double-clicking them).
 
