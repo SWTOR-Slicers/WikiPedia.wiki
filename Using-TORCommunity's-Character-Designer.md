@@ -2,7 +2,7 @@
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_05.jpg)
 
-The way it works is simple: we play with the controls until we have our character the way we want him, and then export it with the **`File > Save`** menu option:
+The way it works is simple: we play with the controls until we have our characters the way we want them, and then export them with the **`File > Save`** menu option:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_20.png)
 
@@ -10,7 +10,7 @@ The tool asks us for a character's name. We enter it and confirm.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_30.png)
 
-Then it produces a save file dialog window so that we can drop the results anywhere in our computer's storage medium. It'll be in the form of a compressed .zip file with the character's name.
+Then it has our web broser produce a save file dialog window so that we can drop the results anywhere in our computer's storage. It'll be in the form of a compressed .zip file with the character's name.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_90.png)
 
@@ -18,8 +18,7 @@ This .zip file, once unzipped, will show a series of empty assets folders, and .
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_95.png)
 
-
-There are a few details that are important to mention, though.
+Now, as simple as this is, there are a few tips and recommendations to keep in mind to make the most of it.
 
 ### Export several versions of your character if you need them
 
@@ -28,23 +27,27 @@ TORC's Character Designer exports the information describing exactly what we bui
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_80.png)
 
 
-They can be recalled through the exported data, too, by using the tool's **`File > Import`** menu option and importing the file named "IMPORT_THIS.json" but the URLs are faster to use by just double-clicking them).
+They can be recalled through the exported data, too, by using the tool's **`File > Import`** menu option and importing the file named "IMPORT_THIS.json", but the URLs are faster to use by just double-clicking them).
 
 ### Don't skip on selecting the class of your character!
 
 ![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_10.jpg)
 
-BioWare, evil game developer company that it undoubtly is, shuffles several of the characters' attributes between classes, so, the sliders values of your Player Character might mean different things depending on whether they are a Jedi Knight or a Smuggler or an Imperial Agent. We aren't talking things like having tattoos in the Empire that aren't available in the Republic but changes in the order of head shapes or complexions. It is important that you select the class to nail down your characters' looks.
+BioWare, evil game developer company that it undoubtly is, shuffles several of the characters' attributes between classes, so, the sliders values of your Player Character might mean different things depending on whether they are a Jedi Knight or a Smuggler or an Imperial Agent. We aren't talking just things like having tattoos in the Empire that aren't available in the Republic but actual changes in the order of head shapes or complexions. It is important that you select the class to nail down your characters' looks.
 
 ### Select your character's degree of Dark Side Corruption.
 
-Dark Side Corruption is, to all effects, another Complexion (a texture file of the same family) that SWTOR plays with. We need to select it if we want it in the data we'll export to assemble our character.
+You'll notice a bottom slider in TORC's tool, Dark Side Corruption. Corruption is, to all effects, another Complexion (a texture file of the same family) that SWTOR plays with. We need to select it if we want it in the data we export to assemble our character.
 
-### Exporting our characters with their armor vs. in their undies.
+### About exporting our characters with their armor vs. in their undies.
 
+As we said, TORC's Character Designer exports the characters as they appear. As SWTOR dresses them by swapping naked or underwear-wearing body parts with armored parts, if you want an undressed version of your character you'll need to save it separately.
 
+(When an armor lets show some bare skin, that doesn't mean that there is a naked model object underneath: what happens is that the armor's objects use the bare skin materials and textures in those specific bits of their surfaces)
 
 ### The Light Gradient doesn't affect the exporting of data.
 
-The Light Gradient is more of a demonstration of the tool's faithfulness to SWTOR's rendering system. It reproduces the game's "color gradient lighting" (if you want to know more about it, check [Game Developers Conference 2011: Cinematic Character Lighting in SWTOR.
-](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Game-Developers-Conference-2011:-Cinematic-Character-Lighting-in-SWTOR). It only acts on the tool's 3D view.
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_60.png)
+
+The Light Gradient is more of a demonstration of the tool's faithfulness to SWTOR's rendering system. It reproduces the game's "color gradient lighting" and only acts on the tool's 3D view (if you want to know more about it, check [Game Developers Conference 2011: Cinematic Character Lighting in SWTOR.
+](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Game-Developers-Conference-2011:-Cinematic-Character-Lighting-in-SWTOR)
