@@ -4,11 +4,11 @@
 
 The way it works is simple: we play with the controls until we have our characters the way we want them, and then export them with the **`File > Save`** menu option:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_20.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_40.png)
 
 The tool asks us for a character's name. We enter it and confirm.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_30.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_50.png)
 
 Then it has our web broser produce a save file dialog window so that we can drop the results anywhere in our computer's storage. It'll be in the form of a compressed .zip file with the character's name.
 
