@@ -20,14 +20,20 @@ This .zip file, once unzipped, will show a series of empty assets folders, and .
 
 Now, as simple as this is, there are a few tips and recommendations to keep in mind to make the most of it.
 
-### Export several versions of your character if you need them
 
-TORC's Character Designer exports the information describing exactly what we build in it. If we want variations, we need to export each separately. Given that, it's useful to save them as URLs with the Sharing URL option, as they are a very quick way to recall a variant to further modify it.
+## Tips and tricks:
+
+### Export several versions of your character if you need them.
+
+TORC's Character Designer exports the information describing exactly what we build in it. If we want variations, we need to export each separately, repeating the aforementioned process.
+
+Given that, it's useful to save them as URLs with the Sharing URL option, as they are a very quick way to recall a variant to further modify it.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_80.png)
 
 
 They can be recalled through the exported data, too, by using the tool's **`File > Import`** menu option and importing the file named "IMPORT_THIS.json", but the URLs are faster to use by just double-clicking them).
+
 
 ### Don't skip on selecting the class of your character!!!
 
@@ -35,15 +41,26 @@ They can be recalled through the exported data, too, by using the tool's **`File
 
 BioWare, evil game developer company that it undoubtly is, shuffles several of the characters' attributes between classes, so, the sliders values of your Player Character might mean different things depending on whether they are a Jedi Knight or a Smuggler or an Imperial Agent. We aren't talking just things like having tattoos in the Empire that aren't available in the Republic but actual changes in the order of head shapes or complexions. It is important that you select the class to nail down your characters' looks.
 
+
+### Armor selector search.
+
+The armor selection dialog accepts partial names and shows in each body part slot the related results only. As it remembers our last typed search, by typing the beginning of an armor set once (say, "Callous", for "Callous Conqueror's Armor Set"), we only need to click on the Submit button in every body part slot instead of having to retype.
+
+![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_70.png)
+
 ### Select your character's degree of Dark Side Corruption.
 
-You'll notice a bottom slider in TORC's tool, Dark Side Corruption. Corruption is, to all effects, another Complexion (a texture file of the same family) that SWTOR plays with. We need to select it if we want it in the data we export to assemble our character.
+You'll notice an extra bottom slider in TORC's tool: Dark Side Corruption. Corruption is, to all effects, another Complexion (a texture file of the same family) that SWTOR plays with. We need to select it if we want it in the data we export to assemble our character.
+
+Again, if we want our characters with and without DS Corruption, we'll need to export both versions separately. 
+
 
 ### About exporting our characters with their armor vs. in their undies.
 
 As we said, TORC's Character Designer exports the characters as they appear. As SWTOR dresses them by swapping naked or underwear-wearing body parts with armored parts, if you want an undressed version of your character you'll need to save it separately.
 
 (When an armor lets show some bare skin, that doesn't mean that there is a naked model object underneath: what happens is that the armor's objects use the bare skin materials and textures in those specific bits of their surfaces)
+
 
 ### The Light Gradient doesn't affect the exporting of data.
 
