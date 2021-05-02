@@ -14,6 +14,8 @@ The typical process would be:
 
 4. Then we use the [Python script](https://github.com/SWTOR-Extractors-Modders-Dataminers/File-Locator-and-Populator) (editing its configuration file to point it at both the results of the EasyMYP extraction and the uncompressed .zip file) so that it gathers the specific assets for that character. As Windows 10 doesn't include a Python interpreter, you might have to install one from, say, the [Microsoft Store](https://www.microsoft.com/en-us/p/python-39/9p7qfqmjrfp7).
 
+**UPDATE**: there is a new tool being coded that will unify EasyMYP's asset extraction and the Python script's collecting processes into a single app with a comfier graphic user interface 🙂 .
+
 After all that, we could use [Blender](https://www.blender.org/) with the [SWTOR Granny2 import/export add-on](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x) published in this Github to assemble, texture, and pose the assets, or as a stepping stone to port the objects to some other app.
 
 That's as far as characters and armor gear is concerned. For other types of items (weapons, environments, architecture, creatures, etc.) we still need the old workflow and tools to manually locate them and their associated materials data. We are (slowly) filling this Wiki with its explanation.
