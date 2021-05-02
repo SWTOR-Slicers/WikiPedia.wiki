@@ -1,18 +1,18 @@
-This is a guide on how to find the objects and materials for the game's weapons. It works most of the time.
+This is a guide on how to find the objects and materials for the game's weapons. This method depends on using the free **[Blender](https://www.blender.org/)** 3D DCC app and our **[SWTOR importer add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)** to find the name of the material (even if we may intend to use the weapons in some other app), and it seems to work most of the time.
 
-Let's start by getting the in-game name of the weapon we are interested in. For example, the Eternal Champion's Saberstaff:
+Let's start by getting the in-game name of the weapon we are interested in, directly from SWTOR or from websites such as [Swtorista.com](https://swtorista.com/weapons). Let's say we want to get the [Eternal Champion's Saberstaff](https://swtorista.com/weapon/eternal-champions-saberstaff):
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_05.jpg)
 
 ## Finding the mesh file
 
-The first thing we need to know is the name of the object asset. For that we'll use [TORCommunity.com](https://torcommunity.com/)'s database. We could just click directly on the webpage's database menu button without drilling further in and use the search form there, but for certain things it would result in too many disparate results, so it's better to try to narrow down things first: **Weapons** are a subsection of **Items**, and there are **Melee Weapons** (close range) and **Ranged Weapons**.
+Now we'll search for that name in [TORCommunity.com](https://torcommunity.com/)'s database.
+
+To use it, we could just click directly on the webpage's database menu button without drilling any further in and just use the search form there, but for certain search terms it could result in too many disparate results (objects, abilities, crafting schematics…), so, it's better to try to narrow down things first: **Weapons** are a subsection of **Items**, and there are **Melee Weapons** (close range) and **Ranged Weapons**.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_10.jpg)
 
-Lightsabers are **Melee Weapons**, so we click on that:
-
-And in the form we launch a search by "Champion's Saberstaff". If that would fail to find anything, we'd try "Champion Saberstaff" without the 's, instead. Sometimes there are grammatical inconsistencies in the in-game names.
+Lightsabers are **Melee Weapons**, so we click on that. In the form we launch a search by "Champion's Saberstaff". If that would fail to find anything, we'd try "Champion Saberstaff" without the "'s", instead. Sometimes there are grammatical inconsistencies in the in-game names.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_20.jpg)
 
