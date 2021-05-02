@@ -48,7 +48,7 @@ We can find the material name's by either twirling the arrow besides the item in
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_70.png)
 
-We copy the name and search for it (all .mat files are stored in resources\\art\\shaders, but there are so many in there that still is faster to use instant search:
+We copy the name and search for it (all .mat files are stored in resources\\art\\shaders, but there are just so many in there that it's still faster to use instant search again:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_57.png)
 
