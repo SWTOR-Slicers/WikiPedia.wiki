@@ -12,7 +12,7 @@ To use it, we could just click directly on the webpage's database menu button wi
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_10.jpg)
 
-Lightsabers are **Melee Weapons**, so we click on that. In the form we launch a search by "Champion's Saberstaff". If that would fail to find anything, we'd try "Champion Saberstaff" without the "'s", instead. Sometimes there are grammatical inconsistencies in the in-game names.
+Lightsabers are **Melee Weapons**, so we click on that. In the form we launch a search by "Champion's Saberstaff". If that would fail to find anything, we'd try "Champion Saberstaff" without the "'s", instead (sometimes there are grammatical inconsistencies in the in-game names).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_20.jpg)
 
@@ -28,9 +28,9 @@ We need to locate the mesh file associated to this weapon. For that, we only nee
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_50.png)
 
-…And there you have it (there might be more than one entry but most of times it refers to the same file).
+…And there we have it (there might be more than one entry but most of times it refers to the same file).
 
-Now we can find the mesh file in our EasyMYP-extracted assets folder. The entry is telling us where inside the extraction's resources folder is: `\art\dynamic\weapon\model\dualsaber_high35_a02_v02.gr2`(don't mind the double backslashes in the webpage, they are a peculiarity of the JSON format), but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
+Now we can find the mesh file in our EasyMYP-extracted assets folder. The entry is telling us where it is inside the extraction's resources folder: `\art\dynamic\weapon\model\dualsaber_high35_a02_v02.gr2`(don't mind the double backslashes shown in the webpage, they are a peculiarity of the JSON format), but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_53.png)
 
@@ -38,9 +38,9 @@ Now we can find the mesh file in our EasyMYP-extracted assets folder. The entry 
 
 But we need to know its associated material description file (`.mat` extension), too. There is a simple trick to that, but it requires that we first import the object into Blender.
 
-It happens that most single material objects have the name of the associated .mat file somewhere inside the object's `.gr2` file. One could try finding it with a Hex Editor, but instead we are taking advantage of the `.gr2` import/export add-on's ability to find that name and automatically assign it to the object's default Blender material (the one we usually discard in order to apply the add-on's SWTOR material templates.
+It happens that most single material objects have the name of the associated .mat file somewhere inside the object's `.gr2` file. We could try finding it with a Hex Editor (not fun!), but instead we are taking advantage of the `.gr2` import/export add-on's ability to find that name and automatically assign it to the object's default Blender material (the one we usually discard in order to apply the add-on's SWTOR material templates.
 
-You can find the material name's by either twirling the arrow besides the item in the Outliner…
+We can find the material name's by either twirling the arrow besides the item in the Outliner…
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_60.png)
 
@@ -52,7 +52,7 @@ We copy the name and search for it (all .mat files are stored in resources\\art\
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_57.png)
 
-And there is our `.mat` file. Opening it, we can see all we need to texture our object: type of material template to use is Creature (`<Derived>Creature</Derived>`), texture files (need a `.dds` extension added when searching for them), etc.
+And there it is! Opening the `.mat` file with any text editor (Windows' Notepad app, for example) we can read all the things we need to texture our object: type of material template to use ("Creature" in this case, as pointed out in `<Derived>Creature</Derived>`), texture files (need a `.dds` extension added when searching for them), etc.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_80.png)
 
@@ -64,9 +64,9 @@ One thing that seems kind of evident is the relationship between the names of th
 * Material's name: saber_high35_a01_v02.mat
 * Texture files' names: saber_high35_a01_v02_d, _n, _s…
 
-So, one might assume that everything must follow that logic. It can work at times and might be a timesaver.
+So, we might assume that everything must follow that logic. It often works and can be a timesaver.
 
-But there are exceptions: BioWare recycles models in at times unexpected ways. For example, there are lightsabers whose hilts are made of rifle parts. Take the Imperial E-1 Enforcer Lightsaber:
+But there are exceptions: BioWare recycles models in rather clever ways. For example, there are lightsabers whose hilts are made of rifle parts. Take the Imperial E-1 Enforcer Lightsaber:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_90.jpg)
 
@@ -74,4 +74,4 @@ But there are exceptions: BioWare recycles models in at times unexpected ways. F
 * Material's name: mtx_blaster_mtx22_a01_v01.mat (uh oh!).
 * Texture files' names: saber_high35_a01_v02_d, _n, _s… (argh!)
 
-BioWare took a part of the rifle and saved it as a separate object, but they kept the UV mapping and the rifle's material assignation, which is clever but makes our lives this bit difficult 😅 .
+BioWare took a part of the rifle and saved it as a separate object, but they kept the UV mapping and the rifle's material assignation, which is a smart use of resources but makes our lives this bit difficult 😅 .
