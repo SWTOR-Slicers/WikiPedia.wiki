@@ -56,9 +56,15 @@ And there it is! Opening the `.mat` file with any text editor (Windows' Notepad 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_80.png)
 
-## Some gotchas
+### Check the number of materials:
 
-One thing that seems kind of evident is the relationship between the names of the assets:
+We need to check if the weapon object we are handling uses more than a single material, though, because it seems not to be that unusual for them to use several at once. For example, this blaster here, the [Gambler's Luck Blaster Pistol](https://swtorista.com/weapon/gamblers-luck-blaster-pistol), re-uses some generic materials for the grip, as we can see by checking the Outliner information or the Shader Editor's Slots menu next to the Materials one.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_85.png)
+
+### On BioWare's naming practices:
+
+One thing that would seem kind of evident is the relationship between the names of the assets:
 
 * Object's name: dualsaber_high35_a02_v02.gr2
 * Material's name: saber_high35_a01_v02.mat
