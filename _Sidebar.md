@@ -30,7 +30,7 @@
   * Inverse Kinematics (IK).
 * Lighting.
 * ["Baking" the Models to Export them to other Apps.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/"Baking"-the-models-to-export-them-to-other-apps)
-* [Tips and Tricks (pending guides list).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Blender-and-SWTOR:-Tips-and-Tricks)
+* [Tips and Tricks (WIP).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Blender-and-SWTOR:-Tips-and-Tricks)
   * [Merge by Distance before applying Modifiers.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Merge-by-Distance-before-applying-Modifiers)
 #### In Unreal Engine:
 #### In Tabletop Simulator:
