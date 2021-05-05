@@ -84,9 +84,27 @@ That pathname is relative to the folder where BioWare stores SWTOR's special eff
 
 There it is:
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_130.png)
 
-So, we open it and… uh oh, what's this?
+So, we open it in our favorite text editor and… Uh oh, what's this?
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_140.png)
+
+Hmm, it certainly looks like each character in the file is accompanied by a "¿" one. So, we can make this more readable by simply doing a search and replacement of all "¿" with nothing (we copypaste the character from the text into the search field and leave the replace field empty):
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_150.png)
+
+Better!
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_160.png)
+
+And now we can search for any mention of any mesh file, that is, filenames with a ".gr2" extension. We search for that extension…
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_170.png)
+
+…And we find just that: two mentions of the same filepath: `resources\art\dynamic\weapon\electroblade\___model\electroblade_blade03_mtx17_a01_v01.gr2`.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_180.png)
 
 
 ### On BioWare's naming practices:
