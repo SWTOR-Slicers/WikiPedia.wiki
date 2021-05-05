@@ -64,7 +64,28 @@ We need to check if the weapon object we are handling uses more than a single ma
 
 ## Wait, the weapon lacks parts!
 
-If your weapon has moving parts such as retractable blades, SWTOR handles those as special effects, which actually help us locate them. Let's say we are assembling a 
+If your weapon has moving parts such as retractable blades, SWTOR handles those as special effects, which actually help us locate them. Let's say we are assembling a **[Beryar's MK-3 Dual-Electroblade](https://swtorista.com/weapon/beryars-mk-3-dual-electroblade)**. When we wield that weapon, its blades extend with a short animation.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_100.jpg)
+
+We go through the same steps we did in the previous example. We get from **[TORCommunity.com's database](https://torcommunity.com/database/item/l6j4iBA/beryars+mk3+dualelectroblade/?#tab-details)** the mesh's pathname, which is **`\art\dynamic\weapon\model\dualsaber_eblade_mtx17_a01_v01.gr2`**.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_110.png)
+
+We find the object and import it into Blender, to discover that the weapon lacks the actual blades!
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_105.jpg)
+
+Don't panic. Check again TORCommunity's data. You'll find an special effects entry (fxspec extension) immediately after one of the mesh data lines:
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_120.png)
+
+That pathname is relative to the folder where BioWare stores SWTOR's special effects scripts (that handle things like these simple animations, particle systems, calls to animated shaders for things like muzzle fire, blaster shots, etc). The full path relative to our EasyMYP-extracted assets would be `resources\art\fx\fxspec\mtx\ec_dualsaber_high35_a02_v02.fxspec`. As usual, we'll be faster simply doing a desktop search for it.
+
+There it is:
+
+
+So, we open it and… uh oh, what's this?
 
 
 
