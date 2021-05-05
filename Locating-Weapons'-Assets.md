@@ -1,5 +1,12 @@
 This is a guide on how to find the objects and materials for the game's weapons. This method depends on using the free **[Blender](https://www.blender.org/)** 3D DCC app and our **[SWTOR importer add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)** to find the name of the material (even if we may intend to use the weapons in some other app), and it seems to work most of the time.
 
+We cover two cases:
+
+1. Weapons made of non-moving parts
+2. [Weapons with moving parts that need to be found, too.](Weapons with moving parts that need to be found, too.)
+
+# Weapons with no moving parts.
+
 Let's start by getting the in-game name of the weapon we are interested in, directly from SWTOR or from websites such as [Swtorista.com](https://swtorista.com/weapons). Let's say we want to get the [Eternal Champion's Saberstaff](https://swtorista.com/weapon/eternal-champions-saberstaff):
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_005.jpg)
@@ -62,9 +69,11 @@ We need to check if the weapon object we are handling uses more than a single ma
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_085.png)
 
-## Wait, the weapon lacks parts!
+# Weapons with moving parts.
 
-If your weapon has moving parts such as retractable blades, SWTOR handles those as special effects, which actually help us locate them. Let's say we are assembling a **[Beryar's MK-3 Dual-Electroblade](https://swtorista.com/weapon/beryars-mk-3-dual-electroblade)**. When we wield that weapon, its blades extend with a short animation.
+If your weapon has moving parts such as retractable blades, rotating barrels, etc., SWTOR handles those parts through its special effects system, which actually helps us locate them.
+
+Let's say we are assembling a **[Beryar's MK-3 Dual-Electroblade](https://swtorista.com/weapon/beryars-mk-3-dual-electroblade)**. When we wield that weapon, its blades extend with a short animation.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_100.jpg)
 
@@ -102,10 +111,21 @@ And now we can search for any mention of any mesh file, that is, filenames with 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_170.png)
 
-…And we find just that: two mentions of the same filepath: `resources\art\dynamic\weapon\electroblade\___model\electroblade_blade03_mtx17_a01_v01.gr2`.
+…And we find just that: two mentions of the same object's filepath (because both of this weapon's blades have the same shape and, so, refer to the same object): `resources\art\dynamic\weapon\electroblade\___model\electroblade_blade03_mtx17_a01_v01.gr2`.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_180.png)
 
+We locate the file, either by following the path or doing a simple desktop search, and import it into Blender. Checking for the part's material we see that it shares the main weapon's one, so we will be able to apply it there, too.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_190.jpg)
+
+(Typically, the moving part won't be correctly positioned relative to the weapon's main object and we will have to take care of that. Interestingly, TORCommunity.com's data shows the rotations and translations necessary to set one of the blades in its stowed state, but, given that Blender's coordinate system differs in axes' order and orientation, it's probably faster to do it by hand)
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_200.png)
+
+We assign the template material, load the texture files that it mentions, and voilá, we are done!
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_210.jpg)
 
 ### On BioWare's naming practices:
 
