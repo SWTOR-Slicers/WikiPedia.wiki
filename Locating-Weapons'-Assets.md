@@ -2,7 +2,7 @@ This is a guide on how to find the objects and materials for the game's weapons.
 
 Let's start by getting the in-game name of the weapon we are interested in, directly from SWTOR or from websites such as [Swtorista.com](https://swtorista.com/weapons). Let's say we want to get the [Eternal Champion's Saberstaff](https://swtorista.com/weapon/eternal-champions-saberstaff):
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_05.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_005.jpg)
 
 ## Finding the mesh file
 
@@ -10,29 +10,29 @@ Now we'll search for that name in [TORCommunity.com](https://torcommunity.com/)'
 
 To use it, we could just click directly on the webpage's database menu button without drilling any further in and just use the search form there, but for certain search terms it could result in too many disparate results (objects, abilities, crafting schematics…), so, it's better to try to narrow down things first: **Weapons** are a subsection of **Items**, and there are **Melee Weapons** (close range) and **Ranged Weapons**.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_10.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_010.jpg)
 
 Lightsabers are **Melee Weapons**, so we click on that. In the form we launch a search by "Champion's Saberstaff". If that would fail to find anything, we'd try "Champion Saberstaff" without the "'s", instead (sometimes there are grammatical inconsistencies in the in-game names).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_20.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_020.jpg)
 
 There we are. We click on the entry and get the record on the item. The part that interests us is in the **DETAILED DATA** tab, though.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_30.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_030.jpg)
 
 We click on it… and a lot of gibberish appears 😄 . Fear not: what we need is very easy to find.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_40.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_040.png)
 
 We need to locate the mesh file associated to this weapon. For that, we only need to search this page for text ending with `.gr2` (that is, the extension of SWTOR's 3D object file format). Use your web browser in-page search function, typically by typing `CTRL-F` or `CMD-F`…
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_50.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_050.png)
 
 …And there we have it (there might be more than one entry but most of times it refers to the same file).
 
 Now we can find the mesh file in our EasyMYP-extracted assets folder. The entry is telling us where it is inside the extraction's resources folder: `\art\dynamic\weapon\model\dualsaber_high35_a02_v02.gr2`(don't mind the double backslashes shown in the webpage, they are a peculiarity of the JSON format), but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_53.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_053.png)
 
 ## Finding the material description file
 
@@ -42,25 +42,31 @@ It happens that most single material objects have the name of the associated .ma
 
 We can find the material name's by either twirling the arrow besides the item in the Outliner…
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_60.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_060.png)
 
 …or by looking at it in the Shader View.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_70.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_070.png)
 
 We copy the name and search for it (all .mat files are stored in resources\\art\\shaders, but there are just so many in there that it's still faster to use instant search again:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_57.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_057.png)
 
 And there it is! Opening the `.mat` file with any text editor (Windows' Notepad app, for example) we can read all the things we need to texture our object: type of material template to use ("Creature" in this case, as pointed out in `<Derived>Creature</Derived>`), texture files (need a `.dds` extension added when searching for them), etc.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_80.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_080.png)
 
 ### Check the number of materials:
 
 We need to check if the weapon object we are handling uses more than a single material, though, because it seems not to be that unusual for them to use several at once. For example, this blaster here, the [Gambler's Luck Blaster Pistol](https://swtorista.com/weapon/gamblers-luck-blaster-pistol), re-uses some generic materials for the grip, as we can see by checking the Outliner information or the Shader Editor's Slots menu next to the Materials one.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_85.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_085.png)
+
+## Wait, the weapon lacks parts!
+
+If your weapon has moving parts such as retractable blades, SWTOR handles those as special effects, which actually help us locate them. Let's say we are assembling a 
+
+
 
 ### On BioWare's naming practices:
 
@@ -74,7 +80,7 @@ So, we might assume that everything must follow that logic. It often works and c
 
 But there are exceptions: BioWare recycles models in rather clever ways. For example, there are lightsabers whose hilts are made of rifle parts. Take the Imperial E-1 Enforcer Lightsaber:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_90.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_090.jpg)
 
 * Object's name: saber_mtx22_a01_v01.gr2 (so far so good).
 * Material's name: mtx_blaster_mtx22_a01_v01.mat (uh oh!).
