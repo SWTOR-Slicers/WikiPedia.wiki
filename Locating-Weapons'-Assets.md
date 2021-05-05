@@ -2,8 +2,8 @@ This is a guide on how to find the objects and materials for the game's weapons.
 
 We cover two cases:
 
-1. [Weapons made of non-moving parts.](#weapons-with-no-moving-parts)
-2. [Weapons with moving parts that need to be found, too.](#weapons-with-moving-parts)
+1. [Weapons with no moving parts](#weapons-with-no-moving-parts).
+2. [Weapons with moving parts](#weapons-with-moving-parts).
 
 # Weapons with no moving parts.
 
@@ -127,7 +127,7 @@ We assign the template material, load the texture files that it mentions, and vo
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_210.jpg)
 
-### On BioWare's naming practices:
+# On BioWare's naming practices.
 
 One thing that would seem kind of evident is the relationship between the names of the assets:
 
