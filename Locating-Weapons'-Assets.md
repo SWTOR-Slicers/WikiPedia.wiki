@@ -2,8 +2,8 @@ This is a guide on how to find the objects and materials for the game's weapons.
 
 We cover two cases:
 
-1. Weapons made of non-moving parts
-2. [Weapons with moving parts that need to be found, too.](Weapons with moving parts that need to be found, too.)
+1. [Weapons made of non-moving parts.](#weapons-with-no-moving-parts)
+2. [Weapons with moving parts that need to be found, too.](#weapons-with-moving-parts)
 
 # Weapons with no moving parts.
 
