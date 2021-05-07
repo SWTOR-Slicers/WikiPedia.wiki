@@ -13,8 +13,8 @@
 1. File Header
 2. Block Header, one per block
 3. Run-time initialized values, 4 bytes per block
-4. Array of Bone Data structs, 128-byte aligned array, length equals number of bones
-5. Array of Block Data structs, 128-byte aligned array, length equals number of blocks
+4. Array of Bone Data structs, 128-byte aligned, length equals number of bones
+5. Array of Block Data structs, 128-byte aligned, length equals number of blocks
 6. World Space, 128-byte aligned
 7. Bone Names
 
