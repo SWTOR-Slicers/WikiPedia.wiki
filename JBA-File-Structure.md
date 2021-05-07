@@ -8,16 +8,14 @@
 6. [World Space](#world-space)
 7. [Bone Names](#bone-names)
 
-Here and below, "aligned at 128-byte boundary" means that the section in question must start at offsets like 80h, 100h, 180h and so on.
-
 ## File Layout <a name="file-layout"></a>
 
 1. File Header
 2. Block Header, one per block
 3. Run-time initialized values, 4 bytes per block
-4. Bone Data, one per bone
-5. Block Data, one per block
-6. World Space
+4. 128-byte aligned array of Bone Data structs, length equals number of bones
+5. 128-byte aligned array of Block Data structs, length equals number of blocks
+6. World Space, 128-byte aligned
 7. Bone Names
 
 ## File Header <a name="file-header"></a>
@@ -43,8 +41,6 @@ Here and below, "aligned at 128-byte boundary" means that the section in questio
 
 ## Bone Data<a name="bone-data"></a>
 
-This section is aligned at 128-byte boundary.
-
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|float|3|Translation stride|N/A|
@@ -53,8 +49,6 @@ This section is aligned at 128-byte boundary.
 |2A|float|3|Rotation base|N/A|
 
 ## Block Data <a name="block-data"></a>
-
-This section is aligned at 128-byte boundary.
 
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
@@ -115,10 +109,6 @@ Rotations and translations are in the "morpheme" space. Below is its transformat
 
 ## World Space <a name="world-space"></a>
 
-This section is aligned at 128-byte boundary.
-
-Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there are 2 additional bytes at the end.
-
 |Offset (h)|Type|Count|Description|Values|
 |-|-|-|-|-|
 |00|uint32|1|Unknown|0|
@@ -132,7 +122,7 @@ Data section at 48h is 4-byte aligned, i.e. if number of keyframes is odd, there
 |40|uint32|1|Number of translations|N/A|
 |44|uint32|1|Pointer to translations (run-time initialized)|0|
 |48|uint16|3 * number of rotations|Compressed rotations (run-time initialized?)|N/A|
-|N/A|uint32|Number of translations|Compressed translations|N/A|
+|N/A|uint32|Number of translations|Compressed translations, 4-byte aligned|N/A|
 
 ## Bone Names <a name="bone-names"></a>
 
