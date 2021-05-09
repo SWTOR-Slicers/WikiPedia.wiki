@@ -1,4 +1,4 @@
-Some of the tips and tricks shown in this section involve the application of Modifiers: reversible, adjustable, stackable operations such as Displace, Solidify or Subdivision Surface (even a parented armature is handled as a Modifier). The problem is that, upon application, it's easy to see strange artifacts in the results: pieces floating away from the clothes' edges, weird holes, etc.
+Some of the tips and tricks shown in this section involve the application of Modifiers: reversible, adjustable, stackable operations such as Displace, Solidify or Subdivision Surface. The problem is that, upon application, it's easy to see strange artifacts in the results: pieces floating away from the clothes' edges, weird holes, etc.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_010.jpg)
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/merge-by-distance/blender_merge_by_distance_020.jpg)
