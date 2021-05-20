@@ -59,7 +59,7 @@ Also, remember to [Merge by Distance before applying Modifiers.](https://github.
 
 ## Naked Materials
 
-For the naked body parts we'll need the requisite materials and textures. Luckily, TORCommunity.com's Character Creator and its companion desktop app provide with them each time we export a character, no matter if they are covered in non-skin-showing armor (unless that includes a fully covering helmet, in which case we'll need to do a complementary helmet-less export).
+For the naked body parts we'll need the requisite materials and textures. Luckily, [TORCommunity.com's Character Creator](https://torcommunity.com/tools/character-designer) and its [companion desktop app](https://github.com/SWTOR-Slicers/File-Locator) provide with them each time we export a character, no matter if they are in fully covering armor (unless that includes a full helmet, in which case we'll need to do a complementary helmet-less export).
 
 Applying the materials is straightforward: the only difference between the naked meshes and the underwear ones is that the former have a single material slot (for a SkinB material) while the latter have two (Garment and SkinB).
 
@@ -67,7 +67,9 @@ Applying the materials is straightforward: the only difference between the naked
 
 ## Binding for posing and animation.
 
-Is having both our character and their armor present at once a problem for binding them to a skeleton? Not at all. We can select all at once — body parts and armor parts — and parent them to the skeleton. It'll just work.
+Binding both our character's body and their armor to a skeleton at once is not problem at all. We can simply select all body and armor parts at once and parent them to the skeleton. It'll just work.
+
+Remember: parenting to a skeleton it's not an irreversible process, so, we can do it all at once, or some parts now and others later. Same with unparenting.
 
 ## Z-Fighting.
 
