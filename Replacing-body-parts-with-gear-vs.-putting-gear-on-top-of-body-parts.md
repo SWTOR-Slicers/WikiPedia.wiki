@@ -93,4 +93,9 @@ If the result is producing too apparent a gap between the body and the armor, an
 
 ### Applying a Solidify Modifier:
 
-The [Solidify Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/solidify.html), instead of just displacing the polygons of the object in a direction, *thickens* them (it extrudes the object's surface). A Thickness of around 0.0005 to 0.001 seems to be typically enough. Then we have to play with the Offset value which tells the Modifier how far from the original position the thickened result has to be. It's the kind of parameters one usually adjusts by eyeballing it. 
+The [Solidify Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/solidify.html), instead of just displacing the polygons of the object in a direction, *thickens* them (it extrudes the object's surface). A Thickness of around 0.0005 to 0.001 seems to be typically enough. Then we have to play with the Offset value which tells the Modifier how far from the original position the thickened result has to be. It's the kind of parameters one usually adjusts by eyeballing it.
+
+### Remember to apply Merge by Distance to the Modified items.
+
+If we don't, we'll see artifacts the like of bits of the object flying away unconnected. If it happens because we forgot to do it, there's no need to backtrack: we can switch to Edit Mode, [do the merging](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Merge-by-Distance-before-applying-Modifiers), and get back to Object Mode with the Modifiers still being applied.
+
