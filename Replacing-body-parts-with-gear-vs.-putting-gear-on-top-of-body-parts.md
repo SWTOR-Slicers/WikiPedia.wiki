@@ -47,7 +47,7 @@ To be able to assemble fully naked bodies for both males and females we need to 
 
 One would think that there wouldn't be any difference between a `chest_tightskin_[BT]_archetype.gr2` and a `chest_naked_[BT]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is deeper than the former's.
 
-While at it: one would think, too, that the naked male chest and the portions shown in skin-exposing armor gear match each other. Again, it's not necessarily the case. So, just by using a complete set of naked body parts we get the sleekest versions of our characters' bodies which, combined with dresses or armor, will lead to more interesting interplay with lighting out of the spacing between skin and cloth.
+While at it: we would think, too, that the naked male chest and the portions shown in skin-exposing armor gear match each other. Again, it's not necessarily the case. So, just by using a complete set of naked body parts we get the sleekest versions of our characters' bodies which, combined with dresses or armor, will lead to more interesting interplay with lighting out of the different spacing between skin and cloth.
 
 ## Keep body parts separate or fuse them?
 
@@ -57,5 +57,18 @@ That said, we better join the body parts into a whole if we intend to apply addi
 
 Also, remember to [Merge by Distance before applying Modifiers.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Merge-by-Distance-before-applying-Modifiers)
 
-## Z-Fighting
+## Naked Materials
 
+For the naked body parts we'll need the requisite materials and textures. Luckily, TORCommunity.com's Character Creator and its companion desktop app provide with them each time we export a character, no matter if they are covered in non-skin-showing armor (unless that includes a fully covering helmet, in which case we'll need to do a complementary helmet-less export).
+
+Applying the materials is straightforward: the only difference between the naked meshes and the underwear ones is that the former have a single material slot (for a SkinB material) while the latter have two (Garment and SkinB).
+
+(As expected, the results are very Barbie & Ken: neither modeled nor textured male or female genitalia, no pubic hair for the species that sport it, no female nipples or areolas. The infamous Nude Patch for SWTOR, a mod that modified some game data to swap armor parts with naked body ones, included retouched textures that tried to solve the latter with some success) 
+
+## Binding for posing and animation.
+
+Is having both our character and their armor present at once a problem for binding them to a skeleton? Not at all. We can select all at once — body parts and armor parts — and parent them to the skeleton. It'll just work.
+
+## Z-Fighting.
+
+This is the first major gotcha, but it's not only easily solvable but a chance at beginning to improve our characters' looks and start *playing* with the process.
