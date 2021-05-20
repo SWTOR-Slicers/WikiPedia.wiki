@@ -20,7 +20,7 @@ The possibilities?
 
 Let's get started.
 
-## Wear not underwear
+## Wear no underwear
 
 Ignoring their heads, SWTOR's characters' underwear look uses undergarment "armor" for legs and female chests (which happen to be the same meshes used in the purchasable, dyeable Basic Women's Tank, Basic Women's Trunks and Basic Men's Trunks):
 
