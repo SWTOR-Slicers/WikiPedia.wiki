@@ -55,7 +55,7 @@ When extracting SWTOR's 3D assets was done through Noesis, exporting them as .ob
 
 That said, we better join the body parts into a whole if we intend to apply additional processes that need to see the character's skin as a real continuum, such as when applying a Subdivision Surface Modifier to smooth out low poly areas, or if adding a Subsurface Scattering shader to the material to give the skin that extra *certain something*.
 
-Also, remember to [Merge by Distance before applying Modifiers.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Merge-by-Distance-before-applying-Modifiers)
+Also, remember to [Merge by Distance before applying Modifiers](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Merge-by-Distance-before-applying-Modifiers) to any object. We might not use them on the naked body parts, but some of the armor parts will most definitely need them, as we'll see later on.
 
 ## Naked Materials
 
