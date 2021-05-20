@@ -16,12 +16,11 @@ The possibilities?
 * Midriffing a jacket by doing the same to its bottom polys.
 * Accentuating a cleavage by deleting a chest piece's bare skin polys and letting the naked body part show (their shapes are actually different).
 * *Sexier underwear*.
-
-etc. 
+* Doing fairly minimal use of Sculpting Mode tools (pull and push, mostly) to pose wind-blown jackets and coats, make room for hair in hoods, deform armor pieces, solve minor interpenetration issues, buff a character's muscles, etc.
 
 Let's get started.
 
-## Don't wear underwear
+## Wear not underwear
 
 Ignoring their heads, SWTOR's characters' underwear look uses undergarment "armor" for legs and female chests (which happen to be the same meshes used in the purchasable, dyeable Basic Women's Tank, Basic Women's Trunks and Basic Men's Trunks):
 
@@ -39,7 +38,7 @@ Females:
 
 ([BT] is wildcard for body types: bfa, bfn, etc.)
 
-To be able to assemble fully naked bodies for both males and females we need to use "naked" versions of all the body parts, instead:
+To be able to assemble fully naked bodies for both males and females we need to use `_naked_` versions of all the body parts, instead:
 
 * boot_naked_[BT]_archetype.gr2
 * **chest_naked_[BT]_archetype.gr2**
@@ -47,3 +46,8 @@ To be able to assemble fully naked bodies for both males and females we need to 
 * **leg_naked_[BT]_archetype.gr2**
 
 One would think that there wouldn't be any difference between a `chest_tightskin_[BT]_archetype.gr2` and a `chest_naked_[BT]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is deeper than the former's.
+
+While at it: one would think, too, that the naked male chest and the portions shown in skin-exposing armor gear match each other. Again, it's not necessarily the case. So, just by using a complete set of naked body parts we get the sleekest versions of our characters' bodies which, combined with dresses or armor, will lead to more interesting interplay with lighting out of the spacing between skin and cloth.
+
+** Z-Fight
+
