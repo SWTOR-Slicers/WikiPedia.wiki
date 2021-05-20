@@ -73,15 +73,23 @@ Remember: parenting to a skeleton it's not an irreversible process, so, we can d
 
 ## Z-Fighting.
 
-This is the first major gotcha, but it's not only easily solvable but a chance at beginning to improve our characters' looks and start *playing* with the process.
+This is the real major gotcha, but it's not only easily solvable but a chance at beginning to improve our characters' looks and start *playing* with the process.
 
 When first assembling our characters' bodies and armor at once, as soon as we start seeing them with rendered textures, especially through Eevee, we'll notice that the materials artifact badly the more body-hugging the armor or clothes are.
 
 That's due to a phenomenon known as [Z-Fighting](https://en.wikipedia.org/wiki/Z-fighting). Basically, many armor pieces have objects whose polygons perfectly match the ones in the character's body parts (sometimes they both happen to use the same object asset, actually!). When that happens, the renderer is unable to decide which one is in front and which one is meant to be left occluded. The result is a fringing, chattering mess, specially visible when turning around the models with the camera.
 
-We need to do something to separate the conflicting polygons. An obvious solution would be to slightly scale up the coincident armor object, but that doesn't work too well, usually. There is a couple of far better ways to do it, though: through Blender's Modifiers!
+We need to do something to separate the conflicting polygons. An obvious solution would be to slightly scale up the coincident armor object, but that doesn't work too well, usually: the tools apply the scaling from the armor object's point of origin, usually displacing the polygons in inadequate directions. What we want is the polygons to move perpendicular to their faces, that is, in the direction of their normals.
+
+There is a couple of far better ways to do it, though: through Blender's Modifiers!
 
 (The biggest advantages of using Modifiers is that they are non-destructive: they don't alter the object's original mesh, so we can always revert to it; and that they have settings we can play with until we are satisfied with the results… or revisit them later on. What's more, we can *purposely* alter the original mesh and see the results cascade through the Modifiers we had applied to it)
 
 ### Applying a Displace Modifier:
+
+The Displace Modifier, by default, uses the object's normals as the direction in which to displace its polygons. As for the displacement value, usually something as low as 0.0005 suffices. If we see that there are bits where the body intersects the armor, we can try increasing it a little. If we see that we are needing to increase it so much that the armor feels a little too big, it might be better to go back to a reasonable value and correct the trouble spots in the Sculpting Mode with a touch of its Pull tool.
+
+If the result is producing a too apparent gap between the body and the armor, an alternative option is to use the Solidify Modifier.
+
+### Applying a Solidify Modifier:
 
