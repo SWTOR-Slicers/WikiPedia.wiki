@@ -74,3 +74,14 @@ Remember: parenting to a skeleton it's not an irreversible process, so, we can d
 ## Z-Fighting.
 
 This is the first major gotcha, but it's not only easily solvable but a chance at beginning to improve our characters' looks and start *playing* with the process.
+
+When first assembling our characters' bodies and armor at once, as soon as we start seeing them with rendered textures, especially through Eevee, we'll notice that the materials artifact badly the more body-hugging the armor or clothes are.
+
+That's due to a phenomenon known as [Z-Fighting](https://en.wikipedia.org/wiki/Z-fighting). Basically, many armor pieces have objects whose polygons perfectly match the ones in the character's body parts (sometimes they both happen to use the same object asset, actually!). When that happens, the renderer is unable to decide which one is in front and which one is meant to be left occluded. The result is a fringing, chattering mess, specially visible when turning around the models with the camera.
+
+We need to do something to separate the conflicting polygons. An obvious solution would be to slightly scale up the coincident armor object, but that doesn't work too well, usually. There is a couple of far better ways to do it, though: through Blender's Modifiers!
+
+(The biggest advantages of using Modifiers is that they are non-destructive: they don't alter the object's original mesh, so we can always revert to it; and that they have settings we can play with until we are satisfied with the results… or revisit them later on. What's more, we can *purposely* alter the original mesh and see the results cascade through the Modifiers we had applied to it)
+
+### Applying a Displace Modifier:
+
