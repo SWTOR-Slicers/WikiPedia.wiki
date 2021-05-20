@@ -87,9 +87,9 @@ There is a couple of far better ways to do it, though: through Blender's Modifie
 
 ### Applying a Displace Modifier:
 
-The Displace Modifier, by default, uses the object's normals as the direction in which to displace its polygons. As for the displacement value, usually something as low as 0.0005 suffices. If we see that there are bits where the body intersects the armor, we can try increasing it a little. If we see that we are needing to increase it so much that the armor feels a little too big, it might be better to go back to a reasonable value and correct the trouble spots in the Sculpting Mode with a touch of its Pull tool.
+The Displace Modifier, by default, uses the object's normals as the direction in which to displace its polygons. As for the displacement value, usually something as low as 0.0005 suffices (Blender might show it rounded to 0.001 but on editing the field it'll respect the extra precision). If we see that there are bits where the body intersects the armor, we can try increasing it a little. If we see that we are needing to increase it so much that the armor feels a little too big, it might be better to go back to a reasonable value and correct the trouble spots in the Sculpting Mode with a touch of its Pull tool.
 
-If the result is producing a too apparent gap between the body and the armor, an alternative option is to use the Solidify Modifier.
+If the result is producing too apparent a gap between the body and the armor, an alternative option is to use the Solidify Modifier.
 
 ### Applying a Solidify Modifier:
 
