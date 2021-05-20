@@ -24,19 +24,19 @@ Let's get started.
 
 Ignoring their heads, SWTOR's characters' underwear look uses undergarment "armor" for legs and female chests (which happen to be the same meshes used in the purchasable, dyeable Basic Women's Tank, Basic Women's Trunks and Basic Men's Trunks):
 
+([bt] is a body type code wildcard, to be replaced with `bfa`, `bfn`, etc.)
+
 Males:
-* boot_naked_[BT]_archetype.gr2
-* chest_naked_[BT]_archetype.gr2
-* hand_naked_[BT]_archetype.gr2
-* **leg_underwear_[BT]_archetype.gr2**
+* boot_naked_[bt]_archetype.gr2
+* chest_naked_[bt]_archetype.gr2
+* hand_naked_[bt]_archetype.gr2
+* **leg_underwear_[bt]_archetype.gr2**
 
 Females:
-* boot_naked_[BT]_archetype.gr2
-* **chest_tightskin_[BT]_archetype.gr2**
-* hand_naked_[BT]_archetype.gr2
-* **leg_underwear_[BT]_archetype.gr2**
-
-([BT] is wildcard for body types: bfa, bfn, etc.)
+* boot_naked_[bt]_archetype.gr2
+* **chest_tightskin_[bt]_archetype.gr2**
+* hand_naked_[bt]_archetype.gr2
+* **leg_underwear_[bt]_archetype.gr2**
 
 To be able to assemble fully naked bodies for both males and females we need to use `_naked_` versions of all the body parts, instead:
 
