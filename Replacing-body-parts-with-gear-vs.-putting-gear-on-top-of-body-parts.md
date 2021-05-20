@@ -15,9 +15,35 @@ The possibilities?
 * Lowering that leg piece's waistline by deleting or deforming the polygons at its top.
 * Midriffing a jacket by doing the same to its bottom polys.
 * Accentuating a cleavage by deleting a chest piece's bare skin polys and letting the naked body part show (their shapes are actually different).
+* *Sexier underwear*.
+
 etc. 
 
 Let's get started.
 
-## They don't wear underwear
+## Don't wear underwear
 
+Ignoring their heads, SWTOR's characters' underwear look uses undergarment "armor" for legs and female chests (which happen to be the same meshes used in the purchasable, dyeable Basic Women's Tank, Basic Women's Trunks and Basic Men's Trunks):
+
+Males:
+* boot_naked_[BT]_archetype.gr2
+* chest_naked_[BT]_archetype.gr2
+* hand_naked_[BT]_archetype.gr2
+* **leg_underwear_[BT]_archetype.gr2**
+
+Females:
+* boot_naked_[BT]_archetype.gr2
+* **chest_tightskin_[BT]_archetype.gr2**
+* hand_naked_[BT]_archetype.gr2
+* **leg_underwear_[BT]_archetype.gr2**
+
+([BT] is wildcard for body types: bfa, bfn, etc.)
+
+To be able to assemble fully naked bodies for both males and females we need to use "naked" versions of all the body parts, instead:
+
+* boot_naked_[BT]_archetype.gr2
+* **chest_naked_[BT]_archetype.gr2**
+* hand_naked_[BT]_archetype.gr2
+* **leg_naked_[BT]_archetype.gr2**
+
+One would think that there wouldn't be any difference between a `chest_tightskin_[BT]_archetype.gr2` and a `chest_naked_[BT]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is deeper than the former's.
