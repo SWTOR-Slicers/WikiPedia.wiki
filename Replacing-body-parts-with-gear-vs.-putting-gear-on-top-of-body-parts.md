@@ -1,14 +1,8 @@
-The way SWTOR handles the clothes of our player characters and several of the NPCs is by swapping their naked or underwear-using body parts with clothed counterparts. Discounting hairs, beards and such, a typical dressable character is divided into the following parts (these are their internal names' prefixes):
+The way SWTOR handles the clothes of our player characters and several of the NPCs is by swapping their naked or underwear-using body parts with their clothed counterparts.
 
-* `head_` (head to base of the neck).
-* `chest_` (from base of neck to waist and wrists).
-* `hand_` (both hands as a single mesh).
-* `leg_` (waist to upper calves).
-* `boot_` (lower calves to feet, both pairs as a single mesh).
+This is so even when a character is showing skin while wearing some skimpy piece of armor: the skin is part of the armor piece's meshes, too. It simply happens that the armor piece, say, an Unfettered Trench Coat, instead of a single material uses two: the armor's material proper, and the character's naked skin one, each assigned to different regions of the mesh (typically, those material assignments match sets of whole polygons, which is very helpful if we'd need to separate the armor and skin areas into different objects).
 
-This is so even when a character is showing skin while wearing some skimpy piece of armor: the skin is part of the armor piece's meshes, too. It simply happens that the armor piece, say, a Casual Vandal Jacket, instead of a single material uses two: the armor's one proper, and the character's naked skin one, each assigned to different regions of the mesh. Typically, these material assignments match sets of whole polygons, which is very helpful if one wants to separate them into different objects inside apps like Blender.
-
-So, if we just want to replicate the game's characters, using its same method more than suffices. But if we want to reach beyond that and go full-on Barbie & Ken (deeper implications _very much_ intended), **we need to be able to put the gear on top of the body** parts. That presents a few complications, which are *very easily* solvable.
+So, if we just want to replicate the game's characters, using the game's method is more than enough. But if we want to reach beyond that and go full-on Barbie & Ken (deeper implications _very much_ intended), **we need to be able to put the gear on top of the body** parts. That presents a few complications, which are *very easily* solvable.
 
 The possibilities?
 * Creating a T-shirt or a tank top by deleting a chest piece's sleeves' polygons.
@@ -19,6 +13,38 @@ The possibilities?
 * Doing fairly minimal use of Sculpting Mode tools (pull and push, mostly) to pose wind-blown jackets and coats, make room for hair in hoods, deform armor pieces, solve minor interpenetration issues, buff a character's muscles, etc.
 
 Let's get started.
+
+## A quick refresher
+
+These concepts aren't that necessary for this guide, but they might come in handy when searching for assets.
+
+A typical character is divided into the following parts (these are their internal names' prefixes):
+
+
+* `head_` (head to base of the neck, plus Twi'lek lekku and Nautolan tentacles).
+* `hair_` (hair, Togruta montrals, Zabrak horns, Twi'lek headbands).
+* `facehair_` (beards, jewelry, Miraluka masks, cyborg implants)
+* `chest_` (from base of neck to waist and wrists).
+* `hand_` (both hands as a single mesh).
+* `leg_` (waist to upper calves).
+* `boot_` (lower calves to feet, both pairs as a single mesh).
+
+Typically, the hair is hidden when a hood comes up, and the head too when applying a fully covering helmet.
+
+As for armor, a set has those same parts plus a few that actually get to sit on top of the rest:
+
+* `face_` (helmets, masks, googles, etc. Not hoods).
+* `chest_` (chest pieces plus hoods, capes, etc.).
+* `hand_` (gloves, vambraces, etc).
+* `bracer_` (wrist wraps, vambraces too, etc.).
+* `waist_` (belts, sashes, flaps, etc.).
+* `leg_` (pants, skirts, etc).
+* `boot_` (Boots and the like).
+
+
+Of all that, the typically swappable parts are the chest/face, hand, leg, and boot ones, and at times the head too. Those are the ones we are going to play with.
+
+
 
 ## Wear no underwear
 
