@@ -23,7 +23,7 @@ A typical character is divided into the following parts (these are their interna
 
 * `head_` (head to base of the neck, plus Twi'lek lekku and Nautolan tentacles).
 * `hair_` (hair, Togruta montrals, Zabrak horns, Twi'lek headbands).
-* `facehair_` (beards, jewelry, Miraluka masks, cyborg implants)
+* `facehair_` (beards, Sith Pureblood and Rattataki jewelry, Miraluka masks, cyborg implants)
 * `chest_` (from base of neck to waist and wrists).
 * `hand_` (both hands as a single mesh).
 * `leg_` (waist to upper calves).
@@ -33,13 +33,13 @@ Typically, the hair is hidden when a hood comes up, and the head too when applyi
 
 As for armor, a set has those same parts plus a few that actually get to sit on top of the rest:
 
-* `face_` (helmets, masks, googles, etc. Not hoods).
+* `face_` (helmets, masks, googles, etc. Not hoods, though).
 * `chest_` (chest pieces plus hoods, capes, etc.).
 * `hand_` (gloves, vambraces, etc).
 * `bracer_` (wrist wraps, vambraces too, etc.).
 * `waist_` (belts, sashes, flaps, etc.).
 * `leg_` (pants, skirts, etc).
-* `boot_` (Boots and the like).
+* `boot_` (boots and the like).
 
 
 Of all that, the typically swappable parts are the chest/face, hand, leg, and boot ones, and at times the head too. Those are the ones we are going to play with.
@@ -48,9 +48,7 @@ Of all that, the typically swappable parts are the chest/face, hand, leg, and bo
 
 ## Wear no underwear
 
-Ignoring their heads, SWTOR's characters' underwear look uses undergarment "armor" for legs and female chests (which happen to be the same meshes used in the purchasable, dyeable Basic Women's Tank, Basic Women's Trunks and Basic Men's Trunks):
-
-([bt] is a body type code wildcard, to be replaced with `bfa`, `bfn`, etc.)
+SWTOR's characters' underwear look uses legs and female chests parts with both bare skin and undergarment materials (which happen to be the same meshes used in the purchasable, dyeable Basic Women's Tank, Basic Women's Trunks and Basic Men's Trunks), and other "naked", skin-only parts:
 
 Males:
 * boot_naked_[bt]_archetype.gr2
@@ -63,6 +61,8 @@ Females:
 * **chest_tightskin_[bt]_archetype.gr2**
 * hand_naked_[bt]_archetype.gr2
 * **leg_underwear_[bt]_archetype.gr2**
+
+([bt] is a body type code wildcard, to be replaced with `bfa`, `bfn`, etc.)
 
 To be able to assemble fully naked bodies for both males and females we need to use `_naked_` versions of all the body parts, instead:
 
