@@ -18,6 +18,8 @@ This .zip file, once unzipped, will show a series of empty assets folders, and .
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_95.png)
 
+(By the way, beware the "IMPORT_THIS.json" file. That one is meant to be imported by TORC's Character Designer as an alternative to opening a saved URL. When importing an exported character into Blender we must use the "paths.json" file, instead)
+
 Now, as simple as this is, there are a few tips and recommendations to keep in mind to make the most of it.
 
 
@@ -31,7 +33,7 @@ Given that, it's useful to save them as URLs, too, with the Sharing URL option, 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_80.png)
 
-They can be recalled through the exported data, too, by using the tool's **`File > Import`** menu option and importing the file named "IMPORT_THIS.json", but the URLs are faster to use by just double-clicking them).
+They can be recalled through the exported data, too, by using the tool's **`File > Import`** menu option and importing the file named "IMPORT_THIS.json", as we mentioned before, but the URLs are faster to use by just double-clicking them.
 
 
 ### Don't skip on selecting the class of your character!!!
