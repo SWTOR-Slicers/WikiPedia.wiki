@@ -1,8 +1,8 @@
 # Overview
 
-In this section we'll present ways to extract SWTOR's game assets, determine the ones we are interested in, and see how to assemble, texture and render them, or maybe modify them. As it's most probable that your main interest is in recreating your player characters in the popular and free Blender 3D app, we can direct you straight to a [**guide**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically) on how to do it in the most automatic, hassle free way so far.
+In this section we'll present ways to extract SWTOR's game assets, determine the ones we are interested in, and see how to assemble, texture and render them, or maybe modify them. As it's most probable that your main interest is in recreating your player characters in the popular and free Blender 3D app, we can direct you straight to [**this guide**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically) on how to do it in the most automatic, hassle free way so far.
 
-There are basically three methods to get the game's 3D objects we might be interested in:
+Anyway, there are basically three methods to get the game's 3D objects we might be interested in:
 
 1. Using online tools at websites such as [Jedipedia.net](https://swtor.jedipedia.net/) or [TORCommunity.com](https://torcommunity.com/) to obtain identifying information, then using that information to collect the assets among those extracted through the EasyMYP tool. Depending on the capabilities of the 3D apps where we'll assemble the assets, we might use them in their native formats, or convert them to common 3D and 2D formats first through applications such as Noesis or Blender.
 
