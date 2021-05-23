@@ -11,7 +11,7 @@
 * Viewing and converting assets with Noesis (optional).
 * [Locating Assets Automatically:](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically)
   1. [Using TORCommunity's Character Designer.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
-  2. [Using its complementary PC tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-the-File-Locator-and-Populator)
+  2. [Using its complementary File Locator and Populator PC tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-the-File-Locator-and-Populator)
   3. [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
 * Locating Assets Manually:
   * SWTOR's Assets' Organization.
