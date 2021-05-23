@@ -14,7 +14,7 @@ The typical process would be:
 
 3. We decompress the .zip file and place the resulting folder wherever we like.
 
-4. Then we use this [Python script](https://github.com/SWTOR-Extractors-Modders-Dataminers/File-Locator-and-Populator) (editing its configuration file to point it at both the results of the EasyMYP extraction and the uncompressed .zip file) so that it gathers the specific assets for that character. As Windows 10 doesn't include a Python interpreter, you might have to install one from, say, the [Microsoft Store](https://www.microsoft.com/en-us/p/python-39/9p7qfqmjrfp7).
+4. Then we use this [Python script](https://github.com/SWTOR-Extractors-Modders-Dataminers/File-Locator-and-Populator) (editing its configuration file to point it at both the results of the EasyMYP extraction and the uncompressed .zip file) so that it gathers the specific assets for that character.
 
 5. Finally, if we are using [Blender](https://www.blender.org/) as the app where to assemble the assets, we can have its [SWTOR Granny2 import/export add-on](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x), published in this Github, to do it for us! By importing a specific .json file in the now populated folder, the add-on will read the data there and auto-assemble and texture the character.
 
