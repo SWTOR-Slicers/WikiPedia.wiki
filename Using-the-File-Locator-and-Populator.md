@@ -52,3 +52,5 @@ give it a few seconds (it's very fast!), and u will see this:
 and now your done! go into your toon folder, and under assets -> model -> slot you should find models, and under assets -> material-> slot you should find materials! Happy modeling!
 
 Have more questions? join our [Discord](https://discord.gg/XfHFjSN)
+
+## Next: [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
