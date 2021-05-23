@@ -21,6 +21,8 @@ Now that you have opened it, you are going to want to set the path to 2 things:
 1. Your asset extraction folder (haven't done that? check out [this](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets) guide).
 2. Your toon folder (its the folder you downloaded from the character designer).
 
+The double backslashes as subdirectory separators are necessary (they are a peculiarity of the .json format). If you are copy-pasting the folders' routes, be careful to convert any single backslash to double ones. Also, make sure to preserve the final ones, as shown in the following example:
+
 ![Step 3.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_3.png)
 
 
