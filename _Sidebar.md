@@ -12,6 +12,7 @@
 * [Locating Assets Automatically:](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically)
   * [Using TORCommunity's Character Designer.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
   * [Using its complementary PC tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-the-File-Locator-and-Populator)
+  * Using Blender and the SWTOR importer add-on to auto-assemble the model.
 * Locating Assets Manually:
   * SWTOR's Assets' Organization.
   * Locating Player Characters' assets.
