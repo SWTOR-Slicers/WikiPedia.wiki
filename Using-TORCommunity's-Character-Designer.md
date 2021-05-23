@@ -72,4 +72,4 @@ The Light Gradient is more of a demonstration of the tool's faithfulness to SWTO
 
 
 
-## NEXT: [Using the complementary PC tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-the-File-Locator-and-Populator)
+## Next: [Using the complementary File Locator and Populator PC tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-the-File-Locator-and-Populator)
