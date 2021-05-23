@@ -21,3 +21,6 @@ The typical process would be:
 **UPDATE**: there is a new tool being coded that will unify EasyMYP's asset extraction and the Python script's collecting processes into a single app with a comfier graphic user interface. So, watch this space 🙂 .
 
 That's as far as player and non-player characters and armor gear is concerned. For other types of items (weapons, environments, architecture, etc.) we still need the old workflow and tools to manually locate them and their associated materials data. We are (slowly) filling this Wiki with its explanation.
+
+
+## NEXT: [Using TORCommunity's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
