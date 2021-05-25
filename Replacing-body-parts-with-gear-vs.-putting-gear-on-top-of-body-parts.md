@@ -2,9 +2,14 @@ The way SWTOR handles the clothes of our player characters and several of the NP
 
 This is so even when a character is showing skin while wearing some skimpy piece of armor: the skin is part of the armor piece's meshes, too. It simply happens that the armor piece, say, an Unfettered Trench Coat, instead of a single material uses two: the armor's material proper, and the character's naked skin one, each assigned to different regions of the mesh (typically, those material assignments match sets of whole polygons, which is very helpful if we'd need to separate the armor and skin areas into different objects).
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_010.jpg)
+
 So, if we just want to replicate the game's characters, using the game's method is more than enough. But if we want to reach beyond that and go full-on Barbie & Ken (deeper implications _very much_ intended), **we need to be able to put the gear on top of the body** parts. That presents a few complications, which are *very easily* solvable.
 
 The possibilities?
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_005.jpg)
+
 * Creating a T-shirt or a tank top by deleting a chest piece's sleeves' polygons.
 * Lowering that leg piece's waistline by deleting or deforming the polygons at its top.
 * Midriffing a jacket by doing the same to its bottom polys.
@@ -16,14 +21,14 @@ Let's get started.
 
 ## A quick refresher
 
-These concepts aren't that necessary for this guide, but they might come in handy when searching for assets.
+These terms might come in handy when dealing with all the assets.
 
 A typical character is divided into the following parts (these are their internal names' prefixes):
-
 
 * `head_` (head to base of the neck, plus Twi'lek lekku and Nautolan tentacles).
 * `hair_` (hair, Togruta montrals, Zabrak horns, Twi'lek headbands).
 * `facehair_` (beards, Sith Pureblood and Rattataki jewelry, Miraluka masks, cyborg implants)
+  
 * `chest_` (from base of neck to waist and wrists).
 * `hand_` (both hands as a single mesh).
 * `leg_` (waist to upper calves).
@@ -41,10 +46,7 @@ As for armor, a set has those same parts plus a few that actually get to sit on 
 * `leg_` (pants, skirts, etc).
 * `boot_` (boots and the like).
 
-
-Of all that, the typically swappable parts are the chest/face, hand, leg, and boot ones, and at times the head too. Those are the ones we are going to play with.
-
-
+The general idea is to keep a fully naked (no underwear) body and, instead of swapping, adding clothing/armor on top, slightly increasing the size of the pieces that intersect and are occluded the body.
 
 ## Wear no underwear
 
@@ -71,7 +73,7 @@ To be able to assemble fully naked bodies for both males and females we need to 
 * hand_naked_[BT]_archetype.gr2
 * **leg_naked_[BT]_archetype.gr2**
 
-One would think that there wouldn't be any difference between a `chest_tightskin_[BT]_archetype.gr2` and a `chest_naked_[BT]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is deeper than the former's.
+One would think that there wouldn't be any difference between a `chest_tightskin_[BT]_archetype.gr2` and a `chest_naked_[BT]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is subtly deeper than the former's.
 
 While at it: we would think, too, that the naked male chest and the portions shown in skin-exposing armor gear match each other. Again, it's not necessarily the case. So, just by using a complete set of naked body parts we get the sleekest versions of our characters' bodies which, combined with dresses or armor, will lead to more interesting interplay with lighting out of the different spacing between skin and cloth.
 
