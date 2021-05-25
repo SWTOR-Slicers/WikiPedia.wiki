@@ -78,7 +78,7 @@ To be able to assemble fully naked bodies for both males and females we have two
 * hand_naked_[bt]_archetype.gr2
 * **leg_naked_[bt]_archetype.gr2**
 
-Why? One would think that there wouldn't be any difference between a `chest_tightskin_[bt]_archetype.gr2` and a `chest_naked_[bt]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is subtly deeper than the former's.
+Why the second option? One would think that there wouldn't be any difference between a `chest_tightskin_[bt]_archetype.gr2` and a `chest_naked_[bt]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is subtly deeper than the former's.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_030.jpg)
 
@@ -111,6 +111,8 @@ Remember: parenting to a skeleton it's not an irreversible process, so, we can d
 This is the real major gotcha, but it's not only easily solvable but a chance at beginning to improve our characters' looks and start *playing* with the process.
 
 When first assembling our characters' bodies and armor at once, as soon as we start seeing them with rendered textures, especially through Eevee, we'll notice that the materials artifact badly the more body-hugging the armor or clothes are.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_035.jpg)
 
 That's due to a phenomenon known as [Z-Fighting](https://en.wikipedia.org/wiki/Z-fighting). Basically, many armor pieces have objects whose polygons perfectly match the ones in the character's body parts (sometimes they both happen to use the same object asset, actually!). When that happens, the renderer is unable to decide which one is in front and which one is meant to be left occluded. The result is a fringing, chattering mess, specially visible when turning around the models with the camera.
 
