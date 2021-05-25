@@ -66,14 +66,21 @@ Females:
 
 ([bt] is a body type code wildcard, to be replaced with `bfa`, `bfn`, etc.)
 
-To be able to assemble fully naked bodies for both males and females we need to use `_naked_` versions of all the body parts, instead:
+To be able to assemble fully naked bodies for both males and females we have two possibilities:
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_020.jpg)
+
+1. Use the underwear set of meshes and, in the parts with both skin and underwear material areas, assign the skin material to the underwear area too. 
+2. Use `_naked_` versions of all the body parts, instead:
 
 * boot_naked_[bt]_archetype.gr2
 * **chest_naked_[bt]_archetype.gr2**
 * hand_naked_[bt]_archetype.gr2
 * **leg_naked_[bt]_archetype.gr2**
 
-One would think that there wouldn't be any difference between a `chest_tightskin_[bt]_archetype.gr2` and a `chest_naked_[bt]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is subtly deeper than the former's.
+Why? One would think that there wouldn't be any difference between a `chest_tightskin_[bt]_archetype.gr2` and a `chest_naked_[bt]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is subtly deeper than the former's.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_030.jpg)
 
 While at it: we would think, too, that the naked male chest and the portions shown in skin-exposing armor gear match each other. Again, it's not necessarily the case. So, just by using a complete set of naked body parts we get the sleekest versions of our characters' bodies which, combined with dresses or armor, will lead to more interesting interplay with lighting out of the different spacing between skin and cloth.
 
@@ -115,8 +122,9 @@ There is a couple of far better ways to do it, though: through Blender's Modifie
 
 ### Applying a Displace Modifier:
 
-<img align="right" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_040.png">
 The [Displace Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/displace.html), by default, uses the object's normals as the direction in which to displace its polygons. As for the displacement value, usually something as low as 0.0005 suffices (Blender might show it rounded to 0.001 but on editing the field it'll respect the extra precision). If we see that there are bits where the body intersects the armor, we can try increasing it a little. If we see that we are needing to increase it so much that the armor feels a little too big, it might be better to go back to a reasonable value and correct the trouble spots in the Sculpting Mode with a touch of its Pull tool.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_040.png)
 
 If the result is producing too apparent a gap between the body and the armor, an alternative option is to use the Solidify Modifier.
 
