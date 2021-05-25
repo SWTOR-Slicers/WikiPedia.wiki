@@ -19,9 +19,7 @@ The possibilities?
 
 Let's get started.
 
-## A quick refresher
-
-These terms might come in handy when dealing with all the assets.
+## Body parts
 
 A typical character is divided into the following parts (these are their internal names' prefixes):
 
