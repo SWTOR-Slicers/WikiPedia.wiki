@@ -56,13 +56,13 @@ Males:
 * boot_naked_[bt]_archetype.gr2
 * chest_naked_[bt]_archetype.gr2
 * hand_naked_[bt]_archetype.gr2
-* **leg_underwear_[bt]_archetype.gr2**
+* **leg_underwear_[bt]_archetype.gr2** 🔶 
 
 Females:
 * boot_naked_[bt]_archetype.gr2
-* **chest_tightskin_[bt]_archetype.gr2**
+* **chest_tightskin_[bt]_archetype.gr2** 🔶 
 * hand_naked_[bt]_archetype.gr2
-* **leg_underwear_[bt]_archetype.gr2**
+* **leg_underwear_[bt]_archetype.gr2** 🔶
 
 ([bt] is a body type code wildcard, to be replaced with `bfa`, `bfn`, etc.)
 
@@ -70,13 +70,13 @@ To be able to assemble fully naked bodies for both males and females we have two
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_020.jpg)
 
-1. Use the underwear set of meshes and, in the parts with both skin and underwear material areas, assign the skin material to the underwear area too. 
+1. Use the underwear set of meshes and, in the parts with both skin and underwear material areas, assign the skin material to the underwear area. too. 
 2. Use `_naked_` versions of all the body parts, instead:
 
 * boot_naked_[bt]_archetype.gr2
-* **chest_naked_[bt]_archetype.gr2**
+* **chest_naked_[bt]_archetype.gr2** 🔶 
 * hand_naked_[bt]_archetype.gr2
-* **leg_naked_[bt]_archetype.gr2**
+* **leg_naked_[bt]_archetype.gr2** 🔶 
 
 Why the second option? One would think that there wouldn't be any difference between a `chest_tightskin_[bt]_archetype.gr2` and a `chest_naked_[bt]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is subtly deeper than the former's.
 
