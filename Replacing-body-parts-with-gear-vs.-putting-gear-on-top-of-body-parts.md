@@ -44,7 +44,7 @@ As for armor, a set has those same parts plus a few that actually get to sit on 
 * `leg_` (pants, skirts, etc).
 * `boot_` (boots and the like).
 
-The general idea is to keep a fully naked (no underwear) body and, instead of swapping, adding clothing/armor on top, slightly increasing the size of the pieces that intersect and/or are occluded by the naked body.
+The general idea is to keep a fully naked (not showing underwear) body and, instead of swapping, adding clothing/armor on top, slightly increasing the size of the pieces that intersect and/or are occluded by the naked body.
 
 ## Wear no underwear
 
