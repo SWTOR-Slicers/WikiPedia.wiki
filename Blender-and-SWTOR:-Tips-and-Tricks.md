@@ -4,7 +4,7 @@
 
     Some of the tips and tricks shown in this section involve the application of Modifiers: reversible, adjustable, stackable operations such as Displace, Solidify or Subdivision Surface (even a parented armature is handled as a Modifier). For them to work correctly, a **`Merge By Distance`** operation is required.
 
-* **Replacing body parts with gear vs. putting gear on top of body parts.**
+* **[Replacing body parts with gear vs. putting gear on top of body parts.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Replacing-body-parts-with-gear-vs.-putting-gear-on-top-of-body-parts)**
 
     When gearing a character with armor, SWTOR swaps the character body parts with the armor parts (if needed, they include regions where the skin material is applied to simulate a exposed part of the body). That suffices to reproduce our characters' looks, but we can go beyond that if, instead of swapping, we keep the body parts and put the gear on top. In this section we'll show you how to do it while avoiding clipping and other gotchas, and a few examples of the possibilities it gives us.
 
