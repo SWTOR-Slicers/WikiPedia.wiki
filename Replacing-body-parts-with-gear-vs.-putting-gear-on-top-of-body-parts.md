@@ -68,12 +68,12 @@ Females:
 
 To be able to assemble fully naked bodies for both males and females we need to use `_naked_` versions of all the body parts, instead:
 
-* boot_naked_[BT]_archetype.gr2
-* **chest_naked_[BT]_archetype.gr2**
-* hand_naked_[BT]_archetype.gr2
-* **leg_naked_[BT]_archetype.gr2**
+* boot_naked_[bt]_archetype.gr2
+* **chest_naked_[bt]_archetype.gr2**
+* hand_naked_[bt]_archetype.gr2
+* **leg_naked_[bt]_archetype.gr2**
 
-One would think that there wouldn't be any difference between a `chest_tightskin_[BT]_archetype.gr2` and a `chest_naked_[BT]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is subtly deeper than the former's.
+One would think that there wouldn't be any difference between a `chest_tightskin_[bt]_archetype.gr2` and a `chest_naked_[bt]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is subtly deeper than the former's.
 
 While at it: we would think, too, that the naked male chest and the portions shown in skin-exposing armor gear match each other. Again, it's not necessarily the case. So, just by using a complete set of naked body parts we get the sleekest versions of our characters' bodies which, combined with dresses or armor, will lead to more interesting interplay with lighting out of the different spacing between skin and cloth.
 
