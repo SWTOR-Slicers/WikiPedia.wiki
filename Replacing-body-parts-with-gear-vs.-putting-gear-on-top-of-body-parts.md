@@ -134,6 +134,7 @@ The [Solidify Modifier](https://docs.blender.org/manual/en/latest/modeling/modif
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_050.jpg)
 
+(Remember that the Offset's click'n'drag limits of -1 and +1 are "soft limits": we can input values past those by typing them into its value field)
 
 ### Remember to apply Merge by Distance to the Modified items.
 
