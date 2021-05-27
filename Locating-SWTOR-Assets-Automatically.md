@@ -8,7 +8,7 @@ To fill the decompressed .zip's folders, in this Github we have this [Python scr
 
 The typical process would be:
 
-1. **First, we need to have used [EasyMYP](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) (with a recent hash file) to extract all the assets from the game's .tor files related to characters, armor gear, and animation (those contain the posing "armature" files), and keep them at hand for this sort of tasks**.
+1. **First, we need to have used [EasyMYP](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) (with a recent hash file) to extract all the assets from the game's .tor files related to characters, armor gear, and animation (the latter contain the posing "armature" files), and keep them at hand for this sort of tasks**.
 
     The process is relatively quick, but the results will fill about 20-30 GB of storage (as the way BioWare spreads the assets over the .tor files tends to make partial extractions prone to miss the rare needed bit, our advice is that, if you have the space (40 GB or so), extract _just everything_ but the audio).
 
