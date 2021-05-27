@@ -9,7 +9,9 @@ So, Noesis is no longer necessary, although it still is useful as a model visor 
 
 ## Installation of the SWTOR .gr2 Import/Export add-on
 
-This add-on's installation follows Blender's conventions for such a thing: download the add-on .ZIP file, DON'T decompress it, and install it via Edit menu > Preferences > Add-ons > Install. Activate it by clicking on its checkbox (no need to relaunch Blender) and it'll show up in the File menu >Import and Export submenus:
+First of all, make sure to download [**the latest version of the add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) hosted in this Github, especially if you happened to obtain one through the Steam pages of SultanaVerena (founder of this Github and its associated Discord server 🙂 ), as that one is simply too old and somewhat incompatible with Blender 2.90 and above versions.
+
+This add-on's installation follows Blender's usual conventions: download the add-on's .zip file, DON'T decompress it, and install it via Edit menu > Preferences > Add-ons > Install. Activate it by clicking on its checkbox (no need to relaunch Blender) and it'll show up in the File menu >Import and Export submenus:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/gr2-addon/gr2_addon_guide_010.png)
 
