@@ -14,9 +14,9 @@ The typical process would be:
 
 2. Then we go to [TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer) to simulate a character with their armor and export their data (as a .zip file). Or, if we are interested in a NPC (a Darth Marr, a creature, etc.), we use [TORCommunity.com's database](https://torcommunity.com/database/search/npc) to find it, activate the page's 3D viewer, and click on the little disk icon to export it as a .zip.
 
-3. We decompress the .zip file and place the resulting folder wherever we like.
+3. We decompress the .zip file and place the resulting folder wherever we like. It contains an empty hierarchy of folders and .json files describing what they should be filled with.
 
-4. Then we use this [Python script](https://github.com/SWTOR-Extractors-Modders-Dataminers/File-Locator-and-Populator) (editing its configuration file to point it at both the results of the EasyMYP extraction and the uncompressed .zip file) so that it gathers the specific assets for that character.
+4. Then we use this [Python script](https://github.com/SWTOR-Extractors-Modders-Dataminers/File-Locator-and-Populator) (editing its configuration file to point it at both the results of the EasyMYP extraction and the uncompressed .zip file) so that it reads the .json files and copies the specific assets for that character to the folders.
 
 5. Finally, if we are using [Blender](https://www.blender.org/) as the app where to assemble the assets, we can have its [SWTOR Granny2 import/export add-on](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x), published in this Github, to do it for us! By importing a specific .json file in the now populated folder, the add-on will read the data there and auto-assemble and texture the character.
 
