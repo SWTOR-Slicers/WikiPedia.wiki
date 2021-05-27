@@ -2,7 +2,7 @@
 
 In this section we'll present ways to extract SWTOR's game assets, determine the ones we are interested in, and see how to assemble, texture and render them, or maybe modify them.
 
-**As most probably your main interest is recreating your player characters in the free, popular Blender 3D app, we can direct you straight to [this guide on how to do it in the most automated, hassle free way so far](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically)**.
+### As most probably your main interest is recreating your player characters in [Blender](https://blender.org/), the popular, free 3D app, or use it as an intermediate step to bring them to other apps, we can direct you straight to [this guide on how to do it in the most automated, hassle free way so far](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically).
 
 Anyway, there are basically three methods to get the game's 3D objects we might be interested in:
 
