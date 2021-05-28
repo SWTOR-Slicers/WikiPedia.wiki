@@ -27,7 +27,7 @@
 * Overview.
 * [Importing Objects and Assigning Materials.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
 * Posing Characters.
-  * Binding a character to a posing skeleton.
+  * [Binding a character to a posing skeleton.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
   * Forward Kinematics (FK).
   * Inverse Kinematics (IK).
 * Lighting.
