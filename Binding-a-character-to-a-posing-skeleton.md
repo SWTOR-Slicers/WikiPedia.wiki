@@ -38,7 +38,7 @@ While we are at it: to make the bones that are hidden inside the body visible an
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_010.png)
 
-To bind the objects to the skeleton we need to select them all while making sure that the skeleton is the last selected item. That's because many operations in Blender depend on having a selection of items of which one is the "active item", usually the last selected one. To know that it is so, we can check in the Outliner that the item has a more solid yellow text and blue selection colors than the rest.
+To bind the objects to the skeleton we need to select them all while making sure that the skeleton is the last selected item. That's because many operations in Blender depend on having a selection of items of which one is the "active item", usually the last selected one. To know that it is so, we can check in the Outliner that the skeleton has a more solid yellow text and blue selection colors than the rest.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_015.png)
 
