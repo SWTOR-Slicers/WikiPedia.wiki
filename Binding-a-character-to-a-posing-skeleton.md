@@ -12,7 +12,7 @@ If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its pla
 
 The game's skeletons are stored in `resources > art > dynamic > spec` as .gr2 object files. There we can find skeletons for all the diverse types of characters in the game (humanoids, big arm-little legs bipeds, cuadrupeds, etc.), mechanical contraptions (doors, elevator platforms, ships' moving parts, etc.), and other types of objects.
 
-Humanoid skeletons are easy: they use the game's body type conventions:
+Humanoid skeletons are easy: they use the game's body type naming conventions:
 
 * Female Body Type 1: `bfanew_skeleton.gr2`
 * Female Body Type 2: `bfnnew_skeleton.gr2`
