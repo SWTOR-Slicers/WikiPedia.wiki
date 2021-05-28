@@ -63,7 +63,9 @@ And if we want to unbind any item, we just follow Blender's convention of using 
 
 ## Any time.
 
-The beauty of this method's simplicity is that one we have done this we can always parent more objects or unparent already bound ones at any moment. The only requisite to bind an object is to have the skeleton in its neutral position and state. Luckily, Blender can temporarily set it to neutral at the push of the `Properties > Armature tab`'s `Reset Position` button: it TEMPORARILY sets the bones' rotations and translations to neutral. To go back to the pose we were working on we simply press the contiguous `Pose Position` button.
+The beauty of this method's simplicity is that we aren't forced to have just everything (say, all the armor parts we think we'll ever need for this character) ready for the binding at once: we can always parent more objects later on, or unparent already bound ones, at any moment.
+
+The only requisite to bind an object is to have the skeleton in its neutral position and state. Luckily, Blender can temporarily set it to neutral at the push of the `Properties > Armature tab`'s `Reset Position` button: it TEMPORARILY sets the bones' rotations and translations to neutral. To go back to the pose we were working on we simply press the contiguous `Pose Position` button.
 
 (As it's important that the position of the skeleton as a whole is back to neutral in those circumstances, it's recommended that, when moving our characters around in the scene, we try to displace them by translating its skeleton while in Pose Mode instead of the whole character plus skeleton while in Object Mode (that, or have some easy way to get them back to their original position without it being a bother).
 
