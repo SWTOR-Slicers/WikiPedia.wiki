@@ -1,6 +1,6 @@
 The [**File Locator and Populator Tool**](https://github.com/SWTOR-Slicers/File-Locator) is a script written in the Python programming language that reads the information exported by both TORCommunity.com's Character Designer and the database of NPC's 3d viewer and collects all the concerned assets (meshes, textures, and materials information files) from among the ones extracted through [**EasyMYP**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets). You can download it from [**here**](https://github.com/SWTOR-Slicers/File-Locator).
 
-As Windows lacks a Python language interpreter by default, you'll probably need to install one. You can get the latest version, for free, from either the [Microsoft Store](https://www.microsoft.com/en-us/p/python-39/9p7qfqmjrfp7?cid=msft_web_chart&activetab=pivot:overviewtab) or from the [Python Software Foundation](https://python.org/).
+As Windows lacks a Python language interpreter by default, you'll probably need to install one. You can get the latest version, for free, from either the [**Microsoft Store**](https://www.microsoft.com/en-us/p/python-39/9p7qfqmjrfp7?cid=msft_web_chart&activetab=pivot:overviewtab) or from the [**Python Software Foundation**](https://python.org/).
 
 (In the latter case, if during the installation process a checkbox appears saying "Add Python to PATH", make sure to tick it).
 
@@ -27,7 +27,7 @@ Next, you are going to want to open the file locator folder, and open the config
 
 ### Step 3
 Now that you have opened it, you are going to want to set the path to 2 things:
-1. Your asset extraction folder's "resources" subfolder (Haven't extracted the game assets yet? check out [this](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets) guide): the path must end with `\\resources\\`.
+1. Your asset extraction folder's "resources" subfolder (Haven't extracted the game assets yet? check out [**this guide**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets)): the path must end with `\\resources\\`.
 2. Your toon folder (it's the folder you downloaded from the character designer).
 
 **The double backslashes as subdirectory separators are required** (they are a peculiarity of the .json format). If you are copy-pasting the folders' paths, make sure to convert every single backslash to double ones. Also, make sure to preserve the final ones, too. Use the following example as a guide:
