@@ -144,7 +144,9 @@ If we don't, we'll see artifacts the like of bits of the object flying away unco
 
 SWTOR's character models have fairly low polygon density in general, even if it is higher in the face area. That leads to noticeable flat edged silhouettes and what some call "potato breasts". This is even more so in the case of armor gear.
 
-The [Subdivision Surface Modifier ](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/multiresolution.html)(or SDS Modifier) works quite well to solve this issue. Adding it to all the objects results in a far more pleasant look with just the default setting.
+The [Subdivision Surface Modifier ](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/multiresolution.html)(or "SDS" Modifier) works quite well to solve this issue. Adding it to all the objects results in a far more pleasant look with just the default setting.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_060.jpg)
 
 Some tips regarding its usage:
 
@@ -156,9 +158,22 @@ Some tips regarding its usage:
 
 * The SDS process produces a tiny shrinkage in the models it is applied to (as they weren't built with SDS in mind). The really most noticeable effect is a slight, _seductive_ 😏 parting of the lips that can be compensated through posing of the facial bones.
 
-* If applying some sculpting to the models, we have to take into account that we'll actually be working on the unsubdivided model, even if the Modifier shows us the subdivided results while we are sculpting. If we want to be able to sculpt the subdivided model because of the extra polygonal resolution, we can use the Multiresolution Modifier instead of the Subdivision Surface one.
+* Something to take into account when playing with Modifiers is that their stacking order can be changed any time. It's easy to have all objects in a character using an Armature Modifier (the result of parenting to an skeleton) plus a Displace or a Solidify one, plus a Subdivision Surface one. The stacking order can be changed at any time, which is something that might be interesting to experiment with to see which one gives best results.
 
-* Something to take into account when playing with Modifiers is that their stacking order can be changed any time. It's easy to have all objects in a character using an Armature Modifier (the result of parenting to an skeleton) plus a Displace or a Solidify one plus a Subdivision Surface one. The stacking order can be changed in any time, which is something that might be interesting to experiment with to see which one gives best results.
+* If applying some sculpting to the models, we have to take into account that we'll actually be working on the unsubdivided model, even if the Modifier shows us the subdivided results while we are sculpting. If we want to be able to sculpt the subdivided model because of the extra polygonal resolution, we can use the [Multiresolution Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/multiresolution.html) instead of the Subdivision Surface one.
 
-### The Multiresolution Modifier alternative WIP.
+### The Multiresolution Modifier alternative (WIP).
 
+A logical limitation of the Multiresolution Modifier (commonly known as "Multires" in the Blender community) is that the extra sculpting possibilities it offers requires it to be last in any stacking of Modifiers that affect the geometry of the object it's applied to.
+
+## Using Sculpt Mode while preserving reversibility (WIP).
+
+Sculpt Mode comes in handy for both minor and major adjustments: from correcting a pesky interpenetration between the body and a piece of clothing where we'd rather don't displace or solidify the clothes any more (because they would like oversized) to making a cape flow dreamily as if facing the wind without caring for adding bones and making a simulation.
+
+The use of Blender's Sculpt Mode implies making changes to the actual meshes, but those changes can be done in a manner so that they are both controllable and reversible at the touch of a slider.
+
+# Some "low-hanging fruit"-type examples (WIP):
+
+### Separating skin from clothes in revealing armor (WIP):
+
+### Trimming clothes by deleting edge polygons (WIP).
