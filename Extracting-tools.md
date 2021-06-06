@@ -75,6 +75,8 @@ This is a free, gratis, open source, multiplatform (Windows, Mac, Linux), fully 
 
     You can download Blender for free at **[blender.org](https://www.blender.org/)**.
 
+    **WARNING: Blender 2.93 introduces an incompatibility with the .gr2 importer add-on. For the time being it's better to either stay on 2.92 or older, or do any SWTOR importing on 2.92 and move the results to 2.93.**
+
 * **Autodesk 3DS Max**:
 A commercial package. It used to offer a three years-free, fully featured version through its education channel, which everybody used as it didn't require hard proof of belonging to a learning institution. That changed: now it requires proof, and the free period is one year.
 3DS Max has been a popular option for importing and assembling SWTOR assets thanks to a **[SWTOR .gr2 model import Max Script](https://www.blender.org/)** able to import both SWTOR's .gr2 model format and its animation rigs. Most of those prebuilt characters for XNALara are based on 3DS Max conversions.
