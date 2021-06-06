@@ -140,3 +140,25 @@ The [Solidify Modifier](https://docs.blender.org/manual/en/latest/modeling/modif
 
 If we don't, we'll see artifacts the like of bits of the object flying away unconnected. If it happens because we forgot to do it, there's no need to backtrack: we can switch to Edit Mode, [do the merging](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Merge-by-Distance-before-applying-Modifiers), and get back to Object Mode with the Modifiers still being applied.
 
+## Smoothing out the results with a Subdivision Surface Modifier.
+
+SWTOR's character models have fairly low polygon density in general, even if it is higher in the face area. That leads to noticeable flat edged silhouettes and what some call "potato breasts". This is even more so in the case of armor gear.
+
+The [Subdivision Surface Modifier ](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/multiresolution.html)(or SDS Modifier) works quite well to solve this issue. Adding it to all the objects results in a far more pleasant look with just the default setting.
+
+Some tips regarding its usage:
+
+* This Modifier really requires that the character's body parts are joined into a single mesh object and its duplicate vertices are eliminated through a [Merge by Distance](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Merge-by-Distance-before-applying-Modifiers) operation, or they will artifact in very noticeable ways.
+
+    The armor and clothes parts only need the Merge by Distance, though: artifacts out of seam issues are an oddity in their case. If they'd happen to appear, joining the troublesome parts might help (their modeling is a bit loose, so, no promises).
+
+* As with any other Modifier, you can add, disable, or delete a SDS Modifier any time without altering the original model.
+
+* The SDS process produces a tiny shrinkage in the models it is applied to (as they weren't built with SDS in mind). The really most noticeable effect is a slight, _seductive_ 😏 parting of the lips that can be compensated through posing of the facial bones.
+
+* If applying some sculpting to the models, we have to take into account that we'll actually be working on the unsubdivided model, even if the Modifier shows us the subdivided results while we are sculpting. If we want to be able to sculpt the subdivided model because of the extra polygonal resolution, we can use the Multiresolution Modifier instead of the Subdivision Surface one.
+
+* Something to take into account when playing with Modifiers is that their stacking order can be changed any time. It's easy to have all objects in a character using an Armature Modifier (the result of parenting to an skeleton) plus a Displace or a Solidify one plus a Subdivision Surface one. The stacking order can be changed in any time, which is something that might be interesting to experiment with to see which one gives best results.
+
+### The Multiresolution Modifier alternative WIP.
+
