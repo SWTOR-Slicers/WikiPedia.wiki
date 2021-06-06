@@ -156,7 +156,7 @@ Some tips regarding its usage:
 
 * As with any other Modifier, you can add, disable, or delete a SDS Modifier any time without altering the original model.
 
-* The SDS process produces a tiny shrinkage in the models it is applied to (as they weren't built with SDS in mind). The really most noticeable effect is a slight, _seductive_ 😏 parting of the lips that can be compensated through posing of the facial bones.
+* The SDS process produces a tiny shrinkage in the models it is applied to (as they weren't built with SDS in mind). The really most noticeable effect is a slight, _seductive_ 😏 parting of the lips that can be compensated through posing of the facial bones. Where the shrinkage could be a bit of a bother is in the case of Zabrak horns, as their sitting on top of the scalp isn't that terribly precise to begin with and the SDS could make some of their bases show a gap from certain angles.
 
 * Something to take into account when playing with Modifiers is that their stacking order can be changed any time. It's easy to have all objects in a character using an Armature Modifier (the result of parenting to an skeleton) plus a Displace or a Solidify one, plus a Subdivision Surface one. The stacking order can be changed at any time, which is something that might be interesting to experiment with to see which one gives best results.
 
