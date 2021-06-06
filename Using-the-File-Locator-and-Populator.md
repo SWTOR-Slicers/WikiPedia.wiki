@@ -2,7 +2,7 @@ The [**File Locator and Populator Tool**](https://github.com/SWTOR-Slicers/File-
 
 As Windows lacks a Python language interpreter by default, you'll probably need to install one. You can get the latest version, for free, from either the [**Microsoft Store**](https://www.microsoft.com/en-us/p/python-39/9p7qfqmjrfp7?cid=msft_web_chart&activetab=pivot:overviewtab) or from the [**Python Software Foundation**](https://python.org/).
 
-If during the installation process a checkbox appears saying "Add Python to PATH" or similar, make sure to tick it: it turns Windows able to launch Python through the command line. For that to make effect we'll need to reboot Windows after the installation.
+If during the installation process a checkbox appears saying "Add Python to PATH" or similar, make sure to tick it: it turns Windows able to launch Python through the command line. For that to make effect **we'll need to reboot Windows after the installation**.
 
 ![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/installing_python_10.png)
 
