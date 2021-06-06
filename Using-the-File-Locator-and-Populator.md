@@ -27,10 +27,10 @@ Next, you are going to want to open the file locator folder, and open the config
 
 ### Step 3
 Now that you have opened it, you are going to want to set the path to 2 things:
-1. Your asset extraction folder's "resources" subfolder (Haven't extracted the game assets yet? check out [this](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets) guide).
+1. Your asset extraction folder's "resources" subfolder (Haven't extracted the game assets yet? check out [this](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets) guide): the path must end with `\\resources\\`.
 2. Your toon folder (it's the folder you downloaded from the character designer).
 
-The double backslashes as subdirectory separators are required (they are a peculiarity of the .json format). If you are copy-pasting the folders' paths, make sure to convert every single backslash to double ones. Also, make sure to preserve the final ones, too. Use the following example as a guide:
+**The double backslashes as subdirectory separators are required** (they are a peculiarity of the .json format). If you are copy-pasting the folders' paths, make sure to convert every single backslash to double ones. Also, make sure to preserve the final ones, too. Use the following example as a guide:
 
 ![Step 3.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_3.png)
 
