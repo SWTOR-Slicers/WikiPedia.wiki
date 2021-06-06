@@ -49,7 +49,7 @@ give it a few seconds (it's very fast!), and u will see this:
 ![Step 5-2.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_5_2.png)
 
 
-and now your done! go into your toon folder, and under assets -> model -> slot you should find models, and under assets -> material-> slot you should find materials! Happy modeling!
+and now your done! go into your toon folder, and under `assets > model > slot` you should find models, and under `assets > material> slot` you should find materials! Happy modeling!
 
 Have more questions? join our [Discord](https://discord.gg/XfHFjSN)
 
