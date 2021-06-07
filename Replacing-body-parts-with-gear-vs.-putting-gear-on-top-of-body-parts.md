@@ -172,9 +172,9 @@ A logical limitation of the Multiresolution Modifier (commonly known as "Multire
 
 ## Using Sculpt Mode while preserving reversibility (WIP).
 
-Sculpt Mode comes in handy for both minor and major adjustments: from correcting a pesky interpenetration between the body and a piece of clothing where we'd rather don't displace or solidify the clothes any more (because they would look too oversized) to making a cape flow dreamily as if facing the wind without caring for adding bones and making a simulation.
+[Sculpt Mode](https://docs.blender.org/manual/en/latest/sculpt_paint/sculpting/introduction.html) comes in handy for both minor and major adjustments: from correcting a pesky interpenetration between the body and a piece of clothing where we'd rather don't displace or solidify the clothes any more (because they would look too oversized) to making a cape flow dreamily as if facing the wind without caring for adding bones and making a simulation.
 
-The use of Blender's Sculpt Mode implies making changes to the actual meshes, but those changes can be done in a manner so that they are both controllable and reversible at the touch of a slider.
+Blender's Sculpt Mode can be used in a "non-destructive" manner through its [**Shape Key**](https://docs.blender.org/manual/en/latest/animation/shape_keys/introduction.html) feature, making our adjustments controllable and reversible at the touch of a slider.
 
 # Some "low-hanging fruit"-type examples (WIP):
 
