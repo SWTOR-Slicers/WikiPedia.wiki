@@ -9,7 +9,7 @@
 * [Tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-tools)
 * [Extracting SWTOR assets with EasyMYP (required).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets)
 * Viewing and converting assets with Noesis (optional).
-* [Locating Assets Automatically:](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically)
+* [**Locating Assets Automatically:**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically)
   1. [Using TORCommunity's Character Designer.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
   2. [Using its complementary File Locator and Populator PC tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-the-File-Locator-and-Populator)
   3. [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
@@ -25,11 +25,13 @@
 ### Assembling the Assets
 #### In Blender: 
 * Overview.
-* [Importing Objects and Assigning Materials.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
+* Assembling the assets automatically.
+* [Assembling the assets manually.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
 * Posing Characters.
   * [Binding a character to a posing skeleton.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
   * Forward Kinematics (FK).
   * Inverse Kinematics (IK).
+  * Applying SWTOR animations.
 * Lighting.
 * ["Baking" the Models to Export them to other Apps.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/"Baking"-the-models-to-export-them-to-other-apps)
 * [Tips and Tricks.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Blender-and-SWTOR:-Tips-and-Tricks)
