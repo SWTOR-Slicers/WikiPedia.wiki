@@ -160,7 +160,9 @@ Some tips regarding its usage:
 
     Where the shrinkage could be a bit of a bother is in the case of Zabrak horns, as their sitting on top of the scalp isn't that terribly precise to begin with: the Subdivided head's shrinkage could produce a gap between the head and the horns' bases, visible from certain angles, that one would need to correct manually (moving some horns a little, etc.).
 
-* Something to take into account when playing with Modifiers is that their stacking order can be changed any time. It's easy to have all objects in a character using an Armature Modifier (the result of parenting to an skeleton) plus a Displace or a Solidify one, plus a Subdivision Surface one. The stacking order can be changed at any time, which is something that might be interesting to experiment with to see which one gives best results.
+* Something to take into account when playing with Modifiers is that their stacking order can be changed any time. It's easy to have all objects in a character using an Armature Modifier (the result of parenting to an skeleton) plus a Displace or a Solidify one, plus a Subdivision Surface one. Changing their order is something that might be interesting to experiment with to see which one gives best results. For example, the Armature Modifier might give more natural posing results if it was last in the stack, affecting a subdivided mesh that provides with a denser polygon surface. Or not.
+
+  (When playing with the stacking order is best to set it the same for matching body and armor parts so that they obey the skeleton's pose in the same manner and save us from having to correct mismatches)
 
 * If applying some sculpting to the models, we have to take into account that we'll actually be working on the unsubdivided model, even if the Modifier shows us the subdivided results while we are sculpting. If we want to be able to sculpt the subdivided model because of the extra polygonal resolution, we can use the [Multiresolution Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/multiresolution.html) instead of the Subdivision Surface one.
 
