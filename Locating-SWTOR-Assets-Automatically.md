@@ -18,7 +18,7 @@ The typical process would be:
 
 4. Then we use this [Python script](https://github.com/SWTOR-Extractors-Modders-Dataminers/File-Locator-and-Populator) (editing its configuration file to point it at both the results of the EasyMYP extraction and the uncompressed .zip file) so that it reads the .json files and copies the specific assets for that character to the subfolders.
 
-5. Finally, if we are using [Blender](https://www.blender.org/) as the app where to assemble the assets, we can have its [SWTOR Granny2 import/export add-on](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x), published in this Github, to do it for us! By importing a specific .json file in the now populated folder, the add-on will read the data there and auto-assemble and texture the character.
+5. Finally, if we are using [Blender](https://www.blender.org/) as the app where to assemble the assets, we can have our [SWTOR Granny2 import/export add-on](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x), published in this Github, to do it for us! By importing a specific .json file in the now populated folder, the add-on will read the data there and auto-assemble and texture the character.
 
 **UPDATE**: there is a new tool being coded that will unify EasyMYP's asset extraction and the Python script's collecting processes into a single app with a comfier graphic user interface. So, watch this space 🙂 .
 
