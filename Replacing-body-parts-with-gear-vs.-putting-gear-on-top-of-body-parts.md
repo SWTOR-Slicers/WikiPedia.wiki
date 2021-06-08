@@ -102,7 +102,7 @@ Applying the materials is straightforward: the only difference between the naked
 
 ## Binding for posing and animation.
 
-[Binding both our character's body and their armor to a skeleton](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton) at once is not problem at all. We can simply select all body and armor parts at once and parent them to the skeleton. It'll just work.
+[Binding both our character's joined, single object body and their armor to a skeleton](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton) at once is not problem at all. We can simply select all body and armor parts at once and parent them to the skeleton. It'll just work.
 
 Remember: parenting to a skeleton it's not an irreversible process, so, we can do it all at once, or some parts now and others later. Same with unparenting.
 
