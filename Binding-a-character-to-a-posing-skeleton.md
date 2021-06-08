@@ -28,7 +28,7 @@ Creature skeletons demand a bit of extra effort, as creatures of a same type reu
 
 ## Binding the objects to the skeleton.
 
-Let's suppose we have Lord Scourge, a Body Type 3 NPC, so, the skeleton is "bmnnew_skeleton.gr2".
+Let's suppose we have Lord Scourge, a Body Type 3 NPC, so, the skeleton is "bmsnew_skeleton.gr2".
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_005.png)
 
