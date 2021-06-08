@@ -8,7 +8,7 @@ One of the virtues of the [**.gr2 import/export add-on**](https://github.com/SWT
 
 ## Skeletons in the `spec` closet.
 
-If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its player [**Character Designer**](https://torcommunity.com/tools/character-designer) or its [**database of NPCs**](https://torcommunity.com/database/search/npc)), we won't need to search for the skeletons manually: they export the skeletons' name and path as a "skeleton.json" file, which the [File Locator and Populator](https://github.com/SWTOR-Extractors-Modders-Dataminers/File-Locator-and-Populator) will collect for us. Still, it's interesting to know where things are.
+If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its player [**Character Designer**](https://torcommunity.com/tools/character-designer) or its [**database of NPCs**](https://torcommunity.com/database/search/npc)), we won't need to search for the skeletons manually: they export the skeletons' name and path as a "skeleton.json" file. Still, it's interesting to know where things are.
 
 The game's skeletons are stored in `resources > art > dynamic > spec` as .gr2 object files. There we can find skeletons for all the diverse types of characters in the game (humanoids, big arm-little legs bipeds, cuadrupeds, etc.), mechanical contraptions (doors, elevator platforms, ships' moving parts, etc.), and other types of objects.
 
