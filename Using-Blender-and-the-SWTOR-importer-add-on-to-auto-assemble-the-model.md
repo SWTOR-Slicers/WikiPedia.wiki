@@ -5,3 +5,11 @@ Now that we have the character's folder filled with the assets we need (meshes a
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_10.png)
 
 Make sure of choosing the "paths.json" file instead of the "IMPORT_THIS.json" one. The latter is meant to be imported by TORCommunity.com's Character Designer as a means to reload the character for further modification, instead.
+
+### Binding the model to an animating skeleton.
+
+At this time, the .json importer won't bind the assembled model to a posing skeleton. Until that feature is added, we need to do that manually, which is a very easy operation, hardly a few clicks away.
+
+First of all, we'll have to collect the skeleton object. For that, we need to open the "skeleton.json" file (next to where the "paths.json" one was) in a text editor (for example, Windows' Notepad), see the file path written there (it's relative to the EasyMYP extraction's "resources" subfolder's insides), locate the file, and import it with the .gr2 import option. It'll show up as a series of dots around the character (some of them fairly away from them. Don't worry, that's normal).
+
+Once you have it in there, you can follow this guide to attach the character's objects to it: [**Binding a character to a posing skeleton**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton).
