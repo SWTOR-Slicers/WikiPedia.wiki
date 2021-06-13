@@ -47,7 +47,7 @@ Some hints at what's what:
 
 - Filenames containing the "\_creature\_" word: those refer to beasts, characters and others that are built as full body single meshes: say, an early Darth Malgus, an Akk dog.
  
-- Filenames starting with "swtor\_main\_area\_” and "swtor\_main\_art\_area\_”: they contain terrain and buildings’ parts: whole mountains, bridges, buildings and empty rooms; or "construction sets” involving walls, furniture, road parts, etc. It holds spaceship interiors and exteriors, too. Don't confuse them with the ones starting with "swtor\_en-us\_area\_" without the "\_art\_", as those don't contain any such asset.
+- Filenames starting with "swtor\_main\_area\_” and "swtor\_main\_art\_area\_”: they contain terrain and buildings’ parts: whole mountains, bridges, buildings and empty rooms; or "construction sets” involving walls, furniture, road parts, etc. It holds spaceship interiors and exteriors, too. Don't confuse them with the ones starting with "swtor\_en-us\_area\_" without the "\_art\_", as those are recorded dialogue and lipsync animations.
 
 - Other filenames containing the "\_art\_" word: we can find in them weapons, ships, vehicles, "farming" items (crystals, crates, etc.).
 
