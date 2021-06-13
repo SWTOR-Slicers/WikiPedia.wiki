@@ -57,15 +57,62 @@ Some hints at what's what:
 
 The rest of the stuff relates to game audio and conversations ("\_bnk\_"), animation and FX scripts ("\_anim\_"), user interface art ("\_gfx\_") such as all the Galactic Trade Network and Cartel Market images, abilities icons, maps, etc. They are quite interesting, actually, but we can omit them and save a lot of hard disk space.
 
-As a recommendation: if all you are interested in so far is extracting and assembling your player characters, the .tor files relevant to your objectives are:
+As a recommendation: if all we are interested in so far is extracting and assembling our player characters, NPCs, their weapons, the .tor files relevant to our objectives _seem to be_ these ones:
 
-* All the ones with a "\_dynamic\_" in their names.
+(Posing skeletons and animations for NPCs)
+* swtor_main_anim_creature_a_1.tor
+* swtor_main_anim_creature_b_1.tor
+* swtor_main_anim_creature_c_1.tor
+* swtor_main_anim_creature_npc_a_1.tor
+* swtor_main_anim_creature_npc_b_1.tor
 
-* The one named "swtor_main_anim_misc_1.tor".
+(Posing skeletons and animations for PCs)
+* swtor_main_anim_humanoid_bfab_1.tor
+* swtor_main_anim_humanoid_bfns_1.tor
+* swtor_main_anim_humanoid_bmaf_1.tor
+* swtor_main_anim_humanoid_bmns_1.tor
 
-* And the one named "swtor_main_art_misc_1.tor".
+(Other possible skeletons and animations)
+* swtor_main_anim_misc_1.tor
 
-The results of those ought to fill about 22 GB. of storage space.
+(NPCs' meshes and textures)
+* swtor_main_art_creature_a_1.tor
+* swtor_main_art_creature_b_1.tor
+* swtor_main_art_creature_body_type_1.tor
+* swtor_main_art_creature_c_1.tor
+* swtor_main_art_creature_npc_a_1.tor
+* swtor_main_art_creature_npc_b_1.tor
+
+(PCs's meshes and textures)
+* swtor_main_art_dynamic_boot_1.tor
+* swtor_main_art_dynamic_cape_a_1.tor
+* swtor_main_art_dynamic_cape_b_1.tor
+* swtor_main_art_dynamic_chest_1.tor
+* swtor_main_art_dynamic_chest_a_1.tor
+* swtor_main_art_dynamic_chest_b_1.tor
+* swtor_main_art_dynamic_chest_tight_1.tor
+* swtor_main_art_dynamic_chest_tight_heavy_texture_1.tor
+* swtor_main_art_dynamic_chest_tight_light_texture_1.tor
+* swtor_main_art_dynamic_chest_tight_med_texture_1.tor
+* swtor_main_art_dynamic_chest_tightskin_texture_1.tor
+* swtor_main_art_dynamic_face_a_1.tor
+* swtor_main_art_dynamic_face_b_1.tor
+* swtor_main_art_dynamic_hand_1.tor
+* swtor_main_art_dynamic_head_1.tor
+* swtor_main_art_dynamic_leg_1.tor
+* swtor_main_art_dynamic_mags_1.tor
+* swtor_main_art_dynamic_waist_1.tor
+
+(Misc. elements that oftentimes are needed, plus
+ weapons, mounts, and vehicles)
+* swtor_main_art_fx_1.tor
+* swtor_main_art_misc_1.tor
+* swtor_main_art_vehicle_1.tor
+* swtor_main_art_weapon_1.tor
+* swtor_main_art_zed_1.tor
+* swtor_main_gamedata_1.tor
+
+The results of those ought to fill about 20 GB. of storage space.
 
 (We can always add new ones later on. EasyMYP will insert their extracted contents among the others)
 
