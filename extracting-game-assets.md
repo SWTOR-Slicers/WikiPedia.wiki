@@ -59,7 +59,7 @@ The rest of the stuff relates to game audio and conversations ("\_bnk\_"), anima
 
 ***
 
-As a recommendation: if all we are interested in so far is extracting and assembling our player characters, NPCs, their weapons, the .tor files relevant to our objectives **_seem to be_** these ones:
+As a recommendation: if all we are interested in so far is extracting and assembling our player characters, NPCs, and their weapons and vehicles, the .tor files relevant to our objectives **_seem to be_** these ones:
 
 (Posing skeletons and animations for NPCs)
 * swtor_main_anim_creature_a_1.tor
