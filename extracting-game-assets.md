@@ -57,7 +57,9 @@ Some hints at what's what:
 
 The rest of the stuff relates to game audio and conversations ("\_bnk\_"), animation and FX scripts ("\_anim\_"), user interface art ("\_gfx\_") such as all the Galactic Trade Network and Cartel Market images, abilities icons, maps, etc. They are quite interesting, actually, but we can omit them and save a lot of hard disk space.
 
-As a recommendation: if all we are interested in so far is extracting and assembling our player characters, NPCs, their weapons, the .tor files relevant to our objectives _seem to be_ these ones:
+***
+
+As a recommendation: if all we are interested in so far is extracting and assembling our player characters, NPCs, their weapons, the .tor files relevant to our objectives **_seem to be_** these ones:
 
 (Posing skeletons and animations for NPCs)
 * swtor_main_anim_creature_a_1.tor
@@ -112,7 +114,9 @@ As a recommendation: if all we are interested in so far is extracting and assemb
 * swtor_main_art_zed_1.tor
 * swtor_main_gamedata_1.tor
 
-The results of those ought to fill about 20 GB. of storage space.
+***
+
+The results of those ought to fill about 20 GB. of storage space. 
 
 (We can always add new ones later on. EasyMYP will insert their extracted contents among the others)
 
