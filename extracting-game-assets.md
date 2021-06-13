@@ -116,7 +116,77 @@ As a recommendation: if all we are interested in so far is extracting and assemb
 
 ***
 
-The results of those ought to fill about 20 GB. of storage space. 
+If we want the architectural and environmental stuff, we'd need:
+
+(Objects, buildings, etc. on each planet. There's much
+cross-recycling, though)
+* swtor_main_area_alderaan_1.tor
+* swtor_main_area_balmorra_1.tor
+* swtor_main_area_belsavis_1.tor
+* swtor_main_area_belsavisdaily_1.tor
+* swtor_main_area_corellia_1.tor
+* swtor_main_area_coruscant_1.tor
+* swtor_main_area_dromund_kaas_1.tor
+* swtor_main_area_epsilon_1.tor
+* swtor_main_area_events_1.tor
+* swtor_main_area_flashpoint_a_1.tor
+* swtor_main_area_flashpoint_b_1.tor
+* swtor_main_area_hoth_1.tor
+* swtor_main_area_hutta_1.tor
+* swtor_main_area_ilum_1.tor
+* swtor_main_area_imperial_fleet_1.tor
+* swtor_main_area_korriban_1.tor
+* swtor_main_area_kotet_1.tor
+* swtor_main_area_kotfe_1.tor
+* swtor_main_area_makeb_1.tor
+* swtor_main_area_man_lobby_1.tor
+* swtor_main_area_nar_shaddaa_1.tor
+* swtor_main_area_nonplayable_1.tor
+* swtor_main_area_onslaught_1.tor
+* swtor_main_area_open_worlds_1.tor
+* swtor_main_area_ord_mantell_1.tor
+* swtor_main_area_playership_1.tor
+* swtor_main_area_pvp_1.tor
+* swtor_main_area_quesh_1.tor
+* swtor_main_area_raid_1.tor
+* swtor_main_area_republic_fleet_1.tor
+* swtor_main_area_rishi_1.tor
+* swtor_main_area_space_1.tor
+* swtor_main_area_stronghold_1.tor
+* swtor_main_area_taris_1.tor
+* swtor_main_area_tatooine_1.tor
+* swtor_main_area_tython_1.tor
+* swtor_main_area_voss_1.tor
+* swtor_main_area_yavin_1.tor
+* swtor_main_area_zed_1.tor
+* swtor_main_area_ziost_1.tor
+
+(previous material's arrangement data)
+* swtor_main_areadat_1.tor
+* swtor_main_areadat_b_1.tor
+* swtor_main_areadat_c_1.tor
+* swtor_main_areadat_epsilon_1.tor
+
+(Generic objects, buildings, etc.)
+* swtor_main_art_area_all_arch_a_1.tor
+* swtor_main_art_area_all_arch_b_1.tor
+* swtor_main_art_area_all_item_1.tor
+* swtor_main_art_area_bothawui_1.tor
+* swtor_main_art_area_strongholds_1.tor
+
+(Misc. elements that oftentimes are needed, plus
+ weapons, mounts, and vehicles)
+* swtor_main_art_decoration_frames_1.tor
+* swtor_main_art_fx_1.tor
+* swtor_main_art_harvesting_1.tor
+* swtor_main_art_misc_1.tor
+* swtor_main_art_space_combat_1.tor
+* swtor_main_art_spvp_1.tor
+* swtor_main_art_vehicle_1.tor
+* swtor_main_art_zed_1.tor
+* swtor_main_gamedata_1.tor
+
+***
 
 (We can always add new ones later on. EasyMYP will insert their extracted contents among the others)
 
