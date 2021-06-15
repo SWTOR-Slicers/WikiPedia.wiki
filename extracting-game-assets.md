@@ -74,7 +74,7 @@ As a recommendation: if all we are interested in so far is extracting and assemb
 * swtor_main_anim_humanoid_bmaf_1.tor
 * swtor_main_anim_humanoid_bmns_1.tor
 
-(Other possible skeletons and animations)
+(Other skeletons and animations)
 * swtor_main_anim_misc_1.tor
 
 (Single mesh NPCs' meshes and textures)
