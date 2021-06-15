@@ -61,14 +61,14 @@ The rest of the stuff relates to game audio and conversations ("\_bnk\_"), anima
 
 As a recommendation: if all we are interested in so far is extracting and assembling our player characters, NPCs, and their weapons and vehicles, the .tor files relevant to our objectives **_seem to be_** all these ones:
 
-(Posing skeletons and animations for NPCs)
+(Posing skeletons and animations for single mesh NPCs)
 * swtor_main_anim_creature_a_1.tor
 * swtor_main_anim_creature_b_1.tor
 * swtor_main_anim_creature_c_1.tor
 * swtor_main_anim_creature_npc_a_1.tor
 * swtor_main_anim_creature_npc_b_1.tor
 
-(Posing skeletons and animations for PCs)
+(Posing skeletons and animations for PCs and NPCs)
 * swtor_main_anim_humanoid_bfab_1.tor
 * swtor_main_anim_humanoid_bfns_1.tor
 * swtor_main_anim_humanoid_bmaf_1.tor
@@ -77,7 +77,7 @@ As a recommendation: if all we are interested in so far is extracting and assemb
 (Other possible skeletons and animations)
 * swtor_main_anim_misc_1.tor
 
-(Single mesh-NPCs' meshes and textures)
+(Single mesh NPCs' meshes and textures)
 * swtor_main_art_creature_a_1.tor
 * swtor_main_art_creature_b_1.tor
 * swtor_main_art_creature_body_type_1.tor
