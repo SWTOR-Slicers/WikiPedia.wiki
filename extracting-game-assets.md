@@ -77,7 +77,7 @@ As a recommendation: if all we are interested in so far is extracting and assemb
 (Other possible skeletons and animations)
 * swtor_main_anim_misc_1.tor
 
-(NPCs' meshes and textures)
+(Single mesh-NPCs' meshes and textures)
 * swtor_main_art_creature_a_1.tor
 * swtor_main_art_creature_b_1.tor
 * swtor_main_art_creature_body_type_1.tor
@@ -85,7 +85,7 @@ As a recommendation: if all we are interested in so far is extracting and assemb
 * swtor_main_art_creature_npc_a_1.tor
 * swtor_main_art_creature_npc_b_1.tor
 
-(PCs's meshes and textures)
+(PCs and NPCs' meshes and textures)
 * swtor_main_art_dynamic_boot_1.tor
 * swtor_main_art_dynamic_cape_a_1.tor
 * swtor_main_art_dynamic_cape_b_1.tor
