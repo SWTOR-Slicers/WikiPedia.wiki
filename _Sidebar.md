@@ -26,7 +26,7 @@
 #### In Blender: 
 * Overview.
 * [Assembling the assets automatically.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-the-assets-automatically-in-Blender)
-* [Assembling the assets manually.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
+* [Assembling the assets manually: Importing Objects and Assigning Materials in Blender](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
 * Posing Characters.
   * [Binding a character to a posing skeleton.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
   * Forward Kinematics (FK).
