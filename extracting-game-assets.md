@@ -4,7 +4,7 @@ EasyMYP is a game assets extracting tool. There is a specific SWTOR-compatible v
 
 EasyMYP can be downloaded from this GitHub's repositories **[here](https://github.com/SWTOR-Slicers/EasyMYP)** or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP **[here](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing)**.
 
-To be of use, we'll need to download the most current hashes file (a file holding the list of currently identified game objects and their IDs) from [here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT). *hashes\_filename.zip* is the one meant for EasyMYP. Decompress the .zip file to get the *hashes\_filename.txt* file.
+To be of use, we'll need to download the most current hashes file (a file holding the list of currently identified game objects and their IDs) from [**here**](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT). *hashes\_filename.zip* is the one meant for EasyMYP. Decompress the .zip file to get the *hashes\_filename.txt* file.
 
 <img align="left" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/easymyp/easymyp_guide_010.png">
 
