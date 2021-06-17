@@ -1,7 +1,7 @@
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/other/gdc-2011/gdc2011_cover.jpg)
 
 
-This is a GDC 2011 presentation by BioWare's Ben Cloward (Senior Technical Artist) and Aaron Otstott (Senior Software Engineer), where they describe the concept art-like, "stylized realism" that was set as a goal for SWTOR's graphic style, opposite to the usual aim for photorealism, and how it was achieved. They discuss the implementation via shaders and other methods of techniques such as gradient lighting, rim lighting, depth of field, automatic camera and light positioning, etc., several of which are being or have been implemented by the SWTOR Slicers team in tools like TORCommunity.com's Character Designer, Unreal and Blender shaders, etc.
+This is a Game Developers Conference 2011 presentation by BioWare's Ben Cloward (Senior Technical Artist) and Aaron Otstott (Senior Software Engineer), where they describe the concept art-like, "stylized realism" that was set as a goal for SWTOR's graphic style, opposite to the usual aim for photorealism, and how it was achieved. They discuss the implementation via shaders and other methods of techniques such as gradient lighting, rim lighting, depth of field, automatic camera and light positioning, etc., several of which are being or have been implemented by the SWTOR Slicers team in tools like TORCommunity.com's Character Designer, Unreal and Blender shaders, etc.
 
 The [**recording of the presentation**](https://www.gdcvault.com/play/1014360/Cinematic-Character-Lighting-in-STAR) is 59 minutes-long (48 minutes of actual presentation plus Q&A).
 
