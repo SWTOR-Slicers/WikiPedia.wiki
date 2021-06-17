@@ -57,4 +57,16 @@
 * [A look at SWTOR's Materials and Texture Files.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
 
 ### Other Resources
-* [Game Developers Conference 2011: Cinematic Character Lighting in SWTOR.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GDC-2011:-Cinematic-Character-Lighting-in-SWTOR)
+* [GDC 2011: Cinematic Character Lighting in SWTOR.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GDC-2011:-Cinematic-Character-Lighting-in-SWTOR)
+* [GDC 2010: Automated Emotion: Facial Animation in Star Wars: The Old Republic.](https://www.gdcvault.com/play/1012256/Automated-Emotion-Facial-Animation-in)
+* [GDC 2013: Designing a Live MMORPG: The First Year of Star Wars: The Old Republic.](https://www.gdcvault.com/play/1017805/Designing-a-Live-MMORPG-The)
+* [GDC 2012: Behind the Curtain: Using MMO Game Systems to Tell Bioware Stories.](https://www.gdcvault.com/play/1016553/Behind-the-Curtain-Using-MMO)
+* [GDC 2011: Rapid MMO Content Iteration and Validation with Spatial Analysis in Star Wars: The Old Republic.](https://www.gdcvault.com/play/1015049/Rapid-MMO-Content-Iteration-and)
+* [GDC 2004: Creating a Monster RPG: The Light and the Dark Side of Development on Star Wars: Knights of the Old Republic.](https://www.gdcvault.com/play/1013572/Creating-a-Monster-RPG-The)
+
+
+
+* [GDC 2012: Building the Scalable Platform for SWTOR.](https://www.gdcvault.com/play/1016620/Building-the-Scalable-Platform-for)
+* [GDC 2012: Creating A True Competitor in the AAA MMO Space.](https://www.gdcvault.com/play/1016226/There-is-Another-Darth-Vader)
+* [GDC 2010: The Old Republic's Object Model Pipeline.](https://www.gdcvault.com/play/1012713/The-Old-Republic-s-Object)
+* [GDC 2012: Embracing the Paradigm Shift: Converting a Premium Team to an (Enthusiastic!) Freemium Team.](https://www.gdcvault.com/play/1021954/Embracing-the-Paradigm-Shift-Converting)
