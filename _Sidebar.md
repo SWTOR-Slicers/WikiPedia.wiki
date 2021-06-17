@@ -57,4 +57,4 @@
 * [A look at SWTOR's Materials and Texture Files.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
 
 ### Other Resources
-* [Game Developers Conference 2011: Cinematic Character Lighting in SWTOR.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Game-Developers-Conference-2011:-Cinematic-Character-Lighting-in-SWTOR)
+* [Game Developers Conference 2011: Cinematic Character Lighting in SWTOR.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GDC-2011:-Cinematic-Character-Lighting-in-SWTOR)
