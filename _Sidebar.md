@@ -8,7 +8,7 @@
 * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-overview)
 * [Tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-tools)
   * **Slicers GUI: new unified tool for extracting, viewing and converting SWTOR assets** (WIP).
-    * Installation.
+    * [Installation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation)
     * Extracting 3D assets.
     * Extracting User Interface assets.
     * Extracting sound assets.
