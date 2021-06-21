@@ -61,7 +61,8 @@ So, knowing that, let's see what the installer is asking us for:
 
   `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
 
-  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_090.png)
+  |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_090.png)|
+  |-
 
   If we installed the game through Steam, the default location is:
 
