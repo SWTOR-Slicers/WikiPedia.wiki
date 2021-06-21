@@ -1,4 +1,4 @@
-## Slicers GUI's _Installation of Terror_
+## Slicers GUI's _Installation of Terror._
 
 Downloading and installing the Slicers GUI tool is a bit scary an experience, because in this computer security-conscious world we live in it means watching a few intimidating security warning screens popping up which we can't evade because the only way to avoid them is _paying_: the security certificates Microsoft and others provide to validate apps as coming from a known developer are just too expensive for us.
 
@@ -39,4 +39,38 @@ Okay, that feels a little ominous, and leaves us apparently stuck, with no optio
 
 Now we'll see a fancy animation for a few seconds (the installer takes a little while) and then an initial setup screen appears. Before filling it in, we need to consider a few things.
 
-## Setting up
+## Setting up.
+
+SWTOR stores its assets in an "Assets" folder that contains a series of rather big `.tor` files with fairly descriptive names. Sadly, we have no means to easily and quickly find and extract individual files from inside a `.tor` file. The only practical way to work is to select the ones that are relevant to what we want to do (assemble a player character, assemble a location of the game, extract the game music and sound effects, etc.), extract everything from them, and keep the results around.
+
+And that's the issue: the results, depending on what we want, could fill up from 20 to 80 GigaBytes of storage space! That can be a lot, especially in this era of affordable laptops that top out at 256 GB. If we are very constrained, we might have to consider using external storage (a big USB thumbdrive or a small external HD, etc.)
+
+So, knowing that, let's see what the installer is asking us for:
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_080.png)
+
+* **Resources Folder:**
+
+  The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.text` (the file containing the list of known, identified game assets, that we typically update as the game does), etc. **WARNING: the game won't create a folder where to put its stuff, so we better create one**. Say, "Slicers GUI" 😛 .
+
+  We can put that wherever we want. For example, on the Desktop.
+
+* **Assets Folder:**
+
+  The second thing it asks us is the location of SWTOR's "Assets" folder. If we used Swtor.Com's installer to install the game, it typically is at:
+
+  `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
+
+  If we installed the game through Steam, the default location is:
+
+  `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
+
+  (This setting can be changed afterwards)
+
+* **Output Folder:**
+
+  Finally, it asks us where the result of our extracting and converting activities (that biggie .tor files extraction, sound and 3D file conversions, etc.) will be placed. As explained, the worst case scenario (extracting _just everything_) means around 80 GBs, and then we might want to have some spare space for additional stuff.
+
+  This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.
+
+  WARNING: don't select the same folder used to hold the app's own files. The reason is that, so far, the only way we have to update it is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there we would lose the extracted assets and would have to extract them again.
