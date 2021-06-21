@@ -45,7 +45,7 @@ SWTOR stores its assets in an "Assets" folder that contains a series of rather b
 
 And that's the issue: the results, depending on what we want, could fill up from 20 to 80 GigaBytes of storage space! That can be a lot, especially in this era of affordable laptops that top out at 256 GB. If we are very constrained, we might have to consider using external storage (a big USB thumbdrive or a small external HD, etc.)
 
-So, knowing that, let's see what the installer is asking us for:
+So, knowing that, let's see what the installer is asking us for (it shows tooltips if we hover over the labels and fields, by the way):
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_080.png)
 
@@ -77,3 +77,11 @@ So, knowing that, let's see what the installer is asking us for:
   This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.
 
   WARNING: don't select the same folder used to hold the app's own files. The reason is that, so far, the only way we have to update it is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there we would lose the extracted assets and would have to extract them again.
+
+After we have selected the locations for everything, the installer will put what we needs in the app folder we selected and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_100.png)
+
+As we can see, it's an all-in-one kind of affair, with a few features already working and others pending implementation. It shows the working directories that are susceptible to change, as aforementioned, and another that is meant to point to game character folders exported by **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** or by its database's 3D viewer.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_110.png)
