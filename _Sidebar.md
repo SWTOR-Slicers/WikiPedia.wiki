@@ -11,7 +11,7 @@
     * [Installation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation)
     * Extracting 3D assets.
     * Extracting User Interface assets.
-    * Extracting sound assets.
+    * Extracting and converting sound assets.
   * [Extracting SWTOR assets with EasyMYP (required).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets)
   * Viewing and converting assets with Noesis (optional).
 * [**Locating Assets Automatically:**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically)
