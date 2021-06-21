@@ -7,8 +7,9 @@
 ### Extracting Assets
 * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-overview)
 * [Tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-tools)
-* [Extracting SWTOR assets with EasyMYP (required).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets)
-* Viewing and converting assets with Noesis (optional).
+  * **Slicers GUI: new unified tool for extracting, viewing and converting SWTOR assets**.
+  * [Extracting SWTOR assets with EasyMYP (required).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets)
+  * Viewing and converting assets with Noesis (optional).
 * [**Locating Assets Automatically:**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically)
   1. [Using TORCommunity's Character Designer.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
   2. [Using its complementary File Locator and Populator PC tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-the-File-Locator-and-Populator)
