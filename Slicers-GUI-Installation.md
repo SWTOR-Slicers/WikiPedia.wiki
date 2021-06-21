@@ -4,12 +4,12 @@ Downloading and installing the Slicers GUI tool is a bit scary an experience, be
 
 So, we'll walk through the process to show what comes up in that regard.
 
-As with the rest of our tools, the Slicers GUI is available as this repository [in our GitHub](https://github.com/SWTOR-Slicers):
+As with the rest of our tools, the Slicers GUI is available at this repository [in our GitHub](https://github.com/SWTOR-Slicers):
 
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_010.png)|
 |-
 
-Inside it, we see the usual repository page containing the tool's source code and a description. Instead of downloading that code, we need to use the link in the description, that leads to a Google Drive installer file (it's too big to be hosted by GitHub, so…):
+Inside it, we see the usual repository page containing the tool's source code and a description. Instead of downloading that code, we need to use the link in the description, that leads to an installer file hosted by Google Drive (it's too big to be hosted by GitHub, so…):
 
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_020.png)|
 |-
@@ -53,30 +53,30 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.text` (the file containing the list of known, identified game assets, that we typically update as the game does), etc. **WARNING: the game won't create a folder where to put its stuff, so we better create one**. Say, "Slicers GUI" 😛 .
 
-  We can put that wherever we want. For example, on the Desktop.
+  We can put that wherever we want. For example, on the Desktop, but we can't change it without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.
 
 * **Assets Folder:**
 
-  The second thing it asks us is the location of SWTOR's "Assets" folder. If we used Swtor.Com's installer to install the game, it typically is at:
+  The second thing it asks us is the location of SWTOR's "Assets" folder. If we used **swtor.com**'s installer to install the game, it typically is at:
 
   `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
 
   |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_090.png)|
   |-
 
-  If we installed the game through Steam, the default location is:
+  If we installed the game through **Steam**, the default location is:
 
   `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
 
-  (This setting can be changed afterwards)
+  This setting can be changed afterwards (for example, to point at the assets of a SWTOR's Public Test Server download).
 
 * **Output Folder:**
 
-  Finally, it asks us where the result of our extracting and converting activities (that biggie .tor files extraction, sound and 3D file conversions, etc.) will be placed. As explained, the worst case scenario (extracting _just everything_) means around 80 GBs, and then we might want to have some spare space for additional stuff.
+  Finally, it asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, the worst case scenario (extracting _just everything_) means around 80 GBs, and then we might want to have some spare space for additional stuff.
 
   This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.
 
-  WARNING: don't select the same folder used to hold the app's own files. The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
+  **WARNING: don't select the same folder used to hold the app's own files**. The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
 
 After we have selected the locations for everything, the installer will put what we needs in the app folder we selected and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
 
