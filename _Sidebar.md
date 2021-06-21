@@ -9,10 +9,10 @@
 * [Tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-tools)
   * **Slicers GUI: new unified tool for extracting, viewing and converting SWTOR assets** (WIP).
     * [Installation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation)
-    * Extracting SWTOR's different types of game assets.
-    * Viewing and converting extracted 3D and sound assets.
-  * [Extracting SWTOR assets with EasyMYP (required).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets)
-  * Viewing and converting assets with Noesis (optional).
+    * Extracting SWTOR's assets.
+    * Viewing and converting extracted assets.
+  * [Extracting SWTOR's assets with EasyMYP (required).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets)
+  * Viewing and converting extracted assets with Noesis (optional).
 * [**Locating Assets Automatically:**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically)
   1. [Using TORCommunity's Character Designer.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
   2. [Using its complementary File Locator and Populator PC tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-the-File-Locator-and-Populator)
