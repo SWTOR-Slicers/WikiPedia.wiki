@@ -76,7 +76,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.
 
-  WARNING: don't select the same folder used to hold the app's own files. The reason is that, so far, the only way we have to update it is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there we would lose the extracted assets and would have to extract them again.
+  WARNING: don't select the same folder used to hold the app's own files. The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
 
 After we have selected the locations for everything, the installer will put what we needs in the app folder we selected and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
 
