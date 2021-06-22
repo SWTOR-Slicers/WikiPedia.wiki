@@ -10,7 +10,7 @@ Make sure of choosing the "paths.json" file instead of the "IMPORT_THIS.json" on
 
 (The latter is meant to be imported by TORCommunity.com's Character Designer as a means to reload the character for further modification, instead)
 
-After a few seconds, the character will appear, assembled and textured.
+After a few seconds, the character will appear, assembled and textured. They'll show up very tiny, as if a tenth of their "real world" measurements, so, we'll have to zoom in or do a Fit To View to fully appreciate the results.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_30.jpg)
 
