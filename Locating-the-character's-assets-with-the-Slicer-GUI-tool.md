@@ -8,13 +8,15 @@ So, we make sure that the Slicers GUI's Output Folder points to **the folder con
 
 And we point the Data Folder to the unzipped character folder exported by [**TORCommunity.com's Character Designer**](https://torcommunity.com/tools/character-designer) (or by TORCommunity.com's database of NPC's 3D viewer).
 
+Then we press the Locate button and wait for a few seconds (it's very fast!).
+
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_010.png)
 
-Then we press the Locate button and wait for a few seconds (it's very fast!).
+The Slicers GUI's log panel tells us that the job is finished. 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_020.png)
 
-The Slicers GUI's log panel tells us that the job is finished. How to check that it worked? Simple: the contents of the character's folder should have changed from a few KiloBytes to several MegaBytes.
+How to check that it worked? Simple: the contents of the character's folder should have changed from a few KiloBytes to several MegaBytes.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_030.png)
 
