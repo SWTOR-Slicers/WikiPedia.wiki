@@ -4,7 +4,11 @@ Now that we have the character's folder filled with the assets we need (meshes a
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_10.png)
 
-Make sure of choosing the "paths.json" file instead of the "IMPORT_THIS.json" one. The latter is meant to be imported by TORCommunity.com's Character Designer as a means to reload the character for further modification, instead.
+Make sure of choosing the "paths.json" file instead of the "IMPORT_THIS.json" one.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_20.png)
+
+(The latter is meant to be imported by TORCommunity.com's Character Designer as a means to reload the character for further modification, instead)
 
 ### Binding the model to an animating skeleton.
 
