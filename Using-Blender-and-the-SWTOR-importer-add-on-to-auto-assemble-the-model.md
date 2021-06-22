@@ -10,6 +10,11 @@ Make sure of choosing the "paths.json" file instead of the "IMPORT_THIS.json" on
 
 (The latter is meant to be imported by TORCommunity.com's Character Designer as a means to reload the character for further modification, instead)
 
+After a few seconds, the character will appear, assembled and textured.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_30.jpg)
+
+
 ### Binding the model to an animating skeleton.
 
 At this time, the .json importer won't bind the assembled model to a posing skeleton. Until that feature is added, we need to do that manually, which is a very easy operation, hardly a few clicks away.
