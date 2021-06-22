@@ -10,15 +10,15 @@ And we point the Data Folder to the unzipped character folder exported by [**TOR
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_010.png)
 
-Then we press the Locate button, wait for a few seconds (it's very fast!) and see that the Slicers GUI's log panel shows that the job is finished.
+Then we press the Locate button and wait for a few seconds (it's very fast!).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_020.png)
 
-How to know that it worked? Simple: the contents of the character's folder should have changed from a few KiloBytes to several MegaBytes.
+The Slicers GUI's log panel tells us that the job is finished. How to check that it worked? Simple: the contents of the character's folder should have changed from a few KiloBytes to several MegaBytes.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_030.png)
 
-Also, we can dive into the folders and see their contents, filled now with .gr2 meshes, .dds textures, and .mat xml files.
+Also, we can dive into the folders and see their contents, filled now with `.gr2` meshes, `.dds` textures, and `.mat` xml files.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_040.png)
 
