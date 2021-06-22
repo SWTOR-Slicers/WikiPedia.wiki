@@ -12,7 +12,7 @@ There is an online tool, [**TORCommunity.com's Character Designer**](https://tor
 
    We decompress the .zip file and place the resulting folder wherever we like. It contains an empty hierarchy of subfolders and .json files (human-readable text files) describing what they should be filled with.
 
-2. Then we use [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation), pointing it to both the collection of extracted assets and the character's folder so that it reads its .json files and copies the specific assets for that character to the subfolders. It does it in a matter of a few seconds.
+2. Then we use [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation), pointing it to both the collection of extracted assets and the character's folder, so that it reads the latter's .json files and copies the specific assets for that character to the subfolders. It does it in a matter of a few seconds.
 
 3. Finally, if we are using [**Blender**](https://www.blender.org/) as the app where to assemble the assets, we can have our [**SWTOR Granny2 import/export add-on**](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x), published in this Github, to do it for us! By importing a specific .json file in the now populated folder, the add-on will read the data there and auto-assemble and texture the character.
 
