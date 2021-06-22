@@ -22,3 +22,5 @@ How to know that it worked? Simple: the contents of the character's folder shoul
 Also, we can dive into the folders and see their contents, filled now with .gr2 meshes, .dds textures, and .mat xml files.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_040.png)
+
+## Next: [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
