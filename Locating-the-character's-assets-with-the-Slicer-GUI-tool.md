@@ -10,7 +10,6 @@ And we point the Data Folder to the unzipped character folder exported by [**TOR
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_010.png)
 
-## Next: [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
 Then we press the Locate button, wait for a few seconds (it's very fast!) and see that the Slicers GUI's log panel shows that the job is finished.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_020.png)
