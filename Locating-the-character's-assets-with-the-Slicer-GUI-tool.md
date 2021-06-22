@@ -6,10 +6,18 @@ The only requisite for this process is to have a stash of character-related extr
 
 So, we make sure that the Slicers GUI's Output Folder points to **the folder containing the extraction's "resources" folder** (not the "resources" one itself but the one containing it).
 
-And we point the Data Folder to the unzipped character folder exported by TORCommunity.com's Character Designer (or by TORCommunity.com's database of NPC's 3D viewer).
+And we point the Data Folder to the unzipped character folder exported by [**TORCommunity.com's Character Designer**](https://torcommunity.com/tools/character-designer) (or by TORCommunity.com's database of NPC's 3D viewer).
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_010.png)
 
 Then we press the Locate button, wait for a few seconds (it's very fast!) and see that the Slicers GUI's log panel shows that the job is finished.
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_020.png)
+
 How to know that it worked? Simple: the contents of the character's folder should have changed from a few KiloBytes to several MegaBytes.
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_030.png)
+
 Also, we can dive into the folders and see their contents, filled now with .gr2 meshes, .dds textures, and .mat xml files.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_040.png)
