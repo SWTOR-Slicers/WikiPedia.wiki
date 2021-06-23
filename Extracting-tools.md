@@ -8,13 +8,15 @@ For the first approach we described in the previous section (finding the relevan
 
 * **Slicers GUI** (required, mostly):
 
-    [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) is a new unified tool that intends to replace the rest of the extracting and processing tools mentioned there, such as EasyMYP (extracting), Noesis (viewing and converting), the Locator Python script (processing PC/NPC data for locating their assets), etc. It follows the spirit of PugTools, a far older all-in-one tool, and intends to achieve almost feature-parity up to where it's practical.
+    [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) is a new unified tool that intends to replace the rest of the extracting and processing tools mentioned there, such as EasyMYP (extracting), Noesis (viewing and converting), the Locator Python script (processing PC/NPC data to locate their assets), etc. It follows the spirit of PugTools, a far older all-in-one tool, and intends to achieve almost feature-parity up to where it's practical.
 
     It can be downloaded and installed following [**these instructions**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation).
 
 * **EasyMYP** for extracting the game's assets (required, though not for long):
 
     Sometimes called "TorMYP", this is a SWTOR-aware version of EasyMYP, a popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets us extract a specific file, sets of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this specific version of EasyMYP, because all variants use the same name.
+
+    It's meant to be replaced by **Slicers Tool** as soon as we solve some teething problems in that new app.
 
     EasyMYP can be downloaded from this GitHub's repositories [**here**](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP) or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP [**here**](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing).
 
