@@ -44,6 +44,8 @@ For the second approach (taking a 3D "snapshot"):
 
     This online tool simulates a combination of SWTOR's Character Creator screen and Outfit Designer panel, and lets us replicate our character and gear them with any of SWTOR's outfits, no matter if we own them in the game or not. Once done, we can export a .zip file that contains all the data necessary to collect the assets (either manually or through an script on our PCs) and adjust their materials.
 
+    ([**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) is the tool that processes that .zip file, [**automatically locating and gathering all the assets**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically))
+
     Generally speaking, with this tool we can solve our characters and armor gear without needing any other one. You can access it [**here**](https://torcommunity.com/tools/character-designer).
 
 * **NodeViewer** to manually locate reference data that EasyMYP can't extract (required-ish for non-character, non-armor stuff):
