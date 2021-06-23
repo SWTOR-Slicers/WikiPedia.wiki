@@ -35,7 +35,13 @@ So, we start by telling EasyMYP where we want to store all the extracted stuff t
 
 ## Opening and exploring the game's asset files
 
-In Windows 10 those are typically stored at C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets (now that SWTOR is being published through Steam, too, they could be stored somewhere else depending on our Steam preferences).
+In Windows 10, if installed through swtor.com's installer, those are typically stored at:
+
+`C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
+
+If installed via Steam, by default they are stored at:
+
+`C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
 
 There, we'll find a lot of files with the .tor extension and fairly informative names.
 
