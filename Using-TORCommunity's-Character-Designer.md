@@ -45,7 +45,7 @@ BioWare, evil game developer company that it undoubtly is, shuffles several of t
 
 ### Armor selector search.
 
-When adding armor to a body part slot, its selection panel accepts partial names to search for possible matches. As it remembers our last typed search between slots, by typing the beginning of an armor set once (say, "Callous", for "Callous Conqueror's Armor Set"), we only need to click on the Submit button while in each slot instead of having to retype. Depending on the body part, it'll suggest the matching piece ("Callous Conqueror's Breastplate", "Callous Conqueror's Boots", etc.).
+When adding armor to a body part slot, its selection panel accepts partial names to search for possible matches. As it remembers our last typed search between slots, by typing the beginning of an armor set once (say, "Callous", for "Callous Conqueror's Armor Set"), we only need to click on the Submit button while in each slot instead of having to retype. Depending on the body part, it'll suggest the matching piece ("Callous Conqueror's Breastplate", "Callous Conqueror's Boots", etc.). If we see that the search doesn't seem to produce anything, just in case we wait for a while before retrying: sometimes TORC's takes a bit of a hit the first time we try.
 
 ![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_70.png)
 
