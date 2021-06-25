@@ -6,7 +6,7 @@ There is an online tool, [**TORCommunity.com's Character Designer**](https://tor
 
 ## The steps:
 
-**Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in handy** (it's a task we might repeat every time BioWare adds new stuff like armor or weapons to the game). For that, we use [**EasyMYP**](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) or [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation). The process is relatively quick, but the results will fill about 20-30 GB of storage as a minimum (they can be saved or moved to secondary drives or external ones, if needed). **WARNING: for the time being, we recommend to use EasyMYP for this task, as Slicers GUI seems to have a bug in its assets extractor that we hope to solve soon.**
+**Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in handy** (it's a task we might repeat every time BioWare adds new stuff like armor or weapons to the game). For that, we use [**EasyMYP**](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) or [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation). The process is relatively quick, but the results will fill about 20-30 GB of storage as a minimum (they can be extracted to secondary drives or external ones, if needed, or moved to other devices later on). **WARNING: for the time being, we recommend to use EasyMYP for this task, as Slicers GUI seems to have a bug in its assets extractor that we hope to solve soon.**
 
 Once done that, it goes like this:
 
