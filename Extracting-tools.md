@@ -10,7 +10,7 @@ For the first approach we described in the previous section (finding the relevan
 
     [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) is a new unified tool that intends to replace the rest of the extracting and processing tools mentioned there, such as EasyMYP (extracting), Noesis (viewing and converting), the Locator Python script (processing PC/NPC data to locate their assets), etc. It follows the spirit of PugTools, a far older all-in-one tool, and intends to achieve almost feature-parity up to where it's practical.
 
-    As we go implementing the intended features we'll update this wiki to indicate how to use them and what other tools can be deprecated. For the time being, it is necessary for the [**automatic extraction and assembling of player characters in Blender**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-assets-automatically).
+    As we go implementing the intended features we'll update this wiki to indicate how to use them and what other tools can be deprecated. For the time being, it is necessary for the [**automatic extraction and assembling of player characters in Blender**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically).
 
     It can be downloaded and installed following [**these instructions**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation).
 
