@@ -4,9 +4,11 @@ There is an online tool, [**TORCommunity.com's Character Designer**](https://tor
 
 (Also, [**TORCommunity.com's database of NPCs**](https://torcommunity.com/database/search/npc) leads to pages on such **NPCs** incorporating a little 3D Viewer. Once activated, it shows the 3D model and, among others, a little disk icon that exports the same type of .zip file as the Character Designer's)
 
+## The steps:
+
 **Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in handy** (it's a task we might repeat every time BioWare adds new stuff like armor or weapons to the game). For that, we use [**EasyMYP**](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/extracting-game-assets) or [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation). The process is relatively quick, but the results will fill about 20-30 GB of storage as a minimum (they can be saved or moved to secondary drives or external ones, if needed). **WARNING: for the time being, we recommend to use EasyMYP for this task, as Slicers GUI seems to have a bug in its assets extractor that we hope to solve soon.**
 
-## The steps:
+Once done that, it goes like this:
 
 1. We go to [**TORCommunity.com's Character Designer**](https://torcommunity.com/tools/character-designer) to simulate a character with their armor and export their data (as a .zip file). Or, if we are interested in a NPC (a Darth Marr, a creature, etc.), we use [**TORCommunity.com's database**](https://torcommunity.com/database/search/npc) to find it, activate the page's 3D viewer, and click on the little disk icon to export it as a .zip.
 
