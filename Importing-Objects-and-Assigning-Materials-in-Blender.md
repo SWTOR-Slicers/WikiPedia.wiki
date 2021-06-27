@@ -1,5 +1,3 @@
-## WARNING: Blender 2.93 introduces an incompatibility with the .gr2 importer add-on. For the time being it's better to either stay on 2.92 or older, or do any SWTOR importing on 2.92 and move the results to 2.93.
-
 _**PENDING REWRITE WARNING**: the release of TORCommunity's [Character Designer](https://torcommunity.com/tools/character-designer) online tool solves the character's color data issues mentioned in this article, although they are still relevant in the case of manual asset gathering._
 
 If you followed older guides based on the use of Noesis to convert SWTOR assets to usable formats (.obj 3D files and .png image ones, tipically), be aware that we no longer need such conversions thanks to [LeeThorogood's .gr2 import/export add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender, the 3D app of choice out of both its ample capabilities and zero cost.
