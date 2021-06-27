@@ -84,6 +84,6 @@ After we have selected the locations for everything, the installer will put what
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_100.png)
 
-As we can see, it's an all-in-one kind of affair, with a few features already working and others pending implementation. It shows the working directories that are susceptible to change, as aforementioned, and another that is meant to point to game character folders exported by **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** or by its database's 3D viewer.
+As we can see, it's an all-in-one kind of affair, with a few features already working and others pending implementation. It shows the working directories that are allowed to be changed, as aforementioned, and another that is meant to point to game character folders exported by **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** or by its database's 3D viewer.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_110.png)
