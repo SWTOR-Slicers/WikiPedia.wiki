@@ -4,17 +4,17 @@ As during the app's installation we have already told it where the game's "Asset
 
 The presets are:
 
-* **All**: all assets. It fills **about 72 GB.** of storage space.
+* **`All`**: all assets. It fills **about 72 GB.** of storage space.
 
-* **Dynamic**: all assets related to Player and Non-Player Characters. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. This preset is the one used for [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), and results in **about 32 GB.** of filled storage space.
+* **`Dynamic`**: all assets related to Player and Non-Player Characters. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. This preset is the one used for [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), and results in **about 32 GB.** of filled storage space.
 
-* **Static**: all assets related to locations and environments. It shares with the "Dynamic" preset some stuff like speeders and vehicles. **About 29 GB.**
+* **`Static`**: all assets related to locations and environments. It shares with the `**Dynamic**` preset some stuff like speeders and vehicles. **About 29 GB.**
 
-    **As there are many shared assets between both the "Dynamic" and "Static" presets, extracting both sets will result in 55 GB. of filled storage** (about 6 less than expected).
+    **As there are many shared assets between both the **`Dynamic`** and **`Static`** presets, extracting both sets will result in 55 GB. of filled storage** (about 6 less than expected).
 
-* **Sound**: all music and sound effects (note that they'll require further conversion in order to become usable). **Around 5 GB.**
+* **`Sound`**: all music and sound effects (note that they'll require further conversion in order to become usable). **Around 5 GB.**
 
-* **GUI**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
+* **`GUI`**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
 
 So, we choose the preset we need, click on the `Extract` button, and we'll see the Log panel show a progress bar while the app does its job. Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either very zippy or a little despairingly slow (half an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is a kind of thing that slows things more than sheer size.
 
@@ -24,12 +24,12 @@ Once it's done we can start playing with the resulting files!
 
 If all we are interested in is [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), there's no need for further reading: we are good to go. Still, there are some details that might be helpful to know.
 
-The results of the extraction are in a folder named "resources", located inside the one we set to store the results of the app's operation (the "Output Folder"). It contains a hierarchy of nested subfolders that can get fairly deep. Users of apps such as Poser or Daz Studio will feel familiarity with such scheme, similar to those apps' assets libraries.
+The results of the extraction are in a folder named "resources", located inside the one we set to store the results of the app's operation (through the "Output Folder" field). It contains a hierarchy of nested subfolders that can get fairly deep. Users of apps such as Poser or Daz Studio will feel familiarity with such scheme, similar to those apps' assets libraries.
 
-As long as the "Output Folder" keeps on being the same between extracting operations, the Slicers GUI will merge the different presets' results correctly: it'll result in a richer hierarchy of subfolders and files. So, we could start with the "Dynamic" preset to play with PC and NPC stuff and, later on, graduate to building game locations by adding the results of the "Static" preset.
+As long as the chosen output folder stays the same between extracting operations, the Slicers GUI will merge the different presets' results correctly: it'll simply result in a richer hierarchy of subfolders and files. So, we could start with the `**Dynamic**` preset to play with PC and NPC stuff and, later on, graduate to building game locations by adding the results of the `**Static**` preset.
 
-We might want to change the "Output Folder" sometimes, though:
+We might want to change the output folder sometimes, though:
 
 * To produce a separate extraction that uses as game assets not the normal ones but the ones from SWTOR's Public Test Server.
 
-* To move the whole Output Folder somewhere else (say, a new, faster SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location.
+* To move the whole output folder somewhere else (say, a new, faster SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location. A little warning: moving the folder to a different device will take long. Remember: hundreds of thousands of little files.
