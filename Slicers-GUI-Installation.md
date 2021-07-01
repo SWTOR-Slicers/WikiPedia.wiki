@@ -80,6 +80,8 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   **WARNING: don't select the same folder used to hold the app's own files**. The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
 
+  **Also, don't select the root of the boot partition** (say, `c:\my_selected_folder`): use some location in your user account, such as inside "Desktop" or "Documents"; or any place inside a secondary drive such as `d:\` or the like. For some reason, the assets extractions fail if the destination folder is in the boot partition's root. We are investigating the issue. 
+
 After we have selected the locations for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_100.png)
