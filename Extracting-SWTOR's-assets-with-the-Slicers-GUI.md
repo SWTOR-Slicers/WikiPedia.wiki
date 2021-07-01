@@ -2,14 +2,24 @@ Slicers GUI provides with a very simple, two-clicks way to extract and store SWT
 
 As during the app's installation we have already told it where the game's "Assets" folder is located and where we want to store the results (although we can change that at any moment), the only thing left to do is select whether we want to extract all the assets or just a subset that better fits our needs and available space in our hard disk or SSD.
 
-This is a guideline on that:
+The presets are:
 
 * **All**: all assets. It fills **about 72 GB.** of storage space.
 
-* **Dynamic**: all assets related to Player and Non-Player Characters. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. **About 32 GB.**
+* **Dynamic**: all assets related to Player and Non-Player Characters. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. This preset is the one used for [**locating Characters' Assets Automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), and results in **about 32 GB. of filled storage space.**
 
 * **Static**: all assets related to locations and environments. It shares with the "Dynamic" preset stuff like speeders and vehicles. **About 29 GB.**
 
-    **As there are many shared assets between both the "Dynamic" and "Static" presets, extracting both sets will result in 55 GB. of filled storage, some 6 GB. less than expected.**
+    **As there are many shared assets between both the "Dynamic" and "Static" presets, extracting both sets will result in 55 GB. of filled storage** (about 6 less than expected).
 
-* **Sound**: all music and sound effects.
+* **Sound**: all music and sound effects (note that they'll require further conversion in order to become usable). **Around 5 GB.**
+
+* **GUI**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
+
+So, we choose the preset we need, click on the `Extract` button, and we'll see the Log panel show a progress bar while the app does its job. Once it's done we can start playing with the resulting files!
+
+## The results of the extraction
+
+If all we are interested in is [locating Characters' Assets Automatically](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), there's no need for further reading: we are good to go. Still, there are some details that might be helpful to know.
+
+ This section isn't required reading, as 
