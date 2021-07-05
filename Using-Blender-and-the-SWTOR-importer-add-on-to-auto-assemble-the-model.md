@@ -2,7 +2,7 @@ Now that we have the character's folder filled with the assets we need (meshes a
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_10.png)
 
-Make sure of choosing the "paths.json" file instead of the "IMPORT_THIS.json" one.
+## Make sure of choosing the "paths.json" file instead of the "IMPORT_THIS.json" one.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_20.png)
 
