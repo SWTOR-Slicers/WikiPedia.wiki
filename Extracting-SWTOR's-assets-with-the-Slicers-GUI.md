@@ -8,7 +8,7 @@ The presets are:
 
 * **`Dynamic`**: all assets related to Player and Non-Player Characters. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. This preset is the one used for [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), and results in **about 32 GB.** of filled storage space.
 
-* **`Static`**: all assets related to locations and environments. It shares with the `**Dynamic**` preset some stuff like speeders and vehicles. **About 29 GB.**
+* **`Static`**: all assets related to locations and environments. It shares with the **`Dynamic`** preset some stuff like speeders and vehicles. **About 29 GB.**
 
     **As there are many shared assets between both the **`Dynamic`** and **`Static`** presets, extracting both sets will result in 55 GB. of filled storage** (about 6 less than expected).
 
@@ -26,7 +26,7 @@ If all we are interested in is [**locating characters' assets automatically**](h
 
 The results of the extraction are in a folder named "resources", located inside the one we set to store the results of the app's operation (through the "Output Folder" field). It contains a hierarchy of nested subfolders that can get fairly deep. Users of apps such as Poser or Daz Studio will feel familiarity with such scheme, similar to those apps' assets libraries.
 
-As long as the chosen output folder stays the same between extracting operations, the Slicers GUI will merge the different presets' results correctly: it'll simply result in a richer hierarchy of subfolders and files. So, we could start with the `**Dynamic**` preset to play with PC and NPC stuff and, later on, graduate to building game locations by adding the results of the `**Static**` preset.
+As long as the chosen output folder stays the same between extracting operations, the Slicers GUI will merge the different presets' results correctly: it'll simply result in a richer hierarchy of subfolders and files. So, we could start with the **`Dynamic`** preset to play with PC and NPC stuff and, later on, graduate to building game locations by adding the results of the **`Static`** preset.
 
 We might want to change the output folder sometimes, though:
 
