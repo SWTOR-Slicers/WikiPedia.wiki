@@ -1,4 +1,4 @@
-Now that we have the character's folder filled with the assets we need (meshes and textures), we can use one of the features of our Blender .gr2 Importer Add-on, which is to read the information in that folder's "paths.json" file to automatically grab its assets, and assemble and texture them for us.
+Now that we have the character's folder filled with the assets we need (meshes and textures), we can use one of the features of our [**Blender .gr2 Importer Add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x), which is to read the information in that folder's "paths.json" file to automatically grab its assets, and assemble and texture them for us.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_10.png)
 
