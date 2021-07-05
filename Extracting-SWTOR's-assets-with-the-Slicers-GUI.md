@@ -16,7 +16,7 @@ The presets are:
 
 * **`GUI`**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
 
-So, we choose the preset we need, click on the `Extract` button, and we'll see the Log panel show a progress bar while the app does its job. Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either very zippy or a little despairingly slow (half an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is a kind of thing that slows things more than sheer size.
+So, we choose the preset we need, click on the `Extract` button, and we'll see the Log panel show a progress bar while the app does its job. Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either very zippy or a little despairingly slow (half an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which often slows things more than sheer size.
 
 Once it's done we can start playing with the resulting files!
 
