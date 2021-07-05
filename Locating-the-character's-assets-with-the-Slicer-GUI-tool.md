@@ -4,7 +4,7 @@ The only requisite for this process is to have a stash of character-related extr
 
 **WARNING: for the time being we recommend using EasyMYP to perform the initial assets extraction, as the current version of Slicers GUI seems to fail to produce the full set of assets needed for character stuff.**
 
-So, we make sure that the Slicers GUI's Output Folder points to **the folder containing the extraction's "resources" folder** (don't point at the "resources" folder itself but at the one containing it).
+So, we make sure that the Slicers GUI's Output Folder points to **the folder containing the extraction's "resources" folder** (don't point at the "resources" folder itself but at the one containing it). If we extracted them by using this tool and haven't moved them since, it ought to be pointing at them already.
 
 And we point the Data Folder to the unzipped character folder exported by [**TORCommunity.com's Character Designer**](https://torcommunity.com/tools/character-designer) (or by TORCommunity.com's database of NPC's 3D viewer).
 
