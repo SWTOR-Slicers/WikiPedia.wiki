@@ -132,23 +132,23 @@ Depending on the preset and the speed of our computers' storage (traditional har
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_030.png)
 
-Once it's done we can start playing with the resulting files!
+Once it's done we can move on to the next page of the guide.
 
 ### The results of the extraction.
 
 <img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_040.png" align="left">
 
-If all we are interested in is [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), there's no need for further reading: we are good to go to the next section. Still, there are some details that might be helpful to know.
+If all we are interested in is assembling our character, there's no need to read this: we are good to go to the next section. Still, there are some details that might be helpful to know.
 
 The results of the extraction are in a folder named "resources", located inside the one we set to store the results of the app's operation (through the "Output Folder" field). It contains a hierarchy of nested subfolders that can get fairly deep. Users of apps such as Poser or Daz Studio will feel familiarity with such scheme, similar to those apps' assets libraries.
 
-As long as the chosen output folder stays the same between extracting operations, the Slicers GUI will merge the different presets' results correctly: it'll simply result in a richer hierarchy of subfolders and files. So, we could start with the **`Dynamic`** preset to play with PC and NPC stuff and, later on, graduate to building game locations by adding the results of the **`Static`** preset.
+As long as the chosen output folder stays the same between extracting operations, the Slicers GUI will merge the different presets' results correctly: it'll simply result in a richer hierarchy of subfolders and files. So, we can start with the **`Dynamic`** preset to play with PC and NPC stuff and, later on, graduate to building game locations by adding the results of the **`Static`** preset.
 
 We might want to change the output folder sometimes, though:
 
 * To produce a separate extraction that uses as game assets not the normal ones but the ones from SWTOR's Public Test Server.
 
-* To move the whole output folder somewhere else (say, a new, faster SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location. A little warning: moving the folder to a different device will take long. Remember: hundreds of thousands of little files.
+* To move the whole output folder somewhere else (say, a new, faster SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location. A little warning: moving the folder to a different device will take long. Remember: it's hundreds of thousands of little files.
 
 
 ## NEXT PAGE: [Using TORCommunity's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
