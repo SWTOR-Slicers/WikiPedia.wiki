@@ -6,7 +6,7 @@ The tools we are going to use are fairly easy to handle: all have graphic user i
 
 For the first approach we described in the previous section (finding the relevant objects through Jedipedia or TorCommunity's tools), we'll need:
 
-* **Slicers GUI** for extracting the game's assets and/or converting them (required, mostly):
+* **Slicers GUI** for extracting the game's assets and/or converting them (**required**, mostly):
 
     [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) is a new unified tool that intends to replace the rest of the extracting and processing tools mentioned there, such as EasyMYP (extracting), Noesis (viewing and converting), a previous Locator Python script (processing PC/NPC data to locate their assets), etc. It follows the spirit of PugTools, a far older all-in-one tool, and intends to achieve almost feature-parity up to where it's practical.
 
@@ -14,7 +14,7 @@ For the first approach we described in the previous section (finding the relevan
 
     It can be downloaded and installed following [**these instructions**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation).
 
-* **EasyMYP** for extracting the game's assets (no longer required but still usable):
+* **EasyMYP** for extracting the game's assets (**no longer required** but still usable):
 
     This specific [**EasyMYP**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets), sometimes called "TorMYP", is the SWTOR-aware version of the popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets us extract a specific file, sets of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this precise version of EasyMYP, because all variants use the same name.
 
@@ -22,13 +22,13 @@ For the first approach we described in the previous section (finding the relevan
 
     EasyMYP can be downloaded from this GitHub's repositories [**here**](https://github.com/SWTOR-Extractors-Modders-Dataminers/EasyMYP) or as part of an EasyMYP/NodeViewer/Noesis pack hosted by RealymanLP [**here**](https://drive.google.com/file/d/1kRGXf8FTqdEsVnylpbYLREeMEV9mD1Kv/view?usp=sharing).
 
-* **Hash File** for Slicers GUI and EasyMYP to work with (required):
+* **Hash File** for Slicers GUI and EasyMYP to work with (**required**):
 
     A hash file is a text file holding a list that associates the game assets' IDs (reference numbers) with human-readable filenames (for example, "head_human_bmn_caucasian_a02.gr2"). Both Slicers GUI and EasyMYP come with one already (probably a very old one in the case of EasyMYP), but a benefit of keeping an eye on Xentax' forums, this GitHub, or the Discord server, is being notified of posts linking new hash files out of a game update or an incoming one being tested in SWTOR's Public Test Server. Without dataminers such as RealymanLP analyzing the game to find those associations, this whole approach wouldn't be viable.
 
     RealymanLP hosts up-to-date hash files **[here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT)**. From the files shown there, the one we are interested in is "hashes_filename.zip".
 
-* **Noesis** for viewing and converting the assets (not recommended for the latter):
+* **Noesis** for viewing and converting the assets (**not recommended** for the latter):
 
     This is a viewer and converter of a whole lot of games' specific asset file formats, be them 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png), one by one or in batches. In certain cases, it can group both an object and its associated textures (converted to more standard types) for us.
 
