@@ -85,7 +85,7 @@ While at it: we would think, too, that the naked male chest and the portions sho
 
 When extracting SWTOR's 3D assets was done through Noesis, exporting them as .obj, recalculating the normals was a necessity, and usually resulted in very apparent seams (at the neck, wrists, waist, and ankles). Nowadays, the .gr2 importer add-on works so well that there's no seaming at all or is really negligible.
 
-That said, we better join the body parts into a whole if we intend to apply additional processes that need to see the character's skin as a real continuum, such as when applying a Subdivision Surface Modifier to smooth out low poly areas, or if adding a Subsurface Scattering shader to the material to give the skin that extra *certain something*.
+That said, we better join the body parts into a whole if we intend to apply additional processes that need to see the character's skin as a real continuum, such as when applying a Subdivision Surface Modifier to smooth out low poly areas, or if adding a Subsurface Scattering shader to the material to give the skin a better translucency simulation than what the game materials do.
 
 (There's no need to also join the hair, facial hair, jewelry, or extra alien bits like horns or montrals: those can be left separate, letting us play with the stuff)
 
