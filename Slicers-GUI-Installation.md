@@ -84,15 +84,13 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
   **WARNING: Also, don't select the root of the boot partition** (say, `C:\`*`my_output_folder`*).
   For some reason, Slicers GUI's game assets extractions fail if the destination folder is in the boot partition's root. This problem doesn't affect the root of other partitions or drives. We are investigating the issue, and as soon as we solve it we'll announce it, because that location would be a very convenient one otherwise.
 
-  **External drives are perfectly valid destinations: adequately sized thumbdrives, external drives, NAS, remote drives…**
+  **External drives are perfectly valid destinations: adequately sized thumbdrives, external drive enclosures, NAS, remote drives…**
 
-  **About our Desktop and Document folders, and cloud services such as OneDrive**: the Desktop and Documents folders are very typical catch-all ones for things we want to have at hand, and are a perfectly valid location for the results of our extractions. But if we happen to use cloud storage services such as Microsoft OneDrive, Google Drive, DropBox and the like, those folders might be set to be automatically synchronized with those services (if our Windows user account is a Microsoft account instead of a local one, we'll see that the Desktop and Documents folders are OneDrive subfolders!).
+  **Regarding our Desktop and Document folders, and cloud services such as OneDrive**: the Desktop and Documents folders are very typical catch-all ones for things we want to have at hand, and are a perfectly valid location for the results of our extractions. But if we happen to use cloud storage services such as Microsoft OneDrive, Google Drive, DropBox and the like, those folders might be set to be automatically synchronized with those services (if our Windows user account is a Microsoft account instead of a local one, we'll see that the Desktop and Documents folders are OneDrive subfolders!).
 
   We might want such syncing to happen, actually, in which case all is well. But we might not: for example, if we have a metered internet connection, a big assets extraction copied to OneDrive could make us reach our monthly internet limit very quickly.
 
-  Usually, we can set exclusions, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`.
-
-  **Be OneDrive: Use instead some location in your user account, such as inside "Desktop" or "Documents" (if your Windows' user account is linked to a Microsoft account, those folders actually reside in your OneDrive folder, so, you might want to prevent the output folder from syncing through OneDrive's settings, or just create the output folder at `c:\Users\`*`my_user_account`*`\`*`my_output_folder`* to make sure it doesn't end up at OneDrive). That, or at any place inside a secondary drive such as `d:\`.
+  Usually, we can set exclusions so that specific folders or files aren't copied, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`.
 
 After we have selected the locations for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
 
