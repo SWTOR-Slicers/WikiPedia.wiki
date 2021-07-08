@@ -43,7 +43,7 @@ Now we'll see a fancy animation for a few seconds (the installer takes a little 
 
 SWTOR stores its assets in an "Assets" folder that contains a series of rather big `.tor` files with fairly descriptive names. Sadly, we have no means to easily and quickly find and extract individual files from inside a `.tor` file. The only practical way to work is to select the ones that are relevant to what we want to do (assemble a player character, assemble a location of the game, extract the game music and sound effects, etc.), extract everything from them, and keep the results around.
 
-And that's the issue: the results, depending on what we want, could fill up from 2 to 70-ish GigaBytes of storage space! That can be a lot, especially in this era of affordable laptops that top out at 256 GB. If we are very constrained, we might have to consider using external storage (a big USB thumbdrive or a small external HD, etc.)
+And that's the issue: the results, depending on what we want, could fill up from 2 to 70-ish GigaBytes of storage space! That can be a lot, especially in this era of affordable laptops that top out at 256 GB. If we are very constrained, we might have to consider using external storage (a big USB thumbdrive, a external HD or SSD enclosure, etc.)
 
 So, knowing that, let's see what the installer is asking us for (it shows tooltips if we hover over the labels and fields, by the way):
 
@@ -72,15 +72,27 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   This setting can be changed afterwards (for example, to point at the assets of a SWTOR's Public Test Server download).
 
-* **Output Folder:**
+* **The Output Folder.**
 
-  Finally, it asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, the worst case scenario (extracting _just everything_) means around 70-something GB., and then we might want to have some spare space for additional stuff.
+  Finally, it asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, the worst case scenario (extracting _just everything_) means around 70-something GB., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats).
 
-  This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.
+  **This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.**
 
-  **WARNING: don't select the same folder used to hold the app's own files**. The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
+  **WARNING: don't select the same folder used to hold the app's own files**.
+  The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
 
-  **Also, don't select the root of the boot partition** (say, `c:\`*`my_output_folder`*). For some reason, Slicers GUI's game assets extractions fail if the destination folder is in the boot partition's root. We are investigating the issue. Use instead some location in your user account, such as inside "Desktop" or "Documents" (if your Windows' user account is linked to a Microsoft account, those folders actually reside in your OneDrive folder, so, you might want to prevent the output folder from syncing through OneDrive's settings, or just create the output folder at `c:\Users\`*`my_user_account`*`\`*`my_output_folder`* to make sure it doesn't end up at OneDrive). That, or at any place inside a secondary drive such as `d:\`.
+  **WARNING: Also, don't select the root of the boot partition** (say, `C:\`*`my_output_folder`*).
+  For some reason, Slicers GUI's game assets extractions fail if the destination folder is in the boot partition's root. This problem doesn't affect the root of other partitions or drives. We are investigating the issue, and as soon as we solve it we'll announce it, because that location would be a very convenient one otherwise.
+
+  **External drives are perfectly valid destinations: adequately sized thumbdrives, external drives, NAS, remote drives…**
+
+  **About our Desktop and Document folders, and cloud services such as OneDrive**: the Desktop and Documents folders are very typical catch-all ones for things we want to have at hand, and are a perfectly valid location for the results of our extractions. But if we happen to use cloud storage services such as Microsoft OneDrive, Google Drive, DropBox and the like, those folders might be set to be automatically synchronized with those services (if our Windows user account is a Microsoft account instead of a local one, we'll see that the Desktop and Documents folders are OneDrive subfolders!).
+
+  We might want such syncing to happen, actually, in which case all is well. But we might not: for example, if we have a metered internet connection, a big assets extraction copied to OneDrive could make us reach our monthly internet limit very quickly.
+
+  Usually, we can set exclusions, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`.
+
+  **Be OneDrive: Use instead some location in your user account, such as inside "Desktop" or "Documents" (if your Windows' user account is linked to a Microsoft account, those folders actually reside in your OneDrive folder, so, you might want to prevent the output folder from syncing through OneDrive's settings, or just create the output folder at `c:\Users\`*`my_user_account`*`\`*`my_output_folder`* to make sure it doesn't end up at OneDrive). That, or at any place inside a secondary drive such as `d:\`.
 
 After we have selected the locations for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
 
