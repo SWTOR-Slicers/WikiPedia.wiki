@@ -142,7 +142,7 @@ The [Solidify Modifier](https://docs.blender.org/manual/en/latest/modeling/modif
 
 If we don't, we'll see artifacts the like of bits of the object flying away unconnected. If it happens because we forgot to do it, there's no need to backtrack: we can switch to Edit Mode, [do the merging](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Merge-by-Distance-before-applying-Modifiers), and get back to Object Mode with the Modifiers still being applied.
 
-## Smoothing out the results with a Subdivision Surface Modifier.
+## Smoothing out the results with a Subdivision Surface Modifier or a Multires one.
 
 SWTOR's character models have fairly low polygon density in general, even if it is higher in the face area. That leads to noticeable flat edged silhouettes and what some call "potato breasts". This is even more so in the case of armor gear.
 
