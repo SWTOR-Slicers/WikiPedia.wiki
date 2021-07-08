@@ -72,4 +72,4 @@ The Light Gradient is more of a demonstration of the tool's faithfulness to SWTO
 
 
 
-## Next: [Locating the character's assets with the Slicer GUI tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-the-character's-assets-with-the-Slicer-GUI-tool)
+## Next: [Gathering the character's assets with the Slicer GUI tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
