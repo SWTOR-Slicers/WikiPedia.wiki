@@ -8,14 +8,9 @@ Until very recently, the workflow to extract, assemble, texture, and pose SWTOR'
 
 ## Steps:
 
-1. **Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in handy** (it's a task we might repeat every time BioWare adds new stuff like armor or weapons to the game, every few months or so). For that, we'll use [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation). The results will fill about 25-ish GB of storage as a minimum (they can be extracted to secondary drives or external ones, if needed, or moved to other devices later on).
+1. [**https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets):
 
-    To install the app and do the asset extraction, please follow these guides:
-
-    * [**Slicers GUI app installation**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation).
-    * [**Extracting SWTOR's assets**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-the-Slicers-GUI).
-
-    Once done that, it goes like this:
+    Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in handy (it's a task we might repeat every time BioWare adds new stuff like armor or weapons to the game, every few months or so). For that, we'll use [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation). The results will fill about 25-ish GB of storage as a minimum (they can be extracted to secondary drives or external ones, if needed, or moved to other devices later on).
 
 2. [**Using TORCommunity's Character Designer to reproduce our character and their gear**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer):
 
