@@ -210,4 +210,4 @@ The same applies to the underwear body parts of the default not-quite-nude look:
 
 
 
-### Trimming clothes by deleting edge polygons (WIP).
+### Trimming clothes by deleting polygons at their edges (WIP).
