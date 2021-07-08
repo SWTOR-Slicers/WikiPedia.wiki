@@ -43,7 +43,7 @@ Now we'll see a fancy animation for a few seconds (the installer takes a little 
 
 SWTOR stores its assets in an "Assets" folder that contains a series of rather big `.tor` files with fairly descriptive names. Sadly, we have no means to easily and quickly find and extract individual files from inside a `.tor` file. The only practical way to work is to select the ones that are relevant to what we want to do (assemble a player character, assemble a location of the game, extract the game music and sound effects, etc.), extract everything from them, and keep the results around.
 
-And that's the issue: the results, depending on what we want, could fill up from 2 to 70-ish GigaBytes of storage space! That can be a lot, especially in this era of affordable laptops that top out at 256 GB. If we are very constrained, we might have to consider using external storage (a big USB thumbdrive, a external HD or SSD enclosure, etc.)
+And that's the issue: the results, depending on what we want, could fill up to 70-ish GigaBytes of storage space! For the Player Character stuff we are going to need about 32 GB., which still is a lot, especially in this era of affordable laptops that top out at 256 GB. If we are very constrained, we might have to consider using external storage (a big USB thumbdrive, a external HD or SSD enclosure, etc.)
 
 So, knowing that, let's see what the installer is asking us for (it shows tooltips if we hover over the labels and fields, by the way):
 
