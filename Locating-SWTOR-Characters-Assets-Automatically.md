@@ -6,7 +6,7 @@ We encourage you to follow this guide's instructions without skipping any of the
 
 * The free, open source [**Blender 3d app**](https://www.blender.org/).
 * Our [**SWTOR importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender.
-* Our [**Slicers GUI**](https://github.com/SWTOR-Slicers/Slicers-GUI) tool.
+* Our [**Slicers GUI**](https://github.com/SWTOR-Slicers/Slicers-GUI) tool (**don't download it just yet**. Do it by following the relevant pages of this guide).
 
 ## Steps:
 
