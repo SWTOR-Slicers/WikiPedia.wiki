@@ -8,7 +8,7 @@ Until very recently, the workflow to extract, assemble, texture, and pose SWTOR'
 
 ## Steps:
 
-1. [**https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets):
+1. [**Installing the Slicers GUI app and extracting SWTOR's game assets**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets):
 
     Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in handy (it's a task we might repeat every time BioWare adds new stuff like armor or weapons to the game, every few months or so). For that, we'll use [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation). The results will fill about 25-ish GB of storage as a minimum (they can be extracted to secondary drives or external ones, if needed, or moved to other devices later on).
 
