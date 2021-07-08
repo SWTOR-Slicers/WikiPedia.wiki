@@ -1,5 +1,7 @@
 Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier.
 
+We encourage you to follow this guide's instructions without skipping any of them. Outrunning them might lead to unnecessary surprises or scares (we've tried to cover the process in detail, explaining the _whats_ and especially the _whys_ of everything).
+
 ## Tools to download and install:
 
 * The free, open source [**Blender 3d app**](https://www.blender.org/).
