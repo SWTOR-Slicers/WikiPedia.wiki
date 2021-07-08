@@ -20,6 +20,8 @@ Until very recently, the workflow to extract, assemble, texture, and pose SWTOR'
 
     We decompress the .zip file and place the resulting folder wherever we like. It contains an empty hierarchy of subfolders and .json files (human-readable text files) describing what they should be filled with. We don't need to read it: Blender will do it for us.
 
+    Please read this part of the guide before going to TORCommunity.com: it contains both a direct link to the tool's page and some necessary advice on its usage.
+
 3. [**Gathering the character's assets with the Slicer GUI tool**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool):
 
     Then we use **Slicers GUI**, pointing it to both the collection of extracted assets and the character's folder, so that it reads the latter's .json files and copies the specific assets for that character to the subfolders. It does it in a matter of a few seconds.
