@@ -16,7 +16,7 @@ Until very recently, the workflow to extract, assemble, texture, and pose SWTOR'
 
     There is now an online tool, **TORCommunity.com's Character Designer**, that simulates both SWTOR's Character Creator screen and the Outfit Designer panel, allowing us to build our **player characters** with their gear in a 3D view quite faithful to the game's own. This tool is able to export (and import, too) a .zip file containing a folder with information that describes the assets and settings needed to assemble and texture the characters.
 
-    (Also, **TORCommunity.com's** [**database of NPCs**](https://torcommunity.com/database/search/npc) leads to pages on such **NPCs** incorporating a little 3D Viewer. Once activated, it shows the 3D model and, among others, a little disk icon that exports the same type of .zip file as the Character Designer's)
+    (Also, **TORCommunity.com's database of NPCs** leads to pages on such **NPCs** incorporating a little 3D Viewer. Once activated, it shows the 3D model and, among others, a little disk icon that exports the same type of .zip file as the Character Designer's)
 
     We decompress the .zip file and place the resulting folder wherever we like. It contains an empty hierarchy of subfolders and .json files (human-readable text files) describing what they should be filled with. We don't need to read it: Blender will do it for us.
 
