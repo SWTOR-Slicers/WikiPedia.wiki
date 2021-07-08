@@ -1,10 +1,8 @@
 Now that we have the unzipped folder containing the information about the character, we'll use the [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) tool to automatically locate the assets needed to assemble it.
 
-So, we make sure that the Slicers GUI's Output Folder points to **the folder containing the extraction's "resources" folder** (don't point at the "resources" folder itself but at the one containing it). If we extracted them by using this tool and haven't moved them since, it ought to be pointing at them already.
+So, we already had the Slicers GUI's Output Folder pointing to the folder containing the extraction's "resources" folder. What we do now is **point the Data Folder to the unzipped character folder** exported by [**TORCommunity.com's Character Designer**](https://torcommunity.com/tools/character-designer) (or by TORCommunity.com's database of NPC's 3D viewer).
 
-And we point the Data Folder to the unzipped character folder exported by [**TORCommunity.com's Character Designer**](https://torcommunity.com/tools/character-designer) (or by TORCommunity.com's database of NPC's 3D viewer).
-
-Then we press the Locate button and wait for a few seconds (it's very fast!).
+Then we press the **`Locate`** button and wait for a few seconds (it's very fast!).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_010.png)
 
