@@ -27,11 +27,11 @@ Until very recently, the workflow to extract, assemble, texture, and pose SWTOR'
 
 3. [**Locating the character's assets with the Slicer GUI tool**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-the-character's-assets-with-the-Slicer-GUI-tool):
 
-    Then we use [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation), pointing it to both the collection of extracted assets and the character's folder, so that it reads the latter's .json files and copies the specific assets for that character to the subfolders. It does it in a matter of a few seconds.
+    Then we use **Slicers GUI**, pointing it to both the collection of extracted assets and the character's folder, so that it reads the latter's .json files and copies the specific assets for that character to the subfolders. It does it in a matter of a few seconds.
 
 4. [**Using Blender and the SWTOR importer add-on to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model):
 
-    Finally, if we are using [**Blender**](https://www.blender.org/) as the app where to assemble the assets, we can have our [**SWTOR Granny2 import/export add-on**](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x), published in this Github, to do it for us! By importing a specific .json file in the now populated folder, the add-on will read the data, load the assets, and auto-assemble and texture the character.
+    Finally, we have **Blender** automagically assemble the assets through the use of our **SWTOR Granny2 import/export add-on**! By importing a specific .json file in the now populated folder, the add-on will read the data, load the assets, and auto-assemble and texture the character.
 
     That's as far as player and non-player characters and armor gear is concerned. For other types of items (weapons, environments, architecture, etc.) we still need the old workflow and tools to manually locate them and their associated materials data. We are (slowly) filling this Wiki with its explanation.
 
