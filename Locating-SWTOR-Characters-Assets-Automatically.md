@@ -12,7 +12,7 @@ We encourage you to follow this guide's instructions without skipping any of the
 
 1. [**Installing the Slicers GUI app and extracting SWTOR's game assets**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets):
 
-    Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in handy (it's a task we might repeat every time BioWare adds new stuff like armor or weapons to the game, every few months or so). For that, we'll use our **Slicers GUI** app. The results of the extraction will fill about 25-ish GB of storage as a minimum (they can be extracted to secondary drives or external ones, if needed, or moved to other devices later on). Our guide provides with some advice on how to handle that.
+    Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in handy (it's a task we might repeat every time BioWare adds new stuff like armor or weapons to the game, every few months or so). For that, we'll use our **Slicers GUI** app. The results of the extraction will fill about 32 GigaBytes of storage (they can be extracted to secondary drives or external ones, if needed, or moved to other devices later on). Our guide provides with some advice on how to handle that.
 
 2. [**Using TORCommunity's Character Designer to reproduce our character and their gear**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer):
 
