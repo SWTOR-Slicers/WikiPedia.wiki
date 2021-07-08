@@ -28,7 +28,9 @@ Depending on the preset and the speed of our computers' storage (traditional har
 
 Once it's done we can start playing with the resulting files!
 
-## The results of the extraction
+## The results of the extraction.
+
+<img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_040.png" align="left">
 
 If all we are interested in is [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), there's no need for further reading: we are good to go. Still, there are some details that might be helpful to know.
 
@@ -41,3 +43,9 @@ We might want to change the output folder sometimes, though:
 * To produce a separate extraction that uses as game assets not the normal ones but the ones from SWTOR's Public Test Server.
 
 * To move the whole output folder somewhere else (say, a new, faster SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location. A little warning: moving the folder to a different device will take long. Remember: hundreds of thousands of little files.
+
+## Help: I launched an extraction without meaning to!
+
+It can happen to you!😅  Just a misclick and…
+
+As there is no escape mechanism for the extraction process, the only way to stop it is to force-quit the Slicers GUI by closing its window. Such action shouldn't affect an already existing extraction, as the process doesn't delete previously existing folders and files: it adds to them and, at most, replaces existing files with the extracted ones that have the same name.
