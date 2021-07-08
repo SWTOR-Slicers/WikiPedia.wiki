@@ -44,7 +44,7 @@ We might want to change the output folder sometimes, though:
 
 * To move the whole output folder somewhere else (say, a new, faster SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location. A little warning: moving the folder to a different device will take long. Remember: hundreds of thousands of little files.
 
-## Help: I launched an extraction without meaning to!
+## Help! I launched an extraction without meaning to!
 
 It can happen to you!😅  Just a misclick and…
 
