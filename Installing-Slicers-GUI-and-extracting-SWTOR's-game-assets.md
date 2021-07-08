@@ -4,7 +4,7 @@ Downloading and installing the Slicers GUI tool is a bit scary an experience, be
 
 So, we'll walk through the process to show what comes up in that regard.
 
-As with the rest of our tools, the Slicers GUI is available at this repository [in our GitHub](https://github.com/SWTOR-Slicers):
+As with the rest of our tools, the Slicers GUI is available at [**this repository in our GitHub**](https://github.com/SWTOR-Slicers):
 
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_010.png)|
 |-
