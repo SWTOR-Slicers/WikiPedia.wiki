@@ -66,7 +66,7 @@ For the second approach (taking a 3D "snapshot"):
 
     PugTools is a set of tools used by dataminers to explore SWTOR's internal database. It has powerful *viewers* (for example, one of them lets the user do flybys through whole game locations), and one of those is NodeBrowser, to all effects a better NodeViewer: NodeBrowser has global search, while NodeViewer only lets us search through the selected node tree. Also, NodeBrowser is able to export in .xml format.
 
-    The PugTools version we have access to is an older one graciously offered by Swtor_Miner. Its NodeBrowser component has the limitation of being able to export one node at a time instead of whole subtrees. The rest of the viewer tools don't work, mostly. The biggest value of NodeBrowser is the global search, as that's crucial to quickly obtain exact asset material data (such as a skin color's palette data).
+    The PugTools version we have access to is an older one graciously offered by Swtor_Miner. Its NodeBrowser component has the limitation of being able to export one node at a time instead of whole subtrees, but on the other hand it exports as far better manageable .xml format. The rest of the viewer tools don't work, mostly. The biggest value of NodeBrowser is its global tree search, as that's crucial to quickly obtain exact asset material data (such as a skin color's palette data). NodeBrowser's search is limited to selected branches.
 
     PugTools has a code repository **[here](https://github.com/swtor-miner/pug_tools)**.
 
@@ -87,7 +87,7 @@ For just everybody:
 * **Blender**:
 This is a free, gratis, open source, multiplatform (Windows, Mac, Linux), fully featured, complete 3D production environment. It does not only 3D (including modeling, rigging, animation, simulation, 3D-painting, sculpting, etc.) but video editing and compositing, too. Because of all that, it's a rather imposing app at a first glance, but the amount of teaching materials in YouTube is equally astounding. Also, it's extensible through the use of addons programmed in Python, many of which are free or dirt-cheap. Blender is almost its own rabbit hole, out of its community's enthusiasm and accelerating development.
 
-    Regarding SWTOR: Blender directly understands its textures' .dds image format (typical of most PC games), and a **[SWTOR .gr2 model format importer/exporter add-on](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x)** has been released by LeeThorogood (AKA Darth Atroxa), which makes the use of Noesis this bit superfluous (it's still useful as a model viewer).
+    Regarding SWTOR: Blender directly understands its textures' .dds image format (typical of most PC games), and our **[SWTOR .gr2 model format importer/exporter add-on](https://github.com/SWTOR-Extractors-Modders-Dataminers/Granny2-Plug-In-Blender-2.8x)** can not just import the game's objects but auto-assemble whole player characters automatically!
 
     There's also a **[XNALara .xps importer add-on](http://johnzero7.github.io/XNALaraMesh/)** that understands the format's animation rigs and material definitions.
 
