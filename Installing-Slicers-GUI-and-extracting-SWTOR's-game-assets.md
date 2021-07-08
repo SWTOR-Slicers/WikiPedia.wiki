@@ -138,7 +138,7 @@ Once it's done we can start playing with the resulting files!
 
 <img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_040.png" align="left">
 
-If all we are interested in is [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), there's no need for further reading: we are good to go. Still, there are some details that might be helpful to know.
+If all we are interested in is [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), there's no need for further reading: we are good to go to the next section. Still, there are some details that might be helpful to know.
 
 The results of the extraction are in a folder named "resources", located inside the one we set to store the results of the app's operation (through the "Output Folder" field). It contains a hierarchy of nested subfolders that can get fairly deep. Users of apps such as Poser or Daz Studio will feel familiarity with such scheme, similar to those apps' assets libraries.
 
