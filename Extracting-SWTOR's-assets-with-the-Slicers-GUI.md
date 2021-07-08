@@ -43,3 +43,9 @@ We might want to change the output folder sometimes, though:
 * To produce a separate extraction that uses as game assets not the normal ones but the ones from SWTOR's Public Test Server.
 
 * To move the whole output folder somewhere else (say, a new, faster SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location. A little warning: moving the folder to a different device will take long. Remember: hundreds of thousands of little files.
+
+## Help! I launched an extraction without meaning to!
+
+It could happen to you!😅 Just a misclick and…
+
+As there is no escape mechanism for the extraction process, the only way to stop it is to force-quit the Slicers GUI by closing its window. Such action _shouldn't affect_ (fingers crossed) an already existing extraction, as the process doesn't delete previously existing folders and files: it adds to them and, at most, replaces existing files with the extracted ones that have the same name.
