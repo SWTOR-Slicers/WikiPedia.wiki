@@ -32,7 +32,7 @@ We encourage you to follow this guide's instructions without skipping any of the
 
     Finally, we have **Blender** _automagically_ assemble the assets through the use of our **SWTOR Granny2 import/export add-on**! By importing that .json file in the now populated folder, the add-on will read the data, load the assets, and auto-assemble and texture the character.
 
-    That's as far as player and non-player characters and armor gear is concerned. For other types of items (weapons, environments, architecture, etc.) we still need the old workflow and tools to manually locate them and their associated materials data. We are (slowly) filling this Wiki with its explanation.
+That's as far as player and non-player characters and armor gear is concerned. For other types of items (weapons, environments, architecture, etc.) we still need the old workflow and tools to manually locate them and their associated materials data. We are (slowly) filling this Wiki with its explanation.
 
 So, let's go through the steps in detail:
 
