@@ -25,8 +25,7 @@ A typical character is divided into the following parts (these are their interna
 
 * `head_` (head to base of the neck, plus Twi'lek lekku and Nautolan tentacles).
 * `hair_` (hair, Togruta montrals, Zabrak horns, Twi'lek headbands).
-* `facehair_` (beards, Sith Pureblood and Rattataki jewelry, Miraluka masks, cyborg implants)
-  
+* `facehair_` (beards, Sith Pureblood and Rattataki jewelry, Miraluka masks, cyborg implants). 
 * `chest_` (from base of neck to waist and wrists).
 * `hand_` (both hands as a single mesh).
 * `leg_` (waist to upper calves).
