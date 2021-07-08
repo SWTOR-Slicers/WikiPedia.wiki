@@ -114,7 +114,7 @@ The presets are:
 
 * **`All`**: all assets. It fills **about 72 GB.** of storage space.
 
-* **`Dynamic`**: **all assets related to Player and Non-Player Characters**. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. It fills **about 32 GB.** of filled storage space.**
+* **`Dynamic`: all assets related to Player and Non-Player Characters (USE THIS ONE)**. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. It fills **about 32 GB.** of storage space.**
 
 * **`Static`**: all assets related to locations and environments. It shares with the **`Dynamic`** preset some stuff like speeders and vehicles. **About 29 GB.**
 
