@@ -53,9 +53,9 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.text` (the file containing the list of known, identified game assets, that we typically update as the game does), etc.
 
-  **WARNING: the installer won't create a folder where to put its stuff, so we better do it ourselves**. Say, one named "Slicers GUI" 😛 .
+  **WARNING: the installer won't create a folder where to put its stuff, so we better do it ourselves**. If we pointed it to the Desktop we'd find those files spread among whatever was already there. So, we create one ourselves, naming it "Slicers GUI" or similar, putting it wherever we want: For example, on the Desktop.
 
-  We can put it wherever we want. For example, on the Desktop, but we won't be able to change it without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.
+  **WARNING: we won't be able to change this folder's location without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.**
 
 * **Assets Folder:**
 
