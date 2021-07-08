@@ -9,7 +9,7 @@
 * [Tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-tools)
   * **Slicers GUI: new unified tool for extracting, viewing and converting SWTOR assets** (WIP).
     * [Installation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation)
-    * Extracting SWTOR's assets.
+    * [Extracting SWTOR's assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-the-Slicers-GUI)
     * Viewing and converting extracted assets.
   * [Extracting SWTOR's assets with EasyMYP (required).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets)
   * Viewing and converting extracted assets with Noesis (optional).
