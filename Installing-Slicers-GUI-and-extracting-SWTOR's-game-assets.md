@@ -1,0 +1,156 @@
+## Slicers GUI's _Installation of Terror._
+
+Downloading and installing the Slicers GUI tool is a bit scary an experience, because in this computer security-conscious world we live in it means watching a few intimidating security warning screens popping up which we can't evade because the only way to avoid them is _paying_: the security certificates Microsoft and others provide to validate apps as coming from a known developer are just too expensive for us.
+
+So, we'll walk through the process to show what comes up in that regard.
+
+As with the rest of our tools, the Slicers GUI is available at this repository [in our GitHub](https://github.com/SWTOR-Slicers):
+
+|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_010.png)|
+|-
+
+Inside it, we see the usual repository page containing the tool's source code and a description. Instead of downloading that code, we need to use the link in the description, that leads to an installer file hosted by Google Drive (it's too big to be hosted by GitHub, so…):
+
+|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_020.png)|
+|-
+
+To download that installer file, we right-click on it and a menu will appear with a download option:
+
+|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_030.png)|
+|-
+
+First scare: Google warns us that the file is too big for them to do an antivirus pass. We proceed anyway.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_040.png)
+
+The download of this tool's latest versions weights around 450 MB (Slicers GUI is an Electron-type app, the likes of the popular Discord. Those contain whole internet browsers inside to facilitate web-style programming, which makes them rather big. Add to that that the tool provides now with background music!). Once done, there we have our installer (obviously, the version number will vary with each new release):
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_050.png)
+
+We double-click on it aaaaand…
+
+Okay, that feels a little ominous, and leaves us apparently stuck, with no options to go on. Well, they are hidden under that link. If we click on it…
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_060.png)
+
+…We'll get a means to go on with the installation anyway:
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_070.png)
+
+Now we'll see a fancy animation for a few seconds (the installer takes a little while) and then an initial setup screen appears. Before filling it in, we need to consider a few things.
+
+### Setting up.
+
+SWTOR stores its assets in an "Assets" folder that contains a series of rather big `.tor` files with fairly descriptive names. Sadly, we have no means to easily and quickly find and extract individual files from inside a `.tor` file. The only practical way to work is to select the ones that are relevant to what we want to do (assemble a player character, assemble a location of the game, extract the game music and sound effects, etc.), extract everything from them, and keep the results around.
+
+And that's the issue: the results, depending on what we want, could fill up from 2 to 70-ish GigaBytes of storage space! That can be a lot, especially in this era of affordable laptops that top out at 256 GB. If we are very constrained, we might have to consider using external storage (a big USB thumbdrive, a external HD or SSD enclosure, etc.)
+
+So, knowing that, let's see what the installer is asking us for (it shows tooltips if we hover over the labels and fields, by the way):
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_080.png)
+
+* **Resources Folder:**
+
+  The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.text` (the file containing the list of known, identified game assets, that we typically update as the game does), etc.
+
+  **WARNING: the installer won't create a folder where to put its stuff, so we better do it ourselves**. Say, one named "Slicers GUI" 😛 .
+
+  We can put it wherever we want. For example, on the Desktop, but we won't be able to change it without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.
+
+* **Assets Folder:**
+
+  The second thing it asks us is the location of SWTOR's "Assets" folder. If we used **swtor.com**'s installer to install the game, it typically is at:
+
+  `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
+
+  |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_090.png)|
+  |-
+
+  If we installed the game through **Steam**, the default location is:
+
+  `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
+
+  This setting can be changed afterwards (for example, to point at the assets of a SWTOR's Public Test Server download).
+
+* **The Output Folder.**
+
+  Finally, it asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, the worst case scenario (extracting _just everything_) means around 70-something GB., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats).
+
+  **This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.**
+
+  **WARNING: don't select the same folder used to hold the app's own files (the Resources Folder)**.
+  The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
+
+  **WARNING: Also, don't select the root of the boot partition** (say, `C:\my_output_folder`).
+  For some reason, Slicers GUI's game assets extractions fail if the destination folder is in the boot partition's root. This problem doesn't affect the root of other partitions or drives. We are investigating the issue, and as soon as we solve it we'll announce it, because that location would be a very convenient one otherwise.
+
+  **External drives are perfectly valid destinations: adequately sized thumbdrives, external drive enclosures, NAS, remote drives…**
+
+  **Regarding our Desktop and Document folders, and cloud services such as OneDrive**: the Desktop and Documents folders are very typical catch-all places for things we want to have at hand, and are perfectly valid locations for the results of our extractions. But if we happen to use cloud storage services such as Microsoft OneDrive, Google Drive, DropBox and the like, those folders might be set to be automatically synchronized with those services (if our Windows user account is a Microsoft account instead of a local one, we'll see that the Desktop and Documents folders are OneDrive subfolders!).
+
+  We might want such syncing to happen, actually, in which case all is well. But we might not: for example, if we have a metered internet connection, a big assets extraction copied to OneDrive could make us reach our monthly internet limit very quickly.
+
+  Usually, we can set exclusions so that specific folders or files aren't copied, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`.
+
+After we have selected the locations for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_100.png)
+
+As we can see, it's an all-in-one kind of affair, with a few features already working and others pending implementation. It shows the setup directories that we are allowed to change, as aforementioned, plus another that is meant to point to game character folders exported by **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** or by its database's 3D viewer.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_110.png)
+
+
+## Extracting SWTOR's assets.
+
+[**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) provides with a very simple, two-clicks way to extract and store SWTOR's assets.
+
+As during the app's installation we have already told it where the game's "Assets" folder is located and where we want to store the results of its usage (although we can change that in any moment), the only thing left to do is select whether we want to extract all the assets or just the subset that better fits our needs and available space in our hard disks or SSD.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_010.jpg)
+
+The presets are:
+
+* **`All`**: all assets. It fills **about 72 GB.** of storage space.
+
+* **`Dynamic`**: all assets related to Player and Non-Player Characters. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. This preset is the one used for [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), and results in **about 32 GB.** of filled storage space.
+
+* **`Static`**: all assets related to locations and environments. It shares with the **`Dynamic`** preset some stuff like speeders and vehicles. **About 29 GB.**
+
+    **As there are many shared assets between both the **`Dynamic`** and **`Static`** presets, extracting both sets will result in 55 GB. of filled storage** (about 6 less than expected).
+
+* **`Sound`**: all music and sound effects (note that they'll require further conversion in order to become usable). **Around 5 GB.**
+
+* **`GUI`**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
+
+So, we choose the preset we need, click on the `Extract` button, and we'll see the Log panel show a progress bar while the app does its job.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_020.png)
+
+Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either very zippy or a little despairingly slow (half an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things far more than sheer size.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_030.png)
+
+Once it's done we can start playing with the resulting files!
+
+### The results of the extraction.
+
+<img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_040.png" align="left">
+
+If all we are interested in is [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), there's no need for further reading: we are good to go. Still, there are some details that might be helpful to know.
+
+The results of the extraction are in a folder named "resources", located inside the one we set to store the results of the app's operation (through the "Output Folder" field). It contains a hierarchy of nested subfolders that can get fairly deep. Users of apps such as Poser or Daz Studio will feel familiarity with such scheme, similar to those apps' assets libraries.
+
+As long as the chosen output folder stays the same between extracting operations, the Slicers GUI will merge the different presets' results correctly: it'll simply result in a richer hierarchy of subfolders and files. So, we could start with the **`Dynamic`** preset to play with PC and NPC stuff and, later on, graduate to building game locations by adding the results of the **`Static`** preset.
+
+We might want to change the output folder sometimes, though:
+
+* To produce a separate extraction that uses as game assets not the normal ones but the ones from SWTOR's Public Test Server.
+
+* To move the whole output folder somewhere else (say, a new, faster SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location. A little warning: moving the folder to a different device will take long. Remember: hundreds of thousands of little files.
+
+### Help! I launched an extraction without meaning to!
+
+It could happen to you!😅 Just a misclick and…
+
+As there is no escape mechanism for the extraction process, the only way to stop it is to force-quit the Slicers GUI by closing its window. Such action _shouldn't affect_ (fingers crossed) an already existing extraction, in the sense of some last written file becoming damaged or inaccesible (the process doesn't delete previously existing folders and files: it adds to them and, at most, replaces existing files with the extracted ones that have the same name).
