@@ -78,7 +78,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   **This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.**
 
-  **WARNING: don't select the same folder used to hold the app's own files**.
+  **WARNING: don't select the same folder used to hold the app's own files (the Resources Folder)**.
   The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
 
   **WARNING: Also, don't select the root of the boot partition** (say, `C:\`*`my_output_folder`*).
@@ -86,7 +86,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   **External drives are perfectly valid destinations: adequately sized thumbdrives, external drive enclosures, NAS, remote drives…**
 
-  **Regarding our Desktop and Document folders, and cloud services such as OneDrive**: the Desktop and Documents folders are very typical catch-all ones for things we want to have at hand, and are a perfectly valid location for the results of our extractions. But if we happen to use cloud storage services such as Microsoft OneDrive, Google Drive, DropBox and the like, those folders might be set to be automatically synchronized with those services (if our Windows user account is a Microsoft account instead of a local one, we'll see that the Desktop and Documents folders are OneDrive subfolders!).
+  **Regarding our Desktop and Document folders, and cloud services such as OneDrive**: the Desktop and Documents folders are very typical catch-all places for things we want to have at hand, and are perfectly valid locations for the results of our extractions. But if we happen to use cloud storage services such as Microsoft OneDrive, Google Drive, DropBox and the like, those folders might be set to be automatically synchronized with those services (if our Windows user account is a Microsoft account instead of a local one, we'll see that the Desktop and Documents folders are OneDrive subfolders!).
 
   We might want such syncing to happen, actually, in which case all is well. But we might not: for example, if we have a metered internet connection, a big assets extraction copied to OneDrive could make us reach our monthly internet limit very quickly.
 
