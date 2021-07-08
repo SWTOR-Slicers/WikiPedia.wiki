@@ -48,4 +48,4 @@ We might want to change the output folder sometimes, though:
 
 It could happen to you!😅 Just a misclick and…
 
-As there is no escape mechanism for the extraction process, the only way to stop it is to force-quit the Slicers GUI by closing its window. Such action _shouldn't affect_ (fingers crossed) an already existing extraction, in the sense of a last written file becoming damaged or inaccesible (the process doesn't delete previously existing folders and files: it adds to them and, at most, replaces existing files with the extracted ones that have the same name).
+As there is no escape mechanism for the extraction process, the only way to stop it is to force-quit the Slicers GUI by closing its window. Such action _shouldn't affect_ (fingers crossed) an already existing extraction, in the sense of some last written file becoming damaged or inaccesible (the process doesn't delete previously existing folders and files: it adds to them and, at most, replaces existing files with the extracted ones that have the same name).
