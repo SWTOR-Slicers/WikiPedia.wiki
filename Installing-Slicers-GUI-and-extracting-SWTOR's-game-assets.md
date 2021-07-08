@@ -53,7 +53,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.text` (the file containing the list of known, identified game assets, that we typically update as the game does), etc.
 
-  **WARNING: the installer won't create a folder where to put its stuff, so we better do it ourselves**. If we pointed it to the Desktop we'd find those files spread among whatever was already there. So, we create one ourselves, naming it "Slicers GUI" or similar, putting it wherever we want: For example, on the Desktop.
+  **WARNING: the installer won't create a folder where to put its stuff, so we better do it ourselves**. If we pointed it to the Desktop we'd find those files spread among whatever was already there. So, we create one ourselves, naming it "Slicers GUI" or similar, putting it wherever we want: for example, on the aforementioned Desktop.
 
   **WARNING: we won't be able to change this folder's location without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.**
 
@@ -70,13 +70,13 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
 
-  This setting can be changed afterwards (for example, to point at the assets of a SWTOR's Public Test Server download).
+  **This setting can be changed afterwards** (for example, to point at the assets of a SWTOR's Public Test Server download).
 
 * **The Output Folder.**
 
-  Finally, it asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, the worst case scenario (extracting _just everything_) means around 70-something GB., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats).
+  Finally, it asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, **for assembling Player Characters we'll need around 32 GBs.**, but if we intend to grow beyond that the worst case scenario (extracting _just everything_) means around 72 GBs., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats). Still, we can begin with those 32 GB. and move and expand them around later on.
 
-  **This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.**
+  **This setting can be changed afterwards**, so that the results of the extraction can be moved around if needed.
 
   **WARNING: don't select the same folder used to hold the app's own files (the Resources Folder)**.
   The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
@@ -88,7 +88,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   **Regarding our Desktop and Document folders, and cloud services such as OneDrive**: the Desktop and Documents folders are very typical catch-all places for things we want to have at hand, and are perfectly valid locations for the results of our extractions. But if we happen to use cloud storage services such as Microsoft OneDrive, Google Drive, DropBox and the like, those folders might be set to be automatically synchronized with those services (if our Windows user account is a Microsoft account instead of a local one, we'll see that the Desktop and Documents folders are OneDrive subfolders!).
 
-  We might want such syncing to happen, actually, in which case all is well. But we might not: for example, if we have a metered internet connection, a big assets extraction copied to OneDrive could make us reach our monthly internet limit very quickly.
+  We might want such syncing to happen, actually, in which case all is well. But we might not, for example, if we have a metered internet connection: a big assets extraction copied to OneDrive could make us reach our monthly internet limit very quickly.
 
   Usually, we can set exclusions so that specific folders or files aren't copied, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`.
 
@@ -114,7 +114,7 @@ The presets are:
 
 * **`All`**: all assets. It fills **about 72 GB.** of storage space.
 
-* **`Dynamic`**: all assets related to Player and Non-Player Characters. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. This preset is the one used for [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), and results in **about 32 GB.** of filled storage space.
+* **`Dynamic`**: **all assets related to Player and Non-Player Characters**. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. It fills **about 32 GB.** of filled storage space.**
 
 * **`Static`**: all assets related to locations and environments. It shares with the **`Dynamic`** preset some stuff like speeders and vehicles. **About 29 GB.**
 
