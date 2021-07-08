@@ -6,7 +6,7 @@ The tools we are going to use are fairly easy to handle: all have graphic user i
 
 For the first approach we described in the previous section (finding the relevant objects through Jedipedia or TorCommunity's tools), we'll need:
 
-* **Slicers GUI** (required, mostly):
+* **Slicers GUI** for extracting the game's assets and/or converting them (required, mostly):
 
     [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) is a new unified tool that intends to replace the rest of the extracting and processing tools mentioned there, such as EasyMYP (extracting), Noesis (viewing and converting), a previous Locator Python script (processing PC/NPC data to locate their assets), etc. It follows the spirit of PugTools, a far older all-in-one tool, and intends to achieve almost feature-parity up to where it's practical.
 
@@ -14,7 +14,7 @@ For the first approach we described in the previous section (finding the relevan
 
     It can be downloaded and installed following [**these instructions**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation).
 
-* **EasyMYP** for extracting the game's assets (no longer required):
+* **EasyMYP** for extracting the game's assets (no longer required but still usable):
 
     This specific [**EasyMYP**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-game-assets), sometimes called "TorMYP", is the SWTOR-aware version of the popular game files reader and extractor. It is able to read the .tor asset files stored in the game folders and lets us extract a specific file, sets of files, or just everything in one go. One of the difficulties many of us met when trying to learn how to do this was finding this precise version of EasyMYP, because all variants use the same name.
 
@@ -28,7 +28,7 @@ For the first approach we described in the previous section (finding the relevan
 
     RealymanLP hosts up-to-date hash files **[here](https://drive.google.com/drive/folders/1VmoAOY9EM12BV5qeWkiAHaef6nDR0XBT)**. From the files shown there, the one we are interested in is "hashes_filename.zip".
 
-* **Noesis** for converting the assets (optional):
+* **Noesis** for viewing and converting the assets (not recommended for the latter):
 
     This is a viewer and converter of a whole lot of games' specific asset file formats, be them 2D, 3D, 3D animation, audio, etc. It's able to show SWTOR's game objects (.gr2) and textures (.dds) in a 3D window and export them to more typical formats (such as .obj and .png), one by one or in batches. In certain cases, it can group both an object and its associated textures (converted to more standard types) for us.
 
@@ -41,6 +41,8 @@ For the first approach we described in the previous section (finding the relevan
 For the second approach (taking a 3D "snapshot"):
 
 * **Ninja Ripper**: this a well-known 3D game objects extractor. To facilitate the handling of the extracted files, it comes with importer plug-ins for popular 3D apps such as Blender or 3DS Max.
+
+    Generally, we don't recommend using this tool except for some "impossible" cases, as its approach is just too much work.
 
     NinjaRipper is hosted at **[http://cgig.ru/ninjaripper/](cgig.ru/ninjaripper/)**. There are importers **[for Blender 2.8x or higher](https://github.com/xpawelsky/RipImport)** and **[for Blender 2.7x](https://github.com/Akaito/blender-ninjaripper-importer)** (they are able to import whole folders of NinjaRipper results. Warning: the importing process can take minutes depending on the scene's amount of objects).
 
