@@ -124,7 +124,7 @@ The presets are:
 
 * **`GUI`**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
 
-**For this use case (recreating our characters) we select the `Dynamic` preset (32 GB)** (or, alternatively, the All preset).
+**For this use case (recreating our characters) we select the `Dynamic` preset (32 GB)** (or, alternatively, the **`All`** preset).
 
 Then we click on the **`Extract`** button, and we'll see the Log panel show a progress bar while the app does its job.
 
