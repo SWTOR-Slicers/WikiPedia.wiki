@@ -114,7 +114,7 @@ The presets are:
 
 * **`All`**: all assets. It fills **about 72 GB.** of storage space.
 
-* **`Dynamic`: all assets related to Player and Non-Player Characters. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. It fills about 32 GB. of storage space.**
+* **`Dynamic`: all assets related to Player and Non-Player Characters**. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. It fills **about 32 GB.** of storage space.**
 
 * **`Static`**: all assets related to locations and environments. It shares with the **`Dynamic`** preset some stuff like speeders and vehicles. **About 29 GB.**
 
@@ -124,11 +124,13 @@ The presets are:
 
 * **`GUI`**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
 
-So, we choose the preset we need, click on the `Extract` button, and we'll see the Log panel show a progress bar while the app does its job.
+**For this use case (recreating our characters) we select the `Dynamic` preset (32 GB)** (or, alternatively, the All preset).
+
+Then we click on the **`Extract`** button, and we'll see the Log panel show a progress bar while the app does its job.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_020.png)
 
-Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either very zippy or a little despairingly slow (half an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things far more than sheer size.
+Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either fairly zippy or rather despairingly slow (up to an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things down far more than sheer size.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_030.png)
 
