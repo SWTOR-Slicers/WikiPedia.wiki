@@ -2,6 +2,8 @@ Until very recently, the workflow to extract, assemble, texture, and pose SWTOR'
 
 We encourage you to follow this guide's instructions without skipping any of them. Outrunning them might lead to unnecessary surprises or scares (we've tried to cover the process in detail, explaining the _whats_ and especially the _whys_ of everything).
 
+To follow the guide, click on the links for each of the steps, or just get to the end of each page where you'll find a link to the next one.
+
 ## Tools to download and install:
 
 * The free, open source [**Blender 3d app**](https://www.blender.org/).
