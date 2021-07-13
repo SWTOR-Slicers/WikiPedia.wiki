@@ -14,7 +14,7 @@ Then it has our web browser produce a save file dialog window so that we can dro
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_90.png)
 
-This .zip file, once unzipped, will show a series of empty assets folders, and .json files (a human-readable text file format, comparable to .xml) that describe the assets that should go inside those folders. We will use the **Slicers GUI** tool to fill those folders, as explained in the [next page](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-the-character's-assets-with-the-Slicer-GUI-tool).
+This .zip file, once unzipped, will show a series of empty assets folders, and .json files (a human-readable text file format, comparable to .xml) that describe the assets that should go inside those folders. We will use the **Slicers GUI** tool to fill those folders, as explained in the next page of the guide.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_95.png)
 
