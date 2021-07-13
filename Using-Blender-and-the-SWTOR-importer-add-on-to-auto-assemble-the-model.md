@@ -16,7 +16,7 @@ After a few seconds, the character will appear, assembled and textured. They'll 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_30.jpg)
 
-And we are done! Thanks for following this guide, and remember: if you get confused or stuck at any step, don't hesitate to visit our [**SWTOR Slicers Discord server**](https://discord.gg/XfHFjSN) and ask any questions there. We'll happily assist you. 🙂
+**And we are done!** Thanks for following this guide, and remember: if you get confused or stuck at any step, don't hesitate to visit our [**SWTOR Slicers Discord server**](https://discord.gg/XfHFjSN) and ask any questions there. We'll happily assist you. 🙂
 
 ### Binding the model to a posing and animating skeleton.
 
