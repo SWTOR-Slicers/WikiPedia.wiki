@@ -1,14 +1,12 @@
-Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier.
+Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier, as this guide aims to demonstrate.
 
-We encourage you to read this guide's instructions without skipping any of them. Outrunning them might lead to unnecessary surprises or scares (we've tried to cover the process in detail, explaining the _whats_ and especially the _whys_ of everything).
-
-To follow the guide, click on the links for each of the steps, or just get to the end of each page where you'll find a link to the next one.
+To follow the guide, click on the links at each of the steps shown below, or just get to the end of each page where you'll find a link to the next one. We encourage you to read this guide's instructions without skipping any of them. Outrunning them might lead to unnecessary surprises or scares (we've tried to cover the process in detail, explaining the _whats_ and especially the _whys_ of everything).
 
 ## Tools to download and install:
 
+* Our **Slicers GUI** tool. As its download and installation requires us to make some decisions regarding available hard disk/SSD space, we dedicate the guide's first step to that.
 * The free, open source [**Blender 3d app**](https://www.blender.org/).
 * Our [**SWTOR importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender.
-* Our [**Slicers GUI**](https://github.com/SWTOR-Slicers/Slicers-GUI) tool (**don't download it just yet**. Do it by following the relevant pages of this guide).
 
 ## Steps:
 
@@ -28,7 +26,7 @@ To follow the guide, click on the links for each of the steps, or just get to th
 
 3. [**Gathering the character's assets with the Slicer GUI tool**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool):
 
-    Then we use **Slicers GUI**, pointing it to both the collection of extracted assets and the character's folder, so that it reads the latter's .json files and copies the specific assets for that character to the subfolders. It does it in a matter of a few seconds.
+    Then we use **Slicers GUI**, pointing it to both the collection of extracted assets and the character's folder, so that it reads the latter's .json files and copies the specific assets for that character to the subfolders. It does it in a couple of seconds!
 
 4. [**Using Blender and the SWTOR importer add-on to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model):
 
