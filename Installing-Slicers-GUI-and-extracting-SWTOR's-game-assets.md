@@ -150,7 +150,7 @@ We might want to change the output folder sometimes, though:
 
 * To produce a separate extraction that uses as game assets not the normal ones but the ones from SWTOR's Public Test Server.
 
-* To move the whole output folder somewhere else (say, a new, faster SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location. A little warning: moving the folder to a different device will take long. Remember: it's hundreds of thousands of little files.
+* To move the whole output folder somewhere else (say, a new, bigger SSD). Once moved, it's just a matter of pointing the Slicers GUI to its new location. A little warning: moving the folder to a different device will take long. Remember: it's hundreds of thousands of little files.
 
 
 ## NEXT PAGE: [Using TORCommunity's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
