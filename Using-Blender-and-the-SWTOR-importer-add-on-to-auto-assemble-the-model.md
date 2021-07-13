@@ -16,11 +16,8 @@ After a few seconds, the character will appear, assembled and textured. They'll 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_30.jpg)
 
+And we are done! Thanks for following this guide, and remember: if you get confused or stuck at any step, don't hesitate to visit our Discord server and ask any questions there. We'll happily assist you. 🙂
 
-### Binding the model to an animating skeleton.
+### Binding the model to a posing and animating skeleton.
 
-At this time, the .json importer won't bind the assembled model to a posing skeleton. Until that feature is added, we need to do that manually, which is a very easy operation, hardly a few clicks away.
-
-First of all, we'll have to collect the skeleton object. For that, we need to open the "skeleton.json" file (next to where the "paths.json" one was) in a text editor (for example, Windows' Notepad), see the file path written there (it's relative to the EasyMYP extraction's "resources" subfolder's insides), locate the file, and import it with the .gr2 import option. It'll show up as a series of dots around the character (some of them fairly away from them. Don't worry, that's normal).
-
-Once you have it in there, you can follow this guide to attach the character's objects to it: [**Binding a character to a posing skeleton**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton).
+At this time, the .json importer won't bind the assembled model to a posing skeleton. Until that feature is added, we need to do that manually, which is a very easy operation, hardly a few clicks away. You can follow this guide to attach the character's objects to it: [**Binding a character to a posing skeleton**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton).
