@@ -18,6 +18,6 @@ After a few seconds, the character will appear, assembled and textured. They'll 
 
 **And we are done!** Thanks for following this guide, and remember: if you get confused or stuck at any step, don't hesitate to visit our [**SWTOR Slicers Discord server**](https://discord.gg/XfHFjSN) and ask any questions there. We'll happily assist you. 🙂
 
-### Binding the model to a posing and animating skeleton.
+### Manually binding the model to a posing and animating skeleton.
 
 At this time, the .json importer won't bind the assembled model to a posing skeleton. Until that feature is added, we need to do that manually, which is a very easy operation, hardly a few clicks away. You can follow this guide to attach the character's objects to it: [**Binding a character to a posing skeleton**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton).
