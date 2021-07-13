@@ -2,7 +2,7 @@ Now that we have the unzipped folder containing the information about the charac
 
 So, we already had the Slicers GUI's Output Folder pointing to the folder containing the extraction's "resources" folder. What we do now is **point the Data Folder field to the unzipped character folder** exported by [**TORCommunity.com's Character Designer**](https://torcommunity.com/tools/character-designer) (or by TORCommunity.com's database of NPC's 3D viewer).
 
-Then we press the **`Locate`** button and wait a second or two (it's very fast!) for the log panel to confirm that the process is finished.
+Then we press the **`Locate`** button and wait a second or two (it's very fast!).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/slicers_gui_locating_010.png)
 
