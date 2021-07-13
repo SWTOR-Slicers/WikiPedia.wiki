@@ -6,7 +6,7 @@ To follow the guide, click on the links at each of the steps shown below, or jus
 
 * Our **Slicers GUI** tool. As its download and installation requires to make some decisions regarding available hard disk/SSD space, we dedicate the guide's first step to that.
 * The free, open source [**Blender 3d app**](https://www.blender.org/). It's a simple installer with no gotchas.
-* Our [**SWTOR importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender. It's a .zip file. **Don't decompress it**: it's used as such a .zip**).
+* Our [**SWTOR importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender. It's a .zip file. **Don't decompress it**: it's used as such a .zip).
 
 ## Steps:
 
