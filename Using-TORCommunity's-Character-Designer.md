@@ -25,9 +25,24 @@ Now, as simple as this is, there are a few tips and recommendations to keep in m
 
 ## Tips and tricks:
 
+### Don't skip on selecting the class of your character!!!
+
+![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_10.jpg)
+
+BioWare, evil game developer company that it undoubtly is, shuffles several of the characters' attributes between classes, so, the sliders values of your Player Character might mean different things depending on whether they are a Jedi Knight or a Smuggler or an Imperial Agent. We aren't talking just things like having tattoos in the Empire that aren't available in the Republic but actual changes in the order of head shapes or complexions. It is important that you select the class to nail down your characters' looks.
+
+
 ### When in doubt, rely on the looks, not on the sliders.
 
 The way BioWare handles the Cartel Market unlocks for new hair styles and the like and how they add them to SWTOR's in-game Character Creator complicates things enormously for us. TORC's Character Designer is bound to make mistakes here and there in that respect. If you see that matching your character's slider numbers produces a wrong hair or a wrong color, try other slider values nearby (oftentimes the correct feature is just one notch away). In any case, when exporting the character's data, it will be based on what's shown on the 3D viewer, not on what the slider values _should be_.
+
+
+### Armor selector search is your friend.
+
+When adding armor to a body part slot, its selection panel accepts partial names to search for possible matches. As it remembers our last typed search between slots, by typing the beginning of an armor set once (say, "Callous", for "Callous Conqueror's Armor Set"), we only need to click on the Submit button while in each slot instead of having to retype. Depending on the body part, it'll suggest the matching piece ("Callous Conqueror's Breastplate", "Callous Conqueror's Boots", etc.). If we see that the search doesn't seem to produce anything, just in case we wait for a while before retrying: sometimes TORC's takes a bit of a hit the first time we try.
+
+![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_70.png)
+
 
 ### Export several versions of your character if you need them.
 
@@ -40,19 +55,6 @@ Given that, it's useful to save them as URLs, too, with the Sharing URL option, 
 They can be recalled through the exported data, too, by using the tool's **`File > Import`** menu option and importing the file named "IMPORT_THIS.json", as we mentioned before, but the URLs are faster to use by just double-clicking them.
 
 
-### Don't skip on selecting the class of your character!!!
-
-![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_10.jpg)
-
-BioWare, evil game developer company that it undoubtly is, shuffles several of the characters' attributes between classes, so, the sliders values of your Player Character might mean different things depending on whether they are a Jedi Knight or a Smuggler or an Imperial Agent. We aren't talking just things like having tattoos in the Empire that aren't available in the Republic but actual changes in the order of head shapes or complexions. It is important that you select the class to nail down your characters' looks.
-
-
-### Armor selector search.
-
-When adding armor to a body part slot, its selection panel accepts partial names to search for possible matches. As it remembers our last typed search between slots, by typing the beginning of an armor set once (say, "Callous", for "Callous Conqueror's Armor Set"), we only need to click on the Submit button while in each slot instead of having to retype. Depending on the body part, it'll suggest the matching piece ("Callous Conqueror's Breastplate", "Callous Conqueror's Boots", etc.). If we see that the search doesn't seem to produce anything, just in case we wait for a while before retrying: sometimes TORC's takes a bit of a hit the first time we try.
-
-![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_70.png)
-
 ### Select your character's degree of Dark Side Corruption.
 
 You'll notice an extra bottom slider in TORC's tool: Dark Side Corruption. Corruption is, to all effects, another Complexion (a texture file of the same family) that SWTOR plays with. We need to select it if we want it in the data we export to assemble our character.
@@ -64,7 +66,7 @@ Again, if we want our characters with and without DS Corruption, we'll need to e
 
 As we said, TORC's Character Designer exports the characters as they appear. As SWTOR dresses them by swapping naked or underwear-wearing body parts with armored parts, if you want an undressed version of your character you'll need to save it separately.
 
-(When an armor lets show some bare skin, that doesn't mean that there is a naked model object underneath: what happens is that the armor's objects use the bare skin materials and textures in those specific bits of their surfaces)
+(When an armor lets show some bare skin, that doesn't mean that there is a naked model object underneath: what happens is that the armor's objects use the bare skin materials and textures in those specific bits of their surfaces. We explore the possibilities of going beyond that [in another section of this wiki](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Replacing-body-parts-with-gear-vs.-putting-gear-on-top-of-body-parts)).
 
 
 ### The Light Gradient doesn't affect the exporting of data.
