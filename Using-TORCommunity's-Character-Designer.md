@@ -25,6 +25,10 @@ Now, as simple as this is, there are a few tips and recommendations to keep in m
 
 ## Tips and tricks:
 
+### When in doubt, rely on the looks, not on the sliders.
+
+The way BioWare handles the Cartel Market unlocks for new hair styles and the like and how they handle them in SWTOR's in-game Character Creator complicates things enormously for us. TORC's Character Designer is bound to make mistakes here and there in that respect. If you see that matching your character's slider numbers produces a wrong hair or a wrong color, try other slider values nearby (oftentimes the correct feature is just one notch away). In any case, when exporting the character's data, it will be based on what's shown on the 3D viewer, not on what the slider values _should be_.
+
 ### Export several versions of your character if you need them.
 
 TORC's Character Designer exports the information describing exactly what we build in it. If we want variations, we need to export each as a separate .zip file by repeating the aforementioned process.
