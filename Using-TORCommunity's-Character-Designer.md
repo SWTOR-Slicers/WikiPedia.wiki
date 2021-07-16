@@ -43,6 +43,7 @@ When adding armor to a body part slot, its selection panel accepts partial names
 
 ![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_70.png)
 
+That said, we better try giving it bits bigger than just three letters to guess on or it will refuse to do it. That's a bit of a problem when looking for dyes: just a "red" is too short, so, we better try, say, "red and" or "and blue" instead. 
 
 ### Export several versions of your character if you need them.
 
