@@ -7,11 +7,11 @@
 
 ## SWTOR'S TEXTURE MAP TYPES
 
-These are the types of texture maps SWTOR uses. Its handling by the game's materials system can get to be fairly complex. Darth Atroxa's implementation of the game's material system for Blender (through his .gr2 importer add-on) hides that complexity. Still, it's good to know what's what (especially if one works in a different 3D app and wants to build an approximation to the game's workings).
+These are the main types of texture maps SWTOR uses. Its handling by the game's materials system can get to be fairly complex. Darth Atroxa's implementation of the game's material system for Blender (through his .gr2 importer add-on) hides that complexity. Still, it's good to know what's what (especially if one works in a different 3D app and wants to build an approximation to the game's workings).
 
-All texture map files are meant to be used as non-color corrected images, and must be handled so in Blender and other DCC apps (using "raw", "non color" or equivalent settings). This is especially critical for files that contain actual non-color data such as normal maps. This means that, at some point in the shading and rendering process, some sort of colorspace correction becomes necessary (conversion to sRGB, gamma adjustments, etc.). The Blender add-on's materials include a gamma correction.
+All texture map files are meant to be used as non-color corrected images, and must be handled so in Blender and other DCC apps (using "raw", "non color", or equivalent settings). This is especially critical for files that contain actual non-color data such as normal maps. This means that, at some point in the shading and rendering process, some sort of colorspace correction becomes necessary (conversion to sRGB, gamma adjustments, etc.). The Blender add-on's template materials include a gamma correction.
 
-We are using here Bioware's naming conventions for the maps. Typically, there is a suffix before the extension (quite useful when doing searches) such as "\_d.dds", "\_n.dds", etc. In other cases there isn't any such and the naming scheme is more self-explanatory than technically rigorous: for example, although there are files prefixed with "pattern\_", "facepaint\_", "makeup\_" and "tattoo\_" they all are used in the same way and in the same material input.
+We are using here Bioware's naming conventions for the maps. Typically, there is a suffix before the extension (quite useful when doing searches) such as "\_d.dds", "\_n.dds", etc. In other cases there isn't any and the naming scheme is more self-explanatory than technically rigorous: for example, although there are files prefixed with "pattern\_", "facepaint\_", "makeup\_" and "tattoo\_" they all are used in the same way and in the same material input.
 
 
 ---
