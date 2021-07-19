@@ -12,6 +12,6 @@ There's much to add to this guide yet. We'll be filling the holes and updating i
 
 Change Log:
 
-8 Jul, 2021 -  The Slicers GUI tool seems to work well enough to promote it as a replacement to EasyMYP for game asset extractiions, so, the wiki pages are updated to reflect that
+8 Jul, 2021 -  The Slicers GUI tool seems to work well enough to promote it as a replacement to EasyMYP for game asset extractions, so, the wiki pages are updated to reflect that
 
 27 Jun, 2021 - **The .gr2 Import/Export add-on is now compatible with Blender 2.93**. All compatibility warnings in the wiki have been retired.
