@@ -1,6 +1,6 @@
 Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier, as this guide aims to demonstrate.
 
-To follow the guide, click on the links at each of the steps shown below, or just get to the end of each page (including this one) where you'll find a link to the next one. We encourage you to read this guide's instructions without skipping any of them. Outrunning them might lead to unnecessary surprises or scares (we've tried to cover the process in detail, explaining the _whats_ and especially the _whys_ of everything).
+To follow the guide, click on the links at each of the steps shown below, or just get to the end of each page (including this one) where you'll find a link to the next one. We encourage you to read this guide's instructions without skipping any of them. Outrunning them might lead to unnecessary surprises or scares (we've tried to cover the process in detail, explaining the _what_ and especially the _why_ of everything).
 
 ## Tools to download and install:
 
