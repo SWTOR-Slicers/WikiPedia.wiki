@@ -34,7 +34,7 @@ BioWare, evil game developer company that it undoubtly is, shuffles several of t
 
 ### When in doubt, rely on the looks, not on the sliders.
 
-The way BioWare handles the Cartel Market unlocks for new hair styles and the like and how they add them to SWTOR's in-game Character Creator complicates things enormously for us. TORC's Character Designer is bound to make mistakes here and there in that respect. If you see that matching your character's slider numbers produces a wrong hair or a wrong color, try other slider values nearby (oftentimes the correct feature is just one notch away). In any case, when exporting the character's data, it will be based on what's shown on the 3D viewer, not on what the slider values _should be_.
+The way BioWare handles the Cartel Market unlocks for new hair styles and the like and how they add them to SWTOR's in-game Character Creator complicates things enormously for us. TORC's Character Designer is bound to make mistakes here and there in that respect. If you see that matching your character's slider numbers produces a wrong hair or a wrong color, try other slider values nearby (oftentimes the correct feature is just one notch away). In any case, when exporting the character's data, it will be based on what's shown in the 3D viewer, not on what the slider values _should be_.
 
 
 ### Armor selector search is your friend.
