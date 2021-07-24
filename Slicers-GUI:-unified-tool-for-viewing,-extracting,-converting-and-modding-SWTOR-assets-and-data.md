@@ -6,4 +6,4 @@ It's a work in progress in the sense that some of its projected capabilities sti
 
 (For Xentax forums' old-timers and the like: the Slicers GUI intends to become kind of a replacement to the old PugTools app)
 
-Watch this space as we add guides covering each new added feature.
+Watch this space as we add guides covering each new feature.
