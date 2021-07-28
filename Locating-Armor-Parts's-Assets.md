@@ -238,5 +238,3 @@ In case we intend to collect the complete set, we might want to see the ColorSch
 ## Conclusion
 
 Alright, yes, this is a bit of a roller coaster ride through the extracted files and other tools. The important thing is that, done once or twice, it becomes almost second nature, and fairly fast.
-
-As consolation, soon we'll have some tools that will do all this work for us. Stay tuned.
