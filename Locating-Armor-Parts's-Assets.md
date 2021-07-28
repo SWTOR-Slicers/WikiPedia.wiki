@@ -170,7 +170,7 @@ Let's get the texture files. Reading their names, you'll see that they all are f
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/extracting-armor/extracting_armor_150.png)
 
-Weh got three at once, two to go. The ones with the `.tiny.` in their names are lower resolution versions that the game uses in the lower poly variants of the objects (the ones with a `.lod.` in their names). The .tex files are short human-readable .xml files describing some of these textures' properties such as the presence of alpha channels and whatnot. We can prescind of them.
+We got three at once, two to go. The ones with the `.tiny.` in their names are lower resolution versions that the game uses in the lower poly variants of the objects (the ones with a `.lod.` in their names). The .tex files are short human-readable .xml files describing some of these textures' properties such as the presence of alpha channels and whatnot. We can prescind of them.
 
 Let's get the rest of them.
 
@@ -200,7 +200,7 @@ The AppearanceSlotHues are the ids for the primary and secondary re-coloring are
 
 The ColorScheme could be even more interesting if we happen to be collecting the assets for a whole armor set, because it'll lead us to all the AppearanceSlotHues for all the armor parts of that set, neatly grouped.
 
-So, we can do a search for 1003504 (by chance, both re-coloring areas use the same color style):
+So, we can search our assets collection for 1003504 (by chance, both re-coloring areas use the same color style):
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/extracting-armor/extracting_armor_210.png)
 
