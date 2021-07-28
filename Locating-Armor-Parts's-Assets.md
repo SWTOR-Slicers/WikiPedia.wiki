@@ -13,7 +13,7 @@ We are assuming we have a collection of extracted game assets that covers what w
 
 ## Obtaining the armor part's ModelID and MaterialIndex
 
-Sadly, we can't get the relationship between an armor part's in-game name (such as "Casual Vandal Jacket") and BioWare's internal naming scheme (`ipp.mtx.season4.sexy_v08.chest`) through the EasyMYP-extracted data. Luckily, thanks to the dataminers and the builders of [Jedipedia.net](https://swtor.jedipedia.net/en) and [TorCommunity.com](https://torcommunity.com/), it's very easy to look for them in those websites. Let's show how it works through Jedipedia, which is the easier one.
+Sadly, we can't get the relationship between an armor part's in-game name (such as "Casual Vandal Jacket") and BioWare's internal naming scheme (`ipp.mtx.season4.sexy_v08.chest`) through the extracted data. Luckily, thanks to the dataminers and the builders of [Jedipedia.net](https://swtor.jedipedia.net/en) and [TorCommunity.com](https://torcommunity.com/), it's very easy to look for them in those websites. Let's show how it works through Jedipedia, which is the easier one.
 
 We go to [https://swtor.jedipedia.net/en](https://swtor.jedipedia.net/en), and introduce in any of its search fields the in-game name of the armor part:
 
@@ -35,7 +35,7 @@ The bit that interests us is the Appearance panel and the data shown there:
 
 * Attachments: typically, a piece of armor gear is composed of a main mesh object (say, a chest undergarment) and a series of attachments (shoulderpads, pouches, etc.). As, again, the object information usually includes all the possible attachments, we use the Attachments data to know which ones we really need.
 
-* FQN: the "Fully Qualified Name" of the armor part. We'll need it because, sadly, the EasyMYP-extracted data doesn't include any way to relate it or any of the other identifying data to the color palette data necessary to correctly re-color the gear. We'll use the FQN to find the color palette's ID through tools such as NodeViewer or NodeBrowser.
+* FQN: the "Fully Qualified Name" of the armor part. We'll need it because, sadly, the extracted data doesn't include any way to relate it or any of the other identifying data to the color palette data necessary to correctly re-color the gear. We'll use the FQN to find the color palette's ID through tools such as NodeViewer or NodeBrowser.
 
     This is necessary in order to give the gear its correct colors. Most of SWTOR's 3D assets are re-colorable: they come with a default color, and then BioWare changes its colors (and other attributes such as their glossiness) to produce variations, or lets us apply Dyes that are a special type of color palette presets. We have posted more information about the way it works [here](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/wiki/swtor-materials-and-texture-files).
 
@@ -136,7 +136,7 @@ We get them all at once with a single search.
 
 Okay. We can see there are two versions of each file: with and without a ".lod" before the extension. What does that mean?
 
-The ".lod" ("level of detail") ones are the lower polygon resolution versions that SWTOR uses when an object is far away enough from the camera for the change in quality not to be noticeable. Usually, we would delete all "lod" objects from our EasyMYP extraction to save hard disk space, but we might happen to want to keep them around: for example, those of us that want to convert SWTOR objects to apps such as Tabletop Simulator could prefer to use those less taxing versions.
+The ".lod" ("level of detail") ones are the lower polygon resolution versions that SWTOR uses when an object is far away enough from the camera for the change in quality not to be noticeable. Usually, we would delete all "lod" objects from our extraction to save hard disk space, but we might happen to want to keep them around: for example, those of us that want to convert SWTOR objects to apps such as Tabletop Simulator could prefer to use those less taxing versions.
 
 So, we put copies of the files in our armor part assets folder, and go on.
 
@@ -237,6 +237,6 @@ In case we intend to collect the complete set, we might want to see the ColorSch
 
 ## Conclusion
 
-Alright, yes, this is a bit of a roller coaster ride through the EasyMYP-extracted files and other tools. The important thing is that, done once or twice, it becomes almost second nature, and fairly fast.
+Alright, yes, this is a bit of a roller coaster ride through the extracted files and other tools. The important thing is that, done once or twice, it becomes almost second nature, and fairly fast.
 
 As consolation, soon we'll have some tools that will do all this work for us. Stay tuned.
