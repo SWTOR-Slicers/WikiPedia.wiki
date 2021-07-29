@@ -77,7 +77,7 @@ Let's say we are assembling a **[Beryar's MK-3 Dual-Electroblade](https://swtori
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_100.jpg)
 
-We go through the same steps we did in the previous example. We get from **[TORCommunity.com's database](https://torcommunity.com/database/item/l6j4iBA/beryars+mk3+dualelectroblade/?#tab-details)** the mesh's pathname, which is **`\art\dynamic\weapon\model\dualsaber_eblade_mtx17_a01_v01.gr2`**.
+We go through the same steps we did in the previous example. We get from **[TORCommunity.com's database](https://torcommunity.com/database/item/l6j4iBA/beryars+mk3+dualelectroblade/?#tab-details)** the mesh's pathname, which is `\art\dynamic\weapon\model\dualsaber_eblade_mtx17_a01_v01.gr2`.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_110.png)
 
@@ -145,4 +145,4 @@ But there are exceptions: BioWare recycles models in rather clever ways. For exa
 * Material's name: mtx_blaster_mtx22_a01_v01.mat (uh oh!).
 * Texture files' names: saber_high35_a01_v02_d, _n, _s… (argh!)
 
-BioWare took a part of the rifle and saved it as a separate object, but they kept the UV mapping and the rifle's material assignation, which is a smart use of resources but makes our lives this bit difficult 😅 .
+BioWare took a part of the rifle and saved it as a separate object, but they kept the UV mapping and the rifle's material assignation, which is a smart use of resources but makes our lives this bit difficult 😅. It's simply something we have to keep an eye on.
