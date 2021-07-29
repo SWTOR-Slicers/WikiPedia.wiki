@@ -37,7 +37,7 @@ We need to locate the mesh file associated to this weapon. For that, we only nee
 
 …And there we have it (there might be more than one entry but most of times it refers to the same file).
 
-Now we can find the mesh file in our EasyMYP-extracted assets folder. The entry is telling us where it is inside the extraction's resources folder: `\art\dynamic\weapon\model\dualsaber_high35_a02_v02.gr2`(don't mind the double backslashes shown in the webpage, they are a peculiarity of the JSON format), but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
+Now we can find the mesh file in our EasyMYP or Slicers GUI-extracted assets folder. The entry is telling us where it is inside the extraction's resources folder: `\art\dynamic\weapon\model\dualsaber_high35_a02_v02.gr2`(don't mind the double backslashes shown in the webpage, they are a peculiarity of the JSON format), but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_053.png)
 
@@ -89,7 +89,7 @@ Don't panic. Check again TORCommunity's data. You'll find an special effects ent
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_120.png)
 
-That pathname is relative to the folder where BioWare stores SWTOR's special effects scripts (that handle things like these simple animations, particle systems, calls to animated shaders for things like muzzle fire, blaster shots, etc). The full path relative to our EasyMYP-extracted assets would be `resources\art\fx\fxspec\mtx\ec_dualsaber_high35_a02_v02.fxspec`. As usual, we'll be faster simply doing a desktop search for it.
+That pathname is relative to the folder where BioWare stores SWTOR's special effects scripts (that handle things like these simple animations, particle systems, calls to animated shaders for things like muzzle fire, blaster shots, etc). The full path relative to our extracted assets would be `resources\art\fx\fxspec\mtx\ec_dualsaber_high35_a02_v02.fxspec`. As usual, we'll be faster simply doing a desktop search for it.
 
 There it is:
 
