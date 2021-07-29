@@ -37,7 +37,7 @@ We need to locate the mesh file associated to this weapon. For that, we only nee
 
 …And there we have it (there might be more than one entry but most of times it refers to the same file).
 
-Now we can find the mesh file in our EasyMYP or Slicers GUI-extracted assets folder. The entry is telling us where it is inside the extraction's resources folder: `\art\dynamic\weapon\model\dualsaber_high35_a02_v02.gr2`(don't mind the double backslashes shown in the webpage, they are a peculiarity of the JSON format), but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
+Now we can find the mesh file in our EasyMYP or Slicers GUI-extracted assets folder. The entry is telling us where it is inside the extraction's `resources` folder: `\art\dynamic\weapon\model\dualsaber_high35_a02_v02.gr2`(don't mind the double backslashes shown in the webpage, they are a peculiarity of the JSON format), but we can go faster by simply copypasting the filename into Windows' File Explorer's instant search field (or macOS's Finder's own, for that matter).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_053.png)
 
