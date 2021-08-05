@@ -8,11 +8,20 @@ Nowadays, things have improved dramatically, to the point that we can completely
 
 * And, finally, to batch-convert SWTOR's 3D objects to other formats, although that's not recommended because of some inherent problems (those could be solved by overhauling Noesis' SWTOR script, but it's doubtful it'll be done any soon).
 
-Noesis' SWTOR script
+### Noesis.
 
 Noesis is a tool created and supported by videogame programmer and designer [Rich Whitehouse](https://www.richwhitehouse.com). It's meant to be a Swiss Army knife of videogame asset formats conversion and preview, covering images, 3D models, and even animations. It's extensible through both native extension modules and Python scripts.
 
 And there exists a SWTOR models script for it.
 
-The version of Noesis stored in its creator's website lacks the SWTOR script. We can obtain one that includes it by downloading the pack of SWTOR tools (EasyMYP, Noesis, and NodeViewer) that RealymanLP hosts in his DropBox:
+The version of Noesis stored in its creator's website lacks the SWTOR script. We host in this Github [**a repository of Noesis**](https://github.com/SWTOR-Slicers/NOESIS) that includes such script.
+
+### Installation.
+
+To download it, we go there, click on the green **`Code`** button and choose the **`Download Zip`** menu option.
+
+|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_010.png)|
+|-
+
+
 
