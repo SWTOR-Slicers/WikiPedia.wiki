@@ -29,6 +29,16 @@ This is, by the way, the actual app: it doesn't require an installation step, so
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_020.png)
 
-To launch the app we double-click the Noesis.exe file. We better do this right now to see if our Windows OS has all the necessary resources to run Noesis: this app depends on a couple of programming libraries that might or might not be in our computers depending 
+We need now to let Noesis and its SWTOR script know where do we keep our stash of EasyMYP or Slicers GUI-extracted game assets, so that it can use the texture map files stored there when we look at the game's objects in its 3D viewer.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_025.png)
+For that, we need to edit by hand the preference file for that SWTOR script. It's a file located inside <NOESIS\plugins\python>, named <swtor-config.xml>.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_030.png)
+
+We can open it with any text editor, such as Notepad.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_050.png)
+
+The bit we have to change is that default "Z:\\2.8", replacing it with the path to the folder inside of which the extracted game assets <resources> folder resides. If the extraction was done with the Slicers GUI app, the path is the one set as the Output Folder field in that app's window. For example, "C:\Users\my_user_name\SWTOR Stuff".
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_055.png)
