@@ -23,5 +23,12 @@ To download it, we go there, click on the green **`Code`** button and choose the
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_010.png)|
 |-
 
+Now, we open the downloaded <NOESIS-Master.zip> file: inside, there is a <NOESIS-Master> folder. **Don't drag'n'drop that to your Desktop yet!** Open it instead and… inside you'll find the NOESIS folder that _actually_ contains the app and its files 😛.
 
+This is, by the way, the actual app: it doesn't require an installation step, so, we can drag this NOESIS folder wherever we want to.
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_020.png)
+
+To launch the app we double-click the Noesis.exe file. We better do this right now to see if our Windows OS has all the necessary resources to run Noesis: this app depends on a couple of programming libraries that might or might not be in our computers depending 
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_025.png)
