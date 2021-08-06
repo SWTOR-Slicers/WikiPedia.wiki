@@ -14,15 +14,15 @@ The game's skeletons are stored in `resources > art > dynamic > spec` as `.gr2` 
 
 Humanoid skeletons are easy: they use the game's body type naming conventions:
 
-* Female Body Type 1: `bfanew_skeleton.gr2`
-* Female Body Type 2: `bfnnew_skeleton.gr2`
-* Female Body Type 3: `bfsnew_skeleton.gr2`
-* Female Body Type 4: `bfbnew_skeleton.gr2` (remember: bfb for females)
+* Female Body Type 1: `bfanew_skeleton.gr2` (base female anorexic 😑)
+* Female Body Type 2: `bfnnew_skeleton.gr2` (base female normal)
+* Female Body Type 3: `bfsnew_skeleton.gr2` (base female strong)
+* Female Body Type 4: `bfbnew_skeleton.gr2` (base female big)
 
-* Male Body Type 1: `bmanew_skeleton.gr2`
-* Male Body Type 2: `bmnnew_skeleton.gr2`
-* Male Body Type 3: `bmsnew_skeleton.gr2`
-* Male Body Type 4: `bmfnew_skeleton.gr2` (remember: bmf for males)
+* Male Body Type 1: `bmanew_skeleton.gr2` (base male anorexic)
+* Male Body Type 2: `bmnnew_skeleton.gr2` (base male normal)
+* Male Body Type 3: `bmsnew_skeleton.gr2` (base male strong)
+* Male Body Type 4: `bmfnew_skeleton.gr2` (base male fat 😑)
 
 Creature skeletons demand a bit of extra effort, as creatures of a same type reuse common skeletons and their names are a bit ambiguous ("cat_skeleton.gr2", "bull_skeleton.gr2", etc…). We'll try to find a method to derive that information manually for the ones interested.
 
