@@ -19,7 +19,7 @@ Humanoid skeletons are easy: they use the game's body type naming conventions:
 * Female Body Type 3: `bfsnew_skeleton.gr2` (base female strong)
 * Female Body Type 4: `bfbnew_skeleton.gr2` (base female big)
 
-* Male Body Type 1: `bmanew_skeleton.gr2` (base male anorexic)
+* Male Body Type 1: `bmanew_skeleton.gr2` (base male anorexic 😑)
 * Male Body Type 2: `bmnnew_skeleton.gr2` (base male normal)
 * Male Body Type 3: `bmsnew_skeleton.gr2` (base male strong)
 * Male Body Type 4: `bmfnew_skeleton.gr2` (base male fat 😑)
