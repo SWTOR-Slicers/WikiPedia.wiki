@@ -73,4 +73,3 @@
 * [GDC 2012: Creating A True Competitor in the AAA MMO Space.](https://www.gdcvault.com/play/1016226/There-is-Another-Darth-Vader)
 * [GDC 2012: Embracing the Paradigm Shift: Converting a Premium Team to an (Enthusiastic!) Freemium Team.](https://www.gdcvault.com/play/1021954/Embracing-the-Paradigm-Shift-Converting)
 * [GDC 2013: Designing a Live MMORPG: The First Year of Star Wars: The Old Republic.](https://www.gdcvault.com/play/1017805/Designing-a-Live-MMORPG-The)
-* [GDC 2015: Embracing the Paradigm Shift: Converting a Premium Team to an (Enthusiastic!) Freemium Team.](https://gdcvault.com/play/1021954/Embracing-the-Paradigm-Shift-Converting)
