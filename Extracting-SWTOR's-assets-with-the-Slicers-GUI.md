@@ -8,6 +8,8 @@ The presets are:
 
 * **`All`**: all assets. It fills **about 72 GB.** of storage space.
 
+* **`Node`**: this is an information-only extraction, useful for dataminers, and handy when dealing with manually assembling and texturing items where we need to obtain color palette data.
+
 * **`Dynamic`**: all assets related to Player and Non-Player Characters. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. This preset is the one used for [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), and results in **about 32 GB.** of filled storage space.
 
 * **`Static`**: all assets related to locations and environments. It shares with the **`Dynamic`** preset some stuff like speeders and vehicles. **About 29 GB.**
@@ -17,6 +19,8 @@ The presets are:
 * **`Sound`**: all music and sound effects (note that they'll require further conversion in order to become usable). **Around 5 GB.**
 
 * **`GUI`**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
+
+* **`Unnamed`**: what this option does is extract all the assets in the game files that haven't been identified yet and so aren't present in the current `hashes_filename.txt` file (luckily, they are very few). We can disregard it (for users of the old EasyMYP app: it simulates EasyMYP's behavior of extracting unnamed items into folders named as their .tor files of origin).
 
 So, we choose the preset we need, click on the `Extract` button, and we'll see the Log panel show a progress bar while the app does its job.
 
