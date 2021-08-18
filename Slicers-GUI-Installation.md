@@ -1,3 +1,5 @@
+### (For those of you who arrived here out of interest in the [Alien Heads Mod](https://alienheadsmod.carrd.co/): remember that you won't have to worry about consuming as much hard disk space as the other uses of this app demand. It's all explained below. Enjoy!)
+
 ## Slicers GUI's _Installation of Terror._
 
 Downloading and installing the Slicers GUI tool is a bit scary an experience, because in this computer security-conscious world we live in it means watching a few intimidating security warning screens popping up which we can't evade because the only way to avoid them is _paying_: the security certificates Microsoft and others provide to validate apps as coming from a known developer are just too expensive for us.
