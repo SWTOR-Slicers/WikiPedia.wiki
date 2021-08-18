@@ -76,7 +76,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   Finally, it asks us where the result of our extracting and converting activities (those big assets extractions, game mods, sound and 3D file conversions, etc.) will be placed. As explained, the worst case scenario (extracting _just everything_) means around 70-something GB., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats).
 
-  **FOR USERS OF THE ALIEN HEADS MOD: this is one of the cases where the results will fill about a couple of MegaBytes, so, feel free to set this folder wherever you like (save for the root of the boot partition, see why below).**
+  **FOR USERS OF THE ALIEN HEADS MOD: this is one of the cases where the results will fill just about a couple of MegaBytes, so, feel free to set this folder wherever you like (save for the root of the boot partition, see why below).**
 
   **This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.**
 
