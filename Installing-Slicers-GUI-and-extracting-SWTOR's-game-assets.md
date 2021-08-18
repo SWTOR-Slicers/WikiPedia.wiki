@@ -114,6 +114,8 @@ The presets are:
 
 * **`All`**: all assets. It fills **about 72 GB.** of storage space.
 
+* **`Node`**: this is an information-only extraction. We can disregard it.
+
 * **`Dynamic`: all assets related to Player and Non-Player Characters**. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. It fills **about 32 GB.** of storage space.
 
 * **`Static`**: all assets related to locations and environments. It shares with the **`Dynamic`** preset some stuff like speeders and vehicles. **About 29 GB.**
@@ -123,6 +125,8 @@ The presets are:
 * **`Sound`**: all music and sound effects (note that they'll require further conversion in order to become usable). **Around 5 GB.**
 
 * **`GUI`**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
+
+* **`Unnamed`**: what this option does is extract all the assets in the game files that haven't been identified yet (luckily, they are very few). We can disregard it.
 
 **For this use case (recreating our characters) we select the `Dynamic` preset (32 GB)** (or, alternatively, the **`All`** preset).
 
