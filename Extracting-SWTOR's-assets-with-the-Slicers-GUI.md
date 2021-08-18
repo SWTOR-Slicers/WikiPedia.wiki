@@ -20,7 +20,9 @@ The presets are:
 
 * **`GUI`**: all the graphic elements of SWTOR's graphic user interface: ability icons, Cartel Market goods' previews, maps, panels' frames, etc. Includes some 3D UI elements, too. **About 1.7 GB.**
 
-* **`Unnamed`**: what this option does is extract all the assets in the game files that haven't been identified yet and so aren't present in the current `hashes_filename.txt` file (luckily, they are very few). We can disregard it (for users of the old EasyMYP app: it simulates EasyMYP's behavior of extracting unnamed items into folders named as their .tor files of origin).
+* **`Unnamed`**: what this option does is extract all the assets in the game files that haven't been identified yet and so aren't present in the current `hashes_filename.txt` file (luckily, they are very few). If we know that something *should be there* but we can't find it, this could be our last recourse.
+
+    For users of the old EasyMYP app: it simulates EasyMYP's behavior of extracting unnamed items into folders named as their .tor files of origin.
 
 So, we choose the preset we need, click on the `Extract` button, and we'll see the Log panel show a progress bar while the app does its job.
 
