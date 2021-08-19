@@ -37,6 +37,8 @@ Okay, that feels a little ominous, and leaves us apparently stuck, with no optio
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_070.png)
 
+**NOTE: if you use an antivirus such as, say, Avast, and notice that some of the steps already described or the next ones don't work, check if the antivirus has quarantined some element of the app and, if so, have it OK it. We've known of some case where it quarantined the app's `extraction.exe` element.**
+
 Now we'll see a fancy animation for a few seconds (the installer takes a little while) and then an initial setup screen appears. Before filling it in, we need to consider a few things.
 
 ### Setting up.
