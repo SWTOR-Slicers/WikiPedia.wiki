@@ -17,7 +17,7 @@ Now we'll search for that name in [TORCommunity.com](https://torcommunity.com/)'
 
 To use it, we could just click directly on the webpage's database menu button without drilling any further in and just use the search form there, but for certain search terms it could result in too many disparate results (objects, abilities, crafting schematics…), so, it's better to try to narrow down things first: **Weapons** are a subsection of **Items**, and there are **Melee Weapons** (close range) and **Ranged Weapons**.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_010.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_010.png)
 
 Lightsabers are **Melee Weapons**, so we click on that. In the form we launch a search by "Champion's Saberstaff". If that would fail to find anything, we'd try "Champion Saberstaff" without the "'s", instead (sometimes there are grammatical inconsistencies in the in-game names).
 
