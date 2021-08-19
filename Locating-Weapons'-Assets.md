@@ -15,11 +15,19 @@ Let's start by getting the in-game name of the weapon we are interested in, dire
 
 Now we'll search for that name in [TORCommunity.com](https://torcommunity.com/)'s database.
 
-To use it, we could just click directly on the webpage's database menu button without drilling any further in and just use the search form there, but for certain search terms it could result in too many disparate results (objects, abilities, crafting schematics…), so, it's better to try to narrow down things first: **Weapons** are a subsection of **Items**, and there are **Melee Weapons** (close range) and **Ranged Weapons**.
+We can access the database in three ways:
+
+* By clicking directly in the **`Database`** tab label, which will show us a way to filter the type of data we want to find by categories.
+
+* By clicking the **`Search All Databases`** option, which will directly give us a search form to do just that.
+
+* By clicking the **`Items`** option, which will give us the search form narrowed down to the Items category. Weapons as 3D game objects are Items.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_010.png)
 
-Lightsabers are **Melee Weapons**, so we click on that. In the form we launch a search by "Champion's Saberstaff". If that would fail to find anything, we'd try "Champion Saberstaff" without the "'s", instead (sometimes there are grammatical inconsistencies in the in-game names).
+In practice, we could use the **`Search All Databases`** option as the fastest route and go through the results, opening them in new pages and checking them (because oftentimes we'll find several entries for a same game element: some refer to the 3D object, others to its values in the calculation of combat results, or to where it can be adquired, etc.). Given that we know that it's an "Item", by using the **`Items`** option we'll get a search result that will be more to the point, so, we go for that.
+
+In the resulting form we launch a search by "Champion's Saberstaff". If that would fail to find anything, we'd try "Champion Saberstaff" without the "'s", instead (sometimes there are grammatical inconsistencies in the in-game names).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/extracting-weapons/extracting_weapons_020.jpg)
 
