@@ -36,7 +36,7 @@ Regarding the alpha channel (if present), it seems to have different uses depend
 
 These HSL+AO textures constitute the base colors for all the "dyeable" areas of the game objects (be it preset by default or applied through player-adquired dyes). Non dyeable areas in an object show the \_d DiffuseMap texture colors instead.
 
-The alpha's Lightness defines most of the object's soft shadowing: it is very much like a grayscale version of the \_d diffuse map. A very simplistic but fairly effective approach to SWTOR's re-coloring system could be implemented by multiplying this alpha channel by a color (the skin color, dyes's ones, etc.).
+The alpha's Lightness defines most of the object's soft shadowing: it is very much like a grayscale version of the \_d diffuse map. If SWTOR's re-coloring system can't be replicated, a very simplistic but fairly effective approach would be to multiply this alpha channel by a color (the skin color, dyes's ones, etc.).
 
 ---
 
@@ -44,11 +44,11 @@ The alpha's Lightness defines most of the object's soft shadowing: it is very mu
 
 * R: Palette1 mask for hue/saturation/specularity/contrast/brightness adjustments.
 * G: Palette2 mask for hue/saturation/specularity/contrast/brightness adjustments.
-* B: MetallicMask: reflectivity control (YET TO BE VERIFIED):
+* B: MetallicMask: determines the color of the specular:
 
-        1 -> Metallic specular color (reflecting the location's cubic map).
-        0.5 -> White specular color.
-        0 -> Specular color.
+        0 -> Uses the Palette Specular color.
+        0.5 -> Uses white.
+        1 -> Uses the Palette Metallic Specular color.
 * Alpha: unused.
 
 The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap and use the \_h PaletteMap's HSL+AO coloring system, instead. The rest shows the original \_d DiffuseMask's RGB colors (for example, the insides of a character's mouth, or a piece of armor's non-dyeable areas).
@@ -78,7 +78,7 @@ Also, DirectX's normals differ from OpenGL's ones (typical in 3D DCC apps such a
 * RGB: specular color.
 * Alpha: shininess.
 
-These textures aren't modern physically based rendering-type (PBR) ones but old-style glossiness ones and require some massaging before being fed to modern shaders such as the typical Principled BSDF Shader (YET TO BE VERIFIED).
+These textures aren't modern physically based rendering-type (PBR) ones but old-style glossiness ones and require some massaging before being fed to modern shaders such as the typical Principled BSDF Shader.
 
 ---
 
@@ -108,10 +108,10 @@ Note that even if the game only has complexion maps for the characters' heads, o
 
 * R: 0.0 value.
 * G: normal map's inverted G channel.
-* B: mask to avoid showing the ComplexionMap on the scar area (probably incorrect. To be revised)
+* B: mask to avoid applying the ComplexionMap on the scar area.
 * Alpha: Normal map's R channel.
 
-Normal map meant to be blended with the \_n RotationMap one. Such blending isn't a simple crossfade of RGB images: its math can become a bit involved. Luckily, there are premade examples around for apps such as Blender.
+Normal map meant to be blended with the \_n RotationMap one. The blending seems to use an overlay-type approximation.
 
 ---
 
