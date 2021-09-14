@@ -66,7 +66,7 @@ Conversely, to build a conventional "blue" Normal Map out of that data, one woul
 
 * R: RotationMap's Alpha channel.
 * G: RotationMap's inverted Green channel.
-* B: 1.0 value.
+* B: 1.0 (white) value.
 
 The reason SWTOR's normal maps are "green" instead of the conventional "blue" is actually out of common Windows DirectX game development practices regarding the DDS image format: as the specific .dds variant used in SWTOR uses lossy compression with different degrees of compression per channel (it takes advantage of our eyes' different sensitivity to red, green and blue color resolution), it's typical to rearrange the normal map's channels to avoid the ones where compression is most damaging. See: http://wiki.polycount.com/wiki/Normal\_Map\_Compression
 
