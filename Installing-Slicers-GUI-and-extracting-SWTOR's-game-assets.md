@@ -1,6 +1,6 @@
 ## Slicers GUI's _Installation of Terror._
 
-Downloading and installing the Slicers GUI tool is a bit scary an experience, because in this computer security-conscious world we live in it means watching a few intimidating security warning screens popping up which we can't evade because the only way to avoid them is _paying_: the security certificates Microsoft and others provide to validate apps as coming from a known developer are just too expensive for us.
+Downloading and installing the Slicers GUI tool is a bit scary an experience, because in this computer security-conscious world we live in it means watching a few intimidating security warning screens popping up which we can't evade because the only way to avoid them is _paying_! The security certificates Microsoft and others provide to validate apps as coming from a known developer are just too expensive for us.
 
 So, we'll walk through the process to show what comes up in that regard.
 
