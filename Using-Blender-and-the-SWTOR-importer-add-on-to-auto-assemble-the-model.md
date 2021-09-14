@@ -12,7 +12,7 @@ This add-on's installation follows Blender's usual conventions: download the add
 
 (The latter is meant to be imported by TORCommunity.com's Character Designer as a means to reload the character for further modification, instead)
 
-After a few seconds, the character will appear, assembled and textured. They'll show up very tiny, as if a tenth of their "real world" measurements, so, we'll have to zoom in or do a Fit To View to fully appreciate the results (if we didn't delete the default cube in the scene, the character surely will be lost inside it). And if the character appears as a textureless, greyscale model, most probably the 3D viewport's shading mode was set to solid mode. To change it to Material Preview mode we click on the Viewport Shading buttons row's second ball from the right.
+After a few seconds, the character will appear, assembled and textured (although lacking scars, if they had any: those haven't been implemented yet). They'll show up very tiny, as if a tenth of their "real world" measurements, so, we'll have to zoom in or do a Fit To View to fully appreciate the results (if we didn't delete the default cube in the scene, the character surely will be lost inside it). And if the character appears as a textureless, greyscale model, most probably the 3D viewport's shading mode was set to solid mode. To change it to Material Preview mode we click on the Viewport Shading buttons row's second ball from the right.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_30.jpg)
 
