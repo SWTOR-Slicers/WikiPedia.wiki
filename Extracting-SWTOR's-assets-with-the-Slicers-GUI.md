@@ -30,7 +30,7 @@ So, we choose the preset we need, click on the `Extract` button, and we'll see t
 
 Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either very zippy or a little despairingly slow (half an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things far more than sheer size.
 
-**WARNING: Microsoft's Windows Defender might react against the extraction**. It seems Microsoft has dialed up its paranoia (and rightly so, considering these times, but still…).
+**WARNING: Microsoft's Windows Defender might react to the extraction process**. It seems Microsoft has dialed up its paranoia (and rightly so, considering these times, but still…).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_030.png)
 
