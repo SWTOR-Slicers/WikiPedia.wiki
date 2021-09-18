@@ -139,6 +139,8 @@ Then we click on the **`Extract`** button, and we'll see the Log panel show a pr
 
 Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either fairly zippy or rather despairingly slow (up to an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things down far more than sheer size.
 
+**WARNING: Microsoft's Windows Defender might react to the extraction process**. It seems Microsoft has dialed up its paranoia (and rightly so, considering these times, but still…).
+
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/extracting-assets/slicers_gui_extracting_030.png)
 
 Once it's done we can move on to the next page of the guide.
