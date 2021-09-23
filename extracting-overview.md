@@ -22,7 +22,7 @@ Anyway, there are basically three methods to get the game's 3D objects we might 
 
    Here there is a guide about this tool's usage: [**Exporting a Player Model to Blender (The NinjaRipper Method)**](https://www.reddit.com/r/swtor/comments/iby5fs/exporting_a_player_model_to_blender_the/).
 
-   **WARNING: the latest Ninja Ripper (2.0.5 beta) seems not to work well with SWTOR. Staying with 2.0.4 is recommended).**
+   **WARNING: the latest Ninja Ripper (2.0.5 beta) seems not to work well with SWTOR. Staying with 2.0.4 is recommended for the time being.**
 
 3. Looking for preassembled models posted in sites such as [**DeviantArt.com**](https://www.deviantart.com/search?q=swtor%203d%20download) or Steam's forums, mostly non-player characters: companions, popular characters such as a Darth Marr or a Darth Revan (I know, I know 😅 )… They usually are in the XNALara format used by [**XPS (XnaPosingStudio)**](https://core-design.com/community_xps.html) a popular game characters free posing app, which might suffice for producing the artwork out of them. There is an excellent importer/exporter for 3D apps like Blender if one wants to go beyond that. There's also Garry's Mod, Valve's Source Filmmaker and other apps.
 
