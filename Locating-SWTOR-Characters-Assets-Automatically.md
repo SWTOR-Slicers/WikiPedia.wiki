@@ -16,7 +16,7 @@ To follow the guide, click on the links at each of the steps shown below, or jus
 
 2. [**Using TORCommunity's Character Designer to reproduce our character and their gear**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer):
 
-    There is now an online tool, **TORCommunity.com's Character Designer**, that simulates both SWTOR's Character Creator screen and the Outfit Designer panel, allowing us to build our **player characters** with their gear in a 3D view quite faithful to the game's own. This tool is able to export (and import, too) a .zip file containing a folder with information that describes the assets and settings needed to assemble and texture the characters.
+    There is an online tool, **TORCommunity.com's Character Designer**, that simulates both SWTOR's Character Creator screen and the Outfit Designer panel, allowing us to build our **player characters** with their gear in a 3D view quite faithful to the game's own. This tool is able to export (and import, too) a .zip file containing a folder with information that describes the assets and settings needed to assemble and texture the characters.
 
     (Also, **TORCommunity.com's database of NPCs** leads to pages on such **NPCs** incorporating a little 3D Viewer. Once activated, it shows the 3D model and, among others, a little disk icon that exports the same type of .zip file as the Character Designer's)
 
