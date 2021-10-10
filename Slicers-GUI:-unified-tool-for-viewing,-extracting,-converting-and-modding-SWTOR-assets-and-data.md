@@ -7,3 +7,5 @@ It's a work in progress in the sense that some of its projected capabilities sti
 (For Xentax forums' old-timers and the like: the Slicers GUI intends to become kind of a replacement to the old PugTools app)
 
 Watch this space as we add guides covering each new feature.
+
+### Now, as most probably your main interest is recreating your player characters in [Blender](https://blender.org/), the popular, free 3D app, or use it as an intermediate step to bring them to other apps, we can direct you straight to [this step-by-step guide on how to use the Slicers GUI, Blender, and the Character Designer at TORCommunity.com](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically) to achieve that.
