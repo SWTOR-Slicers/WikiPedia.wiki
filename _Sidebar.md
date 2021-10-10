@@ -7,17 +7,17 @@
 ### Extracting Assets
 * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-overview)
 * [Tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-tools)
-  * [**Slicers GUI: unified tool for viewing, extracting, converting and modding SWTOR assets and data.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI:-unified-tool-for-viewing,-extracting,-converting-and-modding-SWTOR-assets-and-data)
+  * [Slicers GUI: unified tool for viewing, extracting, converting and modding SWTOR assets and data.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI:-unified-tool-for-viewing,-extracting,-converting-and-modding-SWTOR-assets-and-data)
     * [Installation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation)
     * [Extracting SWTOR's assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-the-Slicers-GUI)
     * Viewing and converting extracted assets.
   * [Extracting SWTOR's assets with EasyMYP (optional).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-EasyMYP)
   * Viewing and converting extracted assets with Noesis (optional).
-* [**Locating and assembling characters' assets automatically: a step by step guide.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
-  1. [**Installing Slicers GUI and extracting SWTOR's game assets.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets)
-  2. [**Using TORCommunity's Character Designer.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
-  3. [**Gathering the character's assets with the Slicer GUI tool.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
-  4. [**Using Blender and the SWTOR importer add-on to auto-assemble the model.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
+* [Locating and assembling characters' assets automatically: a step by step guide.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
+  1. [Installing Slicers GUI and extracting SWTOR's game assets.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets)
+  2. [Using TORCommunity's Character Designer.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
+  3. [Gathering the character's assets with the Slicer GUI tool.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
+  4. [Using Blender and the SWTOR importer add-on to auto-assemble the model.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
 * Locating Assets Manually:
   * SWTOR's Assets' Organization.
   * Locating Player Characters' assets.
