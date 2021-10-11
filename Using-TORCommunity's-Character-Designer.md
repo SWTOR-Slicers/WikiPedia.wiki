@@ -10,7 +10,7 @@ The tool asks us for a character's name. We enter it 😛  and confirm.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_50.png)
 
-Then it has our web browser produce a save file dialog window so that we can drop the results anywhere in our computer's storage. It'll be in the form of a compressed .zip file with the character's name.
+Then it has our web browser produce a save file dialog window so that we can drop the results anywhere in our computer's storage. It'll be in the form of a compressed .zip file with the character's name (if you are using Firefox, it's possible that it will fail to add the ".zip" extension to the file's name. In that case, simply add it manually).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_90.png)
 
