@@ -23,7 +23,7 @@ Humanoid skeletons are easy: they use the game's body type naming conventions:
 * Male Body Type 1: `bmanew_skeleton.gr2` (base male anorexic 😑)
 * Male Body Type 2: `bmnnew_skeleton.gr2` (base male normal)
 * Male Body Type 3: `bmsnew_skeleton.gr2` (base male strong)
-* Male Body Type 4: `bmfnew_skeleton.gr2` (base male fat 😑)
+* Male Body Type 4: `bmfnew_skeleton.gr2` (base male fat 😑. Remember: it's bmf vs. bfb)
 
 Creature skeletons demand a bit of extra effort, as creatures of a same type reuse common skeletons and their names are a bit ambiguous ("cat_skeleton.gr2", "bull_skeleton.gr2", etc…). We'll try to find a method to derive that information manually for the ones interested.
 
