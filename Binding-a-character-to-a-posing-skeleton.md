@@ -11,7 +11,7 @@ One of the virtues of the [**.gr2 import/export add-on**](https://github.com/SWT
 
 If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its player [**Character Designer**](https://torcommunity.com/tools/character-designer) or its [**database of NPCs**](https://torcommunity.com/database/search/npc)), we won't need to divine the skeletons' name and location path: those are annotated in a file named "skeleton.json". Still, it's interesting to learn where things are and their naming conventions.
 
-The game's skeletons are stored in `resources > art > dynamic > spec` as `.gr2` object files. There we can find skeletons for all the diverse types of characters in the game (humanoids, big arm-little legs bipeds, cuadrupeds, etc.), mechanical contraptions (doors, elevator platforms, ships' moving parts, etc.), and other types of objects.
+The game's skeletons are stored in `resources\art\dynamic\spec` as `.gr2` object files. There we can find skeletons for all the diverse types of characters in the game (humanoids, big arm-little legs bipeds, cuadrupeds, etc.), mechanical contraptions (doors, elevator platforms, ships' moving parts, etc.), and other types of objects.
 
 Humanoid skeletons are easy: they use the game's body type naming conventions:
 
