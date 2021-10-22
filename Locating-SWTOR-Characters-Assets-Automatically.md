@@ -32,6 +32,10 @@ To follow the guide, click on the links at each of the steps shown below, or jus
 
     Finally, we have **Blender** _automagically_ assemble the assets through the use of our **SWTOR Importer add-on**! By importing that .json file in the now populated folder, the add-on will read the data, load the assets, and auto-assemble and texture the character.
 
+5. [**Rigging the character for posing and animation**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton):
+
+    As our importer add-on preserves the rigging information embedded in SWTOR's models (vertex groups and weight maps), we can directly apply the game's skeletons. It's extremely easy!
+
 That's as far as player and non-player characters and armor gear is concerned. For other types of items (weapons, environments, architecture, etc.) we still need the old workflow and tools to manually locate them and their associated materials data. We are (slowly) filling this Wiki with its explanation.
 
 So, let's go through the steps in detail:
