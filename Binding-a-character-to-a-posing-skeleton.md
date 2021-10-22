@@ -43,7 +43,7 @@ As rigging skeletons are stored as .gr2 files, we use the .gr2 import option to 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_004.png)
 
-The bones will appear as a series of dots (instead of the traditional ball and stick style) in and around the character (here we see them highlighted by selecting them as we would any other object).
+The bones will appear as a series of dots (instead of the traditional ball and stick style) in and around the character. Here we see them highlighted by selecting them as we would any other object).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_005.jpg)
 
