@@ -43,7 +43,7 @@ As rigging skeletons are stored as .gr2 files, we use the .gr2 import option to 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_004.png)
 
-The bones will appear as a series of dots in and around the character (here we see them highlighted by being selected).
+The bones will appear as a series of dots (instead of the traditional ball and stick style) in and around the character (here we see them highlighted by selecting them as we would any other object).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_005.jpg)
 
@@ -53,7 +53,7 @@ Let's suppose we have Lord Scourge, a Body Type 3 NPC, so, the skeleton is "bmsn
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_007.png)
 
-We have loaded the objects and the skeleton, which shows up as a series of dots (instead of the traditional ball and stick style) around and inside the character's parts. You'll notice that there are bones floating way outside the character or in rather strange places: those are meant as hooks for things like stowed weapons, cinematic cameras, etc. Every bone is named according to the body part it relates to, so, everything is fairly self-explanatory in that regard while posing, as each bone will show its name in the 3D View's top-left corner when selected. We can even have their names previewed floating next to them, although that makes the display feel a little messy.
+We have loaded the objects and the skeleton, which shows up as a series of dots around and inside the character's parts. You'll notice that there are bones floating way outside the character or in rather strange places: those are meant as hooks for things like stowed weapons, cinematic cameras, etc. Every bone is named according to the body part it relates to, so, everything is fairly self-explanatory in that regard while posing, as each bone will show its name in the 3D View's top-left corner when selected. We can even have their names previewed floating next to them, although that makes the display feel a little messy.
 
 While we are at it: to make the bones that are hidden inside the body visible anyway, tick the "In Front" checkbox in the Properties Editor's Skeleton tab.
 
