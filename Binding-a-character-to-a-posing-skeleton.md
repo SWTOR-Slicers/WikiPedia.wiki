@@ -33,7 +33,7 @@ If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its pla
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_001.png)
 
-**DON'T IMPORT IT INTO BLENDER**: we haven't automated that yet. Open it with a text editor such as Notepad, instead: you'll find inside the path to the file you need to use, relative to the "resources" subfolder within your Slicers GUI output folder.
+**DON'T IMPORT IT INTO BLENDER**: we haven't automated that yet. Open it with a text editor such as Notepad, instead: you'll find inside it the path to the file you need to use, relative to the "resources" subfolder within your Slicers GUI output folder.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_002.png)
 
