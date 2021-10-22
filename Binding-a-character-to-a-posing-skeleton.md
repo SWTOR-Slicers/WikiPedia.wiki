@@ -45,7 +45,7 @@ As rigging skeletons are stored as .gr2 files, we use the .gr2 import option to 
 
 The bones will appear as a series of dots in and around the character.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_005.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_005.jpg)
 
 ## Binding the objects to the skeleton.
 
