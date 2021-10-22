@@ -9,7 +9,11 @@ One of the virtues of the [**.gr2 import/export add-on**](https://github.com/SWT
 
 ## Skeletons in the `spec` closet.
 
-All the game's skeletons are stored in `our SWTOR Slicers app's Output Folder` `\resources\art\dynamic\spec` as `.gr2` object files. There we can find skeletons for all the diverse types of characters in the game (humanoids, big arm-little legs bipeds, cuadrupeds, etc.), mechanical contraptions (doors, elevator platforms, ships' moving parts, etc.), and other types of objects.
+All the game's skeletons are stored in `our SWTOR Slicers app's Output Folder` `\resources\art\dynamic\spec` as `.gr2` object files.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_003.png)
+
+There we can find skeletons for all the diverse types of characters in the game (humanoids, big arm-little legs bipeds, cuadrupeds, etc.), mechanical contraptions (doors, elevator platforms, ships' moving parts, etc.), and other types of objects.
 
 Humanoid skeletons follow the game's body type naming conventions:
 
@@ -33,13 +37,11 @@ If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its pla
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_002.png)
 
-We can either follow the path, which would be: `our SWTOR Slicers app's Output Folder` `\resources` `\art\dynamic\spec\bmnnew_skeleton.gr2`(yes, SWTOR is a little inconsistent in its use of pathname directory separators, Windows backslashes vs. Unix slashes. Always use or convert to backslashes while in Windows):
+We can follow the path, which would be: `our SWTOR Slicers app's Output Folder` `\resources` `\art\dynamic\spec\bmnnew_skeleton.gr2`(yes, SWTOR is a little inconsistent in its use of pathname directory separators, Windows backslashes vs. Unix slashes. Always use or convert to backslashes while in Windows).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_003.png)
+Or instead we can do a File Explorer search for `bmnnew_skeleton.gr2` and spare us all the drilling through so many subfolders.
 
-Or, quite simply, we can do a File Explorer search for `bmnnew_skeleton.gr2` and spare us all the drilling through so many subfolders.
-
-As rigging skeletons are stored as .gr2 files, we use the .gr2 import option to load it into the Blender project.
+As SWTOR's rigging skeletons are stored as .gr2 files, we use the .gr2 import option to load it into the Blender project.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_004.png)
 
