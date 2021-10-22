@@ -94,3 +94,4 @@ The only requisite to bind an object is to have the skeleton in its neutral posi
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_040.png)
 
+## Coming soon: assigning SWTOR animations to an skeleton, adding new bones to control capes, lekku, et cetera.
