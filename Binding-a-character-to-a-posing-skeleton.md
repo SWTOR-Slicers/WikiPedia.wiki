@@ -9,11 +9,9 @@ One of the virtues of the [**.gr2 import/export add-on**](https://github.com/SWT
 
 ## Skeletons in the `spec` closet.
 
-If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its player [**Character Designer**](https://torcommunity.com/tools/character-designer) or its [**database of NPCs**](https://torcommunity.com/database/search/npc)), we won't need to divine the skeletons' name and location path: those are annotated in a file named "skeleton.json". Still, it's interesting to learn where things are and their naming conventions.
+All the game's skeletons are stored in `our SWTOR Slicers app's Output Folder` `\resources\art\dynamic\spec` as `.gr2` object files. There we can find skeletons for all the diverse types of characters in the game (humanoids, big arm-little legs bipeds, cuadrupeds, etc.), mechanical contraptions (doors, elevator platforms, ships' moving parts, etc.), and other types of objects.
 
-The game's skeletons are stored in `resources\art\dynamic\spec` as `.gr2` object files. There we can find skeletons for all the diverse types of characters in the game (humanoids, big arm-little legs bipeds, cuadrupeds, etc.), mechanical contraptions (doors, elevator platforms, ships' moving parts, etc.), and other types of objects.
-
-Humanoid skeletons are easy: they use the game's body type naming conventions:
+Humanoid skeletons follow the game's body type naming conventions:
 
 * Female Body Type 1: `bfanew_skeleton.gr2` (base female anorexic 😑)
 * Female Body Type 2: `bfnnew_skeleton.gr2` (base female normal)
@@ -26,6 +24,26 @@ Humanoid skeletons are easy: they use the game's body type naming conventions:
 * Male Body Type 4: `bmfnew_skeleton.gr2` (base male fat 😑. Remember: it's bmf vs. bfb)
 
 Creature skeletons demand a bit of extra effort, as creatures of a same type reuse common skeletons and their names are a bit ambiguous ("cat_skeleton.gr2", "bull_skeleton.gr2", etc…). We'll try to find a method to derive that information manually for the ones interested.
+
+If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its player [**Character Designer**](https://torcommunity.com/tools/character-designer) or its [**database of NPCs**](https://torcommunity.com/database/search/npc)), we won't need to divine the skeletons' name and location paths: those are annotated in a file named "skeleton.json".
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_001.png)
+
+**DON'T IMPORT IT INTO BLENDER**: we haven't automated that yet. Open it with a text editor such as Notepad, instead: you'll find inside the path to the file you need to use, relative to the "resources" subfolder within your Slicers GUI output folder.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_002.png)
+
+We can either follow the path, which would be: `our SWTOR Slicers app's Output Folder` `\resources` `\art\dynamic\spec\bmnnew_skeleton.gr2`(yes, SWTOR is a little inconsistent in its use of pathname directory separators, Windows backslashes vs. Unix slashes. Always use or convert to backslashes while in Windows):
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_003.png)
+
+Or, quite simply, we can do a File Explorer search for `bmnnew_skeleton.gr2` and spare us all the drilling through so many subfolders.
+
+As rigging skeletons are stored as .gr2 files, we use the .gr2 import option to load it into the Blender project.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/posing/binding/binding_004.png)
+
+The bones will appear as a series of dots in and around the character.
 
 ## Binding the objects to the skeleton.
 
