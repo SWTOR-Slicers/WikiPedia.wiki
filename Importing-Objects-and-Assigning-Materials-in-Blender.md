@@ -44,7 +44,7 @@ We see that sometimes there are two materials in an object instead of a single o
 * A head that has a skin material and an eyes material.
 * A "hair piece" such as a Zabrak's horn plus hair object, which has materials for the hair and the horns.
 * A piece of armor that shows skin. As SWTOR replaces whole body parts with corresponding pieces of armor, those need to incorporate the skin of the body part they replace, which uses its own material.
-* Objects such as props (consoles, desks…), vehicles, weapons, etc.: oftentimes they have different areas with different materials. Many weapons are the result of cutting and pasting bits of other weapons, each bit with its different materials.
+* Objects such as props (consoles, desks…), vehicles, weapons, etc.: oftentimes they have different areas with different materials. Many weapons are the result of cutting and pasting bits of other weapons, each bit with its own materials.
 
 In such cases, we would replace each of those materials with the relevant template ones. Say, the head body part would use the SkinB Shader for the first material and the Eye Shader for the second one. 
 
