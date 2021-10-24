@@ -39,7 +39,7 @@ In the Outliner, twirling the objects' little left-side arrows, we can see their
 
 <img align="right" width="250" border-color="white" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/gr2-addon/gr2_addon_guide_050.png">
 
-We see that sometimes there are two materials in an object instead of a single one. That usually happens in three cases:
+We see that sometimes there are two or more materials in an object instead of a single one. Some of such cases are:
 
 * A head that has a skin material and an eyes material.
 * A "hair piece" such as a Zabrak's horn plus hair object, which has materials for the hair and the horns.
