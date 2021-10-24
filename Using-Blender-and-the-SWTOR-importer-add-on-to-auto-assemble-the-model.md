@@ -16,7 +16,9 @@ After a few seconds, the character will appear, assembled and textured (although
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_25.png)
 
-And if the character appears as a textureless, greyscale model, most probably the 3D viewport's shading mode was set to solid mode. To change it to Material Preview mode we click on the Viewport Shading buttons row's second ball from the right.
+(We can always scale the character up by, say, x10, later on)
+
+And if the character appears as a textureless, greyscale model, most probably the 3D viewport's shading mode is set to solid mode. To change it to Material Preview mode we click on the Viewport Shading buttons row's second ball from the right.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_30.jpg)
 
