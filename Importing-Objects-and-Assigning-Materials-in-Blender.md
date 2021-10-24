@@ -118,9 +118,9 @@ As for the Palette1 Specular and Metallic Specular, the corresponding data in th
 
 Let's see now about getting the actual, exact values for the Palette1 fields.
 
-The problem we have is that, although most of the information about the objects' materials is present in the .xml and .mat files extracted with EasyMYP, there are bits that only exist in the game's nodes database, a non-human readable binary file, so we need NodeViewer to consult it (and maybe extract it to have it more at hand).
+The problem we have is that, although most of the information about the objects' materials is present in the .xml and .mat files extracted with Slicers GUI or EasyMYP, there are bits that only exist in the game's nodes database, a non-human readable binary file, so we need NodeViewer to consult it (and maybe extract it to have it more at hand).
 
-In NodeViewer, the skin, eye and hair's colors appear in the dynamic menu's related submenus: inside them, their nodes' names are the filenames that supposedly ought to exist in the EasyMYP extraction but, alas, don't.
+In NodeViewer, the skin, eye and hair's colors appear in the dynamic menu's related submenus: inside them, their nodes' names are the filenames that supposedly ought to exist amongst the extracted assets but, alas, don't.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/gr2-addon/gr2_addon_guide_180.png)
 
