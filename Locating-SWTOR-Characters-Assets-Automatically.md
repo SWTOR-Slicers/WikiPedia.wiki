@@ -36,9 +36,9 @@ To follow the guide, click on the links at each of the steps shown below, or jus
 
     As our importer add-on preserves the rigging information embedded in SWTOR's models (vertex groups and weight maps), we can directly apply the game's skeletons. It's extremely easy!
 
-6. [**Applying SWTOR animations to a character's skeleton.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton):
+6. [**Applying SWTOR animations to a character's skeleton**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton):
 
-    This should interest to those who only intend to produce static images, too. Not only it's a very simple process (select the skeleton, import the animation file, and that's it): it's the easiest way to find interesting poses and collect difficult to arrange ones for our characters, the same way we screencapture interesting frames from the game's cinematics.
+    This should interest to those who only intend to produce static images, too. Not only it's a very simple process (select the skeleton, import the animation file, and that's it): it's the easiest way to find interesting poses and collect difficult to setup ones for our characters, the same way we screencapture interesting frames from the game's cinematics.
 
 Other sections will follow within time: adding bones to clothes and lekku, even physics, hooking weapons to hands, etc.
 
