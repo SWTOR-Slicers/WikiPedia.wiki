@@ -5,7 +5,7 @@ Binding an imported SWTOR character to a posing skeleton or "armature" is the si
 3. Select the skeleton last so that it becomes the selection's "active object".
 4. Parent the objects to the skeleton with the Armature Deform option, and we are done!
 
-One of the virtues of the [**.gr2 import/export add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender is that, when importing models, it preserves their rigging information (vertex groups and weights) so that, first of all, Blender can know which regions of the objects have to be influenced by which bones in the skeleton, and how to deform the objects to produce good-looking push and pull of limbs and objects (well, up to a point, because SWTOR can be a bit wonky at that at times 😅 , but it's a great start and we can further improve that with Blender's own features).
+One of the virtues of the [**.gr2 import/export add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender is that, when importing models, it preserves their rigging information (vertex groups and weights) so that, first of all, Blender can know which regions of the objects have to be influenced by which bones in the skeleton, and how to deform the objects to produce good-looking push and pull of limbs and gear (well, up to a point, because SWTOR can be a bit wonky at that at times 😅 , but it's a great start and we can further improve that with Blender's own features).
 
 ## Skeletons in the `spec` closet.
 
