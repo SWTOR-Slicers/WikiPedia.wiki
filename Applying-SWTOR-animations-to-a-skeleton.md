@@ -22,4 +22,4 @@ Typically, the character will have turned 180º and will be looking away from th
 
 ## Troubleshooting.
 
-For some reason, skeletons that were imported into oldish projects of mine (a year old or so) dissolved into a puddle of flesh when applying animations that worked on newly imported ones. I don't know the reason (maybe a revision in the .gr2 importer Blender add-on, maybe Blender's own updating), but, if that happens to you, try working on the latest versions of Blender and the add-on, and discard any old skeleton object and import a new one.
+For some reason, skeletons that were imported into oldish projects of mine (a year old or so) dissolved into a puddle of flesh when applying animations that worked on newly imported ones. I don't know the reason (maybe a revision in the .gr2 importer Blender add-on, maybe Blender's own updating), but, if that happens to you, try working on the latest versions of Blender and the add-on, and discard the old skeleton object and import a new one.
