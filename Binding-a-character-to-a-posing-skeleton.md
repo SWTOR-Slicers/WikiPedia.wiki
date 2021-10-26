@@ -104,4 +104,4 @@ There are a few lackings, although they aren't showstoppers at all:
 
 * These are forward kinematics ("FK") skeletons. One can add inverse kinematics ("IK") characteristics by following any Blender tutorials on the matter. We have a few pre-made IK skeletons [**here**](https://github.com/SWTOR-Slicers/BlenderUtils) for you to try.
 
-## Coming soon: assigning SWTOR animations to an skeleton, adding new bones to control capes, lekku, et cetera.
+## Coming soon: assigning SWTOR animations to a skeleton, adding new bones to control capes, lekku, et cetera.
