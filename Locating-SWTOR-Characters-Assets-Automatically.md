@@ -2,6 +2,8 @@ Until very recently, the workflow to extract, assemble, texture, and pose SWTOR'
 
 To follow the guide, click on the links at each of the steps shown below, or just get to the end of each page (including this one) where you'll find a link to the next one. We encourage you to read this guide's instructions without skipping any of them. Outrunning them might lead to unnecessary surprises or scares (we've tried to cover the process in detail, explaining the _what_ and especially the _why_ of everything).
 
+As usual, if you meet any difficulties, we encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN) where we'll be best able to help you.
+
 ## Tools to download and install:
 
 * Our **Slicers GUI** tool. As its download and installation requires to make some decisions regarding available hard disk/SSD space, we dedicate the guide's first step to that, including download links.
