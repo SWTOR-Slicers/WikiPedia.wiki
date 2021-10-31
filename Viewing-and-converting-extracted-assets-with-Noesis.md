@@ -14,7 +14,7 @@ Nowadays, things have improved dramatically, to the point that we can completely
 
 Noesis is a tool created and supported by videogame programmer and designer [Rich Whitehouse](https://www.richwhitehouse.com). It's meant to be a Swiss Army knife of videogame asset formats conversion and preview, covering images, 3D models, and even animations. It's extensible through both native extension modules and Python scripts.
 
-And there exists a SWTOR models script for it.
+And there exists a SWTOR models script for it. Not terribly good 😅. For a very long while it was the only means we had to convert SWTOR objects to formats such as .obj. Luckily, that's no longer so.
 
 The version of Noesis stored in its creator's website lacks the SWTOR script. We host in this Github [**a repository of Noesis**](https://github.com/SWTOR-Slicers/NOESIS) that includes such script.
 
