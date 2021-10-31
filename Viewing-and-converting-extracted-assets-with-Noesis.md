@@ -1,6 +1,6 @@
 **We don't recommend Noesis as a SWTOR meshes conversion tool, as it destroys the models' Normals information. That said, it still has its uses.**
 
-For a very long while, Noesis, the popular game assets converter tool, was the only tool many of us had for converting SWTOR's .gr2 3D models (a custom variation of the "granny" format) to more common ones such as .obj.
+For a very long while, Noesis, the popular game assets converter tool, was the only means many of us had for converting SWTOR's .gr2 3D models (a custom variation of the "granny" format) to more common ones such as .obj.
 
 Nowadays, things have improved dramatically, to the point that we can completely disregard Noesis as a conversion tool. BUT!!! It can still be useful for a few purposes:
 
