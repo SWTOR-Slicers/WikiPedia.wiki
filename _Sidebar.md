@@ -4,6 +4,11 @@
 * [TORCommunity.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)
 * [Jedipedia.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)
 
+### Highlights
+* [**Locating, assembling and texturing characters' assets automatically: a step by step guide.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
+* [**Locating weapons' assets manually.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets)
+* [**Texturing assets manually.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
+
 ### Extracting Assets
 * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-overview)
 * [Tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-tools)
