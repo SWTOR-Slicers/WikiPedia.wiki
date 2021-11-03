@@ -2,7 +2,7 @@ This is a guide on how to find the objects and materials for the game's weapons.
 
 We cover two cases:
 
-1. [Weapons with no moving parts](#weapons-with-no-moving-parts) (not including saber blades as such).
+1. [Weapons with no moving parts](#weapons-with-no-moving-parts) (not including saber blades as such parts).
 2. [Weapons with moving parts](#weapons-with-moving-parts).
 
 # Weapons with no moving parts.
