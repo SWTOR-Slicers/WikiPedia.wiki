@@ -1,12 +1,12 @@
-We are going to show how to find SWTOR's armor gear assets (meshes, texture files, and material information) manually.
+We are going to show how to find SWTOR's armor gear assets (meshes and materials information) manually.
 
 The steps involved are:
 
-* Obtaining SWTOR's internal IDs for the objects and their materials through either Jedipedia.net or TorCommunity.com's databases.
+* Obtaining SWTOR's internal IDs for the objects and their materials through either Jedipedia.net or TORCommunity.com's databases.
 
-* Doing searches through EasyMYP or Slicers GUI-extracted, fairly human-readable .xml files leading to the actual meshes and texture files assets.
+* Searching those IDs through the fairly human-readable .xml files present among the assets extracted through Slicers GUI or EasyMYP, which will tell us what and where the actual meshes and texture files are.
 
-* Using NodeBrowser to find the color ("Palette") data that we can't find through those .xml files.
+* Using NodeBrowser to find the re-color data (colors that BioWare applies to old gear parts to create new variations) that, sadly, we can't find through those .xml files.
 
 We are assuming we have a collection of extracted game assets that covers what we need. At the very least, all assets regarding the part of the body the armor part belongs to (derived from the .tor files mentioning the part in their filenames).
 
