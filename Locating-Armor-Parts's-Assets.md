@@ -4,7 +4,7 @@ The steps involved are:
 
 * Obtaining SWTOR's internal IDs for the objects and their materials through either Jedipedia.net or TORCommunity.com's databases.
 
-* Searching those IDs through the fairly human-readable .xml files present among the assets extracted through Slicers GUI or EasyMYP, which will tell us what and where the actual meshes and texture files are.
+* Searching those IDs through the fairly human-readable .xml files present among the assets extracted through Slicers GUI or EasyMYP, which will tell us which actual meshes and texture files we must use.
 
 * Using NodeBrowser to find the re-color data (colors that BioWare applies to old gear parts to create new variations) that, sadly, we can't find through those .xml files.
 
