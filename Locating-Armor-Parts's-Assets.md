@@ -8,12 +8,12 @@ The steps involved are:
 
 * Using NodeBrowser to find the re-color data (colors that BioWare applies to old gear parts to create new variations) that, sadly, we can't find through those .xml files.
 
-We are assuming we have a collection of extracted game assets that covers what we need. At the very least, all assets regarding the part of the body the armor part belongs to (derived from the .tor files mentioning the part in their filenames).
+This guide assumes that we already extracted a collection of Player Character game assets (through the Slicers GUI or the EasyMYP apps).
 
 
 ## Obtaining the armor part's ModelID and MaterialIndex
 
-Sadly, we can't get the relationship between an armor part's in-game name (such as "Casual Vandal Jacket") and BioWare's internal naming scheme (`ipp.mtx.season4.sexy_v08.chest`) through the extracted data. Luckily, thanks to the dataminers and the builders of [Jedipedia.net](https://swtor.jedipedia.net/en) and [TorCommunity.com](https://torcommunity.com/), it's very easy to look for them in those websites. Let's show how it works through Jedipedia, which is the easier one.
+Sadly, we can't get the relationship between an armor part's in-game name (such as "Casual Vandal Jacket") and BioWare's internal naming scheme (`ipp.mtx.season4.sexy_v08.chest`) through the extracted data. Luckily, thanks to the dataminers and the builders of [Jedipedia.net](https://swtor.jedipedia.net/en) and [TORCommunity.com](https://torcommunity.com/), it's very easy to look for them in those websites. Let's show how it works through Jedipedia, which is the simpler one.
 
 We go to [https://swtor.jedipedia.net/en](https://swtor.jedipedia.net/en), and introduce in any of its search fields the in-game name of the armor part:
 
