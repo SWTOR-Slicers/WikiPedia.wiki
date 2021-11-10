@@ -24,6 +24,12 @@
 
     SWTOR's Twi'lek models show some peculiarities in their materials' textures and other details.
 
+* **Improving SWTOR's texture map files with Machine Learning-based upscalers.**
+
+    Nowadays using "Artificial Intelligence" makes the "Enhance!" image analysis Hollywood trope almost real. Improving games' texture map files with more resolution and sharpening has been a typical modding practice for decades, but the use of ML tools has brought that to new heights, and we can apply that to SWTOR. There are commercial upscalers around, such as the one in Photoshop, Topaz's standalone app, etc.) and free ones, be them web-based or open source software. Here there is a small guide on one of the latter:
+
+   [Enhancing SWTOR texture maps with Cupscale](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Enhancing-SWTOR-texture-maps-with-Cupscale)
+
 * **Going beyond SWTOR's materials' features.**
 
     The SWTOR Slicers team has produced shaders and materials that replicate how SWTOR renders the game objects, but we can go beyond that and take advantage of the possibilities that 3D apps like Blender offer us: subsurface scattering for skin translucency, noise patterns for skin pore relief, cranking the Normals to accentuate muscle definition, cranking the emissiveness to make sabers' blades or glowy Sith eyes positively incandescent…
