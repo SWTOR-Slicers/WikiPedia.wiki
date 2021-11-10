@@ -3,26 +3,26 @@
 
 ### Stuff you need:
 
-1. Cupscale: [https://github.com/n00mkrad/cupscale/releases/tag/1.36](https://github.com/n00mkrad/cupscale/releases/tag/1.36).
+1. Cupscale: [https://github.com/n00mkrad/cupscale/releases/tag/1.36](https://github.com/n00mkrad/cupscale/releases/tag/1.36)
 
-2. Python 3.9.7: [https://www.python.org/downloads/release/python-397/](https://www.python.org/downloads/release/python-397/).
+2. Python 3.9.7: [https://www.python.org/downloads/release/python-397/](https://www.python.org/downloads/release/python-397/)
 
-3. NVIDIA CUDA: (if you have NVIDIA GPU) [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads).
+3. NVIDIA CUDA: (if you have NVIDIA GPU) [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
 
-4. NVIDIA Texture Tools Exporter to check your results: [https://developer.nvidia.com/nvidia-texture-tools-exporter](https://developer.nvidia.com/nvidia-texture-tools-exporter).
+4. NVIDIA Texture Tools Exporter to check your results: [https://developer.nvidia.com/nvidia-texture-tools-exporter](https://developer.nvidia.com/nvidia-texture-tools-exporter)
 
-5. Upscaling model from this list: [https://upscale.wiki/wiki/Model_Database#Video_Game_Textures](https://upscale.wiki/wiki/Model_Database#Video_Game_Textures).
+5. Upscaling model from this list: [https://upscale.wiki/wiki/Model_Database#Video_Game_Textures](https://upscale.wiki/wiki/Model_Database#Video_Game_Textures)
 
 6. Textures from swtor to be upscaled (.dds are fine, no need to convert them).
 
 7. Blender (tested with 2.93.4).
 
-8. Gr2 Blender addon for proper shading in Blender: [https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x).
+8. Gr2 Blender addon for proper shading in Blender: [https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)
 
 
 ### Making it work.
 
-1. Install all the things according to this guide, step by step: [https://upscale.wiki/wiki/ESRGAN_Installation_Guide_for_Windows](https://upscale.wiki/wiki/ESRGAN_Installation_Guide_for_Windows).
+1. Install all the things according to this guide, step by step: [https://upscale.wiki/wiki/ESRGAN_Installation_Guide_for_Windows](https://upscale.wiki/wiki/ESRGAN_Installation_Guide_for_Windows)
 
 2. Download CUDA (if you have NVIDIA GPU) and install it.
 
