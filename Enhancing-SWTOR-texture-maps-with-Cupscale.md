@@ -1,4 +1,4 @@
-## Upscaling swtor textures with Cupscale (30.10.21 first edit)
+## Upscaling swtor textures with Cupscale (by Kunitsa. 30.10.21 first edit)
 
 
 ### Stuff you need
