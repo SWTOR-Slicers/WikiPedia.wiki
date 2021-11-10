@@ -55,4 +55,6 @@ A few additional tips regarding this operation:
 
 * If we join a character's body parts (nude or with underwear) into a single mesh, we'll need a **`Merge By Distance`** pass no matter if we had previously applied it to the separate parts. The seams between parts such as the one at the neck would artifact otherwise. So, if we intend to use this operation, we can just as well do it just once, after joining the parts.
 
+  (Usually, the vertices in seam lines such as the neck match correctly and this operation works well, but we've seen a few cases (they are really rare) where BioWare somehow produced a mismatch big enough to be visible by zooming in. When that happens one could either try a bigger (less zeros) threshold on a selection of neck vertices or just do it manually by merging every near-coincident pair of vertices).
+
 * The **`Quick Favorites`** contextual menu (**`q`** shortcut) is our friend 🙂 . Add **`Merge By Distance`** to it.
