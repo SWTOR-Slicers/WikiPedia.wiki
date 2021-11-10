@@ -1,7 +1,7 @@
 ## Upscaling swtor textures with Cupscale (by Kunitsa. 30.10.21 first edit)
 
 
-### Stuff you need
+### Stuff you need:
 
 1. Cupscale [https://github.com/n00mkrad/cupscale/releases/tag/1.36](https://github.com/n00mkrad/cupscale/releases/tag/1.36).
 
@@ -20,7 +20,7 @@
 8. Gr2 Blender addon for proper shading in Blender: [https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x).
 
 
-### Making it work
+### Making it work.
 
 1. Install all the things according to this guide, step by step: [https://upscale.wiki/wiki/ESRGAN_Installation_Guide_for_Windows](https://upscale.wiki/wiki/ESRGAN_Installation_Guide_for_Windows).
 
