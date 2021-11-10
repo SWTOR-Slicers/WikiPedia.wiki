@@ -7,7 +7,7 @@
 
 2. Python 3.9.7: [https://www.python.org/downloads/release/python-397/](https://www.python.org/downloads/release/python-397/)
 
-3. NVIDIA CUDA: (if you have NVIDIA GPU) [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
+3. NVIDIA CUDA (if you have NVIDIA GPU): [https://developer.nvidia.com/cuda-downloads](https://developer.nvidia.com/cuda-downloads)
 
 4. NVIDIA Texture Tools Exporter to check your results: [https://developer.nvidia.com/nvidia-texture-tools-exporter](https://developer.nvidia.com/nvidia-texture-tools-exporter)
 
