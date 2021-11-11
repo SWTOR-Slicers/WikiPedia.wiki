@@ -180,6 +180,8 @@ OK. We are almost done. What we still lack is the IDs of the re-coloring "palett
 
 ### The object's re-color palettes
 
+**NOTE: The apps mentioned in the following section (NodeViewer, or PugTools's NodeBrowser tool) are now superseded by [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI:-unified-tool-for-viewing,-extracting,-converting-and-modding-SWTOR-assets-and-data)'s own Node Viewer tool. Its workings are mostly the same, so the following information is fairly applicable to it. We'll update the guide with Slicers GUI screencaptures and specific instructions in the near future.**
+
 So, we launch PugTools, make sure that the Asset Folder field (top left) points at SWTOR's Assets folder (the rest don't matter) and click on the NodeBrowser button.
 
 ![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting/extracting-armor/extracting_armor_170.png)
