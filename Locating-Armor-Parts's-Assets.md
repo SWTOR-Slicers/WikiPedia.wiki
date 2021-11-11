@@ -6,7 +6,7 @@ The steps involved are:
 
 * Searching those IDs through the fairly human-readable .xml files present among the assets extracted through Slicers GUI or EasyMYP, which will tell us which actual meshes and texture files we must use.
 
-* Using NodeBrowser to find the re-color data (colors that BioWare applies to old gear parts to create new variations) that, sadly, we can't find through those .xml files.
+* **UPDATED**: Using Slicers GUI's Node Viewer to find the re-color data (colors that BioWare applies to old gear parts to create new variations) that, sadly, we can't find through those .xml files.
 
 This guide assumes that we already extracted a collection of Player Character game assets (through the Slicers GUI or the EasyMYP apps).
 
