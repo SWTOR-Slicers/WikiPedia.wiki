@@ -81,7 +81,7 @@ Yes, save for a little previous step. See that `[bt]` bit there?
 
 It's a Body Type wildcard. We have to replace it with the game's internal code for the combinations of characters' bodytypes and genders, because the game has all those variations for each armor part. Instead of, say, BT1, BT2 and so, the code is like this:
 
-* Female BT1: `bfa` (base female anorexic. Yeah… 😒).
+* Female BT1: `bfa` (base female anorexic. Yeah, we know… 😒).
 * Female BT2: `bfn` (base female normal).
 * Female BT3: `bfs` (base female strong).
 * Female BT4: **`bfb`** (base female *big*).
