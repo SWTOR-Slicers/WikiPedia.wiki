@@ -1,6 +1,6 @@
 # WIP
 
-This is a quick and dirty provisional guide before I add screencaps and more details.
+This is a quick and dirty provisional guide before we add screencaps and more details.
 
 ## Where are the game's animations stored?
 
