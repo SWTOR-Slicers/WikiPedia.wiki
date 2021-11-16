@@ -5,6 +5,7 @@
 * [Jedipedia.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)
 
 ### Highlights
+* [**Playing SWTOR on MacOS and Linux**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems)
 * [**Locating, assembling and texturing characters' assets automatically.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
 * [**Texturing assets manually: how to use the SWTOR Importer Add-On and its materials templates.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
 * [**Locating weapons' assets manually.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets)
