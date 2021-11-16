@@ -2,7 +2,7 @@ Now that we have the character's folder filled with the assets we need (meshes a
 
 (For those of you who have never used Blender, we recommend you to try at the very least the first four videos of [**Blender Foundation's official YouTube guide to Blender**](https://www.youtube.com/watch?v=MF1qEhBSfq4&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6): they are very short, friendly, to the point, and will give you a feel for the app's user interface and teach you some basic navigation that will let you move the camera around your assembled character)
 
-This add-on's installation follows Blender's usual conventions: download the add-on's .zip file, **DON'T decompress it**, and install it via Edit menu > Preferences > Add-ons > Install. Activate it by clicking on its checkbox (no need to relaunch Blender) and it'll show up in the File menu > Import and Export submenus:
+This add-on's installation follows Blender's usual conventions: download the add-on's .zip file, **DON'T decompress it** (Blender uses it as such .zip), and install it via Edit menu > Preferences > Add-ons > Install. Activate it by clicking on its checkbox (no need to relaunch Blender) and it'll show up in the File menu > Import and Export submenus:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/autoassembling_10.png)
 
