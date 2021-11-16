@@ -14,11 +14,11 @@ Then it has our web browser produce a save file dialog window so that we can dro
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_90.png)
 
-This .zip file, once unzipped, will show a series of empty assets folders, and .json files (a human-readable text file format, comparable to .xml) that describe the assets that should go inside those folders. We will use the **Slicers GUI** tool to fill those folders, as explained in the next page of the guide.
+**We need to unzip this .zip file**, typically by double-clicking on it and dragging the folder that appears in the resulting window somewhere else, such as the Desktop. Inside this folder there is an "assets" subfolder with empty sub-subfolders, and several .json files (a human-readable text file format, comparable to .xml) that describe the assets that should go inside those folders. We will use the **Slicers GUI** tool to auto-fill those folders, as explained in the next page of the guide.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/torc_char_designer_95.png)
 
-(By the way, beware the "IMPORT_THIS.json" file. That one is meant to be imported by TORC's Character Designer as an alternative to opening a saved URL. When importing an exported character into Blender we must use the "paths.json" file, instead)
+(By the way, beware the "IMPORT_THIS.json" file. That one is meant to be imported by TORC's Character Designer as way to reload our character design. It's an alternative to opening a saved character design URL. For auto-assembling a character into Blender we will use the "paths.json" file inside the "assets" subfolder, instead)
 
 Now, as simple as this is, there are a few tips and recommendations to keep in mind to make the most of it.
 
