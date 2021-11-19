@@ -15,3 +15,7 @@
 
 
 # Playing SWTOR on MacOS
+
+There is a script that automates the installation of [Wine](https://wiki.winehq.org/Main_Page) and SWTOR on x86-based Macs. Requires macOS 10.13 High Sierra as a minimum, and is now compatible with 64bit-only macOS 10.15 Catalina and higher, too!
+
+[Guide: How to run SWTOR on macOS before and after Catalina using Wine.](https://www.reddit.com/r/swtor/comments/qwei4p/guide_how_to_run_swtor_on_macos_before_and_after/)
