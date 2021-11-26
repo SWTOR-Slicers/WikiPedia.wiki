@@ -9,7 +9,7 @@
 * [**Locating, assembling and texturing characters' assets automatically.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
 * [**Texturing assets manually: how to use the SWTOR Importer Add-On and its materials templates.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
 * [**Locating weapons' assets manually.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets)
-* [**A look at SWTOR's texture files and materials.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
+* [**A look at SWTOR's texture maps files and materials.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
 * [**Enhancing SWTOR texture maps with Cupscale.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Enhancing-SWTOR-texture-maps-with-Cupscale)
 
 
