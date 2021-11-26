@@ -15,7 +15,7 @@ So, each of the following entries are written as: suffix or prefix in filename, 
 
 * [_h ("PaletteMap"): diffuse color as Hue/Saturation/Lightness + Ambient Occlusion.](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)
 
-* [_m ("PaletteMaskMap"): primary and secondary hueing masks plus reflectiveness.](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-reflectiveness)
+* [_m ("PaletteMaskMap"): primary and secondary hueing masks plus type of reflectiveness.](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-type-of-reflectiveness)
 
 * [_n ("RotationMap"): normal map plus emissiveness and opacity maps.](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)
 
@@ -63,15 +63,18 @@ The alpha's Lightness defines most of the object's soft shadowing: it is very mu
 
 ---
 
-#### \_m ("PaletteMaskMap"): primary and secondary hueing masks plus reflectiveness.
+#### \_m ("PaletteMaskMap"): primary and secondary hueing masks plus metallic reflectivity mask.
 
 * R: Palette1 mask for hue/saturation/specularity/contrast/brightness adjustments.
 * G: Palette2 mask for hue/saturation/specularity/contrast/brightness adjustments.
-* B: MetallicMask: determines the color of the specular:
+* B: MetallicMask: determines how the color of the specular will be calculated in order to simulate metallic surfaces. It's not just a simple mask but a value that ranges between:
 
-        0 -> Uses the Palette Specular color.
+        0 -> Uses the material's Palette Specular color.
         0.5 -> Uses white.
-        1 -> Uses the Palette Metallic Specular color.
+        1 -> Uses the material's Palette Metallic Specular color.
+
+  (SWTOR doesn't use a [Physically Based Rendering system (PBR)](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-2), but this is kinda sorta analogous to a PBR Metal/Roughness workflow, if one squints a whole lot)
+
 * Alpha: unused.
 
 The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap and use the \_h PaletteMap's HSL+AO coloring system, instead. The rest shows the original \_d DiffuseMask's RGB colors (for example, the insides of a character's mouth, or a piece of armor's non-dyeable areas).
