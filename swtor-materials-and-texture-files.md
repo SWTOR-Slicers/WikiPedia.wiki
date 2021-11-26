@@ -15,7 +15,7 @@ So, each of the following entries are written as: suffix or prefix in filename, 
 
 * [_h ("PaletteMap"): diffuse color as Hue/Saturation/Lightness + Ambient Occlusion.](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)
 
-* [_m ("PaletteMaskMap"): primary and secondary hueing masks plus type of reflectiveness.](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-type-of-reflectiveness)
+* [_m ("PaletteMaskMap"): primary and secondary hueing masks plus type of reflectiveness.](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-metallic-reflectivity-mask)
 
 * [_n ("RotationMap"): normal map plus emissiveness and opacity maps.](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)
 
