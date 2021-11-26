@@ -7,11 +7,32 @@
 
 ## SWTOR'S TEXTURE MAP TYPES
 
-These are the main types of texture maps SWTOR uses. Its handling by the game's materials system can get to be fairly complex. Darth Atroxa's implementation of the game's material system for Blender (through his .gr2 importer add-on) hides that complexity. Still, it's good to know what's what (especially if one works in a different 3D app and wants to build an approximation to the game's workings).
+These are the main types of texture maps SWTOR uses. As per BioWare's naming convention for SWTOR, typically there is a suffix before the extension (quite useful when doing searches) such as `_d.dds`, `_n.dds`, etc. In other cases there is a prefix that usually is more self-explanatory than technically rigorous: for example, although there are files prefixed with `pattern_`, `facepaint_`, `makeup_` and `tattoo_` they all are used in the same way and in the same material input.
 
-All texture map files are meant to be used as non-color corrected images, and must be handled so in Blender and other DCC apps (using "raw", "non color", or equivalent settings). This is especially critical for files that contain actual non-color data such as normal maps. This means that, at some point in the shading and rendering process, some sort of colorspace correction becomes necessary (conversion to sRGB, gamma adjustments, etc.). The Blender add-on's template materials include a gamma correction.
+* [_d ("DiffuseMap"): diffuse color as RGB.](#_d-diffusemap-objects-diffuse-color-as-rgb)
 
-We are using here Bioware's naming conventions for the maps. Typically, there is a suffix before the extension (quite useful when doing searches) such as "\_d.dds", "\_n.dds", etc. In other cases there isn't any and the naming scheme is more self-explanatory than technically rigorous: for example, although there are files prefixed with "pattern\_", "facepaint\_", "makeup\_" and "tattoo\_" they all are used in the same way and in the same material input.
+* [_h ("PaletteMap"): diffuse color as Hue/Saturation/Lightness + Ambient Occlusion.](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)
+
+* [_m ("PaletteMaskMap"): primary and secondary hueing masks plus reflectiveness.](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-reflectiveness)
+
+* [_n ("RotationMap"): normal map plus emissiveness and opacity maps.](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)
+
+* [_s ("GlossMap"): glossiness.](#_s-glossmap-objects-glossiness)
+
+* [facepaint_ / pattern_ / tattoo_ / makeup_ ("FacepaintMap"): tattoos, make-ups, skin and fur patterns, etc.](#facepaint_--pattern_--tattoo_--makeup_-facepaintmap-tattoos-and-make-ups-twilek-lekku-and-cathar-fur-patterns-npcs-skin-aging-and-markings)
+
+* [complexion_ ("ComplexionMap").](#complexion_-complexionmap)
+
+* [age_ ("AgeMap"): scars and age wrinkles' normal maps.](#age_-agemap-scars-normal-maps-see-rotationmap)
+
+* [facehair_ ("FaceHair"): unknown.](#facehair_-facehair)
+
+* [wrinkles_: animated facial wrinkles.](#wrinkles_-maps-for-facial-wrinkle-animations)
+
+The way the game's materials system uses them can get to be a bit convoluted. The [**.gr2 importer add-on for Blender**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) adds template materials that handle all that complexity for us. Still, it's good to know what's what (especially if we use a different 3D app and want to build an approximation to the game's workings).
+
+**All texture map files are meant to be used as non-color corrected images**, and must be handled so in Blender and other DCC apps (using "raw", "non color", or equivalent settings). This is especially critical for files that contain actual non-color data such as normal maps. This means that, at some point in the shading and rendering process, some sort of colorspace correction becomes necessary (conversion to sRGB, gamma adjustments, etc.). The Blender add-on's template materials include a gamma correction.
+
 
 
 ---
@@ -115,13 +136,15 @@ Normal map meant to be blended with the \_n RotationMap one. The blending seems 
 
 ---
 
-#### facehair\_ ("FaceHair"): The folder contains only a single pair of DiffuseMap and RotationMap with flat values in their channels.
+#### facehair\_ ("FaceHair").
 
-Actually useful in any way? (YET TO BE VERIFIED).
+The folder contains only a single pair of DiffuseMap and RotationMap with flat values in their channels. Actually useful in any way? (YET TO BE VERIFIED).
 
 ---
 
-#### wrinkles\_: maps for facial wrinkle animations. Two types of files:
+#### wrinkles\_: maps for facial wrinkle animations.
+
+Two types of files:
 
 * \_w  ("AnimatedWrinkleMap"): Each channel holds what looks like four traditional bump maps or maybe two pairs of normal map channels for compressed and stretched versions of facial wrinkles. VERIFY THIS.
 
