@@ -29,7 +29,7 @@ So, each of the following entries are written as: suffix or prefix in filename, 
 
 * [facehair_ ("FaceHair"): unknown.](#facehair_-facehair)
 
-* [wrinkles_: animated facial wrinkles.](#wrinkles_-maps-for-facial-wrinkle-animations)
+* [wrinkles_ ("AnimatedWrinkleMap" and "AnimatedWrinkleMask"): animated facial wrinkles.](#wrinkles_-maps-for-facial-wrinkle-animations)
 
 The way the game's materials system uses them can get to be a bit convoluted. The [**.gr2 importer add-on for Blender**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) adds template materials that handle all that complexity for us. Still, it's good to know what's what (especially if we use a different 3D app and want to build an approximation to the game's workings).
 
