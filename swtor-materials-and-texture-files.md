@@ -7,7 +7,7 @@
 
 ## SWTOR'S TEXTURE MAP TYPES
 
-These are the main types of texture maps SWTOR uses. As per BioWare's naming convention for SWTOR, typically there is a suffix before the extension (quite useful when doing searches) such as `_d.dds`, `_n.dds`, etc. In other cases there is a prefix that usually is more self-explanatory than technically rigorous: for example, although there are files prefixed with `pattern_`, `facepaint_`, `makeup_` and `tattoo_` they all are used in the same way and in the same material input.
+These are the main types of texture maps SWTOR uses. As per BioWare's naming conventions for SWTOR, typically there is a suffix before the extension (quite useful when doing searches) such as `_d.dds`, `_n.dds`, etc. In other cases there is a prefix that usually is more self-explanatory than technically rigorous: for example, although there are files prefixed with `pattern_`, `facepaint_`, `makeup_` and `tattoo_` they all are used in the same way and in the same material input.
 
 So, each of the following entries are written as: suffix or prefix in filename, internal name in materials' attributes and others, and a short description.
 
