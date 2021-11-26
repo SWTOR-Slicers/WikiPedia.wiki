@@ -9,6 +9,8 @@
 
 These are the main types of texture maps SWTOR uses. As per BioWare's naming convention for SWTOR, typically there is a suffix before the extension (quite useful when doing searches) such as `_d.dds`, `_n.dds`, etc. In other cases there is a prefix that usually is more self-explanatory than technically rigorous: for example, although there are files prefixed with `pattern_`, `facepaint_`, `makeup_` and `tattoo_` they all are used in the same way and in the same material input.
 
+So, each of the following entries are written as: suffix or prefix in filename, internal name in materials' attributes and others, and a short description.
+
 * [_d ("DiffuseMap"): diffuse color as RGB.](#_d-diffusemap-objects-diffuse-color-as-rgb)
 
 * [_h ("PaletteMap"): diffuse color as Hue/Saturation/Lightness + Ambient Occlusion.](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)
@@ -125,7 +127,7 @@ Note that even if the game only has complexion maps for the characters' heads, o
 
 ---
 
-#### age\_ ("AgeMap"): scars' normal maps (see RotationMap).
+#### age\_ ("AgeMap"): scars and agings' normal maps (see RotationMap).
 
 * R: 0.0 value.
 * G: normal map's inverted G channel.
@@ -133,6 +135,8 @@ Note that even if the game only has complexion maps for the characters' heads, o
 * Alpha: Normal map's R channel.
 
 Normal map meant to be blended with the \_n RotationMap one. The blending seems to use an overlay-type approximation.
+
+(We haven't implemented it yet in our material templates for Blender 🙁).
 
 ---
 
@@ -185,6 +189,9 @@ Fixed color materials:
 * **Uber**: tipically used in single mesh, non-animated assets such as building parts, landscape parts, weapons, vehicles, etc. It uses the DiffuseMap, RotationMap, and GlossMap.
 
 * **Creature**: typically used in single mesh, animatable assets such as most non player characters. It uses the DiffuseMap, RotationMap and GlossMap, plus the PaletteMaskMap's MetallicMask data.
+
+
+  **Our .gr2 importer add-on for Blender, when importing objects that use Uber and Creature materials, names  their default Blender materials with the name of their related .mat files!** That means that locating those .mat files and reading their texture file references is just a copy-paste into Windows Explorer's instant search field away.
 
 Re-colorable materials:
 
