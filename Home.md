@@ -1,5 +1,5 @@
 ***
-#### [NEW VERSION OF THE .GR2 IMPORTER ADD-ON, NOW COMPATIBLE WITH BLENDER 3.0](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/blob/master/README.md). Please download and install this new version of the Add-on.
+### [BLENDER 3.0-COMPATIBLE VERSION OF THE .GR2 IMPORTER ADD-ON AVAILABLE NOW!!!](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/blob/master/README.md)
 ***
 
 ## Welcome to the SWTOR Slicers wiki!
