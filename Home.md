@@ -1,3 +1,15 @@
+***
+
+#### WARNING: there is an incompatibility between the SWTOR .gr2 Importer Add-on and Blender's recent 3.0 release. Old projects work OK but new object imports produce incorrectly built Materials.
+
+Blender has changed the Principled BSDF shader's Subsurface Scattering algorithm defaults from "Christensen-Burley" to "Random Walk" (see the second menu in such shader node). That introduces a few new parameters in the shader that change their previous order and break the way the nodegroup's internal wiring worked. We need to solve that for it to work again, while making sure that it keeps on being compatible with 2.8.
+
+Again, there is no problem with importing meshes or assembling characters in Blender 2.8 and opening the resulting project in Blender 2.9: Blender keeps the old SSS setting so everything works OK.
+
+**As soon as we update the add-on we'll announce it in these pages and in the Slicers GUI Discord server.**
+
+***
+
 ## Welcome to the SWTOR Slicers wiki!
 
 This is where we pool all the knowledge we are gathering on SWTOR's data and how to use it, be it to discover what BioWare is cooking (datamining), to enhance our SWTOR experience by changing the game's looks (modding), and to make art out of the game's assets or immortalize our player characters through other 3D apps or even 3D-printing (extracting)!
