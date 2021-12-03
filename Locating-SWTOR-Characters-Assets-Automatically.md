@@ -1,5 +1,5 @@
 ***
-#### [NEW VERSION OF THE .GR2 IMPORTER ADD-ON, NOW COMPATIBLE WITH BLENDER 3.0](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/blob/master/README.md). Please download and install this new version of the Add-on.
+#### [NEW VERSION OF THE .GR2 IMPORTER ADD-ON NOW COMPATIBLE WITH BLENDER 3.0](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/blob/master/README.md). Please download and install this new version of the Add-on.
 ***
 
 Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier, as this guide aims to demonstrate.
