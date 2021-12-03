@@ -1,3 +1,15 @@
+***
+
+#### WARNING: there is an incompatibility between the SWTOR .gr2 Importer Add-on and Blender's recent 3.0 release. Old projects work OK but new object imports produce incorrectly built Materials.
+
+Blender has changed the Principled BSDF shader's Subsurface Scattering algorithm defaults from "Christensen-Burley" to "Random Walk" (see the second menu in such shader node). That introduces a few new parameters in the shader that change their previous order and break the way the nodegroup's internal wiring worked. We need to solve that for it to work again, while making sure that it keeps on being compatible with 2.8 and 2.9.
+
+Again, there is no problem with importing meshes or assembling characters in Blender 2.9 and opening the resulting project in Blender 3.0: Blender keeps the old SSS setting so everything works OK.
+
+**As soon as we update the add-on we'll announce it in these pages and in the Slicers GUI Discord server.**
+
+***
+
 Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier, as this guide aims to demonstrate.
 
 To follow the guide, click on the links at each of the steps shown below, or just get to the end of each page (including this one) where you'll find a link to the next one. We encourage you to read this guide's instructions without skipping any of them. Outrunning them might lead to unnecessary surprises or scares (we've tried to cover the process in detail, explaining the _what_ and especially the _why_ of everything).
