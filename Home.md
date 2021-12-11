@@ -17,7 +17,7 @@ There's much to add to this guide yet. We'll be filling the holes and updating i
 Change Log:
 
 3 Dic, 2021
-*  **Added notice of the .gr2 importer add-on update to Blender 3.0 compatibility.
+*  **Added notice of the .gr2 importer add-on update to Blender 3.0 compatibility**.
 
 10 Nov, 2021
 * **Added a "Highlights" section at the beginning** to make some of the most sought after topics more visible. Still, the wiki's index and structure seems to need a less orderly and more to-the-point structure 🤔.
