@@ -4,7 +4,7 @@ This is a quick and dirty provisional guide before we add screencaps and more de
 
 ## Where are the game's animations stored?
 
-The animations are stored at `SWTOR Slicers app's Output Folder\resources\anim`. There we can find the `\humanoid` folder with subfolders for each body type. The animation files use the `.jba` extensión.
+The animations are stored at `SWTOR Slicers app's Output Folder\resources\anim`. Of the various folders there, it's the one named `\humanoid` where we can find our player characters' animations (and humanoid NPCs'), with subfolders for each body type. The animation files use the `.jba` extensión.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_swtor_animations_05.gif)
 
