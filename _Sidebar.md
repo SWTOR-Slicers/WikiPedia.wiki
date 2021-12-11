@@ -88,3 +88,4 @@
 * [SWTOR.COM News (2010): Cinematic Design.](https://www.swtor.com/info/news/blog/20101231)
 * [SWTOR.COM News (2011): Studio Insider: Cinematic Animation.](https://www.swtor.com/info/news/news-article/20110318)
 * [SWTOR.COM News (2011): Working on the User Interface.](https://www.swtor.com/info/news/blog/20110429)
+* [SWTOR.COM News (2011): Studio Insider: Combat Audio.](https://www.swtor.com/info/news/news-article/20110520)
