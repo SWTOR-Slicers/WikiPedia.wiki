@@ -185,27 +185,27 @@ The easiest way to start playing with these methods is to use revealing armor pi
 
 As aforementioned, such objects come with two materials: one for the clothes and another for the skin:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_10.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_material_10.jpg)
 
 And most of times they match the polygons they texture fairly exactly, as we can see here:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_20.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_material_20.jpg)
 
 So, Blender offers a very handy tool. Switching to `Edit Mode`, we can use the materials as a separating criteria through the `Mesh > Separate > By Material` menu option (it isn't necessary to select or deselect any polygon: just use the menu option directly).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_30.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_material_30.jpg)
 
 As we can see, we have now two objects instead of one:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_40.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_material_40.jpg)
 
 Each contains the polygons that were mapped by each of the materials, letting us work with them separately (mostly, we'll delete the skin one to use our character's full body instead).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_50.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_material_50.jpg)
 
 The same applies to the underwear body parts of the default not-quite-nude look:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_60.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_material_60.jpg)
 
 
 
