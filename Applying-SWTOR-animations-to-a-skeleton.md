@@ -8,7 +8,7 @@ The animations are stored at `SWTOR Slicers app's Output Folder\resources\anim`.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_swtor_animations_05.gif)
 
-Of the animations stored there, the ones that don't seem to work at all (do you want to know what Luke et al. would look like if the trash compactor hadn't been stopped? 😅) are the ones prefixed with an "ad_". Everything else works quite OK, although there are a few animations that result in a bit of distortion: elongated necks and shoulders. 
+Of the animations stored there, the ones that don't seem to work at all (do you want to know what Luke et al. would look like if the trash compactor hadn't been stopped? 😅) are the ones prefixed with an "ad_". Everything else works quite OK, although there are a few animations that result in fairly noticeable distortion: elongated necks and limbs.
 
 ## How to apply the animations.
 
