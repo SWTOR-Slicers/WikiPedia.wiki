@@ -2,13 +2,13 @@ The way SWTOR handles the clothes of our player characters and several of the NP
 
 This is so even when a character is showing skin while wearing some skimpy piece of armor: the skin is part of the armor piece's meshes, too. It simply happens that the armor piece, say, an Unfettered Trench Coat, instead of a single material uses two: the armor's material proper, and the character's naked skin one, each assigned to different regions of the mesh (typically, those material assignments match sets of whole polygons, which is very helpful if we'd need to separate the armor and skin areas into different objects).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_010.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_gear_over_body_010.jpg)
 
 So, if we just want to replicate the game's characters, using the game's method is more than enough. But if we want to reach beyond that and go full-on Barbie & Ken (deeper implications _very much_ intended), **we need to be able to put the gear on top of the body** parts. That presents a few complications, which are *very easily* solvable.
 
 The possibilities?
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_005.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_gear_over_body_005.jpg)
 
 * Creating a T-shirt or a tank top by deleting a chest piece's sleeves' polygons.
 * Lowering that leg piece's waistline by deleting or deforming the polygons at its top.
@@ -65,7 +65,7 @@ Females:
 
 To be able to assemble fully naked bodies for both males and females we have two possibilities:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_020.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_gear_over_body_020.jpg)
 
 1. Use the underwear set of meshes and, in the parts with both skin and underwear material areas, assign the skin material to the underwear area. too. 
 2. Use `_naked_` versions of all the body parts, instead:
@@ -77,7 +77,7 @@ To be able to assemble fully naked bodies for both males and females we have two
 
 Why the second option? One would think that there wouldn't be any difference between a `chest_tightskin_[bt]_archetype.gr2` and a `chest_naked_[bt]_archetype.gr2`, mesh-wise, but in fact there is such: the cleavage of the latter is subtly deeper than the former's.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_030.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_gear_over_body_030.jpg)
 
 While at it: we would think, too, that the naked male chest and the portions shown in skin-exposing armor gear match each other. Again, it's not necessarily the case. So, just by using a complete set of naked body parts we get the sleekest versions of our characters' bodies which, combined with dresses or armor, will lead to more interesting interplay with lighting out of the different spacing between skin and cloth.
 
@@ -111,7 +111,7 @@ This is the real major gotcha, but it's not only easily solvable but a chance at
 
 When first assembling our characters' bodies and armor at once, as soon as we start seeing them with rendered textures, especially through Eevee, we'll notice that the materials artifact badly the more body-hugging the armor or clothes are.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_035.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_gear_over_body_035.jpg)
 
 That's due to a phenomenon known as [Z-Fighting](https://en.wikipedia.org/wiki/Z-fighting). Basically, many armor pieces have objects whose polygons perfectly match the ones in the character's body parts (sometimes they both happen to use the same object asset, actually!). When that happens, the renderer is unable to know which one is in front and which one is meant to be left occluded. The result is a fringing, chattering mess, specially visible when turning around the models with the camera.
 
@@ -125,7 +125,7 @@ There is a couple of far better ways to do it, though: through Blender's Modifie
 
 The [Displace Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/deform/displace.html), by default, uses the object's normals as the direction in which to displace its polygons. As for the displacement value, usually something as low as 0.0005 suffices (Blender might show it rounded to 0.001 but on editing the field it'll respect the extra precision). If we see that there are bits where the body intersects the armor, we can try increasing it a little. If we see that we are needing to increase it so much that the armor feels a little too big, it might be better to go back to a reasonable value and correct the trouble spots in the Sculpting Mode with a touch of its Pull tool.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_040.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_gear_over_body_040.jpg)
 
 Normally, the gap between the displaced armor or clothes and the skin will be hidden by other pieces such as belts, gloves, neck pieces, etc. Still, if it becomes too apparent (maybe there is no other piece covering the hems), an alternative option is to use the Solidify Modifier.
 
@@ -133,7 +133,7 @@ Normally, the gap between the displaced armor or clothes and the skin will be hi
 
 The [Solidify Modifier](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/solidify.html), instead of just displacing the polygons of the object in a direction, *thickens* them (it extrudes the object's surface). A Thickness of around 0.0005 to 0.001 seems to be typically enough. Then we have to play with the Offset value which tells the Modifier how far from the original position the thickened result has to be. It's the kind of parameters one usually adjusts by eyeballing it. Sometimes this Modifier produces a bit of shadowing weirdness in the solidified edges, in which case it's a matter of playing with the extra parameters to minimize it.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_050.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_gear_over_body_050.jpg)
 
 (Remember that the Offset's click'n'drag limits of -1 and +1 are "soft limits": we can input values past those by typing them into its value field)
 
@@ -147,7 +147,7 @@ SWTOR's character models have fairly low polygon density in general, even if it 
 
 The [Subdivision Surface Modifier ](https://docs.blender.org/manual/en/latest/modeling/modifiers/generate/multiresolution.html)(or "SDS" Modifier) works quite well to solve this issue. Adding it to all the objects results in a far more pleasant look with just the default setting.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/gear_over_body_060.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_gear_over_body_060.jpg)
 
 Some tips regarding its usage:
 
@@ -185,27 +185,27 @@ The easiest way to start playing with these methods is to use revealing armor pi
 
 As aforementioned, such objects come with two materials: one for the clothes and another for the skin:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/separate_by_mat_10.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_10.jpg)
 
 And most of times they match the polygons they texture fairly exactly, as we can see here:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/separate_by_mat_20.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_20.jpg)
 
 So, Blender offers a very handy tool. Switching to `Edit Mode`, we can use the materials as a separating criteria through the `Mesh > Separate > By Material` menu option (it isn't necessary to select or deselect any polygon: just use the menu option directly).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/separate_by_mat_30.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_30.jpg)
 
 As we can see, we have now two objects instead of one:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/separate_by_mat_40.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_40.jpg)
 
 Each contains the polygons that were mapped by each of the materials, letting us work with them separately (mostly, we'll delete the skin one to use our character's full body instead).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/separate_by_mat_50.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_50.jpg)
 
 The same applies to the underwear body parts of the default not-quite-nude look:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling/blender/tips-and-tricks/gear-over-body/separate_by_mat_60.jpg)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_separate_by_mat_60.jpg)
 
 
 
