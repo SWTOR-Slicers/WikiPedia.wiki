@@ -8,36 +8,36 @@ So, we'll walk through the process to show what comes up in that regard.
 
 As with the rest of our tools, the Slicers GUI is available at this repository [in our GitHub](https://github.com/SWTOR-Slicers):
 
-|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_010.png)|
+|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_010.png)|
 |-
 
 Inside it, we see the usual repository page containing the tool's source code and a description. Instead of downloading that code, we need to use the link in the description, that leads to an installer file hosted by Google Drive (it's too big to be hosted by GitHub, so…):
 
-|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_020.png)|
+|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_020.png)|
 |-
 
 To download that installer file, we right-click on it and a menu will appear with a download option:
 
-|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_030.png)|
+|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_030.png)|
 |-
 
 First scare: Google warns us that the file is too big for them to do an antivirus pass. We proceed anyway.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_040.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_040.png)
 
 The download of this tool's latest versions weights around 450 MB (Slicers GUI is an Electron-type app, the likes of the popular Discord. Those contain whole internet browsers inside to facilitate web-style programming, which makes them rather big. Add to that that the tool provides now with background music!). Once done, there we have our installer (obviously, the version number will vary with each new release):
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_050.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_050.png)
 
 We double-click on it aaaaand…
 
 Okay, that feels a little ominous, and leaves us apparently stuck, with no options to go on. Well, they are hidden under that link. If we click on it…
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_060.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_060.png)
 
 …We'll get a means to go on with the installation anyway:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_070.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_070.png)
 
 **NOTE ON ANTIVIRUS SOFTWARE: if you use an antivirus such as, say, Avast or Microsoft's Windows Defender (the one built in Windows 10), and notice that some of the steps already described or the next ones don't work, check if the antivirus has quarantined some element of the app and, if so, have it OK it back into place. They seem to be extra paranoid with the app's `extraction.exe` element, classifying it as Ransomware.**
 
@@ -51,7 +51,7 @@ And that's the issue: the results, depending on what we want, could fill up from
 
 So, knowing that, let's see what the installer is asking us for (it shows tooltips if we hover over the labels and fields, by the way):
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_080.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_080.png)
 
 * **Resources Folder:**
 
@@ -67,7 +67,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
 
-  |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_090.png)|
+  |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_090.png)|
   |-
 
   If we installed the game through **Steam**, the default location is:
@@ -100,8 +100,8 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
 After we have selected the locations for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_100.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_100.png)
 
 As we can see, it's an all-in-one kind of affair, with a few features already working and others pending implementation. It shows the setup directories that we are allowed to change, as aforementioned, plus another that is meant to point to game character folders exported by **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** or by its database's 3D viewer.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/slicers-gui/installation/slicers_gui_install_110.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_110.png)
