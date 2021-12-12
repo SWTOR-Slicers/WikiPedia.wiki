@@ -83,7 +83,7 @@
 * [GDC 2012: Building the Scalable Platform for SWTOR.](https://www.gdcvault.com/play/1016620/Building-the-Scalable-Platform-for)
 * [GDC 2012: Behind the Curtain: Using MMO Game Systems to Tell Bioware Stories](https://www.gdcvault.com/play/1016553/Behind-the-Curtain-Using-MMO) (PDF version [here](http://www.zenofdesign.com/wp-content/uploads/2014/12/GDCO-Bioware-Story_LECEditsV3.pdf)).
 * [GDC 2012: Creating A True Competitor in the AAA MMO Space.](https://www.gdcvault.com/play/1016226/There-is-Another-Darth-Vader)
-* [GDC 2012: Embracing the Paradigm Shift: Converting a Premium Team to an (Enthusiastic!) Freemium Team.](https://www.gdcvault.com/play/1021954/Embracing-the-Paradigm-Shift-Converting)
+* [GDC 2012: Embracing the Paradigm Shift: Converting a Premium Team to an (Enthusiastic!) Freemium Team](https://www.gdcvault.com/play/1021954/Embracing-the-Paradigm-Shift-Converting) (PDF version [here](www.zenofdesign.com/wp-content/uploads/2014/12/GDC15-Embracing-the-Paradigm-Shift.pdf)).
 * [GDC 2013: Designing a Live MMORPG: The First Year of Star Wars: The Old Republic.](https://www.gdcvault.com/play/1017805/Designing-a-Live-MMORPG-The)
 * [SWTOR.COM News (2010): Cinematic Design.](https://www.swtor.com/info/news/blog/20101231)
 * [SWTOR.COM News (2011): Studio Insider: Cinematic Animation.](https://www.swtor.com/info/news/news-article/20110318)
