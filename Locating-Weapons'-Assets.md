@@ -49,13 +49,13 @@ Now we can find the mesh file in our EasyMYP or Slicers GUI-extracted assets fol
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting_weapons_053.png)
 
-## Finding the material description file
+## Finding the material description files
 
 But we need to know its associated material description file (`.mat` extension), too. There is a simple trick to that, but it requires that we first import the object into Blender.
 
-It happens that most single material objects have the name of the associated .mat file somewhere inside the object's `.gr2` file. We could try finding it with a Hex Editor (not fun!), but instead we are taking advantage of the `.gr2` import/export add-on's ability to find that name and automatically assign it to the object's default Blender material (the one we usually discard in order to apply the add-on's SWTOR material templates.
+It happens that most non-Player Character objects have the name of the associated .mat file (or files, plural) somewhere inside the object's `.gr2` file. We could try finding it with a Hex Editor (not fun!), but instead we are taking advantage of the `.gr2` import/export add-on's ability to find that name and automatically assign it to the object's default Blender material (the one we usually discard in order to apply the add-on's SWTOR material templates.
 
-We can find the material name's by either twirling the arrow besides the item in the Outliner…
+We can find the material name by either twirling the arrow besides the item in the Outliner…
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting_weapons_060.png)
 
@@ -71,7 +71,7 @@ And there it is! Opening the `.mat` file with any text editor (Windows' Notepad 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting_weapons_080.png)
 
-### Check the number of materials:
+### Check if it uses more than one material:
 
 We need to check if the weapon object we are handling uses more than a single material, though, because it seems not to be that unusual for them to use several at once. For example, this blaster here, the [Gambler's Luck Blaster Pistol](https://swtorista.com/weapon/gamblers-luck-blaster-pistol), re-uses some generic materials for the grip, as we can see by checking the Outliner information or the Shader Editor's Slots menu next to the Materials one.
 
