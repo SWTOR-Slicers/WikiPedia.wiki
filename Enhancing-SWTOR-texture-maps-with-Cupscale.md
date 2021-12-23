@@ -3,7 +3,7 @@
 
 ### Stuff you need:
 
-1. Cupscale: [https://github.com/n00mkrad/cupscale/releases/tag/1.36](https://github.com/n00mkrad/cupscale/releases/tag/1.36)
+1. Cupscale: [https://github.com/n00mkrad/cupscale](https://github.com/n00mkrad/cupscale)
 
 2. Python 3.9.7: [https://www.python.org/downloads/release/python-397/](https://www.python.org/downloads/release/python-397/)
 
