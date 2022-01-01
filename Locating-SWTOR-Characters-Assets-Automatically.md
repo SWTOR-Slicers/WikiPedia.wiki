@@ -36,7 +36,7 @@ As usual, if you meet any difficulties, we encourage you to join our [**Discord 
 
 4. [**Using Blender and the SWTOR importer add-on to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model):
 
-    Finally, we have **Blender** _automagically_ assemble the assets through the use of our **SWTOR Importer add-on**! By importing that .json file in the now populated folder, the add-on will read the data, load the assets, and auto-assemble and texture the character.
+    Finally, we have **Blender** _automagically_ assemble the assets through the use of our **SWTOR Importer add-on**! By importing that .json file in the now populated folder, the add-on will read the data, load the assets, and auto-assemble and texture the character all by itself.
 
 5. [**Rigging the character for posing and animation**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton):
 
