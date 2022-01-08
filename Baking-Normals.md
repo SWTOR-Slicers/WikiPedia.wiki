@@ -93,13 +93,13 @@ Add the displace Modifier
 
 Click New Texture,
 Then click the 2 pills button on the right     
-                                                                               >
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/baking_norm_12.png)
+                                                       
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/baking_norm_13.png)  
 
 Scroll down to where it says new or Open,
 Click open and selected that .exr we just created
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/baking_norm_13.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/baking_norm_12.png)
 
 Back to the main displace modifier tab
 Change Coordinates from Local to UV
