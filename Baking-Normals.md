@@ -94,7 +94,7 @@ Add the displace Modifier
 Click New Texture,
 Then click the 2 pills button on the right     
                                                                                >
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/baking_norm_10.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/baking_norm_12.png)
 
 Scroll down to where it says new or Open,
 Click open and selected that .exr we just created
@@ -105,6 +105,6 @@ Back to the main displace modifier tab
 Change Coordinates from Local to UV
 And change Strength to .0001, for bigger ridges can change to .0002. anything more looks horrible.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/baking_norm_12.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/baking_norm_10.png)
 
 Fix any corners by going into edit mode. Selecting the edges then Shift+E and change the value from zero to 1. Or if you don’t want it to be as sharp an edge, any value between zero and 1.
