@@ -57,6 +57,7 @@
 #### In Unreal Engine:
 #### In Tabletop Simulator:
 #### 3D-Printing:
+* [Baking Normals](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Baking-Normals)
 
 ### Modding
 * Overview.
