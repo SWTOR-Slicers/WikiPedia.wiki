@@ -30,7 +30,7 @@ Fellow Slicer **Farlo** tried the different animations per filename prefix, and 
 
 | Prefix|Presumed type|
 |:-:|:-|
-|`ad_`|Additive animation (to be blended with other animations to add a range of movement).|
+|`ad_`|Additive animation (to be blended with other animations to add a range of movement). Sadly, **these always import badly**, turning the characters into a puddle on the floor.|
 |`am_`|Ambient.|
 |`anim_`|Morph Target Library for animations?|
 |`as_`|Activation Sequence? Mounts, Holocalls, etc.|
