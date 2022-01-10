@@ -1,0 +1,5 @@
+Once again, thanks to the .gr2 Importer Add-on's ability to handle SWTOR's skeletons and related properties, getting a weapon correctly auto-positioned and angled in the hands or the holsters of our characters is a matter of three or four clicks.
+
+Our Player Characters' skeletons, aside from the bones needed to pose them, come with a few extra ones floating around the character for things like attaching nameplates, cameras for cutscenes, jetboots… and, of course, for placing weapons, both wielded or holstered.
+
+The beauty of it is that, by applying Blender's Object Constraints to a weapon, we can copy the position and rotation of those bones to the weapon, leaving them pointing towards where they should without needing to adjust them manually! We can also set constraint options that will let us further adjust them, such as moving a saber hilt a little to avoid it crossing through a piece of armor, or stowing a couple of vibroswords on a character's back in a "X" arrangement instead of vertically.
