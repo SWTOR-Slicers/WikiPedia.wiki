@@ -6,15 +6,15 @@ The beauty of it is that, by applying Blender's Object Constraints to a weapon, 
 
 So, let's suppose we have a character parented to a skeleton. Let's import a saber hilt (for example, the Rakghoul Event one). While at it, let's import one of the game's blade objects, too. We can align it and parent it to the hilt.
 
-We don't need to move the saber around (and it doesn't matter if we do in this simpler version of the method): we can leave it lying on the floor.
+We don't need to move the saber around (and it doesn't matter if we do in this simpler version of the method): we can leave it lying on the floor for the moment.
 
 With the hilt selected, we go to the **`Properties Editor panel`** > **`Object Constraints Properties`** tab. There, we click on the **`Add Object Constraint`** menu and select in the second column to the left (Transform) the **`Copy Transforms`** option.
 
-A Constraint is added to the saber object, but nothing will happen until we tell it what to constraint it to. In the **Target** menu we have to select the skeleton object (bmnnew_skeleton in this example), and in the Bone menu we have to select from which bone we want to transfer position, rotation, and scaling information (that is, all the "transforms") to the weapon (in order not to have to scroll through the long list of bones composing the skeleton, we can type words like "weapon" or "socket" to reduce the list to the actually useful stuff).
+A Constraint is added to the saber object, but nothing will happen until we tell it what to constrain it to. In the **Target** menu we have to select the skeleton object (bmnnew_skeleton in this example), and in the Bone menu we have to select from which bone we want to transfer position, rotation, and scaling information (that is, all the "transforms") to the weapon (in order not to have to scroll through the long list of bones composing the skeleton, we can type words like "weapon" or "socket" to reduce the list to the actually useful stuff).
 
-The moment we do, the saber will jump to that bone and angle itself correctly! And, when posing or animating the character, the saber will follow.
+The moment we do, the saber will jump to that bone, its `character_attach` vertex matching the bone's position, and angling itself correctly! When posing or animating the character, the saber will follow automatically.
 
-What are the bones that are meant for this?
+What are the bones we can use for this?
 
 For holding the weapons we have:
 * LeftWeapon
@@ -30,6 +30,8 @@ And for stowing or holstering them:
 * socket_weapon_back_left
 * socket_weapon_back_right
 * socket_weapon_back_left_upper
+
+(That said, we could decide to attach the weapons to other bones, aiming to place them in ways the game didn't contemplate. For example, at the back of the belt, attached to the upper arms or the breasts…)
 
 Now, leaving the Constraint unmodified, the weapon will replace its transforms with those of the bone and won't let us do any adjustment over them. If we need that, we need to set an option to be able to add our own transforms over the ones coming from the bone. For that, in the Mix menu, we switch from Replace to Before Original: Aligned.
 
