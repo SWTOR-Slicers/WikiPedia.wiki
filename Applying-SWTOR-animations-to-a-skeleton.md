@@ -24,6 +24,34 @@ And that's it. The fastest and simplest way to see the length of the applied ani
 
 Typically, the character will have turned 180º and will be looking away from the camera. There are animations for things like combat where there are files for each fighter: those animations include all their opposite to an fro movements, so, re-enacting fights is effortless.
 
-## Troubleshooting.
+## Animation files' types per prefix.
 
-For some reason, skeletons that were imported into oldish projects of mine (a year old or so) dissolved into a puddle of flesh when applying animations that worked on newly imported ones. I don't know the reason (maybe a revision in the .gr2 importer Blender add-on, maybe Blender's own updating), but, if that happens to you, try working on the latest versions of Blender and the add-on, and discard the old skeleton object and import a new one.
+Fellow Slicer **Farlo** tried the different animations per filename prefix, and this is what we have so far:
+
+| Prefix|Presumed type|
+|:-:|:-|
+|`ad_`|Additive animation (to be blended with other animations to add a range of movement).|
+|`am_`|Ambient.|
+|`anim_`|Morph Target Library for animations?|
+|`as_`|Activation Sequence? Mounts, Holocalls, etc.|
+|`cb_`|Combat|
+|`cc_`|Character Creator|
+|`cd_`|Cutscene Dependent? Big moments, choreographed fights, etc.|
+|`dg_`|Damage|
+|`dl_`|Directional Language/Conversation Animations/Gestures?|
+|`em_`|Emote.|
+|`ev_`|Evade.|
+|`ex_`|Executable/Extras?|
+|`fp_`|Force Power.|
+|`humanoid_action`|Morph Targets for Actions.|
+|`humanoid_loco`|Morph Targets for Movements.|
+|`humanoid_no_aim_loco`|Morph Targets for Movements with no aim/head tracking?|
+|`humanoid_overlay`|Morph Target Overlays for blending with others.|
+|`humanoid_overlay…ad_face`|Facial Morph Targets for Character Moods.|
+|`mas_`|Meditation and Sitting?|
+|`mv_`|Movement.|
+|`mv_cb`|Combat Movement.|
+|`po_`|Pose.|
+|`qa_test`|Basic Anims for the QA team to test with.|
+|`rd_boss`|Raid Boss.|
+|`si_`|Scale Interaction (moving up and down cliff faces etc).|
