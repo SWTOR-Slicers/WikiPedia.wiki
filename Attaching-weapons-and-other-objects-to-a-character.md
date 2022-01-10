@@ -16,14 +16,31 @@ The moment we do, the saber will jump to that bone and angle itself correctly! A
 
 What are the bones that are meant for this?
 
-LeftWeapon
-RightWeapon
-socket_bfg_right
-socket_saber_left
-socket_saber_right
-socket_pistol_left
-socket_pistol_right
-socket_staff_back_right
-socket_weapon_back_left
-socket_weapon_back_right
-socket_weapon_back_left_upper
+For holding the weapons we have:
+* LeftWeapon
+* RightWeapon
+
+And for stowing or holstering them:
+* socket_bfg_right (bfg = trooper cannon)
+* socket_saber_left
+* socket_saber_right
+* socket_pistol_left
+* socket_pistol_right
+* socket_staff_back_right
+* socket_weapon_back_left
+* socket_weapon_back_right
+* socket_weapon_back_left_upper
+
+Now, leaving the Constraint unmodified, the weapon will replace its transforms with those of the bone and won't let us do any adjustment over them. If we need that, we need to set an option to be able to add our own transforms over the ones coming from the bone. For that, in the Mix menu, we switch from Replace to Before Original: Aligned.
+
+As soon as we do that, we'll see the weapon rotate 90 degrees to the wrong direction, and maybe move away from the correct position. Why is that and how we solve it?
+
+When we import SWTOR objects, the importer add-on rotates them 90º in the X axis because it has to correct for Blender's "Z is up" coordinate convention (most 3D apps use an "Y is up" one). One can see that in the Sidebar's Transform tab's Rotation fields. And if we happened to have moved the saber previous to constraining it, the Location's fields will exhibit some values different from zero.
+
+Those transforms are being added to the ones coming from the bone, and that's why we get those wrong rotations and translations. To correct that, we just need to zero them:
+
+
+
+And from that "neutral" position and rotation we can do our own adjustments.
+
+An interesting detail to know: we can add more than one Constraint, and "crossfade" between them using their Influence value fields. For example, we might have a saber with both a constraint to the right hand weapon bone and to the left holster socket one. If we animate the hand grabbing the saber hanging from the character's belt, what we would do is keep the socket bone's influence to 1 and the hand one to 0 until the very moment the hand is supposed to grip the hilt. In that precise moment, we would switch the influences to 0 for the socket and 1 for the hand, switching so the sources of transforms the saber is receiving.
