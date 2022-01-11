@@ -53,7 +53,7 @@ And for holstering them:
 * socket_weapon_back_right
 * socket_weapon_back_left_upper
 
-That said, we could decide to constrain the weapons to other bones that weren't meant to be used that way. For example, we could want to put sabers' hilts at the back of the character, in the style of Jin Erso in Rogue One.
+That said, we could decide to constrain the weapons to other bones that aren't really meant to be used that way. For example, we could want to put sabers' hilts at the back of the character, in the style of Jin Erso in Rogue One.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_110.jpg)
 
