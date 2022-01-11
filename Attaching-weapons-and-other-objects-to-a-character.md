@@ -53,22 +53,30 @@ And for stowing or holstering them:
 * socket_weapon_back_right
 * socket_weapon_back_left_upper
 
-(That said, we could decide to attach the weapons to other bones, aiming to place them in ways the game didn't contemplate. For example, at the back of the belt, attached to the upper arms or the breasts…)
+That said, we could decide to constraint the weapons to other bones that weren't meant to be used that way. For example, we could want to put sabers' hilts at the back of the character, in the style of Jin Erso in Rogue One.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_110.jpg)
+
+But it happens that the bones at the back don't align the weapons the way we want to: we need to adjust their positions and rotations.
 
 ## Degrees of freedom
 
-Now, leaving the Constraint unmodified, the weapon will replace its transforms with those of the bone and won't let us do any further adjustment over them. In order to add our own transforms over the ones coming from the bone, in the **`Mix menu`** we switch from the default **`Replace`** to **`Before Original: Aligned`**.
+Leaving the Constraint unmodified, it replaces the transforms of the saber with those of the bone and that's it: it won't let us do any further adjustment over them. In order to add our own transforms over the ones coming from the bone, in the **Mix menu** we switch from the default **Replace** to **Before Original: Aligned**.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_090.jpg)
 
-As soon as we do that, we'll see the weapon rotate 90 degrees to the wrong direction, and maybe move away from the correct position. Why is that and how we solve it?
+As soon as we do that, we'll see the weapon rotate 90 degrees to the wrong direction, and maybe move away from the correct position. Why is that, and how we solve it?
 
-When we import SWTOR objects, the importer add-on rotates them 90º in the X axis because it has to correct for Blender's "Z is up" coordinate convention (most 3D apps use an "Y is up" one). One can see that in the Sidebar's Transform tab's Rotation fields. And if we happened to have moved the saber previous to constraining it, the Location's fields will exhibit some values different from zero.
+When we import SWTOR objects, the importer add-on rotates them 90º in the X axis because it has to correct for Blender's "Z is up" coordinate conventions (most 3D apps use a "Y is up" one). One can see that in the **Sidebar > Transform tab**'s **Rotation** fields. And if we happened to have moved the saber previous to constraining it, the **Location**'s fields will exhibit some values different from zero.
 
-Those transforms are being added to the ones coming from the bone, and that's why we get those wrong rotations and translations. To correct that, we just need to zero them:
+Those transforms are being added to the ones coming from the bone, and that's why we get those wrong rotations (and translations, if any). To correct that, we just need to zero them:
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_100.jpg)
 
+Now, from that "neutral" position and rotation, we can do our own adjustments in a far easier way.
 
-And from that "neutral" position and rotation we can do our own adjustments.
+An interesting detail to know: we can add more than one Constraint, and "crossfade" between them using their Influence value fields. For example, we might have a saber with both a constraint to the right hand weapon bone and to the left holster socket one:
 
-An interesting detail to know: we can add more than one Constraint, and "crossfade" between them using their Influence value fields. For example, we might have a saber with both a constraint to the right hand weapon bone and to the left holster socket one. If we animate the hand grabbing the saber hanging from the character's belt, what we would do is keep the socket bone's influence to 1 and the hand one to 0 until the very moment the hand is supposed to grip the hilt. In that precise moment, we would switch the influences to 0 for the socket and 1 for the hand, switching so the sources of transforms the saber is receiving.
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_120.jpg)
+
+If we animate the hand grabbing the saber hanging from the character's belt, what we would do is keep the socket bone's influence to 1 and the hand one to 0 until the very moment the hand is supposed to grip the hilt. In that precise moment, we would switch the influences to 0 for the socket and 1 for the hand, switching so the sources of transforms the saber is receiving.
