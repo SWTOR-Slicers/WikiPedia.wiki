@@ -65,7 +65,7 @@ Leaving the Constraint unmodified, it replaces the transforms of the saber with 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_090.jpg)
 
-As soon as we do that, we'll see the weapon rotate 90 degrees to the wrong direction, and maybe move away from the correct position. Why is that, and how we solve it?
+As soon as we do that, we'll see the weapon rotate in the wrong direction, and maybe move away from the correct position. Why is that, and how do we solve it?
 
 When we import SWTOR objects, the importer add-on rotates them 90º in the X axis because it has to correct for Blender's "Z is up" coordinate system (most 3D apps use a "Y is up" one). One can see that in the **Sidebar > Transform tab**'s **Rotation** fields. And if we happened to have moved the saber previous to constraining it, the **Location**'s fields will exhibit some values different from zero.
 
