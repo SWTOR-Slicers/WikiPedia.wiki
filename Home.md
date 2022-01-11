@@ -16,6 +16,9 @@ There's much to add to this guide yet. We'll be filling the holes and updating i
 
 Change Log:
 
+11 Ene. 2022
+*  **Added new guide to the wiki: [Attaching weapons and other objects to a character.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Attaching-weapons-and-other-objects-to-a-character).**
+
 3 Dic, 2021
 *  **Added notice of the .gr2 importer add-on update to Blender 3.0 compatibility**.
 
