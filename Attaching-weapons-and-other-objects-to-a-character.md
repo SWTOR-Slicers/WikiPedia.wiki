@@ -16,9 +16,11 @@ So, let's suppose we have a character parented to a skeleton. Let's import a sab
 
 We don't need to move the saber around (it doesn't matter if we do in this simpler version of the method): we can leave it lying on the floor for the moment.
 
-With the hilt selected, we go to the **`Properties Editor panel`** > **`Object Constraints Properties`** tab. There, we click on the **`Add Object Constraint`** menu and select in the second column to the left (Transform) the **`Copy Transforms`** option.
+With the hilt selected, we go to the **`Properties Editor panel`** > **`Object Constraints Properties`** tab.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_040.png)
+
+There, we click on the **`Add Object Constraint`** menu and select in the second column to the left (Transform) the **`Copy Transforms`** option.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_050.png)
 
@@ -28,7 +30,7 @@ A Constraint is added to the saber object, but nothing will happen until we tell
 
 The moment we do, the saber will jump to that bone, its `character_attach` vertex matching the bone's position, and angling itself correctly! When posing or animating the character, the saber will follow automatically.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_070.png)
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_070.jpg)
 
 What are the bones we can use for this?
 
