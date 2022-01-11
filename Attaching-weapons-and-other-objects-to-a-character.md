@@ -1,10 +1,12 @@
 Once again, thanks to the .gr2 Importer Add-on's ability to handle SWTOR's skeletons and related properties, getting a weapon correctly auto-positioned and angled in the hands or the holsters of our characters is a matter of three or four clicks.
 
-Our Player Characters' (and NPCs') skeletons, aside from the bones needed to pose them, come with a few extra ones floating around the character for things like attaching nameplates, cameras for cutscenes, jetboots… and, of course, for placing weapons, both wielded or holstered.
+Our Player Characters' (and NPCs') skeletons, aside from the bones needed to pose them, come with a few extra ones floating around the character for things like attaching nameplates, cameras for cutscenes, jetboots… and, of course, for placing weapons, both wielded or holstered. We can see their names if we 
 
 The beauty of it is that, by applying [Blender's Object Constraints](https://docs.blender.org/manual/en/latest/animation/constraints/introduction.html) to a weapon, we can have the position and rotation of those bones be transferred to the weapon, leaving it pointing towards where it should without needing to adjust it manually! We can also set an option that will let us further adjust them, such as moving a saber hilt a little outwards to keep it from poking through a piece of armor, or stowing a couple of vibroswords on a character's back in a "X" arrangement instead of vertically.
 
-So, let's suppose we have a character parented to a skeleton. Let's import a saber hilt (for example, the Rakghoul Event one). While at it, let's import one of the game's blade objects, too. We can align it and parent it to the hilt.
+## No strain constraint
+
+So, let's suppose we have a character parented to a skeleton. Let's import a saber hilt (for example, the Rakghoul Event one) and a blade object to align and parent to the hilt.
 
 We don't need to move the saber around (and it doesn't matter if we do in this simpler version of the method): we can leave it lying on the floor for the moment.
 
@@ -32,6 +34,8 @@ And for stowing or holstering them:
 * socket_weapon_back_left_upper
 
 (That said, we could decide to attach the weapons to other bones, aiming to place them in ways the game didn't contemplate. For example, at the back of the belt, attached to the upper arms or the breasts…)
+
+## Degrees of freedom
 
 Now, leaving the Constraint unmodified, the weapon will replace its transforms with those of the bone and won't let us do any adjustment over them. If we need that, we need to set an option to be able to add our own transforms over the ones coming from the bone. For that, in the Mix menu, we switch from Replace to Before Original: Aligned.
 
