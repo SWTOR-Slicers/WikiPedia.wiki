@@ -10,7 +10,7 @@ The beauty of it is that, by applying [Blender's Object Constraints](https://doc
 
 ## No strain constraint
 
-So, let's suppose we have a character parented to a skeleton. Let's import a saber hilt (for example, the Rakghoul Event one) and a blade object to align and parent to the hilt.
+So, let's suppose we have a character parented to a skeleton. Let's import a saber hilt (for example, the Outbreak Response Lightsaber at `resources\art\dynamic\weapon\model\saber_high16_a02_v02.gr2`) and a blade object to align and parent to the hilt (there is a nice one at `resources\art\fx\geometry\all\fx_saber_blade_01.gr2`).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_030.jpg)
 
