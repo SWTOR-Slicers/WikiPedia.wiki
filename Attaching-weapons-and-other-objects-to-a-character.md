@@ -84,6 +84,6 @@ An interesting detail to know: we can add more than one Constraint, and "crossfa
 
 If we animate the hand grabbing the saber hanging from the character's belt, what we would do is keep the socket bone's influence to 1 and the hand one to 0 until the very moment the hand is supposed to grip the hilt. In that precise moment, we would switch the influences to 0 for the socket and 1 for the hand, switching so the sources of transforms the saber is receiving.
 
-**Bringing a datapad to a gunfight**
+## Bringing a datapad to a gunfight
 
 This method, of course, works for any object other than weapons: datapads, holocoms, caff cups, etc. If they don't fit the hand correctly with the **Mix** option set to **Replace**, **Before Original (Full)** will do.
