@@ -2,7 +2,7 @@ Once again, thanks to the .gr2 Importer Add-on's ability to handle SWTOR's skele
 
 Our Player Characters' (and NPCs') skeletons, aside from the bones needed to pose them, come with a few extra ones floating around the character for things like attaching nameplates, cameras for cutscenes, jetboots… and, of course, for placing weapons, both wielded or holstered.
 
-The beauty of it is that, by applying Blender's Object Constraints to a weapon, we can have the position and rotation of those bones be transferred to the weapon, leaving it pointing towards where it should without needing to adjust it manually! We can also set an option that will let us further adjust them, such as moving a saber hilt a little outwards to keep it from poking through a piece of armor, or stowing a couple of vibroswords on a character's back in a "X" arrangement instead of vertically.
+The beauty of it is that, by applying [Blender's Object Constraints](https://docs.blender.org/manual/en/latest/animation/constraints/introduction.html) to a weapon, we can have the position and rotation of those bones be transferred to the weapon, leaving it pointing towards where it should without needing to adjust it manually! We can also set an option that will let us further adjust them, such as moving a saber hilt a little outwards to keep it from poking through a piece of armor, or stowing a couple of vibroswords on a character's back in a "X" arrangement instead of vertically.
 
 So, let's suppose we have a character parented to a skeleton. Let's import a saber hilt (for example, the Rakghoul Event one). While at it, let's import one of the game's blade objects, too. We can align it and parent it to the hilt.
 
