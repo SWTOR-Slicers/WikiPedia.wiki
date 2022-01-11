@@ -78,11 +78,11 @@ Now, from that "neutral" position and rotation, we can do our own adjustments in
 
 ## Switch the blade
 
-An interesting detail to know: we can add more than one Constraint, and "crossfade" between them using their Influence value fields. For example, we might have a saber with both a constraint to the right hand weapon bone and to the left holster socket one:
+An interesting detail to know: we can add more than one Constraint, and "crossfade" between them using their **Influence** value fields. For example, we might have a saber with both a constraint to the right hand weapon bone and to the left holster socket one:
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_120.jpg)
 
-If we animate the hand grabbing the saber hanging from the character's belt, what we would do is keep the socket bone's influence to 1 and the hand one to 0 until the very moment the hand is supposed to grip the hilt. In that precise moment, we would switch the influences to 0 for the socket and 1 for the hand, switching so the sources of transforms the saber is receiving.
+If we animate the hand grabbing the saber hanging from the character's belt, what we would do is keep the socket bone's influence to 1 and the hand one to 0 until the very moment the hand is supposed to grip the hilt. In that precise moment, we would switch the influences to 0 for the socket and 1 for the hand, so switching the sources of transforms the saber is receiving.
 
 ## Bringing a datapad to a gunfight
 
