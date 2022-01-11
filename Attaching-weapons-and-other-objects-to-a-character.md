@@ -32,7 +32,7 @@ The moment we do, the saber will jump to that bone, as it is receiving the bone'
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_070.jpg)
 
-Here we see it receiving the `RightWeapon` bone's transforms and the `socket_saber_right` one (the "right" refers to which weapon it accepts).
+Here we see it receiving the `RightWeapon` bone's transforms and the `socket_saber_right` one (that "right" refers to which weapon it accepts).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_080.jpg)
 
@@ -42,7 +42,7 @@ For holding the weapons we have:
 * LeftWeapon
 * RightWeapon
 
-And for stowing or holstering them:
+And for holstering them:
 * socket_bfg_right (bfg = trooper cannon)
 * socket_saber_left
 * socket_saber_right
@@ -61,13 +61,13 @@ But it happens that the bones at the back don't align the weapons the way we wan
 
 ## Degrees of freedom
 
-Leaving the Constraint unmodified, it replaces the transforms of the saber with those of the bone and that's it: it won't let us do any further adjustment over them. In order to add our own transforms over the ones coming from the bone, in the **Mix menu** we switch from the default **Replace** to **Before Original: Aligned**.
+Leaving the Constraint unmodified, it replaces the transforms of the saber with those of the bone and that's it: it won't let us do any further adjustment over them. In order to add our own transforms over the ones coming from the bone, in the **Mix menu** we switch from the default **Replace** to **Before Original (Full)**.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/attaching_weapons_090.jpg)
 
 As soon as we do that, we'll see the weapon rotate 90 degrees to the wrong direction, and maybe move away from the correct position. Why is that, and how we solve it?
 
-When we import SWTOR objects, the importer add-on rotates them 90º in the X axis because it has to correct for Blender's "Z is up" coordinate conventions (most 3D apps use a "Y is up" one). One can see that in the **Sidebar > Transform tab**'s **Rotation** fields. And if we happened to have moved the saber previous to constraining it, the **Location**'s fields will exhibit some values different from zero.
+When we import SWTOR objects, the importer add-on rotates them 90º in the X axis because it has to correct for Blender's "Z is up" coordinate system (most 3D apps use a "Y is up" one). One can see that in the **Sidebar > Transform tab**'s **Rotation** fields. And if we happened to have moved the saber previous to constraining it, the **Location**'s fields will exhibit some values different from zero.
 
 Those transforms are being added to the ones coming from the bone, and that's why we get those wrong rotations (and translations, if any). To correct that, we just need to zero them:
 
