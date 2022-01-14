@@ -16,8 +16,8 @@ So, each of the following entries are written as: suffix or prefix in filename, 
 |[**`_d`**](#_d-diffusemap-objects-diffuse-color-as-rgb)|DiffuseMap|diffuse color as RGB, plus rim light exclusion mask|
 |[**`_h`**](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)|PaletteMap|diffuse color as Hue/Saturation/Lightness + Ambient Occlusion|
 |[**`_m`**](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-metallic-reflectivity-mask)|PaletteMaskMap|primary and secondary hueing masks plus metallic reflectivity mask|
-|[**`_n`**](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)|RotationMap|normal map plus emissiveness and opacity maps|
-|[**`_s`**](#_s-glossmap-objects-glossiness)|GlossMap|glossiness plus reflection color modifier mask|
+|[**`_n`**](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)|RotationMap|normal map, plus emissiveness and opacity maps|
+|[**`_s`**](#_s-glossmap-objects-glossiness)|GlossMap|glossiness, plus reflection color modifier mask|
 |[**`facepaint_`<br>`pattern_`<br>`tattoo_`<br>`makeup_`**](#facepaint_--pattern_--tattoo_--makeup_-facepaintmap-tattoos-and-make-ups-twilek-lekku-and-cathar-fur-patterns-npcs-skin-aging-and-markings)|FacepaintMap|tattoos, make-ups, skin and fur patterns, etc.|
 |[**`complexion_`**](#complexion_-complexionmap)|ComplexionMap|
 |[**`age_`**](#age_-agemap-scars-normal-maps-see-rotationmap)|AgeMap|scars and age wrinkles' normal maps|
