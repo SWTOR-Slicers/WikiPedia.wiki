@@ -19,7 +19,7 @@ So, each of the following entries are written as: suffix or prefix in filename, 
 |[**`_n`**](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)|RotationMap|normal map, plus emissiveness and opacity maps|
 |[**`_s`**](#_s-glossmap-objects-glossiness)|GlossMap|glossiness, plus reflection color modifier mask|
 |[**`facepaint_`<br>`pattern_`<br>`tattoo_`<br>`makeup_`**](#facepaint_--pattern_--tattoo_--makeup_-facepaintmap-tattoos-and-make-ups-twilek-lekku-and-cathar-fur-patterns-npcs-skin-aging-and-markings)|FacepaintMap|tattoos, make-ups, skin and fur patterns, etc.|
-|[**`complexion_`**](#complexion_-complexionmap)|ComplexionMap|
+|[**`complexion_`**](#complexion_-complexionmap)|ComplexionMap|Complexion and Dark Side corruption maps|
 |[**`age_`**](#age_-agemap-scars-normal-maps-see-rotationmap)|AgeMap|scars and age wrinkles' normal maps|
 |[**`facehair_`**](#facehair_-facehair)|FaceHair|exact usage unknown|
 |[**`wrinkles_ _w`<br>`wrinkles_ _wm`**](#wrinkles_-maps-for-facial-wrinkle-animations)|AnimatedWrinkleMap<br>AnimatedWrinkleMask|animated facial wrinkles|
