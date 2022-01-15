@@ -49,6 +49,26 @@ Now we can find the mesh file in our EasyMYP or Slicers GUI-extracted assets fol
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting_weapons_053.png)
 
+## Getting a saber's blade
+
+SWTOR seems to use both a pointy cylinder object as a saber blade's white-hot core and a series of intersecting "cards" with the glowy halo texture pasted on. Both those objects and related textures are stored in `resources\art\fx`'s subfolders.
+
+There are a few blade objects in there. For example:
+* `resources\art\fx\geometry\lightsaber\fx_test_sabercore_01.gr2` and
+* `resources\art\fx\geometry\lightsaber\fx_test_saberglow_01.gr2` (slightly thicker than its sabercore counterpart).
+
+Or:
+* `resources\art\fx\geometry\all\fx_saber_blade_01.gr2` (slightly larger than the previous ones).
+
+These are generally the most easy to handle, as they only need a 90º rotation to fit a saber hilt (and maybe a little bit of repositioning to be fully centered). Most others are set at 45º for some reason, which isn't that terrible a bother anyway. One can find them by searching for "saber gr2" in the `fx` folder. Some examples are:
+
+* `resources\art\fx\geometry\all_characters\malgus_saber_glow.gr2` (shorter but thicker and less pointy).
+* `resources\art\fx\geometry\mtx\revan_saber_glow.gr2` (long and semi-pointy).
+* `resources\art\fx\geometry\all_characters\satele_saber_glow.gr2` (a full length double-bladed one).
+Etc.
+
+
+
 ## Finding the material description files
 
 But we need to know its associated material description file (`.mat` extension), too. There is a simple trick to that, but it requires that we first import the object into Blender.
