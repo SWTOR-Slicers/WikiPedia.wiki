@@ -51,7 +51,7 @@ Now we can find the mesh file in our EasyMYP or Slicers GUI-extracted assets fol
 
 ## Finding saber blade objects
 
-SWTOR seems to use both a pointy cylinder object as a saber blade's white-hot core and a series of intersecting "cards" with the glowy halo texture pasted on. Both those objects and related textures are stored in `resources\art\fx`'s subfolders.
+SWTOR seems to use both a pointy cylinder object as a saber blade's white-hot core and a series of intersecting "cards" with the glowy halo texture pasted on. Both those objects and related textures are stored in `resources\art\fx`'s subfolders. The overall look can be produced with just the cylinder objects and some glare effect (Eevee's own or through the Compositor's nodes).
 
 There are a few blade objects in there. For example:
 * `resources\art\fx\geometry\lightsaber\fx_test_sabercore_01.gr2` and
