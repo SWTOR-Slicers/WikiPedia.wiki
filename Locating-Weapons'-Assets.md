@@ -49,7 +49,7 @@ Now we can find the mesh file in our EasyMYP or Slicers GUI-extracted assets fol
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting_weapons_053.png)
 
-## Getting a saber's blade
+## Finding saber blade objects
 
 SWTOR seems to use both a pointy cylinder object as a saber blade's white-hot core and a series of intersecting "cards" with the glowy halo texture pasted on. Both those objects and related textures are stored in `resources\art\fx`'s subfolders.
 
