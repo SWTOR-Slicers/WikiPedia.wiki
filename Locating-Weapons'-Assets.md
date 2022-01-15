@@ -65,6 +65,7 @@ These are generally the most easy to handle, as they only need a 90º rotation t
 * `resources\art\fx\geometry\all_characters\malgus_saber_glow.gr2` (shorter but thicker and less pointy).
 * `resources\art\fx\geometry\mtx\revan_saber_glow.gr2` (long and semi-pointy).
 * `resources\art\fx\geometry\all_characters\satele_saber_glow.gr2` (a full length double-bladed one).
+
 Etc.
 
 
