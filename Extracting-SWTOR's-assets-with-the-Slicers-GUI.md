@@ -2,7 +2,7 @@
 
 As during the app's installation we have already told it where the game's "Assets" folder is located and where we want to store the results of its usage (although we can change that in any moment), the only thing left to do is select whether we want to extract all the assets or just the subset that better fits our needs and available space in our hard disks or SSD.
 
-**WARNING: if the presets menu appears greyed out and you have a French or German language installation of SWTOR, please switch the game to use the English language first** (the language setting is available in the game launcher by clicking on the bottom left settings button. Be advised that this change might involve the download of some 6-8 GB. of additional game files). After the extraction, you can set it back to French. We've identified where the issue lies and we'll solve it in our next release.
+**WARNING: if the presets menu appears greyed out and you have a French or German language installation of SWTOR, please switch the game to use the English language first** (the language setting is available in the game launcher by clicking on the bottom left settings button. Be advised that this change might involve the download of some 6-8 GB. of additional game files). After the extraction, you can set it back to your preferred language. We've identified where the issue lies and we'll solve it in our next release.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_010.jpg)
 
