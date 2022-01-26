@@ -1,6 +1,6 @@
 ### (WIP, by _RandomUser_ and _Captain Kodatto the Dashing Hero_).
 
-As mentioned in previous guides, SWTOR applies physics simulation bones to character and gear objects such as capes, flaps and other dangling or flowing clothes' parts, and to pieces of hair, too (not just obvious ones such as braids or pigtails but other hair objects too). There are files describing such bones, but so far the support we have for automating their creation is very experimental and utterly wonky. So, in this guide we'll show you a few ways to deal with such items, from simply having them minimally follow the character to actually doing a nice work of simulating their behavior.
+As mentioned in previous guides, SWTOR applies physics simulation bones to character and gear objects such as capes, flaps and other dangling or flowing clothes' parts, and to pieces of hair, too (not just obvious ones such as braids or pigtails but simpler hair objects too). There are files describing such bones, but so far the support we have for automating their creation is very experimental and utterly wonky. So, in this guide we'll show you a few ways to deal with such items, from simply having them minimally follow the character to actually doing a nice work of simulating their behavior.
 
 ## Weight-painting capes and hair
 
