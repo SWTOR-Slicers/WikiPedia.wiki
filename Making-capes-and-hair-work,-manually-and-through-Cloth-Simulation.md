@@ -34,7 +34,7 @@ Note that there are separate methods for capes with manual posing and capes with
 3. Select the “Skirt1” bone with a left-click on it while holding down Control. 
 This bone is located below the Pelvis bone, and will have one bone connected to it further down (Skirt2). It is likely intended for use with long robes and their skirts (like Jedi/Sith robes), but in the absence of those it is free to be used for the cape instead.
 
-  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/capes_and_hair_010.jpg)
+    ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/capes_and_hair_010.jpg)
 
 4. With the brush that is automatically selected upon entering Weight Paint Mode, paint the entire cape red. Make sure you paint it completely from both sides, and that you do not paint any part of the object that is not a part of the cape, because otherwise it will be moved with the cape, and we don’t want that.
 
@@ -47,7 +47,7 @@ This bone is located below the Pelvis bone, and will have one bone connected to 
 
 3. Select the “Pelvis” bone with a left-click on it while holding down Control.
 
-  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/capes_and_hair_020.jpg)
+    ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/capes_and_hair_020.jpg)
 
 4. With the brush that is automatically selected upon entering Weight Paint Mode, paint the entire cape red. Make sure you paint it completely from both sides, and that you do not paint any part of the object that is not a part of the cape, because otherwise it will be moved with the cape, and we don’t want that.
 
@@ -61,7 +61,7 @@ This bone is located below the Pelvis bone, and will have one bone connected to 
 
 3. In the modifiers tab for the cape mesh, activate ‘Display modifier in Edit mode’ and ‘Adjust edit cage to modifier result’ 
 
-  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/capes_and_hair_030.png)
+    ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/capes_and_hair_030.png)
 
 4. Go into pose mode on the armature, and move the rig off to one side. The vertices that will be simulated should stay where they are.
 
@@ -75,7 +75,7 @@ This bone is located below the Pelvis bone, and will have one bone connected to 
 
 9. With the vertices selected, click ‘Assign’.
 
-  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/capes_and_hair_040.png)
+    ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/capes_and_hair_040.png)
 
 10. We can now deactivate the buttons we clicked in Step 3.
 
