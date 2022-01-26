@@ -6,6 +6,7 @@
 
 ### Highlights
 * [**Locating, assembling and texturing Player Characters automatically.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
+* [**Making capes and hair work, manually and through Cloth Simulation.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Making-capes-and-hair-work,-manually-and-through-Cloth-Simulation)
 * [**Texturing assets manually: how to use the SWTOR Importer Add-On and its materials templates.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
 * [**Locating weapons' assets manually.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets)
 * [**Attaching weapons and other objects to a character.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Attaching-weapons-and-other-objects-to-a-character)
@@ -43,6 +44,7 @@
 * Overview.
 * [Assembling the assets automatically.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-the-assets-automatically-in-Blender)
 * [Assembling the assets manually: Importing Objects and Assigning Materials.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-Objects-and-Assigning-Materials-in-Blender)
+* [Making capes and hair work, manually and through Cloth Simulation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Making-capes-and-hair-work,-manually-and-through-Cloth-Simulation)
 * Posing Characters.
   * [Binding a character to a posing skeleton.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
   * [Applying SWTOR animations to a character's skeleton.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton)
