@@ -95,9 +95,11 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   Usually, we can set exclusions so that specific folders or files aren't copied, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`; or, if we have a second partition or drive, we can put it anywhere inside `D:\`.
 
-After we have selected the locations for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
+After we have selected the locations for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_100.png)
+
+And that's it! On finishing, the installer will launch the app for us.
 
 As we can see, it's an all-in-one kind of affair, with a few features already working and others pending implementation. It shows the setup directories that we are allowed to change, as aforementioned, plus another that is meant to point to game character folders exported by **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** or by its database's 3D viewer.
 
