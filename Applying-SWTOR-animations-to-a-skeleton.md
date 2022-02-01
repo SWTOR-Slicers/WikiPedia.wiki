@@ -55,3 +55,5 @@ Fellow Slicer **Farlo** tried the different animations per filename prefix, and 
 |`qa_test`|Basic Anims for the QA team to test with.|
 |`rd_boss`|Raid Boss.|
 |`si_`|Scale Interaction (moving up and down cliff faces etc).|
+
+We recommend giving the list of filenames a quick look to get an idea of how BioWare's naming scheme works. Normally, filtering them by descriptive search words such as, say, "crossed", "dance", "mount", "sit", etc., is quite effective for finding the ones we are looking for.
