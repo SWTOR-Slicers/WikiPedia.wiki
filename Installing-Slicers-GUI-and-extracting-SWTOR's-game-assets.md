@@ -9,21 +9,17 @@ As with the rest of our tools, the Slicers GUI is available at this repository i
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_010.png)|
 |-
 
-Inside it, we see the usual repository page containing the tool's source code and a description. Instead of downloading that code, we need to use the link in the description, that leads to an installer file hosted by Google Drive (it's too big to be hosted by GitHub, so…):
+Inside it, we see the usual repository page containing the tool's source code and a description. Instead of downloading that code, we need to use the link in the description, which takes us to the releases for the project:
 
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_020.png)|
 |-
 
-To download that installer file, we right-click on it and a menu will appear with a download option:
+To download that installer file, we simply click on the installer under the **Assets** section:
 
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_030.png)|
 |-
 
-First scare: Google warns us that the file is too big for them to do an antivirus pass. We proceed anyway.
-
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_040.png)
-
-The download of this tool's latest versions weights around 450 MB (Slicers GUI is an Electron-type app, the likes of the popular Discord. Those contain whole internet browsers inside to facilitate web-style programming, which makes them rather big. Add to that that the tool provides now with background music!). Once done, there we have our installer (obviously, the version number will vary with each new release):
+The download of this tool's latest versions weights around 450 MB (Slicers GUI is an Electron-type app, the likes of the popular Discord. Those contain whole internet browsers inside to facilitate web-style programming, which makes them rather big. On top of that, the tool now provides background music!). Once done, there we have our installer (obviously, the version number will vary with each new release):
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_050.png)
 
