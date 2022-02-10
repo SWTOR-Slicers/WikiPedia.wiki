@@ -1,5 +1,5 @@
 ***
-### [BLENDER 3.0-COMPATIBLE VERSION OF THE .GR2 IMPORTER ADD-ON AVAILABLE NOW!!!](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/blob/master/README.md)
+### [.GR2 IMPORTER ADD-ON UPDATE: MORE COMPACT! SMARTER! SCARS!!!](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/blob/master/README.md)
 ***
 
 ## Welcome to the SWTOR Slicers wiki!
@@ -15,6 +15,9 @@ There's much to add to this guide yet. We'll be filling the holes and updating i
 ***
 
 Change Log:
+
+10 Feb, 2022
+*  **Added notice of the .gr2 importer add-on update and its new way of working.** As that impacts several of the guides, warnings have been added regarding that and coming updates.
 
 11 Ene. 2022
 *  **Added new guide to the wiki: [Attaching weapons and other objects to a character.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Attaching-weapons-and-other-objects-to-a-character).**
