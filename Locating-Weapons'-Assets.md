@@ -1,3 +1,6 @@
+**WARNING: THE RELEASE OF THE NEW VERSION OF THE .GR2 IMPORTER ADDON AND THE WAY ITS SWTOR MATERIALS WORK MAKES THE VERY LAST PART OF THIS GUIDE OBSOLETE. WE'LL UPDATE IT AS FAST AS POSSIBLE.**
+***
+
 This is a guide on how to find the objects and materials for the game's weapons. This method depends on using the free **[Blender](https://www.blender.org/)** 3D app and our **[SWTOR importer add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)** to find the name of the material (even if we may intend to use the weapons in some other app), and it seems to work most of the time.
 
 We cover two cases:
