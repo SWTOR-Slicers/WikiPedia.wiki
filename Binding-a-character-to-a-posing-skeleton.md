@@ -100,7 +100,7 @@ The only requisite to bind an object is to have the skeleton in its neutral posi
 
 There are a few lackings, although they aren't showstoppers at all:
 
-* The game's skeletons don't contain the bones needed for physics-driven parts such as capes, flaps, lekku, some bits of hair and the like: those are defined through physics-related files data we haven't covered with our tools yet. That said, it's not that difficult to add our own bones to the game's skeletons to solve those without breaking anything (in the sense of still being able to apply game animations to the results), and they can be transplanted to other characters to save work.
+* The game's skeletons don't contain the bones needed for physics-driven parts such as capes, flaps, lekku, some bits of hair and the like: those are defined through physics-related files data we haven't covered with our tools yet. That said, it's not that difficult to add our own bones to the game's skeletons to solve those without breaking anything (in the sense of still being able to apply game animations to the results), and they can be transplanted to other characters to save work. We also have a provisional guide on how to apply physics to those objects without the need for bones: [**Making capes and hair work, manually and through Cloth Simulation**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Making-capes-and-hair-work,-manually-and-through-Cloth-Simulation).
 
 * These are forward kinematics ("FK") skeletons. One can add inverse kinematics ("IK") characteristics by following any Blender tutorials on the matter. We have a few pre-made IK skeletons [**here**](https://github.com/SWTOR-Slicers/BlenderUtils) for you to try.
 
