@@ -10,7 +10,7 @@
   * [The broad strokes (it's easier than you think!).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
   * Steps:
     * [Installing Slicers GUI and extracting SWTOR's game assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets)
-    * [Using TORCommunity's Character Designer (for PCs).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
+    * [Using TORCommunity's Character Designer.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
     * [Gathering the character's assets with the Slicer GUI tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
     * [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
     * [Rigging the character for posing and animation](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
@@ -27,6 +27,9 @@
 * [**A look at SWTOR's texture maps files and materials.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
 * [**Enhancing SWTOR texture maps with Cupscale.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Enhancing-SWTOR-texture-maps-with-Cupscale)
 * [**Playing SWTOR on MacOS and Linux**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems).
+
+***
+
 ### Extracting Assets
 * [Extracting strategies.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-strategies)
 * Tools.
