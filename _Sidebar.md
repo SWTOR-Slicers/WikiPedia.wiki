@@ -24,11 +24,11 @@
   * EasyMYP: tool for extracting SWTOR assets (OBSOLETE. We recommend using Slicers GUI instead):
     * [Extracting SWTOR's assets with EasyMYP.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-EasyMYP)
   * Noesis: assets viewer and converter (OBSOLETE FOR MODEL CONVERSIONS. We recommend using Blender and our .gr2 importer add-on instead):
+    * Noesis overview.
     * Viewing assets with their textures (at times) with Noesis.
     * Converting SWTOR models (badly) and "unpacking" their textures.
     * Batch-converting SWTOR models (badly).
     * Batch-converting SWTOR textures. 
-
 * Locating assets automatically.
   * [Auto-Locating and auto-assembling PCs and NPCs.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
   * Steps:
@@ -39,15 +39,12 @@
     * [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
     * [Rigging the character for posing and animation](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
     * [Applying SWTOR animations to the character.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton)
-
 * Locating Assets Manually:
   * SWTOR's Assets' Organization.
   * Locating Player Characters' assets.
   * [Locating armor parts' assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-Armor-Parts's-Assets)
   * [Locating weapons' assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets)
   * Locating vehicles and environmental assets.
-
-
 ### Assembling the Assets
 #### In Blender: 
 * Overview.
@@ -72,29 +69,24 @@
 #### In Tabletop Simulator:
 #### 3D-Printing:
 * [Baking Normals](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Baking-Normals)
-
 ### Modding
 * Overview.
 * Tools.
-
 ### Datamining
 * Overview.
 * Tools.
-
 ### File Formats
 * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/File-Formats)
 * [gr2 Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GR2-File-Structure)
 * [jba Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JBA-File-Structure)
 * [clo Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/CLO-File-Structure)
 * [A look at SWTOR's Materials and Texture Files.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
-
 ### Other Resources
 * [GDC 2008: Licensed Software - Cost Benefit Analysis.](https://www.gdcvault.com/play/64/Licensed-Software-Cost-Benefit)
 * [GDC 2010: Automated Emotion: Facial Animation in Star Wars: The Old Republic.](https://www.gdcvault.com/play/1012256/Automated-Emotion-Facial-Animation-in)
 * [GDC 2010: The Old Republic's Object Model Pipeline.](https://www.gdcvault.com/play/1012713/The-Old-Republic-s-Object)
 * [GDC 2011: Cinematic Character Lighting in SWTOR.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GDC-2011:-Cinematic-Character-Lighting-in-SWTOR)
 * [GDC 2011: Rapid MMO Content Iteration and Validation with Spatial Analysis in Star Wars: The Old Republic.](https://www.gdcvault.com/play/1015049/Rapid-MMO-Content-Iteration-and)
-
 * [GDC 2012: Building the Scalable Platform for SWTOR.](https://www.gdcvault.com/play/1016620/Building-the-Scalable-Platform-for)
 * [GDC 2012: Behind the Curtain: Using MMO Game Systems to Tell Bioware Stories](https://www.gdcvault.com/play/1016553/Behind-the-Curtain-Using-MMO) (PDF version [here](http://www.zenofdesign.com/wp-content/uploads/2014/12/GDCO-Bioware-Story_LECEditsV3.pdf)).
 * [GDC 2012: Creating A True Competitor in the AAA MMO Space.](https://www.gdcvault.com/play/1016226/There-is-Another-Darth-Vader)
