@@ -3,7 +3,6 @@
 * Getting Help.
 * [TORCommunity.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)
 * [Jedipedia.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)
-
 ### Highlights
 * [**Locating, assembling and texturing Player Characters automatically.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
 * [**Making capes and hair work, manually and through Cloth Simulation.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Making-capes-and-hair-work,-manually-and-through-Cloth-Simulation)
@@ -13,18 +12,22 @@
 * [**A look at SWTOR's texture maps files and materials.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
 * [**Enhancing SWTOR texture maps with Cupscale.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Enhancing-SWTOR-texture-maps-with-Cupscale)
 * [**Playing SWTOR on MacOS and Linux**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems).
-
 ### Extracting Assets
-
 * [Extracting strategies.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-strategies)
 * Tools.
   * [Tools overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Tools-overview)
-  * [Slicers GUI: unified tool for viewing, extracting, converting and modding SWTOR assets and data.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI:-unified-tool-for-viewing,-extracting,-converting-and-modding-SWTOR-assets-and-data)
+  * Slicers GUI: unified tool for viewing, extracting, converting and modding SWTOR assets and data:
+    * [Slicers GUI overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI:-unified-tool-for-viewing,-extracting,-converting-and-modding-SWTOR-assets-and-data)
     * [Installation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation)
     * [Extracting SWTOR's assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-the-Slicers-GUI)
     * Viewing and converting extracted assets.
-  * [Extracting SWTOR's assets with EasyMYP (**OBSOLETE**. We recommend using Slicers GUI instead).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-EasyMYP)
-  * Viewing and converting extracted assets with Noesis (**OBSOLETE**. For conversions we recommend using Blender and our .gr2 importer add-on instead).
+  * EasyMYP: tool for extracting SWTOR assets (OBSOLETE. We recommend using Slicers GUI instead):
+    * [Extracting SWTOR's assets with EasyMYP.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-EasyMYP)
+  * Noesis: assets viewer and converter (OBSOLETE FOR MODEL CONVERSIONS. We recommend using Blender and our .gr2 importer add-on instead):
+    * Viewing assets with their textures (at times) with Noesis.
+    * Converting SWTOR models (badly) and "unpacking" their textures.
+    * Batch-converting SWTOR models (badly).
+    * Batch-converting SWTOR textures. 
 
 * Locating assets automatically.
   * [Auto-Locating and auto-assembling PCs and NPCs.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
