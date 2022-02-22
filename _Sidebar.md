@@ -6,7 +6,7 @@
 
 ***
 
-### COMPLETE GUIDE ON EXTRACTING AND ASSEMBLING YOUR SWTOR PLAYER CHARACTER:
+### THE COMPLETE GUIDE ON AUTO-EXTRACTING AND AUTO-ASSEMBLING YOUR SWTOR PLAYER CHARACTER:
   * [The broad strokes (it's easier than you think!).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
   * Steps:
     * [Installing Slicers GUI and extracting SWTOR's game assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets)
