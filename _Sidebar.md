@@ -25,19 +25,23 @@
     * Viewing and converting extracted assets.
   * [Extracting SWTOR's assets with EasyMYP (**OBSOLETE**. We recommend using Slicers GUI instead).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-EasyMYP)
   * Viewing and converting extracted assets with Noesis (**OBSOLETE**. For conversions we recommend using Blender and our .gr2 importer add-on instead).
-* [Locating and assembling characters' assets automatically: a step by step guide.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
-  1. [Installing Slicers GUI and extracting SWTOR's game assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets)
-  2. [Using TORCommunity's Character Designer.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
-  3. [Gathering the character's assets with the Slicer GUI tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
-  4. [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
-  5. [Rigging the character for posing and animation](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
-  6. [Applying SWTOR animations to the character.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton)
+
+* Locating assets automatically.
+  * [Auto-Locating and auto-assembling PCs and NPCs.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)
+  * Steps:
+    * [Installing Slicers GUI and extracting SWTOR's game assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets)
+    * [Using TORCommunity's Character Designer (for PCs).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
+    * Using TORCommunity's NPC database (for NPCs) (**to do**).
+    * [Gathering the character's assets with the Slicer GUI tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
+    * [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
+    * [Rigging the character for posing and animation](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
+    * [Applying SWTOR animations to the character.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton)
+
 * Locating Assets Manually:
   * SWTOR's Assets' Organization.
   * Locating Player Characters' assets.
   * [Locating armor parts' assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-Armor-Parts's-Assets)
   * [Locating weapons' assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets)
-  * Locating NPCs' assets.
   * Locating vehicles and environmental assets.
 
 
