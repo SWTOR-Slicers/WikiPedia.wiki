@@ -16,7 +16,7 @@
 
 ### Extracting Assets
 
-* [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-overview)
+* [Extracting strategies.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-strategies)
 * Tools.
   * [Tools overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Tools-overview)
   * [Slicers GUI: unified tool for viewing, extracting, converting and modding SWTOR assets and data.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI:-unified-tool-for-viewing,-extracting,-converting-and-modding-SWTOR-assets-and-data)
