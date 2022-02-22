@@ -15,8 +15,10 @@
 * [**Playing SWTOR on MacOS and Linux**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems).
 
 ### Extracting Assets
+
 * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-overview)
-* [Tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/extracting-tools)
+* Tools.
+  * [Tools overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Tools-overview)
   * [Slicers GUI: unified tool for viewing, extracting, converting and modding SWTOR assets and data.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI:-unified-tool-for-viewing,-extracting,-converting-and-modding-SWTOR-assets-and-data)
     * [Installation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation)
     * [Extracting SWTOR's assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-the-Slicers-GUI)
