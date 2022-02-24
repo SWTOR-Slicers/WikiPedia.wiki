@@ -43,25 +43,25 @@ Okay, that feels a little ominous, and leaves us apparently stuck, with no optio
 
 Now we'll see a fancy animation for a few seconds (the installer takes a little while) and then an initial setup screen appears. Before filling it in, we need to consider a few things.
 
-## Setting up.
+### Setting up.
 
 SWTOR stores its assets in an "Assets" folder that contains a series of rather big `.tor` files with fairly descriptive names. Sadly, we have no means to easily and quickly find and extract individual files from inside a `.tor` file. The only practical way to work is to select the ones that are relevant to what we want to do (assemble a player character, assemble a location of the game, extract the game music and sound effects, etc.), extract everything from them, and keep the results around.
 
-And that's the issue: the results, depending on what we want, could fill up from hardly a few MegaBytes to 70-ish GigaBytes of storage space! That can be a lot, especially in this era of affordable laptops that top out at 256 GB. If we are very constrained, we might have to consider using external storage (a big USB thumbdrive, a external HD or SSD enclosure, etc.)
+And that's the issue: the results, depending on what we want, could fill up to 70-ish GigaBytes of storage space! **For the Player Character stuff we are going to need about 32 GB.**, which still is a lot, especially in this era of affordable laptops that top out at 256 GB. If we are very constrained, we might have to consider using a secondary hard disk drive, or external storage (a big USB thumbdrive, a external HD or SSD enclosure, etc.)
 
 So, knowing that, let's see what the installer is asking us for (it shows tooltips if we hover over the labels and fields, by the way):
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_080.png)
 
-* **Resources Folder:**
+* **The Resources Folder:**
 
-  The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.text` (the file containing the list of known, identified game assets, that we typically update as the game does), etc.
+  The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.txt` (the file containing the list of known, identified game assets, that we typically update as the game does), etc.
 
-  **WARNING: the installer won't create a folder where to put its stuff, so we better do it ourselves**. Say, one named "Slicers GUI" 😛 .
+  **WARNING: the installer won't create a folder where to put its stuff, so we better do it ourselves**. If we pointed it to the Desktop we'd find those files spread among whatever was already there. So, we create one ourselves, naming it "Slicers GUI" or similar, putting it wherever we want: for example, on the aforementioned Desktop.
 
-  We can put it wherever we want. For example, on the Desktop, but we won't be able to change it without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.
+  **WARNING: we won't be able to change this folder's location without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.**
 
-* **Assets Folder:**
+* **The Assets Folder:**
 
   The second thing it asks us is the location of SWTOR's "Assets" folder. If we used **swtor.com**'s installer to install the game, it typically is at:
 
@@ -74,15 +74,13 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
 
-  This setting can be changed afterwards (for example, to point at the assets of a SWTOR's Public Test Server download).
+  **This setting can be changed afterwards** (for example, to point at the assets of a SWTOR's Public Test Server download).
 
 * **The Output Folder.**
 
-  Finally, it asks us where the result of our extracting and converting activities (those big assets extractions, game mods, sound and 3D file conversions, etc.) will be placed. As explained, the worst case scenario (extracting _just everything_) means around 70-something GB., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats).
+  It asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, **for assembling Player Characters we'll need around 32 GBs.**, but if we intend to grow beyond that the worst case scenario (extracting _just everything_) means around 72 GBs., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats). Still, we can begin with those 32 GB. and move and expand them around later on.
 
-  **FOR USERS OF THE ALIEN HEADS MOD: this is one of the cases where the results will fill just about a couple of MegaBytes, so, feel free to set this folder wherever you like (save for the root of the boot partition, see why below).**
-
-  **This setting can be changed afterwards, so that the results of the extraction can be moved around if needed.**
+  **This setting can be changed afterwards**, so that the results of the extraction can be moved around if needed.
 
   **WARNING: don't select the same folder used to hold the app's own files (the Resources Folder)**.
   The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
@@ -94,13 +92,19 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   **Regarding our Desktop and Document folders, and cloud services such as OneDrive**: the Desktop and Documents folders are very typical catch-all places for things we want to have at hand, and are perfectly valid locations for the results of our extractions. But if we happen to use cloud storage services such as Microsoft OneDrive, Google Drive, DropBox and the like, those folders might be set to be automatically synchronized with those services (if our Windows user account is a Microsoft account instead of a local one, we'll see that the Desktop and Documents folders are OneDrive subfolders!).
 
-  We might want such syncing to happen, actually, in which case all is well. But we might not: for example, if we have a metered internet connection, a big assets extraction copied to OneDrive could make us reach our monthly internet limit very quickly.
+  We might want such syncing to happen, actually, in which case all is well. But we might not, for example, if we have a metered internet connection: a big assets extraction copied to OneDrive could make us reach our monthly internet limit very quickly.
 
-  Usually, we can set exclusions so that specific folders or files aren't copied, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`.
+  Usually, we can set exclusions so that specific folders or files aren't copied, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`; or, if we have a second partition or drive, we can put it anywhere inside `D:\`.
 
-After we have selected the locations for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop. And that's it! On finishing, the installer will launch the app for us. 
+* **The Install Language.**
+
+  This refers to the language we run SWTOR in: English, French, or German. It happens that SWTOR downloads its language-related game assets (user interface, all text, voiceovers) only in the one we chose in the installer, and won't download any other language versions unless we dig in the game launcher's preferences to choose them. That was causing us problems in the past (greying out the Extraction Presets menu). With this option we can match what the game has and save us trouble.
+
+After we have selected the locations and options for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_100.png)
+
+And that's it! On finishing, the installer will launch the app for us.
 
 As we can see, it's an all-in-one kind of affair, with a few features already working and others pending implementation. It shows the setup directories that we are allowed to change, as aforementioned, plus another that is meant to point to game character folders exported by **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** or by its database's 3D viewer.
 
