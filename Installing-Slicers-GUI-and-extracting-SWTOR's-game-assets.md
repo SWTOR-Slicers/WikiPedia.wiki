@@ -48,7 +48,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_080.png)
 
-* **Resources Folder:**
+* **The Resources Folder:**
 
   The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.txt` (the file containing the list of known, identified game assets, that we typically update as the game does), etc.
 
@@ -56,7 +56,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   **WARNING: we won't be able to change this folder's location without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.**
 
-* **Assets Folder:**
+* **The Assets Folder:**
 
   The second thing it asks us is the location of SWTOR's "Assets" folder. If we used **swtor.com**'s installer to install the game, it typically is at:
 
@@ -73,7 +73,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
 * **The Output Folder.**
 
-  Finally, it asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, **for assembling Player Characters we'll need around 32 GBs.**, but if we intend to grow beyond that the worst case scenario (extracting _just everything_) means around 72 GBs., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats). Still, we can begin with those 32 GB. and move and expand them around later on.
+  It asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, **for assembling Player Characters we'll need around 32 GBs.**, but if we intend to grow beyond that the worst case scenario (extracting _just everything_) means around 72 GBs., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats). Still, we can begin with those 32 GB. and move and expand them around later on.
 
   **This setting can be changed afterwards**, so that the results of the extraction can be moved around if needed.
 
@@ -91,7 +91,11 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   Usually, we can set exclusions so that specific folders or files aren't copied, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`; or, if we have a second partition or drive, we can put it anywhere inside `D:\`.
 
-After we have selected the locations for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop.
+* **The Install Language.**
+
+  This refers to the language we run SWTOR in: English, French, or German. It happens that SWTOR downloads its language-related game assets (user interface, all text, voiceovers) only in the one we chose in the installer, and won't download any other language versions unless we dig in the game launcher's preferences to choose them. That was causing us problems in the past (greying out the Extraction Presets menu). With this option we can match what the game has and save us trouble.
+
+After we have selected the locations and options for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_100.png)
 
@@ -108,8 +112,6 @@ As we can see, it's an all-in-one kind of affair, with a few features already wo
 [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) provides with a very simple, two-clicks way to extract and store SWTOR's assets.
 
 As during the app's installation we have already told it where the game's "Assets" folder is located and where we want to store the results of its usage (although we can change that in any moment), the only thing left to do is select whether we want to extract all the assets or just the subset that better fits our needs and available space in our hard disks or SSD.
-
-**WARNING: if the presets menu appears greyed out and you have a French or German language installation of SWTOR, please switch the game to use the English language first** (the language setting is available in the game launcher by clicking on the bottom left settings button). Be advised that this change might involve the download of some 6-8 GB. of additional English language game files. After those have been downloaded, you can set it back to your preferred language. We've identified where the issue lies and we'll make this step an unnecessary one it in our next release.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_010.jpg)
 
