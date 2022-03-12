@@ -17,15 +17,15 @@ There we can find skeletons for all the diverse types of characters in the game 
 
 Humanoid skeletons follow the game's body type naming conventions:
 
-* Female Body Type 1: `bfanew_skeleton.gr2` (bfa: base female adolescent, athletic…)
-* Female Body Type 2: `bfnnew_skeleton.gr2` (bfn: base female normal)
-* Female Body Type 3: `bfsnew_skeleton.gr2` (bfs: base female strong, super…)
-* Female Body Type 4: `bfbnew_skeleton.gr2` (bfb: base female big)
+* Female Body Type 1: `bfanew_skeleton.gr2` (**bfa**: base female adolescent, athletic…)
+* Female Body Type 2: `bfnnew_skeleton.gr2` (**bfn**: base female normal)
+* Female Body Type 3: `bfsnew_skeleton.gr2` (**bfs**: base female strong, super…)
+* Female Body Type 4: `bfbnew_skeleton.gr2` (**bfb**: base female big)
 
-* Male Body Type 1: `bmanew_skeleton.gr2` (bma: base male adolescent, athletic…)
-* Male Body Type 2: `bmnnew_skeleton.gr2` (bmn: base male normal)
-* Male Body Type 3: `bmsnew_skeleton.gr2` (bms: base male strong, super…)
-* Male Body Type 4: `bmfnew_skeleton.gr2` (bmf: base male fat 😑. Remember: it's bmf vs. bfb)
+* Male Body Type 1: `bmanew_skeleton.gr2` (**bma**: base male adolescent, athletic…)
+* Male Body Type 2: `bmnnew_skeleton.gr2` (**bmn**: base male normal)
+* Male Body Type 3: `bmsnew_skeleton.gr2` (**bms**: base male strong, super…)
+* Male Body Type 4: `bmfnew_skeleton.gr2` (**bmf**: base male fat 😑. Remember: it's bmf vs. bfb)
 
 Creature skeletons demand a bit of extra effort, as creatures of a same type reuse common skeletons and their names are a bit ambiguous ("cat_skeleton.gr2", "bull_skeleton.gr2", etc…). We'll try to find a method to derive that information manually for the ones interested.
 
