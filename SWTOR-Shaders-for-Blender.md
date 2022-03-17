@@ -20,7 +20,7 @@ Just as in previous versions of our SWTOR shaders, we have six types. Following 
 
 ## Smarts.
 
-If you have used Blender in general or the previous version of the .gr2 add-on in particular, you'll notice immediately that the new SWTOR shaders are far more sophisticated than what we can build manually (node groups) or even than Blender's native shader nodes. That's because these are, actually, user interfaces produced by the add-on, which is handling the actual shaders under the hood.
+If you have used Blender in general or the previous version of the .gr2 add-on in particular, you'll notice immediately that the new SWTOR shaders are far more sophisticated than what we can build manually (node groups) or even than Blender's native shader nodes. That's because these are really shader node-like control panels produced by the add-on, which is handling the actual shaders under the hood.
 
 The advantages are several, specially for novices:
 
