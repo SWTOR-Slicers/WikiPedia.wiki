@@ -10,7 +10,7 @@ Just as in previous versions of our SWTOR shaders, we have six types. Following 
 |Name|Application|Description|
 |:-:|:-|-|
 |Uber|Non-recolorable single objects|Tipically used in single mesh objects such as weapons, vehicles, furniture, buildings, landscape features, etc.|
-|Creature|Non-recolorable single object characters|Typically used in single mesh animated objects such as Non-Player Character humanoids, beasts, robots, etc. It builds upon what the Uber shader provides, adding metal-like reflections, including directionally colored ones such as iridescent fur.|
+|Creature|Non-recolorable single object characters|Typically used in single mesh animated objects such as Non-Player Character humanoids, beasts, robots, etc.|
 |Garment|Recolorable armor and dresses' parts|Typically used in armor gear and dresses to produce multiple variants out of the same objects through different textures and/or colors. It allows for an unchangeable base texture, plus up to two recolorable (dyeable) regions.|
 |SkinB|Recolorable skin|Used for multiple body part objects-based Player and Non-Player Characters' skin materials.
 |HairC|Recolorable hair|Used for hair, facial hair objects, and generally all other objects applied to a character's head, such as jewelry, cyborg implants, Togruta montrals… (not Twi'lek lekku nor Nautolan tentacles, though: those are part of the head object).|
