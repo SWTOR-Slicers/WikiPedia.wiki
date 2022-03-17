@@ -27,7 +27,7 @@ The advantages are several, specially for novices:
 * No dealing with Material templates any more: they were too prone to accidental overwriting (our very own brand of "wrong layer!" horror).
 * No dangling bits: loading or changing texture files is done directly inside the shader's panel (or in the Properties Editor's Material Properties tab). We have a SWTOR shader, the Material Output node, and that's it!
 * No worrying about setting the texture images to the correct colorspace (Raw) or the handling of alpha channels (Channel Packed) every time you load or change a texture file. It's all transparently handled by the add-on.
-* Details such as the materials' transparency handling are in the shaders, no need to dive into the Material Properties tab and look for those.
+* Details such as the materials' opacity mode are in the shaders, no need to dive into the Material Properties tab and look for those.
 * The recoloring (dyeing) controls have common names ("hue", "saturation", etc.) and correct value ranges, making them more comprehensible and comfortable to manipulate using click-drag gestures.
 
 Add to all that the improvement in the results. Darth Atroxa has improved upon the implementation of the game' original shaders, both adding features that were missing (scars with colored tissue, hair and fur's directional reflections) and just making them look closer to what we see in SWTOR and _prettier_ overall.
