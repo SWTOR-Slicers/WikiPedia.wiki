@@ -20,7 +20,7 @@ Just as in previous versions of our SWTOR shaders, we have six types. Following 
 
 ## Smarts.
 
-If you have used Blender in general or the previous version of the .gr2 add-on in particular, you'll notice immediately that the new SWTOR shaders are far more sophisticated than what we can build manually (node groups) or even than Blender's native shader nodes. That's because these are, technically, user interfaces to the add-on code that handles the actual shaders under the hood.
+If you have used Blender in general or the previous version of the .gr2 add-on in particular, you'll notice immediately that the new SWTOR shaders are far more sophisticated than what we can build manually (node groups) or even than Blender's native shader nodes. That's because these are, actually, user interfaces produced by the add-on, which is handling the actual shaders under the hood.
 
 The advantages are several, specially for novices:
 
@@ -41,8 +41,10 @@ That said, there are a few trade-offs:
 ## How to create a SWTOR material.
 
 Assuming we have imported a SWTOR object:
+
 1. Select the object, go to the Node Editor.
 2. If it has several materials select the one you want to edit (through the Slot menu).
 3. Once in there, delete the default Principled BSDF Shader, add the SWTOR Shader you need (shift-a, SWTOR submenu), and link its output to the Material Output node's Surface input.
 4. With that in place, add the texture files and adjust the available parameters. Done!
 
+## Understanding the Shaders' controls.
