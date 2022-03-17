@@ -4,7 +4,7 @@ As usual, importing a character exported by TORCommunity's Character Designer or
 
 ## Six Shaders.
 
-Just as in previous versions of our SWTOR shaders, we have six types. We are following the game's internal naming conventions. They are:
+Just as in previous versions of our SWTOR shaders, we have six types. Following the game's internal naming conventions, they are:
 
 
 |Name|Application|Description|
@@ -13,8 +13,8 @@ Just as in previous versions of our SWTOR shaders, we have six types. We are fol
 |Creature|Non-recolorable single object characters|Typically used in single mesh animated objects such as non-player character humanoids, beasts, robots, etc. It builds upon what the Uber shader provides, adding metal-like reflections, including directionally colored ones such as iridescent fur.|
 |Garment|Recolorable armor and dress parts|Typically used in armor gear and dresses to produce multiple variants out of the same objects. It allows for a fixed base color, plus up to two recolorable (dyeable) regions.|
 |SkinB|Recolorable skin|Multiple Object Characters' skins|Used for all non-single object Player and Non-Player characters' skins.
-|HairC|Recolorable hair|Used for hair, facial hair objects, and generally all other objects applied to a character's head, such as jewelry, cyborg implants, Togruta montrals… (not Twi'lek lekku nor Nautolan tentacles, though: those are part of the head object). |
-|Eye|Recolorable eyes||
+|HairC|Recolorable hair|Used for hair, facial hair objects, and generally all other objects applied to a character's head, such as jewelry, cyborg implants, Togruta montrals… (not Twi'lek lekku nor Nautolan tentacles, though: those are part of the head object).|
+|Eye|Recolorable eyes|That. Eyes.|
 
 (SWTOR has many other shaders, but with these as a foundation plus Blender's own features most things are possible, even beyond what the game engine does)
 
@@ -30,3 +30,9 @@ The advantages are several, specially for novices:
 * The recoloring (dyeing) controls have common names ("hue", "saturation", etc.) and correct value ranges, making them more comprehensible and comfortable to manipulate using click-drag gestures.
 
 Add to all that the improvement in the results. Darth Atroxa has improved upon the implementation of the game' original shaders, both adding features that were missing (scars with colored tissue, hair and fur's directional reflections) and just making them look closer to what we see in SWTOR and _prettier_ overall.
+
+That said, there are a few trade-offs:
+
+* They are dependent on having the add-on enabled, to an extent. If it is disabled, the shaders' controls will disappear, although the underlying shaders will keep on existing and working, and renders will still be successful.
+* Doing custom modifications is more cumbersome. Things as immediate as interposing color correction nodes between the texture file nodes and the shader are impossible. The only way to do those and beyond is to locate the Material's underlying shader and make it "fixed" so that we can tinker with it. We'll show how to: it's not really difficult, just a problem of them not having names that let us quickly know which one we need.
+* There might be trouble mixing objects textured with the old add-on and the new one. We'll show some best practices about that (which, actually, are recommended no matter which add-on you use).
