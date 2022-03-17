@@ -40,11 +40,11 @@ That said, there are a few trade-offs:
 
 ## How to create a SWTOR material.
 
-When we directly import a SWTOR object through the Import > SW:TOR (.gr2), it comes with one or several named materials that feature the default arrangement: a Principled BSDF Shader (the Swiss Army knife of shaders) linked to a Material Output node. So, to make SWTOR materials out of that we have to do the following:
+When we import a SWTOR object through the **`Import > SW:TOR (.gr2)`** option, it comes with one or several named materials that feature Blender's default arrangement: a Principled BSDF Shader (the Swiss Army knife of shaders) linked to a Material Output node. So, to make SWTOR materials out of that we have to do the following:
 
-1. Select the object, go to the Node Editor.
-2. If it has several materials select the one you want to edit (through the Slot menu).
-3. Once in there, delete the default Principled BSDF Shader, add the SWTOR Shader you need (shift-a, SWTOR submenu), and link its output to the Material Output node's Surface input.
-4. With that in place, add the texture files and adjust the available parameters. Done!
+1. Select the object and go to the Node Editor.
+2. If the object has several materials (we can check that through the Slot menu or the Outliner), we select the one we want to edit.
+3. Once in there, we delete the default Principled BSDF Shader, add the SWTOR Shader you need (shift-a, SWTOR submenu), and link its output to the Material Output node's Surface input.
+4. With that in place, we add the texture files and adjust the available parameters. Done!
 
 ## Understanding the Shaders' controls.
