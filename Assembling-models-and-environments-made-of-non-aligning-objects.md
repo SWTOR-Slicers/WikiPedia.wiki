@@ -4,21 +4,21 @@ This guide is of general application, but it happens to be especially useful whe
 
 When dealing with SWTOR's "static" models (relatively simple objects, furniture, arquitectural elements, specific environments, etc.), we usually find ourselves with two types:
 
-1. Single object model. For example, a rock, a computer console, etc.
+1. **Single object model**. For example, a rock, a computer console, etc.
 
-2. Multiple objects model. Say, a player ship, or a cave complex, which are assembled out of a series of objects, out of several reasons (re-using from a "Lego set" of objects, ease of modeling and texturing, game engine limitations, etc.).
+2. **Multiple objects model**. Say, a player ship, or a cave complex, which are assembled out of a series of objects, out of several reasons (re-using from a "Lego set" of objects, ease of modeling and texturing, game engine limitations, etc.).
 
 So far that's not that different to what happens with "dynamic" models such as Player Characters and re-gearable NPCs (multiple objects) and creature-type ones like most NPCs, animals, etc. (single object, mostly).
 
 But in the multiple object static models category, we find ourselves dealing with two variants:
  
-1. Those that share their origin point and fit each other perfectly. For example, the Sith Warrior's Player Character ship. The Fury base model is composed of a series de objects, each one being most often a room with floor, ceiling, walls, and a few fixed elements of furniture. When one imports those objects, they appear in the 3D viewport correctly placed already, no need to reposition them at all.
+1. **Those that share their origin point and fit each other perfectly**. For example, the Sith Warrior's Player Character ship. The Fury base model is composed of a series de objects, each one being most often a room with floor, ceiling, walls, and a few fixed elements of furniture. When one imports those objects, they appear in the 3D viewport correctly placed already, no need to reposition them at all.
 
-2. And those that don't share their origin points and don't fit each other naturally. They often don't even share an uniform size or orientation. The reason behind that is that it wouldn't be that useful for the game developer: they are objects meant to be freely repositioned as per the particular necesities of a location or scene, especially if we are talking "construction set" stuff such as generic walls, stairs, roads, complex machines, series of tunnels and caves…
+2. **And those that don't share their origin points and don't fit each other naturally**. They often don't even share an uniform size or orientation. The reason behind that is that it wouldn't be that useful for the game developer: they are objects meant to be freely repositioned as per the particular necesities of a location or scene, especially if we are talking "construction set" stuff such as generic walls, stairs, roads, complex machines, series of tunnels and caves…
 
-This is the case of Strongholds and many Decorations. If one imports, say, all of Dromund Kaas' Strongold's objects, maybe a few of them will fit each other, but there are several major pieces such as the stairs leading to the top floor that don't: they appear in the center, intersecting each other. Repositioning them by hand is a major chore.
+This is the case of Strongholds and many Decorations. If one imports, say, all of Dromund Kaas' Strongold's objects, maybe a few of them will fit each other, but there are several major pieces such as the stairs leading to the top floor that don't: they appear in the center, intersecting each other. The same happens with relatively complex models that were part of a location and BioWare repurposes them as Decorations: many of those models were created by rearranging (moving, scaling and rotating) a few single objects to produce the appearance of something new.
 
-But we don't have to. We have a tool to find their exact coordinates, and ways to apply them.
+Adjusting them by hand to obtain the correct appearance is a major chore. But we don't have to: we have the tool to find their exact coordinates, and ways to apply them.
 
 
 
