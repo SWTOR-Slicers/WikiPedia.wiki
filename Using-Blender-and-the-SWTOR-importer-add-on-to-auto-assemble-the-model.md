@@ -22,10 +22,10 @@ And if the character appears as a textureless, greyscale model, most probably th
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_autoassembling_30.jpg)
 
-## Don't import multiple characters into a same Blender project. Use a separate project for each character and later append them or link them together if you need to.
+## DON'T IMPORT SEVERAL CHARACTERS IN THE SAME BLENDER PROJECT. Use a separate project for each character and later append them or link them together if you need to.
 
-The reason for this is that the importer, when it loads the parts of a character and names its materials, isn't smart enough to notice that there might be existing materials with the same names already, and make a mess. Blender, though, when appending assets from other projects, is aware of such things and adds suffixes (".001", ".002", etc.) to avoid getting us into trouble.
+The reason for this is that the importer, when it loads the parts of a character and names its materials, isn't smart enough to notice that there might be existing materials with the same names already, and can make a mess, aplying wrong textures and materials. Blender, though, when appending assets from other projects, is aware of such things and adds suffixes to anything with the same name (".001", ".002", etc.) to avoid getting us into trouble.
 
-Also, Blender has a Batch Rename tool that can help us rename a character's meshes and materials if we want to keep things tidy. For example, we could prefix all objects and material names from a character with its name.
+(Also, Blender has a Batch Rename tool that can help us rename a character's meshes and materials if we want to keep things tidy. For example, we could prefix all objects and material names from a character with its name).
 
 ## Next: [Rigging the character for posing and animation:](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
