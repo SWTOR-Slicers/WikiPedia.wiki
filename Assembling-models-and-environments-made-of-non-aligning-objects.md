@@ -24,8 +24,11 @@ Adjusting them by hand to obtain the correct appearance is a major chore. But we
 
 We have several ways to find SWTOR models "by hand", based on searching for their entries in TORCommunity.com and Jedipedia.net's databases. Some are more immediate than others:
 * Directly finding the .gr2 files' pathnames in TORC's Detailed Data tab.
-* Indirectly, by using ModelIDs and searching for them inside our extracted assets, although that only works for single object models, and they aren't always available in those websites.
-* Even more indirectly, by using FQNs (Fully Qualified Names). They give us the most precise and detailed information about the models, but we'll have to use the Slicers GUI app's Node Viewer tool. It's not difficult at all: just a little more laborious.
+* Indirectly, by using ModelIDs and searching for them inside our extracted assets.
+
+Tipically those only work for single object models, and that data isn't always available in those websites.
+
+* And then, more indirectly yet, by using FQNs (Fully Qualified Names). They give us the most precise and detailed information about the models, but we'll have to use the Slicers GUI app's Node Viewer tool. It's not difficult at all: just a little more laborious.
 
 Let's see how this works.
 
