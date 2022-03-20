@@ -4,9 +4,9 @@ This guide is of general application, but it happens to be especially useful whe
 
 When dealing with SWTOR's "static" models (relatively simple objects, furniture, arquitectural elements, specific environments, etc.), we usually find ourselves with two types:
 
-1. **Single object model**. For example, a rock, a computer console, etc.
+1. **Single object models**. For example, a rock, a computer console, etc.
 
-2. **Multiple objects model**. Say, a player ship, or a cave complex, which are assembled out of a series of objects, out of several reasons (re-using from a "Lego set" of objects, ease of modeling and texturing, game engine limitations, etc.).
+2. **Multiple objects models**. Say, a player ship, or a cave complex, which are assembled out of a series of objects, out of several reasons (re-using from a "Lego set" of objects, ease of modeling and texturing, game engine limitations, etc.).
 
 So far that's not that different to what happens with "dynamic" models such as Player Characters and re-gearable NPCs (multiple objects) and creature-type ones like most NPCs, animals, etc. (single object, mostly).
 
@@ -22,8 +22,12 @@ Adjusting them by hand to obtain the correct appearance is a major chore. But we
 
 ## Finding the model
 
+We have several ways to find SWTOR models "by hand", based on searching for their entries in TORCommunity.com and Jedipedia.net's databases. Some are more immediate than others:
+* Directly finding the .gr2 files' pathnames in TORC's Detailed Data tab.
+* Indirectly, by using ModelIDs and searching for them inside our extracted assets, although that only works for single object models, and they aren't always available in those websites.
+* Even more indirectly, by using FQNs (Fully Qualified Names). They give us the most precise and detailed information about the models, but we'll have to use the Slicers GUI app's Node Viewer tool. It's not difficult at all: just a little more laborious.
 
-To know what to do with the other ones, first we have to know how to extract a decoration/world model. 
+
 
 
 
