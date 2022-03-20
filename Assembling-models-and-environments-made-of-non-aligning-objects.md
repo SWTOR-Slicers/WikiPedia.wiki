@@ -12,7 +12,7 @@ So far that's not that different to what happens with "dynamic" models such as P
 
 But in the multiple object, static models category, we find ourselves dealing with two variants:
  
-1. **Those that share their origin point and fit each other perfectly**. For example, the Sith Warrior's Player Character ship. The Fury base model is composed of a series de objects, each one most often being a room with floor, ceiling, walls, and a few fixed elements of furniture. They are easy to find inside specific folders, following naming conventions When one imports those objects, they appear in the 3D viewport correctly placed already, no need to reposition them at all.
+1. **Those that share their origin point and fit each other perfectly**. For example, the Sith Warrior's ship. The Fury's base model is composed of a series de objects, each one most often being a room with floor, ceiling, walls, and a few fixed elements of furniture. They are easy to find inside specific folders, following naming conventions When one imports those objects, they appear in the 3D viewport correctly placed already, no need to reposition them at all.
 
 2. **And those that don't share their origin points and don't fit each other naturally**. They often don't even share an uniform size or orientation. The reason behind that is that it wouldn't be that useful for the game developer: they are objects meant to be freely repositioned as per the particular necesities of a location or scene, especially if we are talking "construction set" stuff such as generic walls, stairs, roads, complex machines, series of tunnels and caves…
 
