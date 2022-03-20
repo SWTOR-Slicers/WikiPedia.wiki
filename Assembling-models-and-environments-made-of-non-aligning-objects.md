@@ -18,7 +18,7 @@ But in the multiple object, static models category, we find ourselves dealing wi
 
 This is the case of Strongholds and many Decorations. If one imports, say, all of Dromund Kaas' Strongold's objects, maybe a few of them will fit each other, but there are several major pieces such as the stairs leading to the top floor that don't: they appear in the center, intersecting each other. The same happens with relatively complex models that were part of a location and BioWare repurposes them as Decorations: many of those models were created by rearranging (moving, scaling and rotating) a few single objects to produce the appearance of something new.
 
-Adjusting them by hand to obtain the correct appearance is a major chore. But we don't have to: we have the tool to find their exact coordinates, and ways to apply them.
+Adjusting them by hand to obtain the correct appearance is a major chore. But we don't have to: we have the tool to find the required coordinates and transformations, and ways to apply them.
 
 ## Finding the model
 
