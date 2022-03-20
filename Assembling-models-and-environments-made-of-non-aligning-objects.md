@@ -4,13 +4,13 @@ This guide is of general application, but it happens to be especially useful whe
 
 When dealing with SWTOR's "static" models (relatively simple objects, furniture, arquitectural elements, specific environments, etc.), we usually find ourselves with two types:
 
-1. **Single object models**. For example, a rock, a computer console, etc.
+1. **Models made of a single object**. For example, a rock, a table, a computer console, a mountain, etc.
 
-2. **Multiple objects models**. Say, a player ship, or a cave complex, which are assembled out of a series of objects, out of several reasons (re-using from a "Lego set" of objects, ease of modeling and texturing, game engine limitations, etc.).
+2. **Models made of multiple objects**. Say, a player ship, a complex machine, a stronghold, etc. Those models are assembled out of a series of objects, for several reasons (re-using objects from a "Lego set" of elements, ease of modeling and texturing, game engine limitations, etc.).
 
-So far that's not that different to what happens with "dynamic" models such as Player Characters and re-gearable NPCs (multiple objects) and creature-type ones like most NPCs, animals, etc. (single object, mostly).
+So far that's not that different to what happens with "dynamic" models such as Player Characters and re-gearable NPCs (multiple body part objects) and creature-type ones like most NPCs, animals, etc. (single objects, mostly).
 
-But in the multiple object static models category, we find ourselves dealing with two variants:
+But in the multiple object, static models category, we find ourselves dealing with two variants:
  
 1. **Those that share their origin point and fit each other perfectly**. For example, the Sith Warrior's Player Character ship. The Fury base model is composed of a series de objects, each one most often being a room with floor, ceiling, walls, and a few fixed elements of furniture. They are easy to find inside specific folders, following naming conventions When one imports those objects, they appear in the 3D viewport correctly placed already, no need to reposition them at all.
 
