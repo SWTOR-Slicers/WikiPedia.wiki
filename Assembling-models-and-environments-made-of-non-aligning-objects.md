@@ -23,26 +23,21 @@ Adjusting them by hand to obtain the correct appearance is a major chore. But we
 ## Finding the model
 
 We have several ways to find SWTOR models "by hand", based on searching for their entries in TORCommunity.com and Jedipedia.net's databases. Some are more immediate than others:
-* Directly finding the .gr2 files' pathnames in TORC's Detailed Data tab.
-* Indirectly, by using ModelIDs and searching for them inside our extracted assets.
+* Directly **finding the .gr2 files' pathnames** in TORC's Detailed Data tab.
+* Indirectly, by **using ModelIDs** and searching for them and their associated data inside our extracted assets folder.
 
 Tipically those only work for single object models, and that data isn't always available in those websites.
 
-* And then, more indirectly yet, by using FQNs (Fully Qualified Names). They give us the most precise and detailed information about the models, but we'll have to use the Slicers GUI app's Node Viewer tool. It's not difficult at all: just a little more laborious.
+* And more indirectly yet, by **using FQNs (Fully Qualified Names)** and their associated data. They give us the most precise and detailed information about the models, but we'll have to use the Slicers GUI app's Node Viewer tool. It's not difficult at all: just a little more laborious.
 
-Let's see how this works.
+FQNs **always** work, but they require to run the Slicers GUI app, use its Node Browser tool, and have something to copypaste information into. For what we want to do and the kind of data we need, they are our only option.
 
+## Extracting a single object model
 
-***
+First of all, we need to identify the model, starting with its in-game name. Let's use this Stronghold Decoration as an example: 
 
-***
+This is the Medicinal Fungus. With that, we launch a search in TORCommunity's database:
 
-
-How to extract a model: 
-First, we have to identify our model, on this case, we will use this stronghold decoration: 
- 
-(Photo by swtorista)
-This is the Medicinal Fungus, we will look for it on TORCommunity:
 torcommunity.com/database/decoration/822056F/medicinal+fungus/
 
 Now, if we go to “DETAILED DATA” we wouldn’t find any .GR2 direction. But we know that every model needs at least 1 .GR2 file, so let's find it.
