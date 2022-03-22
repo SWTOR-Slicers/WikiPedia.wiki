@@ -40,7 +40,7 @@
 * Tools.
   * [Tools overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Tools-overview)
   * Slicers GUI: unified tool for viewing, extracting, converting and modding SWTOR assets and data:
-    * [Slicers GUI overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI:-unified-tool-for-viewing,-extracting,-converting-and-modding-SWTOR-assets-and-data)
+    * [Slicers GUI overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-overview)
     * [Installation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation)
     * [Extracting SWTOR's assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR's-assets-with-the-Slicers-GUI)
     * Viewing and converting extracted assets.
