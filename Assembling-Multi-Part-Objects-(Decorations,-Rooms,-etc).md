@@ -29,6 +29,8 @@ When importing models from SWTOR there are four different.
 3. Multi GR2, multi object, positioned.
 4. Multi GR2, multi object, un-positioned.
 
+The following section of this guide will explain them so you understand the difference, and why there's no 'simple fix' for importing assets. All images in this section can be clicked on to expand so you can see the Blender object names with the object itself.
+
 ### 1. Single GR2, single object, assembled
 
 <table style="border-collapse:collapse">
