@@ -54,6 +54,20 @@ An example of this is:
 </tbody>
 </table>
 
+### 3. Multi GR2, multi object, positioned.
+
+<table style="border-collapse:collapse">
+<tbody>
+  <tr>
+    <td width="600px"><p>Blah blah
+
+An example of this is:
+ <b><i>\art\static\area\spc_ps\sith...</i></b></p></td>
+    <td><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_002.png"></td>
+  </tr>
+</tbody>
+</table>
+
 ***
 # Coordinate System Differences (Informational)
 When dealing with coordinate systems, there are four main types made up of two different options. Left Handed/Right Handed, and Z Up/Y Up. Functionally, there's little to no difference in how they operate, but it is important to know what system your workspace utilizes as it's vital to orientating models correctly. In the case of Blender, coordinates are Right Handed, Z up. Unfortunately for us, however, SWTOR utilizes a Left Handed, Y Up coordinate system. This complicates extracting models from the game and interpreting data found in Node Viewer. A visual representation of the four different systems can be found below.
