@@ -218,11 +218,27 @@ So whilst we've looked into the Egg Incubator decoration a lot, the first asset 
 
 We're not going to go over how to find the asset information for this decoration again as the steps to finding this assets Node is the same as the Egg Incubator. If you're not sure, scroll back up and have a read through [Nodes, dynValues, and Where to Find Them (Critical)](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-Multi-Part-Assets-(Decorations,-Rooms,-etc)#nodes-dynvalues-and-where-to-find-them-critical). Once you've loaded up the Node in Node Viewer, we can get started.
 
-The very first `dynVisualFqn` object we're going to add will be the Imperial Locker (`item_con_locker_imperial.gr2`). You'll notice it has a `dynPosition` and `dynScale` row, but no `dynRotation`. This is a good time to remember that when a dynValue row isn't present, it's treated as 0, except for the X Rotation in Blender which should remain at the default 90d. Make sure your using the Rule Table to translate the dyn X/Y/Z values to the Blender X/Y/Z values, if you're not, you'll realize pretty quickly. Once you've finished with that, you can move onto the next `dynVisualFqn` object - Oh look, its another Imperial Locker. As we already have one in scene, you can either duplicate it, or simply import another one; the choice is yours. Translate the relivent dynValues to Blender values and hopefully they're now sitting next to each other, ready for the third `dynVisualFqn` object.
+The very first `dynVisualFqn` object we're going to add will be the Imperial Locker (`item_con_locker_imperial.gr2`). You'll notice it has a `dynPosition` and `dynScale` row, but no `dynRotation`. This is a good time to remember that when a dynValue row isn't present, it's treated as 0, except for the X Rotation in Blender which should remain at the default 90d. Make sure your using the Rule Table to translate the dyn X/Y/Z values to the Blender X/Y/Z values, if you're not, you'll realize pretty quickly. Once you've finished with that, you can move onto the next `dynVisualFqn` object - Oh look, its another Imperial Locker. As we already have one in scene, you can either duplicate it, or simply import another one; the choice is yours. Translate the relevant dynValues to Blender values and hopefully they're now sitting next to each other, ready for the third `dynVisualFqn` object.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_032.png)
 
 Adding the pallet base should have your asset looking incomplete, but properly aligned like the above picture. If you find that the Imperial Crates are sticking through the Pallet base, or the crates are on the wrong side of the Pallet when viewed from the -Y Scene perspective in Blender, you've made a mistake, and now is the time to double check your translations from dynValues to blenderValues.
+
+If everything looks good, great, go a head and continue on yourself. It's important to finish this asset but there's no need for this tutorial to step through every single object as once you've done a few, you're usually set. There is, however, a catch and an intentional simplification in the Rules Table that leads to a subtle error when assembling this decoration. If you're observant, you may have already noticed that `all_item_imp_crate_open.gr2` isn't angled correctly when using a Blender Z Rotation of 135d (-135*-1=135d). If you leave the rotation as -135d and pop that straight into Blender, it works perfectly, but why?
+
+Well, to make this guide easier to follow, and assets to quick to assemble, the equation to find the opposing angle of a rotation has been simplified (and is wrong). What we should actually be doing is `(dynYRotation+180) mod 360`, but no one wants to whip out a calculator or [WolframAlpha](https://www.wolframalpha.com/input?i=%28-135%2B180%29+mod+360) every time you sit down to assemble an asset. We're smart enough to recognize something looks wrong, and to manually correct it on the fly. This open crate is a minor example of that, and a very simple fix. You may also notice similar issues with the ore objects as well.
+
+There's no more hidden tricks with this asset, finish adding in all the objects, and you're done. The final step to 'complete' the asset would be parenting all the objects to a single base, in this case, the pallet is a perfect object for that task. Parenting all the objects together will keep the asset assembled when you transform it, making it easier to pose in Blender scenes. To do this all we do is:
+
+1. Highlight every object (either from the outliner or viewport display)
+2. Select `kor_vodl_item_shipping_pallet` as the Primary Object so it has glowing yellow boarder (SHIFT + L-Click in the Viewport Display, or CTRL + L-Click in the Outliner)
+3. Press CTRL + P and Select 'Object'.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_033.png)
+
+Once you've done that, clicking and moving the Pallet should move everything with it, and your Objects should all get stored under the parent `kor_vodl_item_shipping_pallet` in the Outliner as well making for a cleaner space.
+
+Congratulations, you've assembled your first asset and hopefully without any major hiccups! Add in your UberTextures and you're 100% done. You should be good to venture out into the wider galaxy and create anything you want straight from Node Viewer using it's dynValues. If you want a real challenge, however, tack the Advanced Tutorial below where you can assemble the dreaded Egg Incubator.
 
 ***
 # Assembling Your Second Asset (Advanced Tutorial)
@@ -232,3 +248,6 @@ As this is such a complex asset built with so many individual assets, the best p
 * Base
 * Tank
 * Keyboard
+
+***
+# Tips, Tricks, and Credits (Informational)
