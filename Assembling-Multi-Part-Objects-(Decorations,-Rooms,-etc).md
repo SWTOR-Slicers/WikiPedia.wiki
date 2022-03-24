@@ -38,7 +38,7 @@ When importing models from SWTOR there are four different.
 
 An example of this is:
  <b><i>\art\static\area\all_all\item\caves\all_item_caves_mushroom_03.gr2</i></b></p></td>
-    <td><a href="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_001.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_001.png"></a></td>
+    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_001.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_001.png"></a></td>
   </tr>
 </tbody>
 </table>
@@ -57,7 +57,7 @@ An example of this is:
 
 Many screens, consoles and windows are also examples of this which all come with their own MultiUVExtraction object.
 </p></td>
-    <td><a href="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_003.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_003.png"></a></td>
+    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_003.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_003.png"></a></td>
   </tr>
 </tbody>
 </table>
@@ -73,7 +73,7 @@ Whilst it's perfectly acceptable to simply import all the relevant files in one 
 
 An example of this is:
  <b><i>\art\static\area\spc_ps\sith...</i></b></p></td>
-    <td><a href="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_002.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_002.png"></a></td>
+    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_002.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_002.png"></a></td>
   </tr>
 </tbody>
 </table>
@@ -90,7 +90,7 @@ Rather than reinvent the wheel however, we can cheat. By using GUI Slicer's Node
 An example of this is is the Egg Incubator Decoration.
 
 The only downside to this method, is SWTOR and Blender use different coordinate systems, which means we not only need to find all the objects, and manipulate them, we also need to translate from SWTOR's coordinates to Blenders as we manually enter every detail.</p></td>
-    <td><a href="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_004.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_004.png"></a></td>
+    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_004.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_004.png"></a></td>
   </tr>
 </tbody>
 </table>
