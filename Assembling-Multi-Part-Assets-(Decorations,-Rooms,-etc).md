@@ -123,6 +123,8 @@ This Node can be exported to be opened with your favorite text editor, but for t
 1. `dynVisualFqn`, which is a GR2 file - Green Underline.
 2. `dynPosition`, `dynRotation` and `dynScale` which are all X,Y,Z values - Blue Underline.
 
+All the `dynPosition`, `dynRotation` and `dynScale` (dynValues) have data for a coordinates system in them, and will always be a series of three numbers when present which look something like `0.11,0.11,0.11`. This are X, Y and Z values respectively for SWTORs Left Handed, Y Up system. Whenever you read these values, always read them as `0.11(X),0.11(Y),0.11(Z)`
+
 You'll also notice that this node is huge, and there are dozens of `dynVisualFqn` rows. To assemble this asset, we'll need to import every single one of them into Blender, and we'll need to transform them per the `dynPosition`, `dynRotation` and `dynScale` values. As mentioned earlier, however, SWTOR and Blender utilize different coordinate systems, so you can't directly copy and paste the values and call it good. We need to manually translate them to line everything up.
 
 ***
