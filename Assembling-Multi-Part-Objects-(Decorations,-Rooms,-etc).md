@@ -16,7 +16,7 @@ The first part of this guide is more informational than practical, if you want t
 * You're familiar with the basics of parenting objects to skeletons/other objects.
 
 ***
-# Models, Assemblies, and You (Informational)
+# Objects, Assemblies, and You (Informational)
 
 When importing models from SWTOR there are four different.
 1. Single GR2, single object, assembled.
