@@ -211,3 +211,7 @@ The below table contains everything you need to know when translating SWTOR's No
 ***
 # Assembling Your First Asset (Tutorial)
 So whilst we've looked into the Egg Incubator decoration, the first asset we assemble is going to be far more simple, and when I know what it is, I'll list it here...
+
+***
+# Assembling Your First Asset (Advanced Tutorial)
+Now you've successfully completed your first Asset, it's time for something more difficult; Egg Incubator decoration. This
