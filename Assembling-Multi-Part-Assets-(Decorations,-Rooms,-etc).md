@@ -210,7 +210,13 @@ The below table contains the rules you need to know when translating SWTOR's Nod
 
 ***
 # Assembling Your First Asset (Tutorial)
-So whilst we've looked into the Egg Incubator decoration, the first asset we assemble is going to be far more simple, and when I know what it is, I'll list it here...
+So whilst we've looked into the Egg Incubator decoration a lot, the first asset we assemble is going to be far more simple - the Imperial Crate Pallet decoration. For a first time assembly experience it's the perfect mix of complex, yet easy to visualize, and you'll be exposed to every combination of Position, Rotation and Scale. All together its nine pieces, so a reasonable amount, but shouldn't take too long to finish and several are duplicates.
+
+[IMAGE OF PALLETE HERE]
+
+We're not going to go over how to find the asset information for this decoration again as the steps to finding this assets Node is the same as the Egg Incubator. If you're not sure, scroll back up and have a read through [Nodes, dynValues, and Where to Find Them (Critical)](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-Multi-Part-Assets-(Decorations,-Rooms,-etc)#nodes-dynvalues-and-where-to-find-them-critical). Once you've loaded up the Node in Node Viewer, we can get started.
+
+The very first `dynVisualFqn` object we're going to add will be the Imperial Locker (`item_con_locker_imperial.gr2`). You'll notice it has a `dynPosition` and `dynScale` row, but no `dynRotation`. This is a good time to remember that when a dynValue row isn't present, it's treated as 0, except for the X Rotation in Blender which should remain at the default 90d. Make sure your using the Rule Table to translate the dyn X/Y/Z values to the Blender X/Y/Z values, if you're not, you'll realize pretty quickly. Once you've finished with that, you can move onto the next `dynVisualFqn` object - Oh look, its another Imperial Locker. As we already have one in scene, you can either duplicate it, or simply import another one; the choice is yours. Translate the relivent dynValues to Blender values and hopefully they're now sitting next to each other, ready for the third `dynVisualFqn` object.
 
 ***
 # Assembling Your Second Asset (Advanced Tutorial)
