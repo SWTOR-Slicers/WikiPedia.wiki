@@ -1,4 +1,8 @@
-This guide will focus on finding and assembling objects which are comprised of multiple sub-objects and are not default orientated for assembly in Blender. This is useful for assembling Stronghold decorations and some vehicles which can be easily searched on TORCommunity. By the end of this guide you should have a basic understanding of SWTOR GUI Slicer's 'Node Viewer' feature, how models are assembled in game, and how to translate SWTOR's coordinate system to Blender's coordinate system. We will also be covering the different types of decorations, and the difference between SWTOR's and Blender's coordinate systems.
+This guide will focus on finding and assembling assets which are comprised of multiple sub-objects and are not default orientated for assembly in Blender. This is useful for assembling Stronghold decorations and some vehicles which can be easily searched on TORCommunity. By the end of this guide you should have a basic understanding of SWTOR GUI Slicer's 'Node Viewer' feature, how models are assembled in game, and how to translate SWTOR's coordinate system to Blender's coordinate system. We will also be covering the different types of decorations, and the difference between SWTOR's and Blender's coordinate systems.
+
+Additionally, there will be two recommended tutorial decorations to assemble which I highly recommend doing as it will teach you everything you need to know about assembling assets in Blender.
+
+For the entirety of this guide I'll do do my best to refer to rooms, decorations, structures, etc. that you would find in SWTOR as 'assets' to differentiate them from Blender's objects. These assets can be comprised of a single object, or multiple. This will be explained in greater detail below.
 
 The first part of this guide is more informational than practical, if you want to skip straight to the nitty gritty, please scroll down to ['Translating SWTOR Coordinates to Blender (Critical)'](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-Multi-Part-Objects-%28Decorations%2C-Rooms%2C-etc%29/#translating-swtor-coordinates-to-blender-critical), although I would recommend reading through the guide in its entirety as this is a fairly complex process. Additionally, just because this guide as been written in a way that makes sense to me, does not mean it will you. Please reach out via the Slicer's Discord if something is confusing, wrong, or could be worded better.
 
@@ -14,6 +18,7 @@ The first part of this guide is more informational than practical, if you want t
 * You have a Full and up-to-date Extract of SWTOR from the GUI Slicer tool.
 * You're already familiar with importing GR2 files and Blender's coordinate system.
 * You're familiar with the basics of parenting objects to skeletons/other objects.
+* You're capable of applying Shaders and Textures to objects in Blender.
 
 ***
 # Objects, Assemblies, and You (Informational)
@@ -23,8 +28,6 @@ When importing models from SWTOR there are four different.
 2. Single GR2, multi object, positioned.
 3. Multi GR2, multi object, positioned.
 4. Multi GR2, multi object, un-positioned.
-
-For the remainder of the guide, I'll do my best to refer to rooms, decorations, structures, etc. that you would find in SWTOR as 'assets' to differentiate them from Blender's objects. 
 
 ### 1. Single GR2, single object, assembled
 
