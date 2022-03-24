@@ -24,12 +24,14 @@ When importing models from SWTOR there are four different.
 3. Multi GR2, multi object, positioned.
 4. Multi GR2, multi object, un-positioned.
 
+For the remainder of the guide, I'll do my best to refer to rooms, decorations, structures, etc. that you would find in SWTOR as 'assets' to differentiate them from Blender's objects. 
+
 ### 1. Single GR2, single object, assembled
 
 <table style="border-collapse:collapse">
 <tbody>
   <tr>
-    <td width="600px"><p>These models are the easiest to work with, simply find the GR2 file you want, import it into Blender, and you're set to go. Even if the objects made up of multiple different 'parts' from a world perspective, they're still all bundled together in a single object. Because of this, any transformation, rotation, or scale changes you make effect the object in it's entirety.
+    <td width="600px"><p>These assets are the easiest to work with, simply find the GR2 file you want, import it into Blender, and you're set to go. Even if the asset made up of multiple different 'parts' from a world perspective, they're still all bundled together in a single object. Because of this, any transformation, rotation, or scale changes you make effect the object in it's entirety.
 
 An example of this is:
  <b><i>\art\static\area\all_all\item\caves\all_item_caves_mushroom_03.gr2</i></b></p></td>
@@ -43,12 +45,15 @@ An example of this is:
 <table style="border-collapse:collapse">
 <tbody>
   <tr>
-    <td width="600px"><p>Typically identified by 'mash' or 'mashed', these files are easy to find and reasonable easy to work with as objects are all neatly packed into a single GR2 file, but are several different object. That means when you import the file, you'll be surprised with a collection of various parts all perfectly positioned which all share the same origin. If you try to transform any part of this object however, it will separate from the rest.
+    <td width="600px"><p>Typically identified by 'mash' or 'mashed', these assets are easy to find and reasonable easy to work with as all objects required to make up the asset are all neatly packed into a single GR2 file. That means when you import the file, you'll be surprised with a collection of various parts all perfectly positioned which all share the same origin. If you try to transform any part of this object however, it will separate from the rest.
 
-To get around this, it's recommended to group all the objects together and parent them to the 'main' portion of the decoration. For example, food items to a plate. This can be done the same way we parent outfit objects to a skeleton, but rather than using a skeleton we're simply using another object.
+To get around this, it's recommended to group all the objects together and parent them to the 'main' portion of the decoration to keep the asset bundled together. For example, food items to a plate. This can be done the same way we parent outfit objects to a skeleton, but rather than using a skeleton we're simply using another object.
 
 An example of this is:
- <b><i>\art\static\area\all_all\item\misc\all_items_misc_mash_food_plates.gr2</i></b></p></td>
+ <b><i>\art\static\area\all_all\item\misc\all_items_misc_mash_food_plates.gr2</i></b>
+
+Many screens, consoles and windows are also examples of this which all come with their own MultiUVExtraction object.
+</p></td>
     <td><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_003.png"></td>
   </tr>
 </tbody>
@@ -59,7 +64,7 @@ An example of this is:
 <table style="border-collapse:collapse">
 <tbody>
   <tr>
-    <td width="600px"><p>Although more difficult to locate all the pieces, objections spread out over multiple GR2 files which all share the same origin are easy to assemble and reasonably easy to work with, once you've finished your scavenger hunt. The most common example of multi GR2, multi object, positioned objects are the player ships, which when imported into blender <i>mostly</i> line up as you would expect. There are a few exceptions, however, such as the doors which all load in at 0,0,0. Additionally, many of these pieces can be mashed files, with multiple objects being contained in a single file.
+    <td width="600px"><p>Objects that make up these assets are spread out over multiple GR2 files which all share the same origin, and are easy to assemble and reasonably easy to work with (once you've finished your scavenger hunt). The most common example of multi GR2, multi object, positioned objects are the player ships, which when imported into blender <i>mostly</i> line up as you would expect. There are a few exceptions, however, such as the doors which all load in at 0,0,0. Additionally, many of these pieces can be mashed files, with multiple objects being contained in a single file.
 
 Whilst it's perfectly acceptable to simply import all the relevant files in one batch, the more methodical method of importing one by one into their own collections may save later confusion as random 'Object00x' files start appearing. Similar to the previous example type, groups can be parented to a single 'main' object for easier transformation in blender.
 
@@ -75,13 +80,14 @@ An example of this is:
 <table style="border-collapse:collapse">
 <tbody>
   <tr>
-    <td width="600px"><p>Although more difficult to locate all the pieces, objections spread out over multiple GR2 files which all share the same origin are easy to assemble and reasonably easy to work with, once you've finished your scavenger hunt. The most common example of multi GR2, multi object, positioned objects are the player ships, which when imported into blender <i>mostly</i> line up as you would expect. There are a few exceptions, however, such as the doors which all load in at 0,0,0. Additionally, many of these pieces can be mashed files, with multiple objects being contained in a single file.
+    <td width="600px"><p>The fourth type of object group is, put simply, a hot mess for us, but efficient from a development perspective. Rather than create entirely new assets, BioWare's Dev's typically take existing objects, smash them together to make a asset, and then tell the game how to assemble them on scene loads. That means when we want to make an asset in Blender, we need to find every single sub-asset which often have nothing to do with each other, import them all into blender, and then position them <i>exactly</i> as they are in game.
 
-Whilst it's perfectly acceptable to simply import all the relevant files in one batch, the more methodical method of importing one by one into their own collections may save later confusion as random 'Object00x' files start appearing. Similar to the previous example type, groups can be parented to a single 'main' object for easier transformation in blender.
+Rather than reinvent the wheel however, we can cheat. By using GUI Slicer's Node Viewer we can find all the relevant GR2 files, and transformations required to make these assets. A large majority of what we see in game is this type of asset, whether it be as Stronghold decorations, or world objects such as consoles with a special interactive panels. Recreating them in Blender by hand is by far the most complex and time consuming part of creating a larger scene, and is exactly why this guide exists.
 
-An example of this is:
- <b><i>\art\static\area\spc_ps\sith...</i></b></p></td>
-    <td><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_002.png"></td>
+An example of this is is the Egg Incubator Decoration,
+
+The only downside to this method, is SWTOR and Blender use a different coordinate system, which means we not only need to find all the objects, and manipulate them, we also need to translate from SWTOR's coordinates to Blenders as we manually enter every detail.</p></td>
+    <td><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_004.png"></td>
   </tr>
 </tbody>
 </table>
