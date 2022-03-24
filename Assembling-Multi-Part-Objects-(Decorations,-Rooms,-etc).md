@@ -42,7 +42,7 @@ An example of this is:
 <table style="border-collapse:collapse">
 <tbody>
   <tr>
-    <td width="600px"><p>Easy to find and reasonable easy to work with, these objects are all neatly packed into a single GR2 file, but are not a single object. That means when you import the file, you'll be surprised with a collection of various parts all perfectly positioned which all share the same origin. If you try to transform any part of this object however, it will separate from the rest.
+    <td width="600px"><p>Typically identified by 'mash' or 'mashed', these files are easy to find and reasonable easy to work with as objects are all neatly packed into a single GR2 file, but are several different object. That means when you import the file, you'll be surprised with a collection of various parts all perfectly positioned which all share the same origin. If you try to transform any part of this object however, it will separate from the rest.
 
 To get around this, it's recommended to group all the objects together and parent them to the 'main' portion of the decoration. For example, food items to a plate. This can be done the same way we parent outfit objects to a skeleton, but rather than using a skeleton we're simply using another object.
 
