@@ -1,6 +1,6 @@
 This guide will focus on finding and assembling objects which are comprised of multiple sub-objects and are not default orientated for assembly in Blender. This is useful for assembling Stronghold decorations and some vehicles which can be easily searched on TORCommunity. By the end of this guide you should have a basic understanding of SWTOR GUI Slicer's 'Node Viewer' feature, how models are assembled in game, and how to translate SWTOR's coordinate system to Blender's coordinate system. We will also be covering the different types of decorations, and the difference between SWTOR's and Blender's coordinate systems.
 
-The first part of this guide is more informational than practical, if you want to skip straight to the nitty gritty, please scroll down to the [HEADING EXAMPLE] heading, although I would recommend reading through the guide in its entirety as this is a fairly complex process. Additionally, just because this guide as been written in a way that makes sense to me, does not mean it will you. Please reach out via the Slicer's Discord if something is confusing, wrong, or could be worded better.
+The first part of this guide is more informational than practical, if you want to skip straight to the nitty gritty, please scroll down to 'Translating SWTOR Coordinates to Blender (Critical)', although I would recommend reading through the guide in its entirety as this is a fairly complex process. Additionally, just because this guide as been written in a way that makes sense to me, does not mean it will you. Please reach out via the Slicer's Discord if something is confusing, wrong, or could be worded better.
 
 ***
 
@@ -24,7 +24,7 @@ When importing models from SWTOR there are four different.
 4. Multi GR2, multi mesh, un-positioned.
 
 ***
-# Coordinate System Differences (Important)
+# Coordinate System Differences (Informational)
 When dealing with coordinate systems, there are four main types made up of two different options. Left Handed/Right Handed, and Z Up/Y Up. Functionally, there's little to no difference in how they operate, but it is important to know what system your workspace utilizes as it's vital to orientating models correctly. In the case of Blender, coordinates are Right Handed, Z up. Unfortunately for us, however, SWTOR utilizes a Left Handed, Y Up coordinate system. This complicates extracting models from the game and interpreting data found in Node Viewer. A visual representation of the four different systems can be found below.
 
 <br>
@@ -34,6 +34,9 @@ When dealing with coordinate systems, there are four main types made up of two d
 </p>
 
 Fortunately for you, all the hard work on understanding and translating SWTOR to Blender Coordinates has been done already. Although it's generally pretty accurate, it isn't foolproof, and there is the occasional exception which will require some manual intervention. We also need to factor in the fact that the GR2 Importer by default rotates all objects by 90d in the X-Axis.
+
+***
+# Translating SWTOR Coordinates to Blender (Critical)
 
 <table>
 <thead>
