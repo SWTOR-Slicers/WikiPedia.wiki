@@ -85,7 +85,7 @@ An example of this is:
 <table style="border-collapse:collapse">
 <tbody>
   <tr>
-    <td width="600px"><p>The fourth type of object group is, put simply, a hot mess for us, but efficient from a development perspective. Rather than create entirely new assets, BioWare's Dev's typically take existing objects, smash them together to make a asset, and then tell the game how to assemble them on scene loads. That means when we want to make an asset in Blender, we need to find every single sub-asset which often have nothing to do with each other, import them all into blender, and then position them <i>exactly</i> as they are in game.
+    <td width="600px"><p>The fourth type of object group is, put simply, a hot mess for us, but efficient from a development perspective. Rather than create entirely new assets, BioWare's Dev's typically take existing objects, smash them together to make a asset, and then tell the game how to assemble them on scene loads. That means when we want to make an asset in Blender, we need to find every single sub-asset which often have nothing to do with each other, import them all into blender, and then position them <i>exactly</i> as they are in game relative to each other with no shared origin, scale, or rotation.
 
 Rather than reinvent the wheel however, we can cheat. By using GUI Slicer's Node Viewer we can find all the relevant GR2 files, and transformations required to make these assets. A large majority of what we see in game is this type of asset, whether it be as Stronghold decorations, or world objects such as consoles with a special interactive panels. Recreating them in Blender by hand is by far the most complex and time consuming part of creating a larger scene, and is exactly why this guide exists.
 
