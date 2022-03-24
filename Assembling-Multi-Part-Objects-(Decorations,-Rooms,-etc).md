@@ -34,3 +34,69 @@ When dealing with coordinate systems, there are four main types made up of two d
 </p>
 
 Fortunately for you, all the hard work on understanding and translating SWTOR to Blender Coordinates has been done already. Although it's generally pretty accurate, it isn't foolproof, and there is the occasional exception which will require some manual intervention. We also need to factor in the fact that the GR2 Importer by default rotates all objects by 90d in the X-Axis.
+
+<table>
+<thead>
+  <tr>
+    <th>SWTOR</th>
+    <th>Blender</th>
+    <th>Notes</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td colspan="3" align="center"><b>Position</b></td>
+  </tr>
+  <tr>
+    <td>X</td>
+    <td>X</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>-Z</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Z</td>
+    <td>Y</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center"><b>Rotation</b></td>
+  </tr>
+  <tr>
+    <td>X</td>
+    <td>X+90</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>Z</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Z</td>
+    <td>-Y</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td colspan="3" align="center"><b>Scale</b></td>
+  </tr>
+  <tr>
+    <td>X</td>
+    <td>X</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Y</td>
+    <td>Y</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Z</td>
+    <td>Z</td>
+    <td></td>
+  </tr>
+</tbody>
+</table>
