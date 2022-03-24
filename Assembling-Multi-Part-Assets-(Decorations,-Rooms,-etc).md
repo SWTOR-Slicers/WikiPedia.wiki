@@ -175,7 +175,7 @@ The below table contains the rules you need to know when translating SWTOR's Nod
   <tr>
     <td>X</td>
     <td>X+90</td>
-    <td>X in SWTOR is X in Blender, however objects are rotated by 90d. To compensate for this the Importer Plugin automatically rotates everything by 90d for us. If the rotation is 0 or unlisted in the Node, leave it as 90d. If the rotation is greater than 0 in SWTOR, add 90 to `dynRotation `value.</td>
+    <td>X in SWTOR is X in Blender, however objects are rotated by 90d. To compensate for this the Importer Plugin automatically rotates everything by 90d for us. If the rotation is 0 or unlisted in the Node, leave it as 90d. If the rotation is greater than 0 in SWTOR, add 90 to `dynRotation`value.</td>
   </tr>
   <tr>
     <td>Y</td>
