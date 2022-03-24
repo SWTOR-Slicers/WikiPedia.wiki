@@ -106,9 +106,19 @@ This section will focus on the Egg Incubator decoration. The very first thing we
 
 <br><p align="center"><img width="600" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_011.png"><br></p>
 
-It's important to make sure you have the Decoration tab selected (highlighted in green), and not any other tab. Once you've double checked you have, click on the link to the Egg Incubator's database entry and swap to the 'Detailed Data' tab. A large majority of this code is useless when it comes to this guide, but there's a very specific thing we're looking for; the node tree. You can find this under the 'DecorationFqn' heading.
+It's important to make sure you have the Decoration tab selected (highlighted in green), and not any other tab. Once you've double checked you have, click on the link to the Egg Incubator's database entry and swap to the 'Detailed Data' tab. A large majority of this code is useless when it comes to this guide, but there's a very specific thing we're looking for; the node tree. You can find this under the `DecorationFqn` heading.
 
 <br><p align="center"><img width="600" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_012.png"><br></p>
+
+Now we know were to find the Node you should copy the path to the clipboard and then open up Slicers GUI and load the Node Viewer. Simply start up the program like you would when doing an extraction, and click the 'Node Viewer' button.
+
+<br><p align="center"><img width="600" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_013.png"><br></p>
+
+Please be aware that SWTOR has a _lot_ of nodes to process, so it could take a couple seconds for all of them to fully load. You'll know it's done loading when the number next to the 'Node Tree' heading stops racing towards zero, and vanishes fully. You can now begin to navigate down to the decoration's node, which you found the path for earlier (you did find it yourself, right? Just reading from the screenshot won't help you long term!). If you did find it yourself, and copied it to the clipboard as recommended, you can also jump straight to the node by pasting it into the search box at the top of the node tree, and then press enter. The node should load up straight away, and you'll now see the following screen. Take a few moments to read through the first dozen or so rows of the table, see what sticks out to you, and then continue on.
+
+<br><p align="center"><img width="600" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_014.png"><br></p>
+
+
 
 ***
 # Coordinate System Differences (Informational)
