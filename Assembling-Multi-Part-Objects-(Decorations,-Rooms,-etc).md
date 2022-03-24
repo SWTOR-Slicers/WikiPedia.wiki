@@ -27,8 +27,10 @@ When importing models from SWTOR there are four different.
 # Coordinate System Differences (Important)
 When dealing with coordinate systems, there are four main types made up of two different options. Left Handed/Right Handed, and Z Up/Y Up. Functionally, there's little to no difference in how they operate, but it is important to know what system your workspace utilizes as it's vital to orientating models correctly. In the case of Blender, coordinates are Right Handed, Z up. Unfortunately for us, however, SWTOR utilizes a Left Handed, Y Up coordinate system. This complicates extracting models from the game and interpreting data found in Node Viewer. A visual representation of the four different systems can be found below.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_010.jpg)
-
-[Created by @FreyaHolmer on Twitter](https://twitter.com/FreyaHolmer/status/1325556229410861056?s=20&t=y21Wdf27yFxAaAhi7eFsCw)
+<br>
+<p align="center">
+<img width="600" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_010.jpg"><br>
+<a href="https://twitter.com/FreyaHolmer/status/1325556229410861056?s=20&t=y21Wdf27yFxAaAhi7eFsCw">Created by @FreyaHolmer on Twitter</a>
+</p>
 
 Fortunately for you, all the hard work on understanding and translating SWTOR to Blender Coordinates has been done already. Although it's generally pretty accurate, it isn't foolproof, and there is the occasional exception which will require some manual intervention. We also need to factor in the fact that the GR2 Importer by default rotates all objects by 90d in the X-Axis.
