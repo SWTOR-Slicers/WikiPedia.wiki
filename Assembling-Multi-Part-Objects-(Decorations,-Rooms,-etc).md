@@ -24,7 +24,7 @@ When importing models from SWTOR there are four different.
 3. Multi GR2, multi object, positioned.
 4. Multi GR2, multi object, un-positioned.
 
-### 1. Single GR2, single object, assembled.
+### 1. Single GR2, single object, assembled
 
 <table style="border-collapse:collapse">
 <tbody>
@@ -38,7 +38,7 @@ An example of this is:
 </tbody>
 </table>
 
-### 2. Single GR2, multi object, positioned.
+### 2. Single GR2, multi object, positioned
 
 <table style="border-collapse:collapse">
 <tbody>
@@ -54,12 +54,30 @@ An example of this is:
 </tbody>
 </table>
 
-### 3. Multi GR2, multi object, positioned.
+### 3. Multi GR2, multi object, positioned
 
 <table style="border-collapse:collapse">
 <tbody>
   <tr>
-    <td width="600px"><p>Blah blah
+    <td width="600px"><p>Although more difficult to locate all the pieces, objections spread out over multiple GR2 files which all share the same origin are easy to assemble and reasonably easy to work with, once you've finished your scavenger hunt. The most common example of multi GR2, multi object, positioned objects are the player ships, which when imported into blender <i>mostly</i> line up as you would expect. There are a few exceptions, however, such as the doors which all load in at 0,0,0. Additionally, many of these pieces can be mashed files, with multiple objects being contained in a single file.
+
+Whilst it's perfectly acceptable to simply import all the relevant files in one batch, the more methodical method of importing one by one into their own collections may save later confusion as random 'Object00x' files start appearing. Similar to the previous example type, groups can be parented to a single 'main' object for easier transformation in blender.
+
+An example of this is:
+ <b><i>\art\static\area\spc_ps\sith...</i></b></p></td>
+    <td><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_002.png"></td>
+  </tr>
+</tbody>
+</table>
+
+### 4. Multi GR2, multi object, un-positioned
+
+<table style="border-collapse:collapse">
+<tbody>
+  <tr>
+    <td width="600px"><p>Although more difficult to locate all the pieces, objections spread out over multiple GR2 files which all share the same origin are easy to assemble and reasonably easy to work with, once you've finished your scavenger hunt. The most common example of multi GR2, multi object, positioned objects are the player ships, which when imported into blender <i>mostly</i> line up as you would expect. There are a few exceptions, however, such as the doors which all load in at 0,0,0. Additionally, many of these pieces can be mashed files, with multiple objects being contained in a single file.
+
+Whilst it's perfectly acceptable to simply import all the relevant files in one batch, the more methodical method of importing one by one into their own collections may save later confusion as random 'Object00x' files start appearing. Similar to the previous example type, groups can be parented to a single 'main' object for easier transformation in blender.
 
 An example of this is:
  <b><i>\art\static\area\spc_ps\sith...</i></b></p></td>
