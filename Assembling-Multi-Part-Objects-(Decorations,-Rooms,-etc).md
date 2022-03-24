@@ -112,6 +112,8 @@ Fortunately for you, all the hard work on understanding and translating SWTOR to
 ***
 # Translating SWTOR Coordinates to Blender (Critical)
 
+The below table contains everything you need to know when translating SWTOR's Node coordinates to Blender's coordinates.
+
 <table>
 <thead>
   <tr>
@@ -127,17 +129,17 @@ Fortunately for you, all the hard work on understanding and translating SWTOR to
   <tr>
     <td>X</td>
     <td>X</td>
-    <td></td>
+    <td>X in SWTOR is X in Blender. Take the X value from the node and enter it into Blender's X field.</td>
   </tr>
   <tr>
     <td>Y</td>
     <td>-Z</td>
-    <td></td>
+    <td>Y in SWTOR is -Z in Blender. Take the Y coordinate value, multiple it by -1, and then enter it into Blender's Z coordinate field.</td>
   </tr>
   <tr>
     <td>Z</td>
     <td>Y</td>
-    <td></td>
+    <td>Z in SWTOR is Y in Blender. Take the Z value from the node and enter it into Blender's Y field.</td>
   </tr>
   <tr>
     <td colspan="3" align="center"><b>Rotation</b></td>
