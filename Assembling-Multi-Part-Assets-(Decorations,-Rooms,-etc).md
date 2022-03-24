@@ -213,7 +213,7 @@ The below table contains the rules you need to know when translating SWTOR's Nod
 So whilst we've looked into the Egg Incubator decoration, the first asset we assemble is going to be far more simple, and when I know what it is, I'll list it here...
 
 ***
-# Assembling Your First Asset (Advanced Tutorial)
+# Assembling Your Second Asset (Advanced Tutorial)
 Now you've successfully completed your first Asset, it's time for something more difficult; the Egg Incubator decoration. This whole guide was put together _because_ of this decoration, and it's complexities. Whilst it generally follows the rules outlined in the above section, there is at least one object that, for some reason, does not. You will notice the occasional oddity when assembling assets where a dynValue just won't line up as you'd expect it to from the Node Viewer. In this case, we have to manually intervene.
 
 As this is such a complex asset built with so many individual assets, the best practice is to load in two or three larger objects which will act as the 'base' to structure everything around, and help orientate us. Skimming through the various `dynVisualFqn` rows you may be able to pick out some larger objects, but as that sort of recognition comes with time and familiarity with BioWare's naming scheme, here's a list to get you started:
