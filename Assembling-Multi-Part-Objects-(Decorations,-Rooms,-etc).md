@@ -140,7 +140,7 @@ Fortunately for you, all the hard work on understanding and translating SWTOR to
 ***
 # Translating SWTOR Coordinates to Blender (Critical)
 
-The below table contains everything you need to know when translating SWTOR's Node coordinates to Blender's coordinates. If a dynValue isn't listed (For example, if a `dynVisualFqn` GR2 has no `dynRotation`) it is treated as 0 and no value is entered into Blender.
+The below table contains the rules you need to know when translating SWTOR's Node coordinates to Blender's coordinates. If a dynValue isn't listed (For example, if a `dynVisualFqn` GR2 has no `dynRotation`) it is treated as 0 and no value is entered into Blender.
 
 <table>
 <thead>
@@ -214,4 +214,4 @@ So whilst we've looked into the Egg Incubator decoration, the first asset we ass
 
 ***
 # Assembling Your First Asset (Advanced Tutorial)
-Now you've successfully completed your first Asset, it's time for something more difficult; Egg Incubator decoration. This
+Now you've successfully completed your first Asset, it's time for something more difficult; Egg Incubator decoration. This whole guide was put together _because_ of this decoration, and it's complexities. Whilst it generally follows the rules outlined in the above section, there is at least one piece that, for some reason, does not. You will notice the occasional oddity when assembling assets where a dynValue just won't line up as you'd expect it to. In this case, we have to manually intervene.
