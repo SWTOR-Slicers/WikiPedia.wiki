@@ -99,7 +99,7 @@ The only downside to this method, is SWTOR and Blender use different coordinate 
 
 ***
 # Coordinate System Differences (Informational)
-When dealing with coordinate systems, there are four main types made up of two different options. Left Handed/Right Handed, and Z Up/Y Up. Functionally, there's little to no difference in how they operate, but it is important to know what system your workspace utilizes as it's vital to orientating models correctly. In the case of Blender, coordinates are Right Handed, Z up. Unfortunately for us, however, SWTOR utilizes a Left Handed, Y Up coordinate system. This complicates extracting models from the game and interpreting data found in Node Viewer. A visual representation of the four different systems can be found below.
+When dealing with coordinate systems, there are four main types made up of two different options. Left Handed/Right Handed, and Z Up/Y Up. Functionally, there's little to no difference in how they operate, but it is important to know what system your workspace utilizes as it's vital to orientating models correctly. In the case of Blender, coordinates are Right Handed, Z up. Unfortunately for us, however, SWTOR's HeroEngine utilizes a Left Handed, Y Up coordinate system. This complicates extracting models from the game and interpreting data found in Node Viewer. A visual representation of the four different systems can be found below.
 
 <br>
 <p align="center">
