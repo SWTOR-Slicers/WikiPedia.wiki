@@ -18,21 +18,35 @@ The first part of this guide is more informational than practical, if you want t
 # Models, Assemblies, and You (Informational)
 
 When importing models from SWTOR there are four different.
-1. Single GR2, single mesh, assembled.
-2. Single GR2, multi mesh, assembled.
-3. Multi GR2, multi mesh, positioned.
-4. Multi GR2, multi mesh, un-positioned.
+1. Single GR2, single object, assembled.
+2. Single GR2, multi object, positioned.
+3. Multi GR2, multi object, positioned.
+4. Multi GR2, multi object, un-positioned.
 
 ### 1. Single GR2, single mesh, assembled.
 
 <table style="border-collapse:collapse">
 <tbody>
   <tr>
-    <td width="600px"><p>These models are the easiest to work with, simply find the GR2 file you want, import it into Blender, and you're set to go. Even if the objects made up of multiple different 'parts' from a world perspective, they're still all bundled together in a single mesh/object. Because of this, any transformation, rotation, or scale changes you make effect the object in it's entirety.
+    <td width="600px"><p>These models are the easiest to work with, simply find the GR2 file you want, import it into Blender, and you're set to go. Even if the objects made up of multiple different 'parts' from a world perspective, they're still all bundled together in a single object. Because of this, any transformation, rotation, or scale changes you make effect the object in it's entirety.
 
 An example of this is:
- <b><i>resources\art\static\area\all_all\item\caves\all_item_caves_mushroom_03.gr2</i></b></p></td>
+ <b><i>\art\static\area\all_all\item\caves\all_item_caves_mushroom_03.gr2</i></b></p></td>
     <td><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_001.png"></td>
+  </tr>
+</tbody>
+</table>
+
+### 2. Single GR2, multi object, positioned.
+
+<table style="border-collapse:collapse">
+<tbody>
+  <tr>
+    <td width="600px"><p>Easy to find and reasonable easy to work with, these objects are all neatly packed into a single GR2 file, but are not a single object. That means when you import the file, you'll be surprised with a collection of various parts all perfectly positioned which all share the same origin. If you try to transform any part of this object however, it will separate from the rest. To get around this, it's recommended to group all the objects together and parent them to the 'main' portion of the decoration. For example, food items to a plate. This can be done the same way we parent outfit objects to a skeleton, but rather than using a skeleton we're simply using another object.
+
+An example of this is:
+ <b><i>\art\static\area\all_all\item\misc\all_items_misc_mash_food_plates.gr2</i></b></p></td>
+    <td><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_003.png"></td>
   </tr>
 </tbody>
 </table>
