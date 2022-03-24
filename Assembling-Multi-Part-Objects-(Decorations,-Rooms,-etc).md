@@ -24,7 +24,17 @@ When importing models from SWTOR there are four different.
 4. Multi GR2, multi mesh, un-positioned.
 
 ### 1. Single GR2, single mesh, assembled.
-These models are the easiest to work with, simply find the GR2 file you want, import it into Blender, and you're set to go. Even if the objects made up of multiple different 'parts' from a world perspective, they're still all bundled together in a single mesh/object. Because of this, any transformation, rotation, or scale changes you make effect the object in it's entirety. A good example of this is `resources\art\static\area\all_all\item\caves\all_item_caves_mushroom_03.gr2`.
+
+<table>
+<col style="width:40%">
+<col style="width:60%">
+<tbody>
+  <tr>
+    <td>These models are the easiest to work with, simply find the GR2 file you want, import it into Blender, and you're set to go. Even if the objects made up of multiple different 'parts' from a world perspective, they're still all bundled together in a single mesh/object. Because of this, any transformation, rotation, or scale changes you make effect the object in it's entirety. A good example of this is `resources\art\static\area\all_all\item\caves\all_item_caves_mushroom_03.gr2`.</td>
+    <td><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_001.png"></td>
+  </tr>
+</tbody>
+</table>
 
 ***
 # Coordinate System Differences (Informational)
