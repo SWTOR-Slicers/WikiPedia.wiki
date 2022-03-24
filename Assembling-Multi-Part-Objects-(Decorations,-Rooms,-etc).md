@@ -98,7 +98,7 @@ The only downside to this method, is SWTOR and Blender use different coordinate 
 </table>
 
 ***
-# Nodes, DynValues, and Where to Find Them (Critical)
+# Nodes, dynValues, and Where to Find Them (Critical)
 
 So, what is a Node? Put simply, a node is a all the data required for an aspect of the game. Whether it be a decoration, ability, NPC, or something else. The GUI Slicer tool grants us the ability to inspect these nodes, which allows us to find every piece of information required to assemble an asset. This guide will only focus on Node Viewer from a decoration perspective, and will be used in conjunction with TORCommunity so we can quickly and easily drill down into the various Node Trees that make up the game's structure to find the exact node we want.
 
