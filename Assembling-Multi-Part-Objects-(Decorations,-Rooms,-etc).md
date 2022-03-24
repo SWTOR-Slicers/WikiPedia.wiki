@@ -86,7 +86,7 @@ Rather than reinvent the wheel however, we can cheat. By using GUI Slicer's Node
 
 An example of this is is the Egg Incubator Decoration.
 
-The only downside to this method, is SWTOR and Blender use a different coordinate system, which means we not only need to find all the objects, and manipulate them, we also need to translate from SWTOR's coordinates to Blenders as we manually enter every detail.</p></td>
+The only downside to this method, is SWTOR and Blender use different coordinate systems, which means we not only need to find all the objects, and manipulate them, we also need to translate from SWTOR's coordinates to Blenders as we manually enter every detail.</p></td>
     <td><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_004.png"></td>
   </tr>
 </tbody>
