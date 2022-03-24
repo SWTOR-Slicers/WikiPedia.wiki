@@ -118,7 +118,12 @@ Please be aware that SWTOR has a _lot_ of nodes to process, so it could take a c
 
 <br><p align="center"><img width="600" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_014.png"><br></p>
 
+This Node can be exported to be opened with your favorite text editor, but for the sake of this guide we're going to use the Node Viewer directly. During your read through you may have noticed four fields of interest.
 
+1. `dynVisualFqn`, which is a GR2 file - Green Underline.
+2. `dynPosition`, `dynRotation` and `dynScale` which are all X,Y,Z values - Blue Underline.
+
+You'll also notice that this node is huge, and there are dozens of `dynVisualFqn` rows. To assemble this asset, we'll need to import every single one of them into Blender, and we'll need to transform them per the `dynPosition`, `dynRotation` and `dynScale` values. As mentioned earlier, however, SWTOR and Blender utilize different coordinate systems, so you can't directly copy and paste the values and call it good. We need to manually translate them to line everything up.
 
 ***
 # Coordinate System Differences (Informational)
