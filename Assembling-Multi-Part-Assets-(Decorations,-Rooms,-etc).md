@@ -214,4 +214,4 @@ So whilst we've looked into the Egg Incubator decoration, the first asset we ass
 
 ***
 # Assembling Your First Asset (Advanced Tutorial)
-Now you've successfully completed your first Asset, it's time for something more difficult; Egg Incubator decoration. This whole guide was put together _because_ of this decoration, and it's complexities. Whilst it generally follows the rules outlined in the above section, there is at least one piece that, for some reason, does not. You will notice the occasional oddity when assembling assets where a dynValue just won't line up as you'd expect it to. In this case, we have to manually intervene.
+Now you've successfully completed your first Asset, it's time for something more difficult; the Egg Incubator decoration. This whole guide was put together _because_ of this decoration, and it's complexities. Whilst it generally follows the rules outlined in the above section, there is at least one object that, for some reason, does not. You will notice the occasional oddity when assembling assets where a dynValue just won't line up as you'd expect it to from the Node Viewer. In this case, we have to manually intervene.
