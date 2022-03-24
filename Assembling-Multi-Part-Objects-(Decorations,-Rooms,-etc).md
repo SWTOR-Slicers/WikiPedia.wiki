@@ -98,6 +98,19 @@ The only downside to this method, is SWTOR and Blender use different coordinate 
 </table>
 
 ***
+# Nodes, DynValues, and Where to Find Them (Critical)
+
+So, what is a Node? Put simply, a node is a all the data required for an aspect of the game. Whether it be a decoration, ability, NPC, or something else. The GUI Slicer tool grants us the ability to inspect these nodes, which allows us to find every piece of information required to assemble an asset. This guide will only focus on Node Viewer from a decoration perspective, and will be used in conjunction with TORCommunity so we can quickly and easily drill down into the various Node Trees that make up the game's structure to find the exact node we want.
+
+This section will focus on the Egg Incubator decoration. The very first thing we need to do is head over to [TORCommunity](https://torcommunity.com/) and do a search for `Egg Incubator`. You should be greeted with the following search results.
+
+<br><p align="center"><img width="600" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_011.png"><br></p>
+
+It's important to make sure you have the Decoration tab selected (highlighted in green), and not any other tab. Once you've double checked you have, click on the link to the Egg Incubator's database entry and swap to the 'Detailed Data' tab. A large majority of this code is useless when it comes to this guide, but there's a very specific thing we're looking for; the node tree. You can find this under the 'DecorationFqn' heading.
+
+<br><p align="center"><img width="600" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_012.png"><br></p>
+
+***
 # Coordinate System Differences (Informational)
 When dealing with coordinate systems, there are four main types made up of two different options. Left Handed/Right Handed, and Z Up/Y Up. Functionally, there's little to no difference in how they operate, but it is important to know what system your workspace utilizes as it's vital to orientating models correctly. In the case of Blender, coordinates are Right Handed, Z up. Unfortunately for us, however, SWTOR's HeroEngine utilizes a Left Handed, Y Up coordinate system. This complicates extracting models from the game and interpreting data found in Node Viewer. A visual representation of the four different systems can be found below.
 
