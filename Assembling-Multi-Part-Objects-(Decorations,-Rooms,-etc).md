@@ -152,7 +152,7 @@ The below table contains everything you need to know when translating SWTOR's No
 </thead>
 <tbody>
   <tr>
-    <td colspan="3" align="center"><b>Position</b></td>
+    <td colspan="3" align="center"><b>dynPosition</b></td>
   </tr>
   <tr>
     <td>X</td>
@@ -170,12 +170,12 @@ The below table contains everything you need to know when translating SWTOR's No
     <td>Z in SWTOR is Y in Blender. Take the Z value from the node and enter it into Blender's Y field.</td>
   </tr>
   <tr>
-    <td colspan="3" align="center"><b>Rotation</b></td>
+    <td colspan="3" align="center"><b>dynRotation</b></td>
   </tr>
   <tr>
     <td>X</td>
     <td>X+90</td>
-    <td></td>
+    <td>X in SWTOR is X, however objects are rotated by 90d. To compensate for this the Importer Plugin automatically rotates everything by 90d for us. If the rotation is 0 or unlisted in the Node, leave it as 90d</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -188,7 +188,7 @@ The below table contains everything you need to know when translating SWTOR's No
     <td></td>
   </tr>
   <tr>
-    <td colspan="3" align="center"><b>Scale</b></td>
+    <td colspan="3" align="center"><b>dynScale</b></td>
   </tr>
   <tr>
     <td>X</td>
