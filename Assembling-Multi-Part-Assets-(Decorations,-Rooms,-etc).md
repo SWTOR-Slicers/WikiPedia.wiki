@@ -159,7 +159,7 @@ The below table contains the rules you need to know when translating SWTOR's Nod
   <tr>
     <td>X</td>
     <td>-X</td>
-    <td>X in SWTOR is -X in Blender. Take the X value from the node, multiple it by -1, and enter it into Blender's X field.</td>
+    <td>X in SWTOR is X in Blender. Take the X value from the node and enter it into Blender's X field.</td>
   </tr>
   <tr>
     <td>Y</td>
@@ -169,7 +169,7 @@ The below table contains the rules you need to know when translating SWTOR's Nod
   <tr>
     <td>Z</td>
     <td>Y</td>
-    <td>Z in SWTOR is Y in Blender. Take the Z value from the node and enter it into Blender's Y field.</td>
+    <td>Z in SWTOR is -Y in Blender. Take the Z value from the node, multiple it by -1, and enter it into Blender's Y field.</td>
   </tr>
   <tr>
     <td colspan="3" align="center"><b>dynRotation</b></td>
@@ -177,12 +177,12 @@ The below table contains the rules you need to know when translating SWTOR's Nod
   <tr>
     <td>X</td>
     <td>-X+90</td>
-    <td>X in SWTOR is -X in Blender, however objects are rotated by 90d. To compensate for this the Importer Plugin automatically rotates everything by 90d for us. If the rotation is 0 or unlisted in the Node, leave it as 90d. If the rotation is greater than 0 in SWTOR, add 90 to `dynRotation`value.</td>
+    <td>X in SWTOR is X in Blender, however objects are rotated by 90d. To compensate for this the Importer Plugin automatically rotates everything by 90d for us. If the rotation is 0 or unlisted in the Node, leave it as 90d. If the rotation is greater than 0 in SWTOR, add 90 to `dynRotation`value.</td>
   </tr>
   <tr>
     <td>Y</td>
     <td>Z</td>
-    <td>Y in SWTOR is Z in Blender. Take the Y value from the node and enter it into Blender's Z field.</td>
+    <td>Y in SWTOR is -Z in Blender. Take the Y value from the node, multiple it by -1, and enter it into Blender's Z field.</td>
   </tr>
   <tr>
     <td>Z</td>
