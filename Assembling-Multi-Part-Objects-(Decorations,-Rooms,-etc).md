@@ -25,7 +25,7 @@ When importing models from SWTOR there are four different.
 
 ### 1. Single GR2, single mesh, assembled.
 
-<table>
+<table style="border-collapse:collapse">
 <tbody>
   <tr>
     <td width="600px"><p>These models are the easiest to work with, simply find the GR2 file you want, import it into Blender, and you're set to go. Even if the objects made up of multiple different 'parts' from a world perspective, they're still all bundled together in a single mesh/object. Because of this, any transformation, rotation, or scale changes you make effect the object in it's entirety.
