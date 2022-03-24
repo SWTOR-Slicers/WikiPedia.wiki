@@ -13,6 +13,7 @@ The first part of this guide is more informational than practical, if you want t
 ### Assumptions:
 * You have a Full and up-to-date Extract of SWTOR from the GUI Slicer tool.
 * You're already familiar with importing GR2 files and Blender's coordinate system.
+* You're familiar with the basics of parenting objects to skeletons/other objects.
 
 ***
 # Models, Assemblies, and You (Informational)
@@ -23,7 +24,7 @@ When importing models from SWTOR there are four different.
 3. Multi GR2, multi object, positioned.
 4. Multi GR2, multi object, un-positioned.
 
-### 1. Single GR2, single mesh, assembled.
+### 1. Single GR2, single object, assembled.
 
 <table style="border-collapse:collapse">
 <tbody>
