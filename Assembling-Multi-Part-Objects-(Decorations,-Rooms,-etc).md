@@ -23,6 +23,9 @@ When importing models from SWTOR there are four different.
 3. Multi GR2, multi mesh, positioned.
 4. Multi GR2, multi mesh, un-positioned.
 
+### 1. Single GR2, single mesh, assembled.
+These models are the easiest to work with, simply find the GR2 file you want, import it into Blender, and you're set to go. Even if the objects made up of multiple different 'parts' from a world perspective, they're still all bundled together in a single mesh/object. Because of this, any transformation, rotation, or scale changes you make effect the object in it's entirety. A good example of this is `resources\art\static\area\all_all\item\caves\all_item_caves_mushroom_03.gr2`.
+
 ***
 # Coordinate System Differences (Informational)
 When dealing with coordinate systems, there are four main types made up of two different options. Left Handed/Right Handed, and Z Up/Y Up. Functionally, there's little to no difference in how they operate, but it is important to know what system your workspace utilizes as it's vital to orientating models correctly. In the case of Blender, coordinates are Right Handed, Z up. Unfortunately for us, however, SWTOR utilizes a Left Handed, Y Up coordinate system. This complicates extracting models from the game and interpreting data found in Node Viewer. A visual representation of the four different systems can be found below.
