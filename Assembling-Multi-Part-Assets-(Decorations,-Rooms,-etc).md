@@ -1,3 +1,10 @@
+<h4 align="center">This Guide is still under development but is considered to be in a useable state.
+<br>
+Incomplete sections are marked with an exlimation mark (!) before their importance level.
+
+***
+
+
 This guide will focus on finding and assembling assets which are comprised of multiple sub-objects and are not default orientated for assembly in Blender. This is useful for assembling Stronghold decorations and some vehicles which can be easily searched on TORCommunity. By the end of this guide you should have a basic understanding of SWTOR GUI Slicer's 'Node Viewer' feature, how models are assembled in game, and how to translate SWTOR's coordinate system to Blender's coordinate system. We will also be covering the different types of decorations, and the difference between SWTOR's and Blender's coordinate systems.
 
 Additionally, there will be two recommended tutorial decorations to assemble which I highly recommend doing as it will teach you everything you need to know about assembling assets in Blender.
@@ -238,10 +245,10 @@ There's no more hidden tricks with this asset, finish adding in all the objects,
 
 Once you've done that, clicking and moving the Pallet should move everything with it, and your Objects should all get stored under the parent `kor_vodl_item_shipping_pallet` in the Outliner as well making for a cleaner space.
 
-Congratulations, you've assembled your first asset and hopefully without any major hiccups! Add in your UberTextures and you're 100% done. You should be good to venture out into the wider galaxy and create anything you want straight from Node Viewer using it's dynValues. If you want a real challenge, however, tack the Advanced Tutorial below where you can assemble the dreaded Egg Incubator.
+Congratulations, you've assembled your first asset and hopefully without any major hiccups! Add in your UberTextures and you're 100% done. You should be good to venture out into the wider galaxy and create anything you want straight from Node Viewer using it's dynValues. If you want a real challenge, however, tackle the Advanced Tutorial below where you can assemble the dreaded Egg Incubator.
 
 ***
-# Assembling Your Second Asset (Advanced Tutorial)
+# Assembling Your Second Asset !(Advanced Tutorial)
 Now you've successfully completed your first Asset, it's time for something more difficult; the Egg Incubator decoration. This whole guide was put together _because_ of this decoration, and it's complexities. Whilst it generally follows the rules outlined in the above section, there is at least one object that, for some reason, does not. You will notice the occasional oddity when assembling assets where a dynValue just won't line up as you'd expect it to from the Node Viewer. In this case, we have to manually intervene.
 
 As this is such a complex asset built with so many individual assets, the best practice is to load in two or three larger objects which will act as the 'base' to structure everything around, and help orientate us. Skimming through the various `dynVisualFqn` rows you may be able to pick out some larger objects, but as that sort of recognition comes with time and familiarity with BioWare's naming scheme, here's a list to get you started:
@@ -250,4 +257,4 @@ As this is such a complex asset built with so many individual assets, the best p
 * Keyboard
 
 ***
-# Tips, Tricks, and Credits (Informational)
+# Tips, Tricks, and Credits !(Informational)
