@@ -29,10 +29,11 @@
 
 ***
 
-### Wiki Highlights:
-* [**A look at SWTOR's texture maps files and materials.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
-* [**Playing SWTOR on MacOS and Linux.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems)
-* [**GDC 2011: Cinematic Character Lighting in SWTOR.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GDC-2011-Cinematic-Character-Lighting-in-SWTOR)
+### EXTRACTING AND ASSEMBLING OTHER ASSETS MANUALLY:
+
+* [Assembling Multi-Part Assets (Decorations, Rooms, etc).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-Multi-Part-Assets-(Decorations,-Rooms,-etc))
+* [Locating weapons' assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets)
+
 ***
 
 ### Extracting Assets
@@ -106,3 +107,4 @@
 * [A look at SWTOR's Materials and Texture Files.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
 ### Other Resources
 * [Articles, lectures and talks about SWTOR's development.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Articles,-lectures-and-talks)
+* [**Playing SWTOR on MacOS and Linux.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems)
