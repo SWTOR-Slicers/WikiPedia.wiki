@@ -29,7 +29,7 @@
 
 ***
 
-### EXTRACTING AND ASSEMBLING OTHER ASSETS MANUALLY:
+### LOCATING AND ASSEMBLING OTHER ASSETS MANUALLY:
 
 * [Assembling Multi-Part Assets (Decorations, Rooms, etc).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-Multi-Part-Assets-(Decorations,-Rooms,-etc))
 * [Locating weapons' assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets)
