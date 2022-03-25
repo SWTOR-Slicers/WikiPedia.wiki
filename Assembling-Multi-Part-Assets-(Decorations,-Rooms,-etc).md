@@ -202,7 +202,7 @@ The below table contains the rules you need to know when translating SWTOR's Nod
   <tr>
     <td>X</td>
     <td>X</td>
-    <td>X in SWTOR is -X in Blender. Take the X value from the node and enter it into Blender's X field.</td>
+    <td>X in SWTOR is X in Blender. Take the X value from the node and enter it into Blender's X field.</td>
   </tr>
   <tr>
     <td>Y</td>
