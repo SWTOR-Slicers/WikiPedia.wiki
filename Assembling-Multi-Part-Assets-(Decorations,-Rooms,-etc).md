@@ -249,12 +249,16 @@ Congratulations, you've assembled your first asset and hopefully without any maj
 
 ***
 # Assembling Your Second Asset !(Advanced Tutorial)
-Now you've successfully completed your first Asset, it's time for something more difficult; the Egg Incubator decoration. This whole guide was put together _because_ of this decoration, and it's complexities. Whilst it generally follows the rules outlined in the above section, there is at least one object that, for some reason, does not. You will notice the occasional oddity when assembling assets where a dynValue just won't line up as you'd expect it to from the Node Viewer. In this case, we have to manually intervene.
+Now you've successfully completed your first Asset, it's time for something more difficult; the Egg Incubator decoration. This whole guide was put together _because_ of this decoration, and it's complexities. Whilst it generally follows the rules outlined in the above section, there is at least one object that, for some reason, does not. You will notice the occasional oddity when assembling assets where a dynValue just won't line up as you'd expect it to from the Node Viewer. In this case, we have to manually intervene much like with the Imperial Pallet.
 
-As this is such a complex asset built with so many individual assets, the best practice is to load in two or three larger objects which will act as the 'base' to structure everything around, and help orientate us. Skimming through the various `dynVisualFqn` rows you may be able to pick out some larger objects, but as that sort of recognition comes with time and familiarity with BioWare's naming scheme, here's a list to get you started:
-* Base
-* Tank
-* Keyboard
+As this is such a complex asset built with so many individual assets, this tutorial will focus on some "best practices" to help make assembly of the asset easier.
+
+### Creating a Base
+You'll very quickly notice when you begin importing GR2 files from the Node that the very first objects you'll be loading is a series of pipes. Due to the size, and location of these objects, they're terrible for gauging how your assembly process is going. In fact if you scroll through the file you won't find a 'major' object until about half way. Because of this, the best practice is to load in two or three larger objects which will act as the 'base' to structure everything around, and help orientate us. Skimming through the various `dynVisualFqn` rows you may be able to pick out some larger objects, but as that sort of recognition comes with time and familiarity with BioWare's naming scheme, here's a list to get you started:
+* `all_item_tech_holo_terminal.gr2`
+* `all_item_con_tank_asy.gr2`
+* `all_item_tech_controlpanel_keyboard03.gr2`
+Start by importing and positioning these three objects, and you'll now have an easy to visualize base for your asset.
 
 ***
 # Tips, Tricks, and Credits !(Informational)
