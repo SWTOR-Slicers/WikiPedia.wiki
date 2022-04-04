@@ -61,17 +61,19 @@ Females:
 * hand_naked_[bt]_archetype.gr2
 * **leg_underwear_[bt]_archetype.gr2** 🔶
 
-([bt] is a body type code wildcard, to be replaced with `bfa`, `bfn`, etc. following the game's internal naming conventions:
+That [bt] is a body type code wildcard, to be replaced with `bfa`, `bfn`, etc. following the game's internal naming conventions:
 
-* Female Body Type 1: **bfa**: base female adolescent, athletic…
-* Female Body Type 2: **bfn**: base female normal.
-* Female Body Type 3: **bfs**: base female strong, super…
-* Female Body Type 4: **bfb**: base female big.
+* Female Body Type 1: **`bfa`**: base female adolescent, athletic…
+* Female Body Type 2: **`bfn`**: base female normal.
+* Female Body Type 3: **`bfs`**: base female strong, super…
+* Female Body Type 4: **`bfb`**: base female big.
 
-* Male Body Type 1: **bma**: base male adolescent, athletic…
-* Male Body Type 2: **bmn**: base male normal.
-* Male Body Type 3: **bms**: base male strong, super…
-* Male Body Type 4: **bmf**: base male fat 😑. Remember: it's bmf vs. bfb.
+* Male Body Type 1: **`bma`**: base male adolescent, athletic…
+* Male Body Type 2: **`bmn`**: base male normal.
+* Male Body Type 3: **`bms`**: base male strong, super…
+* Male Body Type 4: **`bmf`**: base male fat 😑. Remember: it's bmf vs. bfb.
+
+For example, `hand_naked_[bt]_archetype.gr2` would be `hand_naked_bmn_archetype.gr2` for a Body Type 2 male.
 
 To be able to assemble fully naked bodies for both males and females we have two possibilities:
 
