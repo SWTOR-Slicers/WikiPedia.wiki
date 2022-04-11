@@ -15,9 +15,9 @@ The short version of it is:
     * Some very basic material attributes such as type of transparency if any, double-sidedness, etc.
     * And, most importantly, which texturemaps to use and their filepaths relative to `resources\art\`.
 
-3. Knowing that data, one can delete Blender's default Principled Shader from the materials, add one of our Uber shaders (produced by either the modern or the legacy version of our **SWTOR .gr2 importer add-on**), apply the texturemaps, done!
+3. Knowing that data, we can delete Blender's default Principled Shader from those materials, add one of our Uber shaders (produced by either the modern or the legacy version of our **SWTOR .gr2 importer add-on**), apply the texturemaps, done!
 
-  …Or use any of the automated **Uber material processing add-ons** we have, because manually solving all of a player character spaceship's hundredsome materials is mindnumbing stuff (we have some unsung heroes in the Slicers server regarding that).
+    …Or use any of the automated **Uber material processing add-ons** we have, because manually solving all of a player character spaceship's hundredsome materials is mindnumbing stuff (we have some unsung heroes in the Slicers server regarding that).
 
 Let's try an example.
 
