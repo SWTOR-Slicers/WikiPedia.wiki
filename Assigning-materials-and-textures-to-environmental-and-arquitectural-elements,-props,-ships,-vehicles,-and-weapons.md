@@ -25,17 +25,23 @@ Let's try an example.
 
 This is a section of a Copero building, stored in `resources/art/static/area/cop_copero/arch` as a file named `cop_arch_building_01.gr2`. Once imported through any of our .gr2 importer add-ons, we can see that it is composed of two meshes, one with four materials assigned to it, and the other one with a single one. Each one of those materials covers a non-overlapping set of polygons in the mesh they belong to.
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_010.jpg)
+
 If we check the materials in the Shader editor, we'll notice that Blender, by default, has filled them with a generic Principled BSDF Shader and Material Output Node. That's useless to us, but the names of the materials are very much useful: we are going to search for those names in the assets extraction folder where SWTOR stores their descriptions, in `resources\art\shaders\materials`.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_020.png)
 
 ### Locating the materials' information:
 
 Let's go for the "cop_arch_building_trims_01" one. The quickest way to do it is through Windows' File Explorer's instant Search. We just copy the material's name in Blender, from any of the fields in which it appears (the materials, then paste it in the search field, add to the name the `.mat` extension (as there might be other files sharing the name, such as texturemaps, which _not always are_ the ones belonging to this material), and there it is!
 
-
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_030.png)
 
 (If for some reason Windows Search doesn't seem to find it or is taking it too much time, maybe out of some indexing hiccup, we can navigate to `resources\art\shaders\materials` and do the search there, or just locate it following the alphabetical order)
 
 Let's open the .mat file with, say, Notepad. This is what we see: a series of opening and closing tags indicating the types of information they enclose, and the information as such. Let's check the most important ones.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_040.png)
 
 ### What does it all mean:
 
@@ -90,15 +96,25 @@ With his data, we can proceed to turn the material into a SWTOR Uber-type one!
 
 2. Assuming we are working with the latest version of the .gr2 importer add-on, we add an Uber Shader by either pressing shift-a or using the `add` menu, and link it to the Material Output node.
 
+  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_050.png)
+
 3. Then we use the data we gathered from the .mat file to set the Uber Shader's options.
+
+  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_060.png)
 
    As we see, the Derived menu option is already set to `Uber` (the Shader can be set to other material types, but it would be very rare to ever need to).
 
-   The Shader's default Alpha Mode is `None`, so, it matches what we need. If it was set to 'Test', an Alpha Test Value would appear, defaulting to 0.5.
+   The Shader's default Alpha Mode is `None`, so, it matches what we need. If the .mat data would have told us to use 'Test', choosing that option in the Shader's menu would produce a Alpha Test Value slider so that we would be able to adjust it if needed:
+
+  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_070.png)
+
+   It's not necessary in this particular case.
 
    As for the texturemaps, by clicking on the folder icon we'll be able to select the files that go into each category.
 
-Once we are done, we have the areas of the object covered by this material already showing their proper looks.
+Once we are done, we get the areas of the object covered by this material already showing their proper looks.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_080.jpg)
 
 And from there it's lather, rinse, and repeat for each material. Which is a little terrible thing to contemplate. Which is why we have a couple of tools to do it for us.
 
