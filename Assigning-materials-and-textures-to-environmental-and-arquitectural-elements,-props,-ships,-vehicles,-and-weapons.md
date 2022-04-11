@@ -153,7 +153,7 @@ Even if the major materials in static objects are typically Uber (I believe I've
 
 The thing is, there are lots of shaders like these (many of them are known from the time of SWTOR's public beta, as back then the shader code was present as readable text). Probably we won't go beyond the basic ones we have already, save for sharing any recipe that works decently and is easy to do, such as an EmissiveOnly glass.
 
-* Double Sided objects.
+### Double Sided objects.
 
 As mentioned before, Blender, by default, will treat single-sided objects as if they were double-sided, so, we'll see objects such as non-thick walls (say, the internal compartments of a player character ship) having an outer side, even if they aren't meant to.
 
@@ -170,3 +170,8 @@ Well, this is what we'd see by temporarily activating Backface Culling in their 
 You can find the Backface Culling switch in the Properties Editor > Material Properties tab > Settings section.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_110.png)
+
+
+### Weapons.
+
+Weapons are a bit of a special case. The handling of the materials is just as we've explained here. It's locating the objects what becomes complicated because some of them are determined in SWTOR's FX system. For that, we have a guide: [Locating weapons' assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets).
