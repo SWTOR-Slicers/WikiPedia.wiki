@@ -124,11 +124,11 @@ So far we have two. They mostly replicate the manual work we just went through, 
 * [**SWTOR Material Linker**](https://github.com/zedorcic08/swtor_mat_reader_addon): authored by Silver Ranger ([**zedorcic08**](https://github.com/zedorcic08)), this add-on offers a few distinct features:
   * It allows for having the .mat files and texturemaps involved outside the resources folder's organization, and inside our own arbitrary one. What this means is that, once we have collected both the `.mat` file and the texturemaps, we can move them somewhere else and get rid of the resources folder if it is filling just too much storage space. This add-on doesn't rely on filepaths: only in the filenames. By giving it a directory as a starting position in its preferences, it will scan its contents (nested subfolders included) until finding what it needs.
 
-  * This add-on applies our current Uber Shader, but as its development started before the creation of the .gr2 importer add-on and its SWTOR-like shaders, it offers too the possibility of creating materials solely based on Blender's Principled BSDF Shader. The results won't be identical to the game's looks, but they might still be of use to some.
+  * This add-on applies our current Uber Shader. It also offers the possibility of creating Uber-like materials solely based on Blender's Principled BSDF Shader. The results won't be identical to the game's looks, but they might still be of use to some.
 
   * It can work on selections of objects or on all the objects in the scene, including hidden ones.
 
-  Aside from the usage guide in the add-on's repository, there is this one created by fellow slicer Crunch that includes some screencaptures: [How to use the SWTOR Materials Reader](https://docs.google.com/document/d/1Sy7wc_jpN_Ill36OUCBFyi_MqQJHQxI2baplP3R4GkE/edit#heading=h.i5eu4nhe0zt0).
+  Aside from the usage guide in the add-on's repository, there is this one created by Crunch that includes some screencaptures: [How to use the SWTOR Materials Reader](https://docs.google.com/document/d/1Sy7wc_jpN_Ill36OUCBFyi_MqQJHQxI2baplP3R4GkE/edit#heading=h.i5eu4nhe0zt0).
 
 * [**ZeroGravitas' SWTOR Tools**](https://github.com/ZeroGravitasIndeed/zg_swtor_tools): "yep, that's me, you are probably wondering… 😛". This add-on is meant to group several disparate tools that I find useful to have around. One of them is an Uber materials processor.
 
@@ -140,11 +140,11 @@ So far we have two. They mostly replicate the manual work we just went through, 
 
 ### Non-Uber materials in static objects.
 
-Even if the major materials in static objects are typically Uber (I believe I've seen BioWare use a Creature material once, as it adds reflectivity maps), there are a few ones that we have no Shaders built for, yet:
+Even if the major materials in static objects are typically Uber (I believe I've seen BioWare use a Creature material in them at least once, as it adds reflectivity maps), there are a few ones that we have no Shaders built for, yet:
 
-* **`EmissiveOnly`**: several ships' cockpit windows are made of them, and are mostly transparent with a bit of tinted opacity in their edges and corners, using just a single Diffuse Map texture file. They are easy to simulate with a few shader nodes.
+* **`EmissiveOnly`**: several ships' cockpit windows are made out of them, and are mostly transparent with a bit of tinted opacity in their edges and corners, using just a single Diffuse Map texture file. They are easy to simulate with a few shader nodes.
 
-* **`AnimatedUV`**: those are used for animated screens and holos, using [texture atlases](https://en.wikipedia.org/wiki/Texture_atlas). Solving those involve either timeline animation, geometry nodes, or code, so, I don't think we'll have a generic solution soon unless someone decides to attack the problem.
+* **`AnimatedUV`**: those are used for animated screens and holos, using [texture atlases](https://en.wikipedia.org/wiki/Texture_atlas). Solving those would surely involve timeline animation or geometry nodes or code, so, I don't think we'll have a generic solution soon unless someone decides to attack the problem.
 
 * **`NoShadeTextFogged`**: I haven't the faintest idea of what it does, past what the name suggests.
 
@@ -156,9 +156,9 @@ The thing is, there are lots of shaders like these (many of them are known from 
 
 As mentioned before, Blender, by default, will treat single-sided objects as if they were double-sided, so, we'll see objects such as non-thick walls (say, the internal compartments of a player character ship) having an outer side, even if they aren't meant to.
 
-But there are cases in which it can be extremely useful to have Blender treat single-sided objects as such. For example, if we need to setup a scene inside a player spaceship, seeing things from outside her rooms is terribly difficult because the outer sides of them are being rendered in the viewport. By setting the material to cull their backfaces, we'll be able to see through ceilings but see the floor and move things inside very easily.
+But there are cases in which it can be extremely useful to have Blender treat single-sided objects as such. For example, if we need to setup a scene inside a player spaceship, seeing things from outside her rooms is terribly difficult because their outer sides are being rendered in the viewport. By setting the material to cull their backfaces, we'll be able to see through them in a most convenient way.
 
-For example, this is the Jedi corvette's interior, sans her outer hull. Trying to place characters and other stuff inside would require us to switch to Viewport Shading mode with X-rays toggled on, which wouldn't be that great to look at. That, or put the camera inside and try to move around without constantly pushing ourselves through some wall that blocks our view.
+For example, this is the Jedi corvette's interior, sans her outer hull. Trying to place characters and other stuff inside would require us to switch to Viewport Shading mode with X-rays toggled on, which wouldn't be that great to look at, or create a Booleaning object to open holes to peek through. That, or put the camera inside and try to move around without constantly pushing ourselves through some wall that blocks our view.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_090.jpg)
 
@@ -166,11 +166,11 @@ Well, this is what we'd see by temporarily activating Backface Culling in their 
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_100.jpg)
 
-You can find the Backface Culling switch in the Properties Editor > Material Properties tab > Settings section.
+You can find the `Backface Culling` switch in the `Properties Editor > Material Properties tab > Settings section`.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_110.png)
 
 
 ### Weapons.
 
-Weapons are a bit of a special case. The handling of the materials is just as we've explained here. It's locating the objects what becomes complicated because some of them are determined in SWTOR's FX system. For that, we have a guide: [Locating weapons' assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets).
+Weapons are a bit of a special case. The handling of the materials is just as we've explained here. It's locating the objects what becomes complicated because some of them are determined by SWTOR's FX system. For that we have a guide: [Locating weapons' assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Locating-weapons'-assets).
