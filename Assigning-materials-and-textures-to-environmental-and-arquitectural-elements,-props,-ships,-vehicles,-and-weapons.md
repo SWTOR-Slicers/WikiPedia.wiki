@@ -72,7 +72,7 @@ Now comes the truly vital part:
 
   (if for some reason we need a lower resolution version of the texturemap, we only have to put a `.tiny` before the extension, giving us `cop_arch_building_trims_01_d.tiny.dds`)
 
-  All that said, of course, we can simply do File Explorer searches for just the filename with its extension and forget about dealing with the folder paths. Save for a very few specific cases, most asset filenames plus extensions are unique.
+  If we are using the modern version of our Uber Shader, we'll only need to follow these filepaths inside Blender's file browser dialog windows. If we want to keep copies of these texturemap files aside can simply do File Explorer searches for just the filename with its extension and forget about dealing with the folder paths. Save for a very few specific cases, most asset filenames plus extensions are unique.
 
   So, that was the `DiffuseMap`. Exactly the same applies to:
 
@@ -139,4 +139,34 @@ So far we have two. They mostly replicate the manual work we just went through, 
 
 ## Hints & Tips:
 
-WIP
+### Non-Uber materials in static objects.
+
+Even if the major materials in static objects are typically Uber (I believe I've seen BioWare use a Creature material once, as it adds reflectivity maps), there are a few ones that we have no Shaders built for, yet:
+
+* **`EmissiveOnly`**: several ships' cockpit windows are made of them, and are mostly transparent with a bit of tinted opacity in their edges and corners, using just a single Diffuse Map texture file. They are easy to simulate with a few shader nodes.
+
+* **`AnimatedUV`**: those are used for animated screens and holos, using [texture atlases](https://en.wikipedia.org/wiki/Texture_atlas). Solving those involve either timeline animation, geometry nodes, or code, so, I don't think we'll have a generic solution soon unless someone decides to attack the problem.
+
+* **`NoShadeTextFogged`**: I haven't the faintest idea of what it does, past what the name suggests.
+
+* Etc.
+
+The thing is, there are lots of shaders like these (many of them are known from the time of SWTOR's public beta, as back then the shader code was present as readable text). Probably we won't go beyond the basic ones we have already, save for sharing any recipe that works decently and is easy to do, such as an EmissiveOnly glass.
+
+* Double Sided objects.
+
+As mentioned before, Blender, by default, will treat single-sided objects as if they were double-sided, so, we'll see objects such as non-thick walls (say, the internal compartments of a player character ship) having an outer side, even if they aren't meant to.
+
+But there are cases in which it can be extremely useful to have Blender treat single-sided objects as such. For example, if we need to setup a scene inside a player spaceship, seeing things from outside her rooms is terribly difficult because the outer sides of them are being rendered in the viewport. By setting the material to cull their backfaces, we'll be able to see through ceilings but see the floor and move things inside very easily.
+
+For example, this is the Jedi corvette's interior, sans her outer hull. Trying to place characters and other stuff inside would require us to switch to Viewport Shading mode with X-rays toggled on, which wouldn't be that great to look at. That, or put the camera inside and try to move around without constantly pushing ourselves through some wall that blocks our view.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_090.jpg)
+
+Well, this is what we'd see by temporarily activating Backface Culling in their materials. Everything single-sided in nature, when showing their back at us, would become invisible, letting us see through where it counts.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_100.jpg)
+
+You can find the Backface Culling switch in the Properties Editor > Material Properties tab > Settings section.
+
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_110.png)
