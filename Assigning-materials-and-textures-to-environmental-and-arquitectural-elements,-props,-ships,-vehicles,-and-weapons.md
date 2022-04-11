@@ -1,6 +1,6 @@
-In this guide we'll show you how to find the materials and texturemaps of SWTOR's environmental models such as mountains, buildings, ships, vehicles, etc, and their interiors, their furniture and other props, and weapons, too. They are stored in our game assets extraction's `resources\art\static` folder.
+In this guide we'll show you how to find the materials and texturemaps of SWTOR models such as mountains, buildings, ships, vehicles, etc, and their interiors, their furniture and other props, and weapons, too (even if the latter are a bit of a special case deserving its own guide). They are all stored in our game assets extraction's `resources\art\static` folder.
 
-Those models are characterized by their use of the simplest SWTOR material type, named Uber. Uber only needs three types of texturemap files and a few settings, whose data can very easily be found amoung our assets extraction files and read with any text editor.
+Those models are characterized by their use of the simplest SWTOR material type, named Uber. Uber only needs three types of texturemap files and a few settings, whose data can very easily be found among our assets extraction files and read with any text editor.
 
 Which makes it the easiest to automate, by the way: we have a couple of add-ons that are able to do that at the click of a button. Still, we'll show you how the process works, because that can help you understand SWTOR's ways, solve any unexpected trouble, and even encourage you to try building your own tools.
 
