@@ -8,7 +8,7 @@ Which makes it the easiest to automate, by the way: we have a couple of add-ons 
 
 The short version of it is:
 
-1. When you import a SWTOR .gr2 object into Blender, it comes with one or several materials, as in groups of polygons in the object that are assigned a material name. Blender fills those materials with a default Principled BSDF Shader, useless to us.
+1. When you import a SWTOR .gr2 object into Blender, it comes with one or several empty materials, as in just groups of polygons in the object that are assigned a material name. Blender fills those materials with a default Principled BSDF Shader, useless to us.
 
 2. Those materials' names happen to match the names of the `.mat` files stored in `resources\art\shaders\materials`. `.mat` files are human-readable `.xml`-type files that one can open with any text editor such as Notepad, where one can find:
     * The type of shader they use: almost always "Uber" for static objects.
