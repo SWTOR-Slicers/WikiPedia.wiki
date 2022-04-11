@@ -37,23 +37,23 @@ Let's go for the "cop_arch_building_trims_01" one. The quickest way to do it is 
 
 Let's open the .mat file with, say, Notepad. This is what we see: a series of opening and closing tags indicating the types of information they enclose, and the information as such. Let's check the most important ones.
 
-### What does it mean:
+### What does it all mean:
 
-* `Derived` refers to the type of material it is and, so, which Shader to apply. As expected, it is an Uber material and shader. That said, it's not unusual to find in static objects some other materials, such as "EmissiveOnly" for glass-like bits, `AnimatedUV` for animated screens, etc. We'll see about them later on.
+* **`Derived`** refers to the type of material it is and, so, which Shader to apply. As expected, it is an Uber material and shader. That said, it's not unusual to find in static objects some other materials, such as "EmissiveOnly" for glass-like bits, `AnimatedUV` for animated screens, etc. We'll see about them later on.
 
-* `AlphaMode` refers to how the Uber shader should deal with the transparency channel it will find in one of the texturemaps.
+* **`AlphaMode`** refers to how the Uber shader should deal with the transparency channel it will find in one of the texturemaps.
   * `None` means that it must disregard that information completely. 
   * `Test` means that it should do a simplistic check for whether the greyscale values in the transparency channel are above or below a threshold (typically of 0.5 grey) and interpret that value as fully transparent or fully opaque.
   * `Blend`, which behaves like the traditional alpha channel of apps such as Photoshop, allowing for semitransparency.
   * There are other values, such as `EmissiveOnly`, `Full`… As we don't have Blender shaders for those types, we'll have to improvise based on Blender's shader building blocks and what the object's looks in the game suggests.
 
-* `AlphaTestValue` is the threshold used when meeting an `AlphaMode` of type `Test`. Yes, we can see that, despite this material being of type 'None', `AlphaTestValue` shows 0.5. That's just because it's the game's overall default value: in this particular case, we can disregard it.
+* **`AlphaTestValue`** is the threshold used when meeting an `AlphaMode` of type `Test`. Yes, we can see that, despite this material being of type 'None', `AlphaTestValue` shows 0.5. That's just because it's the game's overall default value: in this particular case, we can disregard it.
 
-* `IsTwoSided` refers to the object's polygons being visible from both sides or only one. We don't need to care for this, as Blender, by default, will show their surface and texture from both sides. But knowing about this is interesting, because it can become very useful while creating complex scenes with this kind of objects.
+* **`IsTwoSided`** refers to the object's polygons being visible from both sides or only one. We don't need to care for this, as Blender, by default, will show their surface and texture from both sides. But knowing about this is interesting, because it can become very useful while creating complex scenes with this kind of objects.
 
 Now comes the truly vital part:
 
-* `DiffuseMap`: the diffuse color texture map. This is the first of the material's texturemaps and, as we can see, it's followed by a filepath:
+* **`DiffuseMap`**: the diffuse color texture map. This is the first of the material's texturemaps and, as we can see, it's followed by a filepath:
 
   `\art\static\area\cop_copero\arch\texture\cop_arch_building_trims_01_d`
 
@@ -68,16 +68,42 @@ Now comes the truly vital part:
 
   All that said, of course, we can simply do File Explorer searches for just the filename with its extension and forget about dealing with the folder paths. Save for a very few specific cases, most asset filenames plus extensions are unique.
 
-So, that was the `DiffuseMap`. Exactly the same applies to:
+  So, that was the `DiffuseMap`. Exactly the same applies to:
 
-* `RotationMap1`: a file packed with normal map channels plus opacity map and emissiveness map channels. In this case, the file is:
+* **`RotationMap1`**: a file packed with normal map channels plus opacity map and emissiveness map channels. In this case, the file is:
 
-  `cop_arch_building_trims_01_n.dds`
+  `resources\art\static\area\cop_copero\arch\texture\cop_arch_building_trims_01_n.dds`
 
-* `GlossMap`: a specular color map and a shininess map.
+* **`GlossMap`**: a specular color map and a shininess map.
 
-  `cop_arch_building_trims_01_s.dds`
+  `resources\art\static\area\cop_copero\arch\texture\cop_arch_building_trims_01_s.dds`
 
 If you want to know more about these types of texturemaps (they don't behave the way a 3D artist expects but the way a game artist would), there's a gross description here: [A look at SWTOR's 3D materials and their texture files](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files).
 
 The rest of the data in the `.mat` file we largely ignore, either because our SWTOR shaders for Blender don't use them or because they have to do with game asset-type practices that don't make much sense in a fully fledged 3D content creation app such as Blender. So, in general, you can disregard them all.
+
+### Applying the information to the material:
+
+With his data, we can proceed to turn the material into a SWTOR Uber-type one!
+
+1. Back to Blender, we start by selecting and deleting the Principled BSDF Shader (we keep the Material Output, though).
+
+2. Assuming we are working with the latest version of the .gr2 importer add-on, we add an Uber Shader by either pressing shift-a or using the `add` menu, and link it to the Material Output node.
+
+3. Then we use the data we gathered from the .mat file to set the Uber Shader's options.
+
+   As we see, the Derived menu option is already set to `Uber` (the Shader can be set to other material types, but it would be very rare to ever need to).
+
+   The Shader's default Alpha Mode is `None`, so, it matches what we need. If it was set to 'Test', an Alpha Test Value would appear, defaulting to 0.5.
+
+  As for the texturemaps, by clicking on the folder icon we'll be able to select the files that go into each category.
+
+Once we are done, we have the areas of the object covered by this material already showing their proper looks.
+
+And from there it's lather, rinse, and repeat for each material. Which is a little terrible thing to contemplate. Which is why we have a couple of tools to do it for us.
+
+Tools of the trade:
+
+So far we have two:
+
+* 
