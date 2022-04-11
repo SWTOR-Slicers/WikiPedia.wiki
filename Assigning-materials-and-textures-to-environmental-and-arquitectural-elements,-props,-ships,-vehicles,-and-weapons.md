@@ -21,7 +21,7 @@ The short version of it is:
 
 Let's try an example.
 
-### Finding the materials' names in an imported static object:
+## Finding the materials' names in an imported static object:
 
 This is a section of a Copero building, stored in `resources/art/static/area/cop_copero/arch` as a file named `cop_arch_building_01.gr2`. Once imported through any of our .gr2 importer add-ons, we can see that it is composed of two meshes, one with four materials assigned to it, and the other one with a single one. Each one of those materials covers a non-overlapping set of polygons in the mesh they belong to.
 
@@ -118,7 +118,7 @@ Once we are done, we get the areas of the object covered by this material alread
 
 And from there it's lather, rinse, and repeat for each material. Which is a little terrible thing to contemplate. Which is why we have a couple of tools to do it for us.
 
-### Tools of the trade:
+## Tools of the trade:
 
 So far we have two. They mostly replicate the manual work we just went through, and both of them can work with the most recent version of our shaders and the legacy ones, but there are a couple of differences making each of them suitable to different styles of organization and work.
 
@@ -131,6 +131,12 @@ So far we have two. They mostly replicate the manual work we just went through, 
 
   Aside from the usage guide in the add-on's repository, there is this one created by fellow slicer Crunch: [How to use the SWTOR Materials Reader](https://docs.google.com/document/d/1Sy7wc_jpN_Ill36OUCBFyi_MqQJHQxI2baplP3R4GkE/edit#heading=h.i5eu4nhe0zt0).
 
-* ZeroGravitas' SWTOR Tools: "yep, that's me, you are probably wondering… 😛". This add-on is meant to provide a set of disparate tools that will grow within time. One of its current tools is an Uber materials processor.
+* [**ZeroGravitas' SWTOR Tools**](https://github.com/ZeroGravitasIndeed/zg_swtor_tools): "yep, that's me, you are probably wondering… 😛". This add-on is meant to group several disparate tools that I find useful to have. One of them is an Uber materials processor.
 
   * Its main feature is that it's meant to work within the confines of a resources folder, and so, it takes advantage of knowing its structure and using the .mat file's filepath information to get any needed asset directly, without the need to traverse folders and subfolders. That makes it very quick.
+
+  * Other than that, it adds some conveniences, such as a provisional Principled Shader-based glass-like material for the bits of static objects that contain non-Uber materials meant to look like glass; or the ability to collect collision objects so that they are easy to find and delete.
+
+## Hints & Tips:
+
+WIP
