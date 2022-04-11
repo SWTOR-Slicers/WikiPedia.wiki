@@ -96,22 +96,25 @@ With his data, we can proceed to turn the material into a SWTOR Uber-type one!
 
    The Shader's default Alpha Mode is `None`, so, it matches what we need. If it was set to 'Test', an Alpha Test Value would appear, defaulting to 0.5.
 
-  As for the texturemaps, by clicking on the folder icon we'll be able to select the files that go into each category.
+   As for the texturemaps, by clicking on the folder icon we'll be able to select the files that go into each category.
 
 Once we are done, we have the areas of the object covered by this material already showing their proper looks.
 
 And from there it's lather, rinse, and repeat for each material. Which is a little terrible thing to contemplate. Which is why we have a couple of tools to do it for us.
 
-Tools of the trade:
+### Tools of the trade:
 
-So far we have two. They mostly replicate the manual work we just went through, but there are a couple of differences making each of them suitable to different styles of organization and work.
+So far we have two. They mostly replicate the manual work we just went through, and both of them can work with the most recent version of our shaders and the legacy ones, but there are a couple of differences making each of them suitable to different styles of organization and work.
 
 * [**SWTOR Material Linker**](https://github.com/zedorcic08/swtor_mat_reader_addon): authored by Silver Ranger ([**zedorcic08**](https://github.com/zedorcic08)), this add-on offers a few distinct features:
   * It allows for having the .mat files and texturemaps involved outside the resources folder's organization, and inside our own arbitrary one. What this means is that, once we have collected both the .mat file and the texturemaps, we can move them somewhere else and get rid of the resources folder if it is filling just too much storage space. This add-on doesn't rely on filepaths: only in the filenames. By giving it a starting position in its preferences, it will scan its contents (nested subfolders included) until finding what we need.
 
-  * As it was born before the existence of the .gr2 importer add-on and its SWTOR-like shaders, it offers a legacy mode of sorts based on Blender's Principled BSDF Shader. The results won't be identical to the game's look, but it might be of interest, yet.
+  * As it was born before the existence of the .gr2 importer add-on and its SWTOR-like shaders, it still offers a version based entirely on Blender's Principled BSDF Shader. The results won't be identical to the game's look, but it might still be of interest.
 
   * It can work on selections of objects or on all the objects in the scene, including hidden ones.
 
   Aside from the usage guide in the add-on's repository, there is this one created by fellow slicer Crunch: [How to use the SWTOR Materials Reader](https://docs.google.com/document/d/1Sy7wc_jpN_Ill36OUCBFyi_MqQJHQxI2baplP3R4GkE/edit#heading=h.i5eu4nhe0zt0).
 
+* ZeroGravitas' SWTOR Tools: "yep, that's me, you are probably wondering… 😛". This add-on is meant to provide a set of disparate tools that will grow within time. One of its current tools is an Uber materials processor.
+
+  * Its main feature is that it's meant to work within the confines of a resources folder, and so, it takes advantage of knowing its structure and using the .mat file's filepath information to get any needed asset directly, without the need to traverse folders and subfolders. That makes it very quick.
