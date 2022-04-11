@@ -93,7 +93,7 @@ With his data, we can proceed to turn the material into a SWTOR Uber-type one!
 
 1. Back to Blender, we start by selecting and deleting the Principled BSDF Shader (we keep the Material Output, though).
 
-2. Assuming we are working with the latest version of the .gr2 importer add-on, we add an Uber Shader by either pressing shift-a or using the `add` menu, and link it to the Material Output node.
+2. In this example we are working with the latest version of the .gr2 importer add-on, so, we add an Uber Shader by either pressing shift-a or using the `add` menu, and link it to the Material Output node.
 
   ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_050.png)
 
