@@ -1,6 +1,18 @@
-As per SWTOR's parlance, we have "dynamic" models, that is, models animated by the game's bone system. Those include all characters and creatures.
+In this guide we'll show you how to find the materials and texturemaps of SWTOR's environmental models such as mountains, buildings, ships, vehicles, etc, and their interiors, their furniture and other props, and weapons, too. They are stored in `resources\art\static` folder.
 
-The we have "static" models, where animation, if any at all, is mostly a matter of translations, rotations and scaling (although some exceptions occur here and there). Most everything in the game having to do with environments (mountains, buildings, ships, vehicles, their interiors, furniture and other props, and weapons, too) are "static" elementss
+Those models are characterized by their use of the simplest SWTOR material type, named Uber. Uber only needs three types of texturemap files and a few settings, whose data can very easily be found among the assets extraction files and read with any text editor.
 
-(Strictly speaking, we have the models handled by SWTOR's FX system, such as lightsaber blades, blaster fire, some particle system elements… and oftentimes little things that seem more practical to have this system handle it, such as some small animations in some weapons: rotary cannons, extending and collapsing blades…).
+Which makes it the easiest to automate: we have a couple of add-ons that are able to do that at the click of a button. Still, we'll show you how the process works, because that can help you understand SWTOR's ways and even encourage you to try building your own tools.
 
+The short version of it is:
+
+* When you import a SWTOR .gr2 object into Blender, it comes with one or several materials, as in groups of polygons in the object that are assigned a material name. Blender fills those materials with a default Principled BSDF Shader, useless to us.
+
+* Those materials' names happen to match the names of the .mat files stored in `resources\art\shaders\materials`. The .mat files are human-readable .xml-type files that one can open with any editor such as as  where one can find:
+  * The type of shader they use: almost always "Uber" for static objects.
+  * Some very basic material attributes such as type of transparency if any, double-sidedness, etc.
+  * And, most importantly, which texturemaps to use and their filepaths relative to `resources\art\`.
+
+* Knowing that data, one can delete Blender's default Principled Shader from the materials, add one of our SWTOR .gr2 importer add-ons' Uber Shader, apply the texturemaps, and done!
+
+  …Or use any of the Uber processing add-ons we have, because manually solving all of a player character's spaceship's hundredsome materials is mindnumbing stuff (we have some unsung heroes in the Slicers server regarding that).
