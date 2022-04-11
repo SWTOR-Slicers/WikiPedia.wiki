@@ -25,7 +25,7 @@ The first part of this guide is more informational than practical, if you want t
 * You have a Full and up-to-date Extract of SWTOR from the GUI Slicer tool.
 * You're already familiar with importing GR2 files and Blender's coordinate system.
 * You're familiar with the basics of parenting objects to skeletons/other objects.
-* You're capable of applying Shaders and Textures to objects in Blender.
+* [You're capable of applying Shaders and Textures to objects in Blender.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-arquitectural-elements,-furniture,-props,-ships,-vehicles-and-weapons)
 
 ***
 # Objects, Assemblies, and You (Informational)
