@@ -8,7 +8,7 @@ The short version of it is:
 
 * When you import a SWTOR .gr2 object into Blender, it comes with one or several materials, as in groups of polygons in the object that are assigned a material name. Blender fills those materials with a default Principled BSDF Shader, useless to us.
 
-* Those materials' names happen to match the names of the .mat files stored in `resources\art\shaders\materials`. The .mat files are human-readable .xml-type files that one can open with any editor such as as  where one can find:
+* Those materials' names happen to match the names of the .mat files stored in `resources\art\shaders\materials`. The .mat files are human-readable .xml-type files that one can open with any text editor such as Notepad, where one can find:
   * The type of shader they use: almost always "Uber" for static objects.
   * Some very basic material attributes such as type of transparency if any, double-sidedness, etc.
   * And, most importantly, which texturemaps to use and their filepaths relative to `resources\art\`.
