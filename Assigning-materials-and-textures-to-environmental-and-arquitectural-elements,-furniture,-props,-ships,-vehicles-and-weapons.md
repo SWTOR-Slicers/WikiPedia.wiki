@@ -47,15 +47,15 @@ Let's open the `.mat` file with, say, Notepad. This is what we see: a series of 
 
 * **`Derived`** refers to the type of material it is and, so, which Shader to apply. As expected, it is an Uber material and shader. That said, it's not unusual to find in static objects some other materials, such as "EmissiveOnly" for glass-like bits, `AnimatedUV` for animated screens, etc. We'll see about them later on.
 
-* **`AlphaMode`** refers to how the Uber shader should deal with the transparency channel it will find in one of the texturemaps.
+* **`AlphaMode`** refers to how the Uber shader should deal with the opacity channel it will find in one of the texturemaps.
   * `None` means that it must disregard that information completely. 
-  * `Test` means that it should do a simplistic check for whether the greyscale values in the transparency channel are above or below a threshold (typically of 0.5 grey) and interpret that value as fully transparent or fully opaque.
-  * `Blend`, which behaves like the traditional alpha channel of apps such as Photoshop, allowing for semitransparency.
+  * `Test` means that it should do a simplistic check for whether the greyscale values in the opacity channel are above or below a threshold (typically of 0.5 grey) and interpret that value as fully transparent or fully opaque.
+  * `Blend`, which behaves like the traditional alpha channel in apps such as Photoshop, allowing for semitransparency.
   * There are other values, such as `EmissiveOnly`, `Full`… As we don't have Blender shaders for those types, we'll have to improvise based on Blender's shader building blocks and what the object's looks in the game suggests.
 
 * **`AlphaTestValue`** is the threshold used when meeting an `AlphaMode` of type `Test`. Yes, we can see that, despite this material being of type 'None', `AlphaTestValue` shows 0.5. That's just because it's the game's overall default value: in this particular case, we can disregard it.
 
-* **`IsTwoSided`** refers to the object's polygons being visible from both sides or only one. We don't need to care for this, as Blender, by default, will show their surface and texture from both sides. But knowing about this is interesting, because it can become very useful while creating complex scenes with this kind of objects.
+* **`IsTwoSided`** refers to the object's polygons being visible from both sides or only one. We don't need to care for this, as Blender, by default, will show their surface and texture from both sides. But knowing about this is interesting, because it can become very useful when setting up complex scenes _inside_ this kind of objects.
 
 Now comes the truly vital part:
 
@@ -66,13 +66,12 @@ Now comes the truly vital part:
   These paths in .mat files are incomplete, in the sense that they lack two things:
   * A `resources` preceding it.
   * A `.dds` image file format extension.
+
   So, the path is:
 
   `resources\art\static\area\cop_copero\arch\texture\cop_arch_building_trims_01_d.dds`
 
-  (if for some reason we need a lower resolution version of the texturemap, we only have to put a `.tiny` before the extension, giving us `cop_arch_building_trims_01_d.tiny.dds`)
-
-  If we are using the modern version of our Uber Shader, we'll only need to follow these filepaths inside Blender's file browser dialog windows. If we want to keep copies of these texturemap files aside can simply do File Explorer searches for just the filename with its extension and forget about dealing with the folder paths. Save for a very few specific cases, most asset filenames plus extensions are unique.
+  (if for some reason we need a lower resolution version of the texturemap, we only have to put a `.tiny` before the extension, giving us `cop_arch_building_trims_01_d.tiny.dds`. The `.tiny.` variants are usually applied to low poly versions of the game's objects)
 
   So, that was the `DiffuseMap`. Exactly the same applies to:
 
@@ -84,9 +83,9 @@ Now comes the truly vital part:
 
   `resources\art\static\area\cop_copero\arch\texture\cop_arch_building_trims_01_s.dds`
 
-If you want to know more about these types of texturemaps (they don't behave the way a 3D artist expects but the way a game artist would), there's a gross description here: [A look at SWTOR's 3D materials and their texture files](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files).
+If you want to know more about these types of texturemaps (they don't behave the way a 3D artist expects but the way a game artist would), there's a rough description here: [A look at SWTOR's 3D materials and their texture files](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files).
 
-The rest of the data in the `.mat` file we largely ignore, either because our SWTOR shaders for Blender don't use them or because they have to do with game asset-type practices that don't make much sense in a fully fledged 3D content creation app such as Blender. So, in general, you can disregard them all.
+As for the rest of the data in the `.mat` file, we largely ignore it, either because our SWTOR shaders for Blender don't use it or because it has to do with game asset-type practices that don't make much sense in a fully fledged 3D content creation app such as Blender.
 
 ### Applying the information to the material:
 
