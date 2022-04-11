@@ -39,9 +39,13 @@ Let's open the .mat file with, say, Notepad. This is what we see: a series of op
 
 ### What does it mean:
 
-* `Derived` refers to the type of material it is and, so, which Shader to apply. As expected, it is an Uber material and shader. That said, it's not unusual to find in static objects some other materials, such as "EmissiveOnly" for glass-like bits. We'll see about them later on.
+* `Derived` refers to the type of material it is and, so, which Shader to apply. As expected, it is an Uber material and shader. That said, it's not unusual to find in static objects some other materials, such as "EmissiveOnly" for glass-like bits, `AnimatedUV` for animated screens, etc. We'll see about them later on.
 
-* 'AlphaMode' refers to how the Uber shader should deal with the transparency channel it will find in one of the texturemaps. `None` means that it must disregard that information completely. Other values are `Test`, which means that it should do a simplistic check for whether the greyscale values in the transparency channel are above or below a threshold (typically of 0.5 grey) and interpret that value as fully transparent or fully opaque; and `Blend`, which behaves like the traditional alpha channel of apps such as Photoshop, allowing for semitransparency.
+* `AlphaMode` refers to how the Uber shader should deal with the transparency channel it will find in one of the texturemaps.
+  * `None` means that it must disregard that information completely. 
+  * `Test` means that it should do a simplistic check for whether the greyscale values in the transparency channel are above or below a threshold (typically of 0.5 grey) and interpret that value as fully transparent or fully opaque.
+  * `Blend`, which behaves like the traditional alpha channel of apps such as Photoshop, allowing for semitransparency.
+  * There are other values, such as `EmissiveOnly`, `Full`… As we don't have Blender shaders for those types, we'll have to improvise based on Blender's shader building blocks and what the object's looks in the game suggests.
 
 * `AlphaTestValue` is the threshold used when meeting an `AlphaMode` of type `Test`. Yes, we can see that, despite this material being of type 'None', `AlphaTestValue` shows 0.5. That's just because it's the game's overall default value: in this particular case, we can disregard it.
 
@@ -49,6 +53,25 @@ Let's open the .mat file with, say, Notepad. This is what we see: a series of op
 
 Now comes the truly vital part:
 
-* `DiffuseMap`: this is the first of the material's texturemaps and, as we can see, it's followed by a filepath! A little caveat: the path is incomplete, in the sense that it lacks two things:
-  * A `resources\` preceding it.
-  * A `.dds` extension.
+* `DiffuseMap`: the diffuse color texture map. This is the first of the material's texturemaps and, as we can see, it's followed by a filepath:
+
+  `\art\static\area\cop_copero\arch\texture\cop_arch_building_trims_01_d`
+
+  These paths in .mat files are incomplete, in the sense that they lack two things:
+  * A `resources` preceding it.
+  * A `.dds` image file format extension.
+  So, the path is:
+
+  `resources\art\static\area\cop_copero\arch\texture\cop_arch_building_trims_01_d.dds`
+
+  (if for some reason we need a lower resolution version of the texturemap, we only have to put a `.tiny` before the extension, giving us `cop_arch_building_trims_01_d.tiny.dds`)
+
+  All that said, of course, we can simply do File Explorer searches for just the filename with its extension and forget about dealing with the folder paths. Save for a very few specific cases, most asset filenames plus extensions are unique.
+
+So, that was the `DiffuseMap`. Exactly the same applies to:
+
+* `RotationMap1`: a file packed with normal map channels plus opacity map and emissiveness map channels.
+
+* `GlossMap`: a specular color map and a shininess map.
+
+If you want to know more about these texturemaps (they don't behave the way a 3D artist expects but as a game artist would), there's a gross description here: [A look at SWTOR's 3D materials and their texture files](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
