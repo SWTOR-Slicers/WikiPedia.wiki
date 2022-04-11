@@ -29,7 +29,7 @@ If we check the materials in the Shader editor, we'll notice that Blender, by de
 
 ### Locating the materials' information:
 
-Let's go for the "cop_arch_building_trims_01" one. The quickest way to do it is through Windows' File Explorer's instant Search. We just copy the material's name in Blender, from any of the fields in which it appears, then paste it in the search field, add to the name the `.mat` extension (as there might be other files sharing the name, such as texturemaps, which _not always are_ the ones belonging to this material), and there it is!
+Let's go for the "cop_arch_building_trims_01" one. The quickest way to do it is through Windows' File Explorer's instant Search. We just copy the material's name in Blender, from any of the fields in which it appears (the materials, then paste it in the search field, add to the name the `.mat` extension (as there might be other files sharing the name, such as texturemaps, which _not always are_ the ones belonging to this material), and there it is!
 
 
 
@@ -104,6 +104,14 @@ And from there it's lather, rinse, and repeat for each material. Which is a litt
 
 Tools of the trade:
 
-So far we have two:
+So far we have two. They mostly replicate the manual work we just went through, but there are a couple of differences making each of them suitable to different styles of organization and work.
 
-* 
+* [**SWTOR Material Linker**](https://github.com/zedorcic08/swtor_mat_reader_addon): authored by Silver Ranger ([**zedorcic08**](https://github.com/zedorcic08)), this add-on offers a few distinct features:
+  * It allows for having the .mat files and texturemaps involved outside the resources folder's organization, and inside our own arbitrary one. What this means is that, once we have collected both the .mat file and the texturemaps, we can move them somewhere else and get rid of the resources folder if it is filling just too much storage space. This add-on doesn't rely on filepaths: only in the filenames. By giving it a starting position in its preferences, it will scan its contents (nested subfolders included) until finding what we need.
+
+  * As it was born before the existence of the .gr2 importer add-on and its SWTOR-like shaders, it offers a legacy mode of sorts based on Blender's Principled BSDF Shader. The results won't be identical to the game's look, but it might be of interest, yet.
+
+  * It can work on selections of objects or on all the objects in the scene, including hidden ones.
+
+  Aside from the usage guide in the add-on's repository, there is this one created by fellow slicer Crunch: [How to use the SWTOR Materials Reader](https://docs.google.com/document/d/1Sy7wc_jpN_Ill36OUCBFyi_MqQJHQxI2baplP3R4GkE/edit#heading=h.i5eu4nhe0zt0).
+
