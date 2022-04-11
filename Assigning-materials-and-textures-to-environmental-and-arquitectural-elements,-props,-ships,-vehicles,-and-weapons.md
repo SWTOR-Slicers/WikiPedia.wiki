@@ -27,6 +27,8 @@ This is a section of a Copero building, stored in `resources/art/static/area/cop
 
 If we check the materials in the Shader editor, we'll notice that Blender, by default, has filled them with a generic Principled BSDF Shader and Material Output Node. That's useless to us, but the names of the materials are very much useful: we are going to search for those names in the assets extraction folder where SWTOR stores their descriptions, in `resources\art\shaders\materials`.
 
+### Locating the materials' information:
+
 Let's go for the "cop_arch_building_trims_01" one. The quickest way to do it is through Windows' File Explorer's instant Search. We just copy the material's name in Blender, from any of the fields in which it appears, then paste it in the search field, add to the name the `.mat` extension (as there might be other files sharing the name, such as texturemaps, which _not always are_ the ones belonging to this material), and there it is!
 
 
@@ -35,3 +37,18 @@ Let's go for the "cop_arch_building_trims_01" one. The quickest way to do it is 
 
 Let's open the .mat file with, say, Notepad. This is what we see: a series of opening and closing tags indicating the types of information they enclose, and the information as such. Let's check the most important ones.
 
+### What does it mean:
+
+* `Derived` refers to the type of material it is and, so, which Shader to apply. As expected, it is an Uber material and shader. That said, it's not unusual to find in static objects some other materials, such as "EmissiveOnly" for glass-like bits. We'll see about them later on.
+
+* 'AlphaMode' refers to how the Uber shader should deal with the transparency channel it will find in one of the texturemaps. `None` means that it must disregard that information completely. Other values are `Test`, which means that it should do a simplistic check for whether the greyscale values in the transparency channel are above or below a threshold (typically of 0.5 grey) and interpret that value as fully transparent or fully opaque; and `Blend`, which behaves like the traditional alpha channel of apps such as Photoshop, allowing for semitransparency.
+
+* `AlphaTestValue` is the threshold used when meeting an `AlphaMode` of type `Test`. Yes, we can see that, despite this material being of type 'None', `AlphaTestValue` shows 0.5. That's just because it's the game's overall default value: in this particular case, we can disregard it.
+
+* `IsTwoSided` refers to the object's polygons being visible from both sides or only one. We don't need to care for this, as Blender, by default, will show their surface and texture from both sides. But knowing about this is interesting, because it can become very useful while creating complex scenes with this kind of objects.
+
+Now comes the truly vital part:
+
+* `DiffuseMap`: this is the first of the material's texturemaps and, as we can see, it's followed by a filepath! A little caveat: the path is incomplete, in the sense that it lacks two things:
+  * A `resources\` preceding it.
+  * A `.dds` extension.
