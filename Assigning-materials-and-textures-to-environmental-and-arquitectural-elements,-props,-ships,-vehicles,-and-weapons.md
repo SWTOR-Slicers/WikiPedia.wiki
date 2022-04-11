@@ -70,8 +70,14 @@ Now comes the truly vital part:
 
 So, that was the `DiffuseMap`. Exactly the same applies to:
 
-* `RotationMap1`: a file packed with normal map channels plus opacity map and emissiveness map channels.
+* `RotationMap1`: a file packed with normal map channels plus opacity map and emissiveness map channels. In this case, the file is:
+
+  `cop_arch_building_trims_01_n.dds`
 
 * `GlossMap`: a specular color map and a shininess map.
 
-If you want to know more about these texturemaps (they don't behave the way a 3D artist expects but as a game artist would), there's a gross description here: [A look at SWTOR's 3D materials and their texture files](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
+  `cop_arch_building_trims_01_s.dds`
+
+If you want to know more about these types of texturemaps (they don't behave the way a 3D artist expects but the way a game artist would), there's a gross description here: [A look at SWTOR's 3D materials and their texture files](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files).
+
+The rest of the data in the `.mat` file we largely ignore, either because our SWTOR shaders for Blender don't use them or because they have to do with game asset-type practices that don't make much sense in a fully fledged 3D content creation app such as Blender. So, in general, you can disregard them all.
