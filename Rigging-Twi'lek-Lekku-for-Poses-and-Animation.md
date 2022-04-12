@@ -41,5 +41,7 @@ As general information: Poses can be found under `\resources\anim\humanoid\`, an
 
 On load, your character should do a 180, and end up with the most impressive pair of lekku eyebrows you've ever seen. You should also now be in Blender's pose mode editor. Swap back to `Object Mode`, and reset the Skeleton by changing to the `Object Data Properties` Tab and then clicking `Rest Position`. If this doesn't appear, make sure you have the skeleton selected. When the character is in Rest Position, they should be in the default T-Pose position.
 
+If your Twi'lek didn't end up with Lekku Eyebrows, make sure your body is correctly parented with the armature deform and that you have the skeleton selected and then try importing the pose again.
+
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_012.png"><br></p>
 
