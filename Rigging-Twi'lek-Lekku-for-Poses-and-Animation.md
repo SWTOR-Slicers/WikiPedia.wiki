@@ -29,5 +29,9 @@ Import your character into Blender as well as an appropriate GR2 Skeleton for sa
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_011.png"><br></p>
 
+The next step is also a fairly simple one; we're going to import a pose (.jba) file to completely break our poor Twi'lek's lekku. Its important to do this now so whilst we're working on our character and improving the default SWTOR Skeleton we can toggle between posed and T-Posed mode to check our progress.
 
+Poses can be found under `\resources\anim\humanoid\`, and as Major Anri is body type `BFN` you need to go into the `bfnnew` folder. The pose I'll be using for this tutorial is `em_salute_1.jba`, but you should be fine using any pose you like as long as it doesn't import with giant-body syndrome. When importing a pose make sure the skeleton is selected, then go to `File > Import > SW:TOR (.jba)`. navigate to the directory mentioned earlier in this paragraph, and import your pose (`em_salute_1.jba`). On load, your character should do a 180, and end up with the most impressive pair of lekku eyebrows you've ever seen. You should also now be in Blender's pose mode editor. Swap back to `Object Mode`, and reset the Skeleton by changing to the `Object Data Properties` Tab and then clicking `Rest Position`. If this doesn't appear, make sure you have the skeleton selected.
+
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_012.png"><br></p>
 
