@@ -45,3 +45,8 @@ If your Twi'lek didn't end up with Lekku Eyebrows, make sure your body is correc
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_012.png"><br></p>
 
+Congratulations, you're now ready to begin updating the default SWTOR Skeleton to be Twi'lek compliant as well.
+
+***
+# Lazy Lekku (Tutorial)
+Lazy Lekku is what I'd consider to be the quick, dirty, and general purpose method for rigging Lekku. This skeleton can be saved and imported to be used across all Twi'lek of the same body type, and requires minimal work after initial set up.
