@@ -22,7 +22,7 @@ This guide will focus on various methods of rigging Twi'lek Lekku in Blender. Th
 * You're familiar with the basics of parenting objects to skeletons/other objects.
 
 ***
-# Basic Setup (Informational)
+# Basic Setup and Posing Your Character (Informational)
 The very first thing we need to do is find ourselves a Twi'lek to rig. For the entity of this tutorial Major Anri will be used, however you're welcome to use a Twi'lek character of your own. Please be aware, however, that there are slight differences between the Twi'lek head models, so I would recommend using a body type `BFN`.
 
 Import your character into Blender as well as an appropriate GR2 Skeleton for said character, and parent the two together. As per the introductory guide to rigging characters found on this Wiki, it is strongly recommended that you set the `Object Viewport Display` to `In Front` for the Skeleton as this will make posing easier.
