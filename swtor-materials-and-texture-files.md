@@ -156,7 +156,7 @@ The .mat files include animatedWrinkleIntensity values and animatedWrinkleMult1 
 
 #### Other maps that need determining their functioning:
 
-LookupTables: hairs use them as "DirectionMap".
+LookupTables: hair materials use them as "DirectionMaps". They seem to provide with an anisotropic-like specularity typical in stylized hair and fur. There aren't that many.
 
 
 #### Miscellanea:
