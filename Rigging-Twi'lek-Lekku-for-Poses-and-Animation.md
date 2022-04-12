@@ -33,7 +33,7 @@ The next step is also a fairly simple one; we're going to import a pose (.jba) f
 
 As general information: Poses can be found under `\resources\anim\humanoid\`, and as Major Anri is body type `BFN` you will need to go into the `bfnnew` folder. The pose I'll be using for this tutorial is `em_salute_1.jba`, but you should be fine using any pose you like as long as it doesn't import with giant-body syndrome.
 
-### Steps to Import Poses:###
+### Steps to Import Poses:
 1. Select the Skeleton you would like to pose.
 2. Go to`File > Import > SW:TOR (.jba)`.
 3. Navigate to `\resources\anim\humanoid\bfnnew`.
