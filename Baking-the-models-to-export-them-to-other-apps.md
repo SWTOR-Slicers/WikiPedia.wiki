@@ -34,6 +34,6 @@ So, we need to dial down the specularity to zero. A way to do that in all shader
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_baking_60.jpg)
 
-It's not an absolutely perfect solution because those Specular settings only affect the recolorable areas of an object, and sometimes the models have non-recolorable bits that would exhibit the same problem.
+It's not an absolutely perfect solution because those Specular settings only affect the recolorable areas of an object, and sometimes the models have non-recolorable bits that would exhibit the same problem. In this particular example, we can see some of that in Theron Shan's shirt under the jacket.
 
 We are thinking about some long term general solution. Meanwhile, it might be advisable to use the Legacy shaders for building models meant to be baked and exported.
