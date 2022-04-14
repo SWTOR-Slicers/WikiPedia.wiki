@@ -1,4 +1,4 @@
-## (WIP)
+## Baking models with the Legacy shaders:
 
 1. Select a body part by clicking.
 
@@ -19,3 +19,15 @@
   The image you created on step 2 should now be baked.
 
 5. Repeat steps 1-4 for every body part.
+
+## Baking models with the modern shaders:
+
+The process is exactly the same, but there is a problem and a workaround:
+
+While the Legacy shaders calculate the diffuse color and the glossiness in a manner that lets Blender separate them in passes and isolate whichever we choose (they flow into a Principled BSDF shader inside), the new ones, being a more faithful replica of SWTOR's original shaders, add the specular to the diffuse entirely by themselves and Blender has no way to separate them.
+
+The result is that the baked diffusemaps are actually diffusemaps with glossiness added on top. In matte objects such as fabric clothes that shows up as too bright a texture; in shiny ones such as leather they look like a bad Photoshop plastify filter.
+
+So, we need to dial down the specularity to zero. A way to do that in all shaders that aren't Uber or Creature, such as Garment or HairC is to set their Specular color wells to black. It's not an absolutely perfect one because those Specular settings only affect the recolorable areas of an object, and sometimes there are non-recolorable bits left that might suffer the same problem.
+
+We are thinking about some long term general solution. Meanwhile, it might be advisable to use the Legacy shaders for building models meant to be baked and exported.
