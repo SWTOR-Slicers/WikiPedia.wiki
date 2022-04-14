@@ -20,7 +20,7 @@
 
 5. Repeat steps 1-4 for every body part.
 
-## Baking models with the modern shaders:
+## Baking models with the modern shaders (WIP. Pics to come soon):
 
 The process is exactly the same, but there is a problem and a workaround:
 
