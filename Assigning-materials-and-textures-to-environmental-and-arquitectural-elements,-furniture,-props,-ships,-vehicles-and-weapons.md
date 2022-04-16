@@ -39,7 +39,7 @@ Let's go for the "cop_arch_building_trims_01" one. The quickest way to do it is 
 
 (If for some reason Windows Search doesn't seem to find it or is taking it too much time, maybe out of some indexing hiccup, we can navigate to `resources\art\shaders\materials` and do the search there, or just locate it following the alphabetical order)
 
-Let's open the `.mat` file with, say, Notepad. This is what we see: a series of opening and closing tags indicating the types of information they enclose, and the information as such. Let's check the most important ones.
+Let's open this `cop_arch_building_trims_01.mat` file with, say, Notepad. This is what we see: a series of opening and closing tags indicating the types of information they enclose, and the information as such. Let's check the most important ones.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_040.png)
 
