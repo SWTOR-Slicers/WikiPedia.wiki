@@ -23,7 +23,7 @@ Let's try an example.
 
 ## Finding the materials' names in an imported static object:
 
-This is a section of a Copero building, stored in `resources/art/static/area/cop_copero/arch` as a file named `cop_arch_building_01.gr2`. Once imported through any of our .gr2 importer add-ons, we can see that it is composed of two meshes, one with four materials assigned to it, and the other one with a single one. Each material covers a non-overlapping set of polygons in the mesh they belong to.
+This is a section of a Copero building, stored in `resources/art/static/area/cop_copero/arch` as a file named `cop_arch_building_01.gr2`. Once imported through any of our .gr2 importer add-ons, we can see that it is composed of two meshes, one with four materials assigned to it, and the other one with a single one (by the way, sometimes a material is shared by several objects for efficiency'sake). Each material covers a non-overlapping set of polygons in the mesh they belong to.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_010.jpg)
 
