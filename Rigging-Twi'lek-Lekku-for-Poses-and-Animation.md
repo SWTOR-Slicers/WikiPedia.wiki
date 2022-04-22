@@ -51,14 +51,29 @@ Congratulations, you're now ready to begin updating the default SWTOR Skeleton t
 # Lazy Lekku (Tutorial)
 Lazy Lekku is what I'd consider to be the quick, dirty, and general purpose method for rigging Lekku. This skeleton can be saved and imported to be used across all Twi'lek of the same body type, and requires minimal work after initial set up. Make sure you have reset your characters Armature to 'Rest Position' under the Object Data Properties Tab before continuing.
 
-You will also want to switch your Viewport Shading method to `Solid` and toggle on X-Ray mode (Shortcut: Alt Z). These options can be found at the top right of the viewport. Additionally you can hide everything but the head to make the model easier to see in X-Ray mode. To get started with rigging the Lekku, the very first thing we're going to do is create a new Armature Object from scratch. To do this, simply press `Shift + A` and select `Armature` (Shortcut: `A`).
+This method of Lekku rigging works by mapping bone names to the names of existing vertices on the Twi'lek head model. This is what enables it to work with any character you import, as whenever you bind the custom Twi'lek armature to your models, Blender will automatically link the two. To do this, however, we need to know the names and locations of these vertices. I would suggest grabbing a pen and paper for this part.
+
+Select the Twi'lek head and enter into Edit Mode (Shortcut: `Tab`). Then from the right hand side Properties Window, change to the Object Data Properties Tab. You should be greeted with a list of Vertex Groups. We are primarily interested in the `newtonparticle_lekku` ones for this tutorial. Deselect the model by clicking into clear space, and then find and select the lowest numbered `newtonparticle_lekku` group you can. For my model, that is `newtonparticle_lekku_02`. Once the Vertex group is highlighted in the list, Press the `Select` Button, and you should see a section of Lekku light up in orange.
+
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_020.png"><br></p>
+
+
+Start recording the Vertex Group names, and their position on the Lekku. As your cycling through the different vertex groups remember to clear your selection every time, otherwise you'll end up highlighting the old and new Vertex groups as you go. You should end up with a rough mapping like this.
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_021.png"><br></p>
 
-You should end up with a GIANT Bone covering your character. Select the new bone, go into Edit Mode (Shortcut: `Tab`) and change to the `Move` Tool (Shortcut: `M`). From here, we're going to begin positioning our first root bone for the Lekku. Using the control points on the bone (round end spheres), you can move and scale it. You'll want to transform the bone until it fits neatly inside your characters head, but do your best not to move it away from X0 so it remains perfectly centered to your model. It should look something similar to the following image.
+When examining the vertex groups, you should see that off these 6 vertex groups, there is considerable overlap, and that we could probably get away with only using four bones. For now we'll shelve that, and come back to it later.
+
+For the next portion you will want to switch your Viewport Shading method to `Solid` and toggle on X-Ray mode (Shortcut: Alt Z). These options can be found at the top right of the viewport. Additionally you can hide everything but the head to make the model easier to see in X-Ray mode. To get started with rigging the Lekku, the very first thing we're going to do is create a new Armature Object from scratch. To do this, simply press `Shift + A` and select `Armature` (Shortcut: `A`).
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_022.png"><br></p>
 
-This bone will act as a center point for the two Lekku, as we're only going to create bones for one side, and them mirror them to speed up the process. TO add a second Bone all we need to do is select the tail control point and press `E`, then move the mouse to roughly drag the newly extruded bone towards the Lekku's path. We will go back and align these bones more accurately later, so don't stress about getting it perfectly positioned now.
+You should end up with a GIANT Bone covering your character. Select the new bone, go into Edit Mode and change to the `Move` Tool (Shortcut: `M`). From here, we're going to begin positioning our first root bone for the Lekku. Using the control points on the bone (round end spheres), you can move and scale it. You'll want to transform the bone until it fits neatly inside your characters head, but do your best not to move it away from X0 so it remains perfectly centered to your model. It should look something similar to the following image.
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_023.png"><br></p>
+
+This bone will act as a center point for the two Lekku, as we're only going to create bones for one side, and them mirror them to speed up the process. TO add a second Bone all we need to do is select the tail control point and press `E`, then move the mouse to roughly drag the newly extruded bone towards the Lekku's path. We will go back and align these bones more accurately later, so don't stress about getting it perfectly positioned now.
+
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_024.png"><br></p>
+
+Continue extruding a bone for each vertex group you mapped above, filling out one side of the Lekku until you have an armature that stretches the entire length of the Lekku it looks similar to the below example. It's also useful to begin aligning the Bones once you've added them all. Ideally you want to use the control nodes to position the bone as close to dead center in the lekku as you can. This can take some fiddling and the viewport preset views will be you're friend here (Shortcut: `NumPad 3` and `Ctrl + NumPad 3`). 
