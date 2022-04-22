@@ -91,12 +91,12 @@ The very last step is to delete those two 'root' bones. When we merge our Lekku 
 
 With your Lekku Armature looking like the above screenshot, you can finally come out of Edit Mode (Shortcut: `Tab`) so we can merge the two armatures together. Select the GR2 `bfnnew_skeleton` and the armature you created (Default name: `Armature`), make sure the primary selection is the `bfnnew_skeleton` (Highlighted Yellow) and then press `Ctrl + J` to merge the two. The thick chunky bones of Blender's default Armature display should be replaced with long line-line bones. If that worked, congratulations, you've finished the hard part, and now we move onto the tedious part!
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_027.png"><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_028.png"><br></p>
 
 With our new `bfnnew_skeleton` being modified to handle Twi'lek's lekku, I'd recommend renaming it to `twilek_bfnnew_skeleton` so you can easily find it later/amongst other armatures. This step is optional, however.
 
 The very first thing we need to do with our `twilek_bfnnew_skeleton` is set the bone parents for the two Lekku groups. To do this select the armature, go into Edit Mode, and then select the the very first control nodes at the top of the chain of bones for the lekku. Switching to the Bone Properties Tab you will notice a section called `Relations` (you may need to expand this).  In the text box labeled `Parent`, type in `Head`. Repeat this for the other side of the head. If done correctly, you should see two dotted black lines join the Lekku bones to the head bone.
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_027.png"><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_029.png"><br></p>
 
 
