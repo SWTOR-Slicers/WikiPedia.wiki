@@ -50,3 +50,8 @@ Congratulations, you're now ready to begin updating the default SWTOR Skeleton t
 ***
 # Lazy Lekku (Tutorial)
 Lazy Lekku is what I'd consider to be the quick, dirty, and general purpose method for rigging Lekku. This skeleton can be saved and imported to be used across all Twi'lek of the same body type, and requires minimal work after initial set up.
+
+To get started, the very first thing we're going to do is create a new Armature Object from scratch. To do this, simply press `Shift + A` and select `Armature` (Shortcut: A).
+
+You should end up with a GIANT Bone covering your character. Select the new bone, go into Edit Mode (Shortcut: `Tab`) and change to the `Move` Tool (Shortcut: M). From here, we're going to begin positioning our first root bone for the Lekku. Using the control points on the bone (round end spheres), you can move and scale it. You'll want to transform the bone until it fits neatly inside your characters head, but do your best not to move it away from X0 so it remains perfectly centered to your model. It should look something similar to the following image.
+
