@@ -53,7 +53,12 @@ Lazy Lekku is what I'd consider to be the quick, dirty, and general purpose meth
 
 You will also want to switch your Viewport Shading method to `Solid` and toggle on X-Ray mode (Shortcut: Alt Z). These options can be found at the top right of the viewport. Additionally you can hide everything but the head to make the model easier to see in X-Ray mode. To get started with rigging the Lekku, the very first thing we're going to do is create a new Armature Object from scratch. To do this, simply press `Shift + A` and select `Armature` (Shortcut: `A`).
 
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_021.png"><br></p>
+
 You should end up with a GIANT Bone covering your character. Select the new bone, go into Edit Mode (Shortcut: `Tab`) and change to the `Move` Tool (Shortcut: `M`). From here, we're going to begin positioning our first root bone for the Lekku. Using the control points on the bone (round end spheres), you can move and scale it. You'll want to transform the bone until it fits neatly inside your characters head, but do your best not to move it away from X0 so it remains perfectly centered to your model. It should look something similar to the following image.
+
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_022.png"><br></p>
 
 This bone will act as a center point for the two Lekku, as we're only going to create bones for one side, and them mirror them to speed up the process. TO add a second Bone all we need to do is select the tail control point and press `E`, then move the mouse to roughly drag the newly extruded bone towards the Lekku's path. We will go back and align these bones more accurately later, so don't stress about getting it perfectly positioned now.
 
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_023.png"><br></p>
