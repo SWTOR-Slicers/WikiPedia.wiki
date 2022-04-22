@@ -76,4 +76,10 @@ This bone will act as a center point for the two Lekku, as we're only going to c
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_024.png"><br></p>
 
-Continue extruding a bone for each vertex group you mapped above, filling out one side of the Lekku until you have an armature that stretches the entire length of the Lekku it looks similar to the below example. It's also useful to begin aligning the Bones once you've added them all. Ideally you want to use the control nodes to position the bone as close to dead center in the lekku as you can. This can take some fiddling and the viewport preset views will be you're friend here (Shortcut: `NumPad 3` and `Ctrl + NumPad 3`). 
+Continue extruding a bone for each vertex group you mapped above, filling out one side of the Lekku until you have an armature that stretches the entire length of the Lekku. It's also useful to begin aligning the Bones once you've added them all. Ideally you want to use the control nodes to position the bone as close to dead center in the lekku as you can, and roughly aligned with the vertex groups you mapped earlier. This can take some fiddling and the viewport preset views will be you're friend here (Shortcut: `NumPad 3` and `Ctrl + NumPad 3`). Once you're finishing extruding and aligning the Bones, you should have half of an armature that looks like the one below. 
+
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_025.png"><br></p>
+
+To finish the other half, simply select the root bone we made, then press `A` to select All. From here `Right Click` and select `Duplicate` (Shortcut: `Shift + D`). Immediately left click to release the duplicated bones, and then `Right Click` again and Select `Mirror > X Local`. Finally rotate and position the camera until you can see the head control nodes of the very first Bone we made, and align the original and the duplicated to overlap.
+
+The very last step is to delete those two 'root' bones. When we merge our Lekku Armature and the GR2 Armature we're going to parent the Lekku to the head Bone, so we don't need them. Select the two bones, press `Del` on your keyboard, and then select `Bone`. 
