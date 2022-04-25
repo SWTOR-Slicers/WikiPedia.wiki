@@ -24,7 +24,7 @@ _position_: 0x10
 
 _position_: 0x30
 
-## **BoundingBox** 
+**BoundingBox** 
 The global bounding box, the whole model is contained inside it
 
 _position_: 0x50
