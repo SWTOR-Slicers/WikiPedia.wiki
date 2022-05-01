@@ -130,7 +130,7 @@ So far we have two. They mostly replicate the manual work we just went through, 
 
   Aside from the usage guide in the add-on's repository, there is this one created by Crunch that includes some screencaptures: [How to use the SWTOR Materials Reader](https://docs.google.com/document/d/1Sy7wc_jpN_Ill36OUCBFyi_MqQJHQxI2baplP3R4GkE/edit#heading=h.i5eu4nhe0zt0).
 
-* [**ZeroGravitas' SWTOR Tools**](https://github.com/ZeroGravitasIndeed/zg_swtor_tools): "yep, that's me, you are probably wondering… 😛". This add-on is meant to group several disparate tools that I find useful to have around. One of them is an Uber materials processor.
+* [**ZeroGravitas' SWTOR Tools**](https://github.com/SWTOR-Slicers/zg_swtor_tools): this add-on is meant to group several disparate tools that I find useful to have around. One of them is an Uber Materials Processor.
 
   * Its main feature is that it's meant to work within the confines of a resources folder, and so, it takes advantage of knowing its structure and using the .mat file's filepath information to get any needed asset directly, without the need to traverse folders and subfolders. That makes it very quick.
 
