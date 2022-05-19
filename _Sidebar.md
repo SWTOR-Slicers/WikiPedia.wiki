@@ -39,6 +39,8 @@
 
 ***
 
+### OTHER GUIDES:
+
 ### Extracting Assets
 * [Extracting strategies.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-strategies)
 * Tools.
