@@ -38,7 +38,7 @@ Fellow Slicer **Farlo** tried the different animations per filename prefix, and 
 |`cc_`|Character Creator|
 |`cd_`|Cutscene Dependent? Big moments, choreographed fights, etc.|
 |`dg_`|Damage|
-|`dl_`|Directional Language/Conversation Animations/Gestures?|
+|`dl_`|Dialog-related Animations and Gestures|
 |`em_`|Emote.|
 |`ev_`|Evade.|
 |`ex_`|Executable/Extras?|
@@ -48,12 +48,13 @@ Fellow Slicer **Farlo** tried the different animations per filename prefix, and 
 |`humanoid_no_aim_loco`|Morph Targets for Movements with no aim/head tracking?|
 |`humanoid_overlay`|Morph Target Overlays for blending with others.|
 |`humanoid_overlay…ad_face`|Facial Morph Targets for Character Moods.|
-|`mas_`|Meditation and Sitting?|
+|`mas_`|Movement Activation Sequence.|
 |`mv_`|Movement.|
 |`mv_cb`|Combat Movement.|
 |`po_`|Pose.|
 |`qa_test`|Basic Anims for the QA team to test with.|
 |`rd_boss`|Raid Boss.|
+|`sc_`|Space Combat.|
 |`si_`|Scale Interaction (moving up and down cliff faces etc).|
 
 We recommend giving the list of filenames a quick look to get an idea of how BioWare's naming scheme works. Normally, filtering them by descriptive search words such as, say, "crossed", "dance", "mount", "sit", etc., is quite effective for finding the ones we are looking for.
