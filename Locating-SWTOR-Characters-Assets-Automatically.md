@@ -24,25 +24,25 @@ As usual, if you meet any difficulties, we encourage you to join our [**Discord 
 
     There is an online tool, **TORCommunity.com's Character Designer**, that simulates both SWTOR's Character Creator screen and the Outfit Designer panel, allowing us to build our **player characters** with their gear in a 3D view quite faithful to the game's own. This tool is able to export (and import, too) a .zip file containing a folder with information that describes the assets and settings needed to assemble and texture the characters.
 
-    [**Also, we can export data on NPCs, too!**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-NPCs-Database) **TORCommunity.com's database of NPCs** leads to pages on such **NPCs** incorporating a little 3D Viewer. Once activated, it shows the 3D model and, among others, a little disk icon that exports the same type of .zip file as the Character Designer's)
-
-    So, for both cases, PC or NPC, we decompress the .zip file and place the resulting folder wherever we like. It contains an empty hierarchy of subfolders and .json files (human-readable text files) describing what they should be filled with. We don't need to read it: the tools will do it for us.
+    Then we decompress the .zip file and place the resulting folder wherever we like. It contains an empty hierarchy of subfolders and .json files (human-readable text files) describing what game assets (objects, textures, etc.) they should be filled with. We don't need to read it: the tools will do it for us.
 
     Please read this part of the guide before going to TORCommunity.com: it contains both a direct link to the tool's page and some necessary advice on its usage.
 
-3. [**Gathering the character's assets with the Slicer GUI tool**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool):
+3.    [**Also, we can export data on Non Playable Characters, too!**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-NPCs-Database) **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the Character Designer.
+
+4. [**Gathering the character's assets with the Slicer GUI tool**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool):
 
     Then we use the **Slicers GUI** tool again, pointing it to both the collection of extracted assets and the character's folder, so that it reads the latter's .json files and copies the specific assets for that character to the subfolders. It does it in a couple of seconds!
 
-4. [**Using Blender and the SWTOR importer add-on to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model):
+5. [**Using Blender and the SWTOR importer add-on to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model):
 
     Finally, we have **Blender** _automagically_ assemble the assets through the use of our **SWTOR Importer add-on**! By importing that .json file in the now populated folder, the add-on will read the data, load the assets, and auto-assemble and texture the character all by itself.
 
-5. [**Rigging the character for posing and animation**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton):
+6. [**Rigging the character for posing and animation**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton):
 
     As our importer add-on preserves the rigging information embedded in SWTOR's models (vertex groups and weight maps), we can directly apply the game's skeletons. It's extremely easy!
 
-6. [**Applying SWTOR animations to the character**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton):
+7. [**Applying SWTOR animations to the character**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton):
 
     This should interest to those who only intend to produce static images, too. Not only it's a very simple process (select the skeleton, import the animation file, and that's it): it's the easiest way to find interesting poses and collect difficult to setup ones for our characters, the same way we screencapture interesting frames from the game's cinematics.
 
