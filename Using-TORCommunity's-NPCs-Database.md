@@ -1,4 +1,4 @@
-Our **Player Characters** aside, [**TORCommunity.com**](https://torcommunity.com/) can provide us with **Non Playable Characters (NPC)** data that can be used in this auto-assembling workflow. Let's see how.
+Our **Player Characters** aside, [**TORCommunity.com**](https://torcommunity.com/) can provide us with **Non Playable Characters (NPC)** data that can be used in this auto-assembling workflow, too. Let's see how.
 
 ### TORCommunity.com's NPC database.
 
