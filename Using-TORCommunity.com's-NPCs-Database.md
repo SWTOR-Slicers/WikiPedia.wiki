@@ -1,2 +1,3 @@
-TORCommunity.com not only lets us recreate our Player Characters in its Character Designer and export the data necessary to autoassemble them. It can do the same about SWTOR's Non Playable Characters. Let's see how.
+Player Characters aside, TORCommunity.com can provide us with Non Playable Characters data that can be used in this auto-assembling workflow. Let's see how.
 
+![](/images/torc_npc_extract_010.jpg)
