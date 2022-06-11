@@ -79,4 +79,4 @@ The Light Gradient is more of a demonstration of the tool's faithfulness to SWTO
 
 
 
-## Next: [Gathering the character's assets with the Slicer GUI tool.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
+## Next: [[Using TORCommunity's NPCs Database to export Non Playable Characters data.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-NPCs-Database)
