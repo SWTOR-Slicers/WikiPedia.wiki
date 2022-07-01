@@ -12,7 +12,7 @@ This add-on's installation follows Blender's usual conventions: download the add
 
 (The latter is meant to be imported by TORCommunity.com's Character Designer as a means to reload the character for further modification, instead)
 
-After a few seconds, the character will appear, assembled and textured (although lacking scars, if they had any: those haven't been implemented yet). They'll show up very tiny, as if a tenth of their "real world" measurements, so, we'll have to zoom in or do a Fit To View to fully appreciate the results (if we didn't delete the default cube in the scene, the character surely will be lost inside it).
+After a few seconds, the character will appear, assembled and textured. They'll show up very tiny, as if a tenth of their "real world" measurements, so, we'll have to zoom in or do a Fit To View to fully appreciate the results (if we didn't delete the default cube in the scene, the character surely will be lost inside it).
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_autoassembling_25.png)
 
