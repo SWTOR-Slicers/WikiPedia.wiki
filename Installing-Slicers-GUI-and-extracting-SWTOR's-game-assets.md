@@ -109,6 +109,8 @@ As we can see, it's an all-in-one kind of affair, with a few features already wo
 
 ## Extracting SWTOR's assets.
 
+(**NOTE: if you extracted the game assets with the old EasyMYP tool, don't discard its results!!!** You can use them just by placing the resulting "resources" folder, and the rest of the folders containing uncatalogued assets too, if you want to, inside the Output Folder we just mentioned, and skip this assets extraction step altogether. That said, Slicers GUI usually comes with the latest hash file available. Both EasyMYP and Slicers GUI respect the resources folder's subfolders structure and can overwrite it to update it without making a mess)
+
 [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) provides with a very simple, two-clicks way to extract and store SWTOR's assets.
 
 As during the app's installation we have already told it where the game's "Assets" folder is located and where we want to store the results of its usage (although we can change that in any moment), the only thing left to do is select whether we want to extract all the assets or just the subset that better fits our needs and available space in our hard disks or SSD.
