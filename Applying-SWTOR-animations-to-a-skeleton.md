@@ -22,7 +22,9 @@ So, adding animations to our characters' skeletons is another of those couple-of
 
 And that's it. The fastest and simplest way to see the length of the applied animation is to bring up a Non-Linear Animation editor panel.
 
-Typically, the character will have turned 180º and will be looking away from the camera. There are animations for things like combat where there are files for each fighter: those animations include all their opposite to an fro movements, so, re-enacting fights is effortless.
+Typically, the character will have turned 180º and will be looking away from the camera. That will play havok with any armor or hair bits that depend on game physics, so, they'll need some work to prevent that, by either having them rigidly follow the existing body bones or by adding our own or a cloth simulation.
+
+There are animations for things like combat where there are files for each fighter: those animations include all their opposite to an fro movements, so, re-enacting fights is effortless.
 
 ## Animation files' types per prefix.
 
