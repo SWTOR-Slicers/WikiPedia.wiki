@@ -89,7 +89,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   We might want such syncing to happen, actually, in which case all is well. But we might not, for example, if we have a metered internet connection: a big assets extraction copied to OneDrive could make us reach our monthly internet limit very quickly.
 
-  Usually, we can set exclusions so that specific folders or files aren't copied, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\`; or, if we have a second partition or drive, we can put it anywhere inside `D:\`.
+  Usually, we can set exclusions so that specific folders or files aren't copied, but maybe it's better to just make sure that the Slicers GUI's output folder is set somewhere we are sure isn't being synced. For example, directly inside `C:\Users\my_user_name\Slicers GUI Output`; or, if we have a second partition or drive, we can put it anywhere inside `D:\`.
 
 * **The Install Language.**
 
