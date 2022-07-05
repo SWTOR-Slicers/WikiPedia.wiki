@@ -81,7 +81,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
   The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
 
   **WARNING: Also, don't select the root of the boot partition** (say, `C:\my_output_folder`).
-  For some reason, Slicers GUI's game assets extractions fail if the destination folder is in the boot partition's root. This problem doesn't affect the root of other partitions or drives. We are investigating the issue, and as soon as we solve it we'll announce it, because that location would be a very convenient one otherwise.
+  For some reason, Slicers GUI's game assets extractions fail if the destination folder is in the boot partition's root. This problem shouldn't affect the root of other partitions or drives but, just in case, create a folder in there first through Windows' File Explorer, as it seems to be some kind of permissions issue. We are investigating it, and as soon as we solve it we'll announce it, because that location would be a very convenient one otherwise.
 
   **External drives are perfectly valid destinations: adequately sized thumbdrives, external drive enclosures, NAS, remote drives…**
 
