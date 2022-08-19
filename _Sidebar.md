@@ -96,8 +96,9 @@
   * [Merge by Distance before applying Modifiers.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Merge-by-Distance-before-applying-Modifiers)
   * [**WIP** Replacing body parts with gear vs. putting gear on top of body parts](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Replacing-body-parts-with-gear-vs.-putting-gear-on-top-of-body-parts)
   * [**WIP** Enhancing SWTOR texture maps with Cupscale.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Enhancing-SWTOR-texture-maps-with-Cupscale)
-#### In Unreal Engine:
-#### In Tabletop Simulator:
+#### Exporting to Unreal Engine.
+#### Exporting to Tabletop Simulator.
+#### [Exporting to VRChat.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Exporting-SWTOR-models-to-VRChat)
 #### 3D-Printing:
 * [Baking Normals](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Baking-Normals)
 ### Modding
