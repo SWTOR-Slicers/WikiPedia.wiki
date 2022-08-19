@@ -37,14 +37,14 @@ Before we begin working, I want us to assemble everything that is required of us
 
 First, you will download the following addons, the general purposes of which I have noted alongside. Thanks to all the creators who made these.
 
-[Cats Blender Plugin](https://github.com/absolute-quantum/cats-blender-plugin) - General VRChat Blender Assistance, basically vital.
-[Material Combiner Addon](https://github.com/Grim-es/material-combiner-addon) - Combines materials, and works alongside Cats.
+* [Cats Blender Plugin](https://github.com/absolute-quantum/cats-blender-plugin) - General VRChat Blender Assistance, basically vital.
+* [Material Combiner Addon](https://github.com/Grim-es/material-combiner-addon) - Combines materials, and works alongside Cats.
 
 When you download these, they will come out as .zip files. DO NOT UNZIP THEM.
 
 In Blender, go to Edit > Preferences
 
-
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_010.png)
 
 
 
