@@ -3,7 +3,7 @@
 ## Introduction
 **Warning:** This is an incomplete version of the tutorial, and only covers the blender section in full detail. I have added some of my tips for Unity at the very bottom, but for now, I am not going to cover the entire process. It is likely that in the future I will update this tutorial to cover the Unity section entirely.
 
-Because I spent some two or three days converting my SWTOR Character Model into a usable state on VRChat, and because from what I have heard from some of the Contributors on the SWTOR Slicers [Discord](https://discord.gg/XfHFjSN), the demand for a tutorial regarding SWTOR > VRC Avatar is large, I have decided to spread my knowledge unto you all.
+Because I spent some two or three days converting my SWTOR Character Model into a usable state on VRChat, and because from what I have heard from some of the Contributors on the SWTOR Slicers **[Discord](https://discord.gg/XfHFjSN)**, the demand for a tutorial regarding SWTOR > VRC Avatar is large, I have decided to spread my knowledge unto you all.
 
 Now, before I begin I wish to state clearly to you all that I am NOT very good with Blender, Unity, or VRChat generally. I am simply making this because no one else has, and I think it would be a net good on the SWTOR-loving VRChat community. I will explain some of the basic issues I ran into, and how to fix them, but please do not come to me with any of your issues – i’m likely less skilled than you are.
 
@@ -15,11 +15,11 @@ ManningSquared
 ### Required previous reading
 First, before any of this starts, you will need to follow the tutorials below, in order. This is the tutorial on how to rip out the character models from SWTOR and place them in a basic state for posing in blender.
 
-1. [Installing Slicers GUI and extracting SWTOR's game assets · SWTOR-Slicers/WikiPedia Wiki · GitHub](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets)
-2. [Using TORCommunity's Character Designer · SWTOR-Slicers/WikiPedia Wiki · GitHub](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
-3. [Gathering the character's assets with the Slicer GUI tool · SWTOR-Slicers/WikiPedia Wiki · GitHub](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
-4. [Using Blender and the SWTOR importer add on to auto assemble the model · SWTOR-Slicers/WikiPedia Wiki · GitHub](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
-5. [Binding a character to a posing skeleton · SWTOR-Slicers/WikiPedia Wiki · GitHub](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
+1. [Installing Slicers GUI and extracting SWTOR's game assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets)
+2. [Using TORCommunity's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
+3. [Gathering the character's assets with the Slicer GUI tool](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
+4. [Using Blender and the SWTOR importer add on to auto assemble the model](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
+5. [Binding a character to a posing skeleton](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
 
 A few tips before we start as well:
 * Attempt to keep your files organized, folders and subfolders are there for a reason. Take time to update them as you deepen your understanding.
@@ -37,8 +37,8 @@ Before we begin working, I want us to assemble everything that is required of us
 
 First, you will download the following addons, the general purposes of which I have noted alongside. Thanks to all the creators who made these.
 
-* [Cats Blender Plugin](https://github.com/absolute-quantum/cats-blender-plugin) - General VRChat Blender Assistance, basically vital.
-* [Material Combiner Addon](https://github.com/Grim-es/material-combiner-addon) - Combines materials, and works alongside Cats.
+* **[Cats Blender Plugin](https://github.com/absolute-quantum/cats-blender-plugin)** - General VRChat Blender Assistance, basically vital.
+* **[Material Combiner Addon](https://github.com/Grim-es/material-combiner-addon)** - Combines materials, and works alongside Cats.
 
 When you download these, they will come out as .zip files. DO NOT UNZIP THEM.
 
@@ -57,9 +57,9 @@ Then, navigate to where you installed the Cats addon .zip file, and select it. A
 More of our preparation phase.
 
 To put our avatar into VRChat, we will have to use Unity, the game creation engine.
-I highly recommend you use [Unity Hub](https://unity.com/unity-hub) to manage your projects and such, it makes everything 10x easier on you. 
+I highly recommend you use **[Unity Hub](https://unity.com/unity-hub)** to manage your projects and such, it makes everything 10x easier on you. 
 
-VRChat requires you are on a significantly older version of Unity than the most up-to-date. As of writing, this version is Unity 2019.4.31f1. That might have changed, if you are viewing this into the future, it might have changed. Find the current version [here](https://docs.vrchat.com/docs/current-unity-version).
+VRChat requires you are on a significantly older version of Unity than the most up-to-date. As of writing, this version is Unity 2019.4.31f1. That might have changed, if you are viewing this into the future, it might have changed. Find the current version **[here](https://docs.vrchat.com/docs/current-unity-version)**.
 
 Ensure that you choose the AVATAR SDK when you choose the SDK from this [link](https://vrchat.com/home/download). You will have to login to a VRC Account to download the SDK, to my knowledge.
 
@@ -69,7 +69,7 @@ Once you have unity hub installed, and the SDK downloaded, here’s what you do:
 
 1. Open up Unity Hub
 2. Click “Installs” on the left side
-3. Visit the [Unity Download Archive](https://unity3d.com/get-unity/download/archive) and find the correct Unity version.
+3. Visit the **[Unity Download Archive](https://unity3d.com/get-unity/download/archive)** and find the correct Unity version.
 4. Click the green “Unity Hub” download button. It should look like this:
     |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0030.png)|
     |-
@@ -205,8 +205,8 @@ Ensure your settings on the right are the same as the ones to the right here, mo
 
 For now, I have decided to point to a more regular tutorial for uploading VRChat Avatars in unity, but in the future I might make a more complete and tailored tutorial for this exact purpose.
 
-[(1506) VRChat Avatar 3.0 Tutorial - Uploading a Basic Avatar (2022) - YouTube](https://www.youtube.com/watch?v=dTlZXDJueks&t=71s)
-Is a great tutorial.
+**[(1506) VRChat Avatar 3.0 Tutorial - Uploading a Basic Avatar (2022) - YouTube](https://www.youtube.com/watch?v=dTlZXDJueks&t=71s)**
+is a great tutorial.
 
 Things to keep in mind that are specific for our uses:
 1. To make the fingers work correctly, you will have to change the bones for the tips of each finger (named “Distal) to be the ones with “_end” at the end of the bone name. For example, the right index distal should be “RightIndexFinger2_end” instead of the “RightIndexFinger2” which it automatically assigns.
@@ -217,4 +217,4 @@ Things to keep in mind that are specific for our uses:
 
 4. Ensure you enforce t-pose when assigning bones by going to Pose > Reset then Pose > Enforce T-Pose. I recommend doing this after you assign the bones as in 1, 2 and 3.
 5. You will have to likely drag in the atlas image that you made into the assets folder and then drag it onto your character, if it’s gray (which it should be) Remember: Drag it into assets folder first, then your character, not directly from your computer’s file explorer to the character.
-6. Wondering why your character is shiny? It’s likely your shaders. I recommend [Arktoon Shaders](https://github.com/arktoon-archive/arktoon) if you’re not doing a quest avatar. If you’re doing quest, use Standard Lite under VRChat’s Mobile shaders. Poyomi shaders are great, though i’ve found some of their lighting can look very weird in some instances with SWTOR characters. You import this like you would any unity package.
+6. Wondering why your character is shiny? It’s likely your shaders. I recommend **[Arktoon Shaders](https://github.com/arktoon-archive/arktoon)** if you’re not doing a quest avatar. If you’re doing quest, use Standard Lite under VRChat’s Mobile shaders. Poyomi shaders are great, though i’ve found some of their lighting can look very weird in some instances with SWTOR characters. You import this like you would any unity package.
