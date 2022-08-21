@@ -27,7 +27,7 @@ Humanoid skeletons follow the game's body type naming conventions:
 * Male Body Type 3: `bmsnew_skeleton.gr2` (**bms**: base male strong, super…)
 * Male Body Type 4: `bmfnew_skeleton.gr2` (**bmf**: base male fat 😑. Remember: it's bmf vs. bfb)
 
-Creature skeletons demand a bit of extra effort, as creatures of a same type reuse common skeletons and their names are a bit ambiguous ("cat_skeleton.gr2", "bull_skeleton.gr2", etc…). We'll try to find a method to derive that information manually for the ones interested.
+Creature skeletons demand a bit of extra effort, as creatures of a same type reuse common skeletons and their names are a bit ambiguous ("cat_skeleton.gr2", "bull_skeleton.gr2", etc…).
 
 If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its player [**Character Designer**](https://torcommunity.com/tools/character-designer) or its [**database of NPCs**](https://torcommunity.com/database/search/npc)), we won't need to divine the skeletons' name and location paths: those are annotated in a file named "skeleton.json".
 
@@ -40,6 +40,8 @@ If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its pla
 We can follow the path, which would be: `our SWTOR Slicers app's Output Folder` `\resources` `\art\dynamic\spec\bmnnew_skeleton.gr2`(yes, SWTOR is a little inconsistent in its use of pathname directory separators, Windows backslashes vs. Unix slashes. Always use or convert to backslashes while in Windows).
 
 Or instead we can do a File Explorer search for `bmnnew_skeleton.gr2` and spare us all the drilling through so many subfolders.
+
+**WARNING: when dealing with creature-type characters (non-humanoid NPCs), TORC's database produces at times a wrong skeleton name by including the word "new" in the filename**. For example, Tuk'ata use `dog_skeleton.gr2`, but TORC's exported reference says `dognew_skeleton.gr2`. If you don't find a skeleton file with has a "new" bit in its name, try omitting it.
 
 As SWTOR's rigging skeletons are stored as .gr2 files, we use the .gr2 import option to load it into the Blender project.
 
