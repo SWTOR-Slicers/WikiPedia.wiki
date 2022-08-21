@@ -41,7 +41,7 @@ We can follow the path, which would be: `our SWTOR Slicers app's Output Folder` 
 
 Or instead we can do a File Explorer search for `bmnnew_skeleton.gr2` and spare us all the drilling through so many subfolders.
 
-**WARNING: when dealing with creature-type characters (non-humanoid NPCs), TORC's database produces at times a wrong skeleton name by including the word "new" in the filename**. For example, Tuk'ata use `dog_skeleton.gr2`, but TORC's exported reference says `dognew_skeleton.gr2`. If you don't find a skeleton file with has a "new" bit in its name, try omitting it.
+**WARNING: when dealing with creature-type characters (non-humanoid NPCs), TORC's database produces at times a wrong skeleton name by including the word "new" in the filename**. For example, Tuk'ata use `dog_skeleton.gr2`, but TORC's exported reference says `dognew_skeleton.gr2`. If you can't find a skeleton file that has the "new" bit in its name, try omitting it.
 
 As SWTOR's rigging skeletons are stored as .gr2 files, we use the .gr2 import option to load it into the Blender project.
 
