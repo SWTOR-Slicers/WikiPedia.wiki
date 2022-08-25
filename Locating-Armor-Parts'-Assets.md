@@ -97,6 +97,7 @@ While at it: the other wildcard we'll typically meet is `[gen]` for gender. It's
 
 * Feminine: `f`.
 * Masculine: `m`.
+* Unisex: `u`.
 
 Let's suppose we are going to get a Body Type 2 male's chest part. That means using the `bmn` code.
 
