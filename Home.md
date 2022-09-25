@@ -1,7 +1,3 @@
-***
-### [.GR2 IMPORTER ADD-ON UPDATE: MORE COMPACT! SMARTER! SCARS!!!](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/blob/master/README.md)
-***
-
 ## Welcome to the SWTOR Slicers wiki!
 
 This is where we pool all the knowledge we are gathering on SWTOR's data and how to use it, be it to discover what BioWare is cooking (datamining), to enhance our SWTOR experience by changing the game's looks (modding), and to make art out of the game's assets or immortalize our player characters through other 3D apps or even 3D-printing (extracting)!
