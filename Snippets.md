@@ -9,3 +9,4 @@ We look at the NPC node, `npc.location.korriban.mob.klorslug.klorslug_broodling`
 
 Once we know the character's spec, we open `/resources/art/dynamic/spec/klorslug.dat` and then look inside `AnimBodyType` or `AnimNetworkFolder`. The former simply tells us the name of the animation subfolder, while the latter gives us its directory path relative to the `resources` folder.
 
+![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/locating_npc_creature_animations_030.png)
