@@ -43,6 +43,8 @@
 
 ### OTHER GUIDES:
 
+  * [Snippets, tips and tricks.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Snippets)
+
 ### Extracting Assets
 * [Extracting strategies.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-strategies)
 * Tools.
