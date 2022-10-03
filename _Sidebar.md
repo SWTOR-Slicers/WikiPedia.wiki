@@ -52,13 +52,19 @@
     * [Enhancing SWTOR texture maps with Cupscale.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Enhancing-SWTOR-texture-maps-with-Cupscale)
   * [Other Extracting Strategies (needs updating).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-strategies)
 
+***
+
 ### MODDING (to do)
 * Overview.
 * Tools.
 
+***
+
 ### DATAMINING (to do)
 * Overview.
 * Tools.
+
+***
 
 ### AVAILABLE TOOLS (needs updating)
 
@@ -77,6 +83,7 @@
   * Batch-converting SWTOR models (badly).
   * Batch-converting SWTOR textures. 
 
+***
 
 ### SWTOR TECHNICAL INFORMATION:
 * File Formats
@@ -85,6 +92,8 @@
   * [jba Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JBA-File-Structure)
   * [clo Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/CLO-File-Structure)
 * [A look at SWTOR's Materials and Texture Files.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files)
+
+***
 
 ### OTHER RESOURCES:
 * [Articles, lectures and talks about SWTOR's development.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Articles,-lectures-and-talks)
