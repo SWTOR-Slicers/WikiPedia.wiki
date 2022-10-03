@@ -1,8 +1,9 @@
 # Table of Contents
 * [Home.](https://github.com/SWTOR-Slicers/WikiPedia/wiki)
 * Getting Help.
-* [TORCommunity.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)
-* [Jedipedia.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)
+  * [The SWTOR Slicers Discord Server.](https://discord.gg/XfHFjSN)
+  * [TORCommunity.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)
+  * [Jedipedia.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)
 
 ***
 
