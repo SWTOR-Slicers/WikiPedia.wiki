@@ -80,7 +80,7 @@
   * Noesis overview.
   * Viewing assets with their textures (at times) with Noesis.
   * Converting SWTOR models (badly) and "unpacking" their textures.
-  * Batch-converting SWTOR models (badly).
+  * Batch-converting SWTOR models (painfully).
   * Batch-converting SWTOR textures. 
 
 ***
