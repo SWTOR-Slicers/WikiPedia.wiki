@@ -67,7 +67,7 @@ To bind the objects to the skeleton we need to select them all while making sure
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_binding_015.png)
 
-Tip: as shift-selecting the character's parts one by one to leave the skeleton for last is a chore, and marquee-selecting them most of times will accidentally catch the skeleton too, a simple trick to do this in a jiffy is: just marquee-select everything, then shift-click the skeleton two or three times to successively de-select and re-select it. That will make sure that it is the last selected, "active" item.
+Tip: in Blender, shift-clicking on an already selected object doesn't immediately deselect it: it turns it into the active object, (requiring a second shift-click to actually deselect it). So, it's easier to just marquee-select all the character's parts including the skeleton and, if the skeleton didn't end up as the active object, shift-click it to turn it into such.
 
 (That said, check if marquee-selecting everything sets the skeleton as the "active" item. The latest versions of Blender seem to be smarter and prioritize it automagically) 
 
