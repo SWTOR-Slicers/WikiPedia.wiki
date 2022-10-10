@@ -48,7 +48,7 @@ As usual, if you meet any difficulties, we encourage you to join our [**Discord 
 
     This should interest to those who only intend to produce static images, too. Not only it's a very simple process (select the skeleton, import the animation file, and that's it): it's the easiest way to find interesting poses and collect difficult to set ones for our characters, the same way we screencapture interesting frames from the game's cinematics.
 
-Other sections will follow within time: adding bones to clothes and lekku, even physics, hooking weapons to hands, etc.
+Other sections follow: adding bones to clothes and lekku, even physics, hooking weapons to hands, etc.
 
 That's as far as player and non-player characters and armor gear is concerned. For other types of items (weapons, environments, architecture, etc.) we still need the old workflow and tools to manually locate them and their associated materials data. We are (slowly) filling this Wiki with its explanation.
 
