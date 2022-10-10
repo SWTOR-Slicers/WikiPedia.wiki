@@ -9,7 +9,7 @@ One of the virtues of the [**.gr2 import/export add-on**](https://github.com/SWT
 
 ## Skeletons in the `spec` closet.
 
-All the game's skeletons are stored in `our SWTOR Slicers app's Output Folder` `\resources\art\dynamic\spec` as `.gr2` object files.
+All the game's skeletons are stored in `our SWTOR Slicers app's Output Folder` `\resources\art\dynamic\spec` as `.gr2` object files (the following screencapture is from a full assets extraction. Yours might lack some of those subfolders, which is perfectly OK):
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_binding_003.png)
 
