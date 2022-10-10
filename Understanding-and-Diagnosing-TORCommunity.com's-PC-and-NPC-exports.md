@@ -20,3 +20,8 @@ Let's give them all a look to know what's what, by depth order:
 
   **This is the file we are concerned most with: if some problem happens, most probably its source is somewhere in this file**.
 
+Adding to this:
+
+* **`.mat` material description files**. When we process this empty folders structure with **Slicers GUI's Locate option**, the materials subfolders, texturemap files aside, will include `.mat` files copied from the game assets extraction's `resources\art\shaders\materials` folder, too. Those are `.xml` files, actually (another human-readable text file format, with a formatting style different from `.json`'s).
+
+  **`.mat` files contain material settings information including the texturemaps' filepaths, which we can use to check `paths.json`'s own against to** if we see some textures missing in our imported characters. As for the non-filepath related information contained there, sadly, it is unusable: it only shows generic default values. The real ones in use (dyes' hue-saturation-contrast-brightness, etc.) are in the `paths.json` file only.
