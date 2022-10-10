@@ -20,7 +20,7 @@ So, adding animations to our characters' skeletons is another of those couple-of
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_swtor_animations_10.gif)
 
-And that's it. The fastest and simplest way to see the length of the applied animation is to bring up a Non-Linear Animation editor panel.
+And that's it. We can move through any of the animation editors' timelines to watch the animation or look for interesting frames' poses.
 
 Typically, the character will have turned 180º and will be looking away from the camera. That will play havok with any armor or hair bits that depend on game physics, so, they'll need some work to prevent that, by either having them rigidly follow the existing body bones or by adding our own or a cloth simulation.
 
