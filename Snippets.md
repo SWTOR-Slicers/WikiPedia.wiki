@@ -13,8 +13,8 @@ Once we know the character's spec, we open `/resources/art/dynamic/spec/klorslug
 
 ## Lightsaber crystal colors: finding the colors to apply to the blades:
 
-Through Jedipedia's File Reader, in the **Nodes tab**, we can find all the color cristals' nodes inside the `itm.mod.color_crystal` sub-tree. For example, in `itm.mod.color_crystal.all.base` we can find the simpler ones, such as black, blue, orange, etc; or in `itm.mod.color_crystal.att_crit` there are more exotic ones such as Black Orange Striated.
+We look for the crystal name in swtor.jedipedia.net's search form: clicking on the result, we look for the FQN in the entry's Metadata panel.
 
-Inside each crystal color node there is a `itmDyeSlotId` field, listing a number.
+Through Jedipedia's File Reader, in the **Nodes tab**, we navigate to that FQN subtree (or just paste it in the tab's search field to isolate it) and click on the node. Inside it there is a `itmDyeSlotId` field, listing a number.
 
 We can search for that number inside the `itmAppearanceColorsPrototype` node. This node is directly at the root of the nodetree (somewhere below all the folders listed in the Nodes tab). Each color definition comes preceded by the number, and holds RGBA values (only showing the ones different to zero) in the 0-1 range.
