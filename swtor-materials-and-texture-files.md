@@ -13,7 +13,7 @@ So, each of the following entries are written as: suffix or prefix in filename, 
 
 | Prefix/Suffix|Label| description|
 |:-:|:-|-|
-|[**`_d`**](#_d-diffusemap-objects-diffuse-color-as-rgb)|DiffuseMap|diffuse color as RGB, plus rim light exclusion mask|
+|[**`_d`**](#_d-diffusemap-objects-diffuse-color-as-rgb)|DiffuseMap|diffuse color as RGB, plus optional extra information in the alpha|
 |[**`_h`**](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)|PaletteMap|diffuse color as Hue/Saturation/Lightness + Ambient Occlusion|
 |[**`_m`**](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-metallic-reflectivity-mask)|PaletteMaskMap|primary and secondary hueing masks plus metallic reflectivity mask|
 |[**`_n`**](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)|RotationMap|normal map, plus emissiveness and opacity maps|
