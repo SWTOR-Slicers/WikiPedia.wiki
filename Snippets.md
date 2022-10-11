@@ -17,4 +17,4 @@ Through Jedipedia's File Reader, in the **Nodes tab**, we can find all the color
 
 Inside each crystal color node there is a `itmDyeSlotId` field, listing a number.
 
-We can search for that number inside the `itmAppearanceColorsPrototype` node. This node is directly at the root of the nodetree (below all the folders listed in the Nodes tab). Each color definition comes preceded by the number, and holds RGBA values (only showing the ones different to zero) in the 0-1 range.
+We can search for that number inside the `itmAppearanceColorsPrototype` node. This node is directly at the root of the nodetree (somewhere below all the folders listed in the Nodes tab). Each color definition comes preceded by the number, and holds RGBA values (only showing the ones different to zero) in the 0-1 range.
