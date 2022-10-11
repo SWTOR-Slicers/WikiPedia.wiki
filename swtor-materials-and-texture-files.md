@@ -132,8 +132,6 @@ Note that even if the game only has complexion maps for the characters' heads, o
 
 Normal map meant to be blended with the \_n RotationMap one. The blending seems to use an overlay-type approximation.
 
-(We haven't implemented it yet in our material templates for Blender 🙁).
-
 ---
 
 #### facehair\_ ("FaceHair").
