@@ -11,7 +11,7 @@ Once we know the character's spec, we open `/resources/art/dynamic/spec/klorslug
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/locating_npc_creature_animations_030.png)
 
-## Lightsaber crystal colors: finding the colors to apply to the blades:
+## Lightsaber crystal colors: finding the colors to apply to the blades.
 
 We look for the crystal name in swtor.jedipedia.net's search form: clicking on the result, we look for the FQN in the entry's Metadata panel.
 
