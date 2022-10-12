@@ -77,19 +77,19 @@ The areas covered by the Palette1 and Palette2 masks disregard the DiffuseMap an
 #### \_n ("RotationMap"): object's normal map (plus emissiveness and opacity maps).
 
 * R: opacity mask (0.0 = opaque, 1.0= transparent).
-* G: normal map's inverted G channel.
+* G: normal map's G channel (inverted when used in OpenGL-type apps like Blender).
 * B: emissiveness (0.0 = no emissiveness, 1.0 = full emissiveness).
 * Alpha: normal map's R channel.
 
 Conversely, to build a conventional "blue" Normal Map out of that data, one would use:
 
 * R: RotationMap's Alpha channel.
-* G: RotationMap's inverted Green channel.
+* G: RotationMap's Green channel (inverted when used in OpenGL-type apps like Blender).
 * B: 1.0 (white) value.
 
 The reason SWTOR's normal maps are "green" instead of the conventional "blue" is actually out of common Windows DirectX game development practices regarding the DDS image format: as the specific .dds variant used in SWTOR uses lossy compression with different degrees of compression per channel (it takes advantage of our eyes' different sensitivity to red, green and blue color resolution), it's typical to rearrange the normal map's channels to avoid the ones where compression is most damaging. See: http://wiki.polycount.com/wiki/Normal\_Map\_Compression
 
-Also, DirectX's normals differ from OpenGL's ones (typical in 3D DCC apps such as Blender) in having the green channel inverted. See: https://docs.substance3d.com/bake/what-is-the-difference-between-the-opengl-and-directx-normal-format-182256965.html If converting a material to a DirectX application such as Tabletop Simulator, don't invert this channel.
+Also, DirectX's normals differ from OpenGL's ones (typical in 3D DCC apps such as Blender) in having the green channel inverted. See: https://docs.substance3d.com/bake/what-is-the-difference-between-the-opengl-and-directx-normal-format-182256965.html If converting a material to a DirectX-based game or application such as Tabletop Simulator, don't invert this channel.
 
 ---
 
