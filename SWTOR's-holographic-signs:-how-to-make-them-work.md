@@ -1,4 +1,4 @@
-**By RandomUser.**
+**By RandomUser**
 
 **Note 1**: This method can be found in a very helpful YouTube video I stumbled across, if you prefer to “learn” that way or want a better technical explanation: **[https://www.youtube.com/watch?v=_DYYlYrKvoE&t=28s](https://www.youtube.com/watch?time_continue=28&v=_DYYlYrKvoE&feature=emb_logo)**.
 
