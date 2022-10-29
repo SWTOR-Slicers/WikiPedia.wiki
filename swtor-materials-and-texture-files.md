@@ -195,7 +195,7 @@ Re-colorable materials:
 
 * **Eye**: used for characters' eyes. It uses the same texture map types as the Garment shader. It happens to use, too, an specific cubic sky map, "eyecubemap.dds", for the eyes' catchlights, which it mixes with the scene's general cubic sky map.
 
-* **HairC**: used for characters' hairs: it uses the same texture map types as the Garment shader. It seems to use some kind of DirectionMap look-up table
+* **HairC**: used for characters' hairs: it uses the same texture map types as the Garment shader, plus a DirectionMap look-up table to produce anisotropic-like hair glossiness. Currently TORCcommunity.com's Character Creator doesn't export its data, so, it doesn't get automatically added when importing a character into Blender, but the importer add-on's materials support it and it can be assigned manually.
 
 ### How does the re-coloring work?
 
