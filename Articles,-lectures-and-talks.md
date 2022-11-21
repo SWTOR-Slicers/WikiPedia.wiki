@@ -1,8 +1,10 @@
 ## Game Developer Conference sessions:
 
+
 * [GDC 2008: Licensed Software - Cost Benefit Analysis.](https://www.gdcvault.com/play/64/Licensed-Software-Cost-Benefit)
 * [GDC 2010: Automated Emotion: Facial Animation in Star Wars: The Old Republic.](https://www.gdcvault.com/play/1012256/Automated-Emotion-Facial-Animation-in)
 * [GDC 2010: The Old Republic's Object Model Pipeline.](https://www.gdcvault.com/play/1012713/The-Old-Republic-s-Object)
+* [GDC 2010: Localizing Large RPGs.](https://www.gdcvault.com/play/1012672/Localizing-Large)
 * [GDC 2011: Cinematic Character Lighting in SWTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GDC-2011-Cinematic-Character-Lighting-in-SWTOR) **(of special interest for the users of our tools and wiki)**.
 * [GDC 2011: Rapid MMO Content Iteration and Validation with Spatial Analysis in Star Wars: The Old Republic.](https://www.gdcvault.com/play/1015049/Rapid-MMO-Content-Iteration-and)
 * [GDC 2012: Building the Scalable Platform for SWTOR.](https://www.gdcvault.com/play/1016620/Building-the-Scalable-Platform-for)
