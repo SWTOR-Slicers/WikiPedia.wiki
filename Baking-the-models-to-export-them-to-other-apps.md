@@ -12,7 +12,9 @@
 
 [ ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_baking_30.png) Full Size](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_baking_30.png)
 
-4. Select Cycles render engine and Diffuse bake type, tick only Color contribution and press Bake.
+  Once this blank image is created, **check that the Image Source property of the Node is set to `Generated`** (through the menu available in both the node and in the Sidebar's Node Properties panel). If not, attempting to Bake will produce an "Uninitialized image" error message.
+
+4. **Blender's baking functionality is available only in Cycles**. Select Cycles render engine and Diffuse bake type, tick only Color contribution and press Bake.
 
 [ ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_baking_40.jpg) Full Size](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_baking_40.jpg)
 
