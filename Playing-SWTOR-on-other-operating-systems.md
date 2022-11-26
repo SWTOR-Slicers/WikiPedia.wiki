@@ -14,8 +14,8 @@
 2. If SWTOR loading screen takes forever then alt tab out of SWTOR and close SWTOR . Edit client settings.ini in local steam files change fullscreen to false then save relaunch SWTOR.
 
 
-## Playing SWTOR on MacOS
+## Playing SWTOR on Mac (both x86 and M1/M2)
 
-[u/AgentRG](https://www.reddit.com/user/AgentRG/) on [Reddit](https://www.reddit.com/r/swtor/comments/qwei4p/guide_how_to_run_swtor_on_macos_before_and_after/) posted a script that automates the installation of [Wine](https://wiki.winehq.org/Main_Page) and SWTOR on x86-based Macs. Requires macOS 10.13 High Sierra as a minimum, and is now compatible with 64bit-only macOS 10.15 Catalina and macOS 11 Big Sur, too!
+[u/AgentRG](https://www.reddit.com/user/AgentRG/) on [Reddit](https://www.reddit.com/r/swtor/comments/y5s7h8/the_swtor_on_mac_project_is_now_an_open_source/) has open-sourced their script that installs and runs SWTOR (through a [Wine](https://wiki.winehq.org/Main_Page)-based wrapper) on Macs in an almost completely automated manner (requires installing a couple of command line tools, which are simple copy/paste/enter into a terminal window). Requires macOS 10.13 High Sierra or higher, **and now is compatible with 64bit-only macOS versions such as Catalina or higher, and even M1/M2-based Macs, too!**
 
-[**Guide: How to run SWTOR on macOS before and after Catalina using Wine.**](https://www.reddit.com/r/swtor/comments/qwei4p/guide_how_to_run_swtor_on_macos_before_and_after/)
+[**SWTOR On Mac.**](https://github.com/AgentRG/swtor_on_mac)
