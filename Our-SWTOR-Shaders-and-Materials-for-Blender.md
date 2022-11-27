@@ -1,4 +1,4 @@
-To recreate SWTOR's materials, we have at this moment three sets of Shaders with related Material settings (type of transparency and such). They are:
+To recreate SWTOR's materials, we have at this moment three sets of Blender Shaders. They are:
 
 * The older, now "Legacy" SWTOR Shaders:
 
@@ -12,5 +12,6 @@ To recreate SWTOR's materials, we have at this moment three sets of Shaders with
 * The current, modern SWTOR Shaders:
 
   Here, DarthAtroxa followed SWTOR's original shader code more closely, and also added some aesthetic judgements in order to match the game's look.
-  * They reproduce the glossiness from first principles instead of taking advantage of Glossy or Principled shaders, "pasting" it on top of the Diffuse. That **makes baking textures difficult**, as explained in our baking guide.
-  * On the other hand, they are far more faithful to the game's looks.
+  * They reproduce the glossiness from first principles instead of taking advantage of Glossy or Principled shaders, "pasting" it on top of the Diffuse. That **makes baking textures difficult**, as explained in our [Baking Guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Baking-the-models-to-export-them-to-other-apps).
+  * On the other hand, they are far more faithful to the game's looks (amongst other things, they are able to use DirectionMaps for hair, fur and certain metallic objects).
+  * The Shaders' Nodegroups present a more compact and comprehensible user interface, driven by the Add-on, which is easier on the novice.
