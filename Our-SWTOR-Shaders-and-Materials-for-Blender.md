@@ -3,7 +3,7 @@ To recreate SWTOR's materials, we have at this moment three sets of Blender Shad
 * The older, now "Legacy" SWTOR Shaders:
 
   Those are the first ones DarthAtroxa crafted and released as an Add-on. Their characteristics are:
-  * They are produced by an Add-on.
+
   * Not a full replica of SWTOR's shader code. They are close to the game's looks, but falter a little.
   * They are Diffuse/Glossy or Principled BSDF Shaders-based.
   * **They allow for following Blender's standard Texture Baking methods** (they require using those Shaders).
