@@ -21,7 +21,7 @@ So, each of the following entries are written as: suffix or prefix in filename, 
 |[**`facepaint_`<br>`pattern_`<br>`tattoo_`<br>`makeup_`**](#facepaint_--pattern_--tattoo_--makeup_-facepaintmap-tattoos-and-make-ups-twilek-lekku-and-cathar-fur-patterns-npcs-skin-aging-and-markings)|FacepaintMap|tattoos, make-ups, skin and fur patterns, etc.|
 |[**`complexion_`**](#complexion_-complexionmap)|ComplexionMap|complexion and Dark Side corruption maps|
 |[**`age_`**](#age_-agemap-scars-normal-maps-see-rotationmap)|AgeMap|scars and age wrinkles' normal maps|
-|[**`facehair_`**](#facehair_-facehair)|FaceHair|exact usage unknown|
+|[**`facehair_`**](#facehair_-facehair)|FaceHair|for anisotropic-like hair and metal sheen|
 |[**`wrinkles_ _w`<br>`wrinkles_ _wm`**](#wrinkles_-maps-for-facial-wrinkle-animations)|AnimatedWrinkleMap<br>AnimatedWrinkleMask|animated facial wrinkles|
 
 The way the game's materials system uses them can get to be a bit convoluted. The [**.gr2 importer add-on for Blender**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) adds template materials that handle all that complexity for us. Still, it's good to know what's what (especially if we use a different 3D app and want to build an approximation to the game's workings).
