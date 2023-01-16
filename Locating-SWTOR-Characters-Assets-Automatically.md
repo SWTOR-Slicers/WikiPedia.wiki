@@ -1,5 +1,5 @@
 ***
-## TORCommunity.com will be down for a few days (there was a server storage failure, so, it has to be rebuilt). As several of its tools are necessary for following our guides on Player Character and NPC recreation, we'll keep you updated on its reactivation.
+## TORCommunity.com's functionality is currently diminished out of a recent server storage failure. As several of the site's tools are necessary for following our guides on Player Character and NPC recreation, we'll keep you updated on its restoration.<br>• At this time, the Character Designer is able to output characters in their underwear. Armor gear selection is severely limited, though (searches produce almost no hits).<br>•The database is up and NPCs and other elements are searchable.
 ***
 
 Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier, as this guide aims to demonstrate.
