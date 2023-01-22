@@ -1,3 +1,7 @@
+### TORCommunity.com's functionality is currently diminished out of a recent server storage failure. We'll keep you updated on its restoration.<br>• At this time, the Character Designer's armor gear search doesn't work, so, one can only create new characters in their underwear.<br>• Importing previous characters' `IMPORT_THIS.json` files fully works, including their armor gear.<br>• The database is up and NPCs and other elements are searchable and exportable.
+
+***
+
 **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** works as a combination of SWTOR's Character Designer screen and the Outfit Designer panel. The controls you see there should be pretty much self-explanatory out of familiarity with the game.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_05.jpg)
