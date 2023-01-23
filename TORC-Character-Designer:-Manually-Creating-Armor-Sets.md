@@ -45,4 +45,21 @@ If that worked, congratulations, you did it, and your character is now a proud m
 
 Things get a little more time confusing and involved here. The high level overview of it is, as the search function of the Character Designer doesn't currently work, but it loads armors without issue from existing files, we need to update the Template file you've created to trick it into loading what we want.
 
-The only part of each gear piece you'll need to concern yourself with is the `ippPath` lines. These are what the Character Designer reads to import the assets and assemble the character. As not every character uses a Helmet, this Guide is going to skip straight to the Chest piece, but the steps are the same.
+The only part of each gear piece you'll need to concern yourself with is the `ippPath` lines. These are what the Character Designer reads to import the assets and assemble the character. As not every character uses a Helmet, this Guide is going to skip straight to the Chest piece, but the steps are the same - So you can correct the helmet after.
+
+Scroll down in the file until you come across the following section:
+```
+"chestGear": {
+	"name": "Havoc Squad Breastplate",
+	"rarity": "Moddable",
+	"slot": "chest",
+	"slotSimplified": "chest",
+	"ippPath": "ipp.mtx.season7.havoc_squad.chest",
+```
+If you want to do this the proper way, you would go through and meticulously change every line to match the armor, but that's a lot of effort, and we don't need to do that, so why would we? All that needs to be updated is `"ippPath": "ipp.mtx.season7.havoc_squad.chest"`, changing the ipp path to match whatever armor you want.
+
+Please note: You still will not be able to import gear from after 7.0 as that requires a separate update. This is as it was before the TORCommunity crash.
+
+Finding IPP Paths is quick and easy on TORCommunity. Using the search function on the top right corner of the page, search for the item you want. For this guide we will be defecting from Havoc Squad to the Empire, and therefore will be looking for Imperial Trooper gear, so search for `Imperial Trooper`.
+
+The page will load on the 'Abilities' Tab, you will need to switch it to the 'Items' Tab where you will note 7 found matches. As we're starting with the chest piece, click onto the Imperial Trooper Jacket, and once the page has loaded change to the 'DETAILED DATA' Tab. This phased json file contains the IPP path we require, and you can either manually read the file or simply search the page for `ipp`, which should immediately bring you to a line containing `"Icon": "ipp.custom.keyfob.imperial.imperial_trooper.01.chest"`.
