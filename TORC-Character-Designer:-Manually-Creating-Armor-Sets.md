@@ -74,7 +74,7 @@ Finding IPP Paths is quick and easy:
 
     ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_manual_armor_030.png)
 
-You will want to copy the full `ipp` path between the quotation marks, and then return to the template we've been modifying and replace the existing `ipp` path with the new one we've found - `ipp.custom.keyfob.imperial.imperial_trooper.01.chest`.
+You will want to copy the full `ipp` path (between the quotation marks if any), and then return to the template we've been modifying and replace the existing `ipp` path with the new one we've found - `ipp.custom.keyfob.imperial.imperial_trooper.01.chest`.
 
 The new section should look like this:
 
