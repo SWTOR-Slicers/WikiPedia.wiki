@@ -62,4 +62,6 @@ Please note: You still will not be able to import gear from after 7.0 as that re
 
 Finding IPP Paths is quick and easy on TORCommunity. Using the search function on the top right corner of the page, search for the item you want. For this guide we will be defecting from Havoc Squad to the Empire, and therefore will be looking for Imperial Trooper gear, so search for `Imperial Trooper`.
 
-The page will load on the 'Abilities' Tab, you will need to switch it to the 'Items' Tab where you will note 7 found matches. As we're starting with the chest piece, click onto the Imperial Trooper Jacket, and once the page has loaded change to the 'DETAILED DATA' Tab. This phased json file contains the IPP path we require, and you can either manually read the file or simply search the page for `ipp`, which should immediately bring you to a line containing `"Icon": "ipp.custom.keyfob.imperial.imperial_trooper.01.chest"`.
+The page will load on the 'Abilities' Tab, you will need to switch it to the 'Items' Tab where you will note 7 found matches. As we're starting with the chest piece, click onto the Imperial Trooper Jacket, and once the page has loaded change to the 'DETAILED DATA' Tab. This phased json file contains the IPP path we require, and you can either manually read the file or simply search the page for `ipp`, which should immediately bring you to a line containing:
+`"Icon": "ipp.custom.keyfob.imperial.imperial_trooper.01.chest"`.
+You will want to copy the full ipp path between the quotation marks, and then return to the template we've been modifying.
