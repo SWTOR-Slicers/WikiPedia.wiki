@@ -34,6 +34,8 @@ Once you have downloaded the file, open it up in a your preferred text editor an
 * Ongoing sections are used for the remaining pieces of armor worn by the character (`chestGear`, `bracerGear`, etc).
 * The final section contains `GU` (Global Unify) and `Dye` information. In the template Global Unify is configured to `true`, so it is enabled.
 
+  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_manual_armor_010.png)
+
 # Modifying the Template for YOUR Character Customizations
 
 With some careful consideration you will be able to overwrite the default species, and customization options in this template with your own. All that entails is replacing everything from Lines 2 to 15 (From `tClass` to `corruptionLvl`) with data from an `IMPORT_THIS.json` file from your own character, using all the data from the lines `tClass` to `corruptionLvl`. This includes those options.
@@ -66,7 +68,11 @@ Finding IPP Paths is quick and easy:
 
     The page will load on the 'Abilities' Tab, you will need to switch it to the 'Items' Tab where you will note 7 found matches. As we're starting with the chest piece, click onto the Imperial Trooper Jacket, and once the page has loaded change to the 'DETAILED DATA' Tab. This phased json file contains the `ipp` path we require, and you can either manually read the file or simply search the page for `ipp`, which should immediately bring you to a line containing: `"Icon": "ipp.custom.keyfob.imperial.imperial_trooper.01.chest"`.
 
+    ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_manual_armor_020.png)
+
 * **In [Jedipedia.net](https://swtor.jedipedia.net/en)**: use any of the search fields to look for that same `Imperial Trooper` set. Of the different sets of results (Abilities, Items, NPCs, etc.) it is the Items block where actual armor parts are listed. Click on `Imperial Trooper Jacket`: a page will open with all related data. The IPP Path is in the first line inside the Appearance block, containing: `ipp.custom.keyfob.imperial.imperial_trooper.01.chest`.
+
+    ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_manual_armor_030.png)
 
 You will want to copy the full `ipp` path between the quotation marks, and then return to the template we've been modifying and replace the existing `ipp` path with the new one we've found - `ipp.custom.keyfob.imperial.imperial_trooper.01.chest`.
 
