@@ -1,6 +1,5 @@
-***
-## TORCommunity.com's functionality is currently diminished out of a recent server storage failure. As several of the site's tools are necessary for following our guides on Player Character and NPC recreation, we'll keep you updated on its restoration.<br>• At this time, the Character Designer is able to output characters in their underwear. Armor gear selection is severely limited, though (searches produce almost no hits).<br>•The database is up and NPCs and other elements are searchable.
-***
+## TORCommunity.com's functionality is currently diminished out of a recent server storage failure: <br><br>• The Character Designer's armor gear search doesn't work yet, but it can read the armor entries in previously exported characters and process them. So, as a temporary solution, we can change them manually to export the armor pieces we want. It's actually very easy: [TORC Character Designer: Manually Creating Armor Sets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORC-Character-Designer:-Manually-Creating-Armor-Sets)<br><br>• Everything else in the site works: the database is up and NPCs and other elements are searchable and exportable.
+
 
 Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier, as this guide aims to demonstrate.
 
