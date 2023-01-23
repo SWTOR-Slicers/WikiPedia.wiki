@@ -1,6 +1,5 @@
-### TORCommunity.com's functionality is currently diminished out of a recent server storage failure. We'll keep you updated on its restoration.<br>• At this time, the Character Designer's armor gear search doesn't work, so, one can only create new characters in their underwear.<br>• Importing previous characters' `IMPORT_THIS.json` files fully works, including their armor gear.<br>• The database is up and NPCs and other elements are searchable and exportable.
+## TORCommunity.com's functionality is currently diminished out of a recent server storage failure: <br><br>• The Character Designer's armor gear search doesn't work yet, but it can read the armor entries in previously exported characters and process them. So, as a temporary solution, we can change them manually to export the armor pieces we want. It's actually very easy: [TORC Character Designer: Manually Creating Armor Sets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORC-Character-Designer:-Manually-Creating-Armor-Sets) (read the current page of the guide first so that the workaround makes sense to you).<br><br>• Everything else in the site works: the database is up and NPCs and other elements are searchable and exportable.
 
-***
 
 **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** works as a combination of SWTOR's Character Designer screen and the Outfit Designer panel. The controls you see there should be pretty much self-explanatory out of familiarity with the game.
 
