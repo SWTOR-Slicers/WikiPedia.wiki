@@ -38,15 +38,15 @@ Once you have downloaded the file, open it up in a your preferred text editor an
 
 With some careful consideration you will be able to overwrite the default species, and customization options in this template with your own. All that entails is replacing everything from Lines 2 to 15 (From `tClass` to `corruptionLvl`) with data from an `IMPORT_THIS.json` file from your own character, using all the data from the lines `tClass` to `corruptionLvl`. This includes those options.
 
-This is a relatively simple step that involves basic copy and paste skills, although it is worth saving your template here and manually importing the character into the Character Designer. After a few seconds, a character in full Havoc Squad armor should load, and when you remove the helmet by clicking on it's icon, you should see your characters face.
+This is a relatively simple step that involves basic copy and paste skills, although it is worth saving your template once you're done and manually importing the character into the Character Designer. After a few seconds, a character in full Havoc Squad armor should load, and when you remove the helmet by clicking on it's icon, you should see your characters face.
 
 If that worked, congratulations, you did it, and your character is now a proud member of Havoc Squad. We'll fix that egregious conscription of your character by the Republic in the next section. If it didn't work however, redownload the template and try again. If you encounter issues ask on Discord.
 
 # Modifying the Template to Change Armors
 
-Things get a little more time confusing and involved here. The high level overview of it is, as the search function of the Character Designer doesn't currently work, but it loads armors without issue from existing files, we need to update the Template file you've created to trick it into loading what we want.
+Things get a little more time consuming and involved here. The high level overview of it is, as the search function of the Character Designer doesn't currently work, but it loads armors without issue from existing files, we need to update the Template file you've created to trick it into loading what we want.
 
-The only part of each gear piece you'll need to concern yourself with is the `ippPath` lines. These are what the Character Designer reads to import the assets and assemble the character. As not every character uses a Helmet, this Guide is going to skip straight to the Chest piece, but the steps are the same - So you can correct the helmet after.
+The only part of each gear dataset you'll need to concern yourself with is the `ippPath` lines. These are what the Character Designer reads to import the assets and assemble the character. As not every character uses a Helmet, this Guide is going to skip straight to the Chest piece, but the steps are the same - So you can correct the helmet after using the same process.
 
 Scroll down in the file until you come across the following section:
 ```
