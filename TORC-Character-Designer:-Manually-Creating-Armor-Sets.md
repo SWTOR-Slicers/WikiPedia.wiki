@@ -14,6 +14,7 @@ This guide has been created as a short term solution to the ongoing outage with 
 ### Tools Required:
 * Access to [TORCommunity](https://torcommunity.com/)
 * A text editor capable of reading .json files (Notepad++ is recommended, but Notepad is acceptable).
+* [Default TORC Armor Template](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/files/TORC_Armor_Template.json)
 
 ### Assumptions:
 * You are familiar with searching for gear on TORCommunity.
@@ -23,7 +24,7 @@ This guide has been created as a short term solution to the ongoing outage with 
 ***
 # Getting Started
 
-The very first thing you'll need to do to start this guide, is download a Default Template to modify. This Template .json file is configured to import a BTN Male Character in full Havoc Squad Armor into the Character Designer. The armor used in the template isn't important, however it was chosen for the very specific reason of filling all seven gear slots. It is also an easy to recognize armor, making it quick to identify if your modifications have failed upon importing.
+The very first thing you'll need to do to start this guide, is download a [Default Template](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/files/TORC_Armor_Template.json) to modify. This Template .json file is configured to import a BTN Male Character in full Havoc Squad Armor into the Character Designer. The armor used in the template isn't important, however it was chosen for the very specific reason of filling all seven gear slots. It is also an easy to recognize armor, making it quick to identify if your modifications have failed upon importing.
 
 # Understanding The Template, and IMPORT_THIS.json Files
 
