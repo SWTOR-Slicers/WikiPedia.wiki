@@ -1,6 +1,6 @@
 <h4 align="center">This Guide is still under development but is considered to be in a useable state.
 <br>
-Incomplete sections are marked with an exlimation mark (!) before their importance level.
+This Guide requires images to be added to help explain the text instructions, which are complete.
 
 ***
 
@@ -62,6 +62,20 @@ Please note: You still will not be able to import gear from after 7.0 as that re
 
 Finding IPP Paths is quick and easy on TORCommunity. Using the search function on the top right corner of the page, search for the item you want. For this guide we will be defecting from Havoc Squad to the Empire, and therefore will be looking for Imperial Trooper gear, so search for `Imperial Trooper`.
 
-The page will load on the 'Abilities' Tab, you will need to switch it to the 'Items' Tab where you will note 7 found matches. As we're starting with the chest piece, click onto the Imperial Trooper Jacket, and once the page has loaded change to the 'DETAILED DATA' Tab. This phased json file contains the IPP path we require, and you can either manually read the file or simply search the page for `ipp`, which should immediately bring you to a line containing:
-`"Icon": "ipp.custom.keyfob.imperial.imperial_trooper.01.chest"`.
-You will want to copy the full ipp path between the quotation marks, and then return to the template we've been modifying.
+The page will load on the 'Abilities' Tab, you will need to switch it to the 'Items' Tab where you will note 7 found matches. As we're starting with the chest piece, click onto the Imperial Trooper Jacket, and once the page has loaded change to the 'DETAILED DATA' Tab. This phased json file contains the `ipp` path we require, and you can either manually read the file or simply search the page for `ipp`, which should immediately bring you to a line containing:
+
+`"Icon": "ipp.custom.keyfob.imperial.imperial_trooper.01.chest"`
+
+You will want to copy the full `ipp` path between the quotation marks, and then return to the template we've been modifying and replace the existing `ipp` path with the new one we've found - `ipp.custom.keyfob.imperial.imperial_trooper.01.chest`.
+
+Save your template, and import it again. If you've made the correct changes, when the character loads he or she will be wearing an Imperial Trooper chest piece, and the rest of their armor will be the Havoc Squad set. You will note that the icons, tooltips, and other ancillary aspects of the character designer will be wrong. This doesn't matter, our only goal is to have the character in the viewport display wearing the right piece of armor.
+
+At this point you know all you need to know to start manually building a custom file to import into the Character Designer. I would recommend as part of this tutorial to finish converting the default gearset from Havoc Squad to Imperial just to gain some practice, but if you don't, only you will know. If you wish to remove any pieces of gear, say a helmet, or bracers, simply click on the icon and they will be removed. You will not be able to return them through the traditional search method should you wish to change them later - You will have to update your template as we've done in this guide.
+
+# Final Export and Importing Into Blender
+
+Once you've finished converting your character to wear the correct armor, save it again using the `File > Save` feature of the Character Designer. The exported ZIP File will contain a perfect IMPORT_THIS.json file, with all the paths correctly exported, not just the lazily modified `ipp` paths we've used to trick the Character Designer into loading what we want. Make sure to keep this safe, because you always modify and update the IMPORT_THIS.json file the same way we did the default provided template from this guide, rather than starting the whole process over again.
+
+From here on, importing into Blender requires the same steps. Locating the assets via Slicers GUI, using the GR2 Importer to import the .json file, etc.
+
+Congratulations, we're done here. Happy Slicing!
