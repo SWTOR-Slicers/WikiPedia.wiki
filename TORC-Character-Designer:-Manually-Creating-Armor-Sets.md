@@ -43,4 +43,6 @@ If that worked, congratulations, you did it, and your character is now a proud m
 
 # Modifying the Template to Change Armors
 
+Things get a little more time confusing and involved here. The high level overview of it is, as the search function of the Character Designer doesn't currently work, but it loads armors without issue from existing files, we need to update the Template file you've created to trick it into loading what we want.
 
+The only part of each gear piece you'll need to concern yourself with is the `ippPath` lines. These are what the Character Designer reads to import the assets and assemble the character. As not every character uses a Helmet, this Guide is going to skip straight to the Chest piece, but the steps are the same.
