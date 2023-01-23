@@ -68,6 +68,17 @@ The page will load on the 'Abilities' Tab, you will need to switch it to the 'It
 
 You will want to copy the full `ipp` path between the quotation marks, and then return to the template we've been modifying and replace the existing `ipp` path with the new one we've found - `ipp.custom.keyfob.imperial.imperial_trooper.01.chest`.
 
+The new section should look like this:
+
+```
+"chestGear": {
+	"name": "Havoc Squad Breastplate",
+	"rarity": "Moddable",
+	"slot": "chest",
+	"slotSimplified": "chest",
+	"ippPath": "ipp.custom.keyfob.imperial.imperial_trooper.01.chest",
+```
+
 Save your template, and import it again. If you've made the correct changes, when the character loads he or she will be wearing an Imperial Trooper chest piece, and the rest of their armor will be the Havoc Squad set. You will note that the icons, tooltips, and other ancillary aspects of the character designer will be wrong. This doesn't matter, our only goal is to have the character in the viewport display wearing the right piece of armor.
 
 At this point you know all you need to know to start manually building a custom file to import into the Character Designer. I would recommend as part of this tutorial to finish converting the default gearset from Havoc Squad to Imperial just to gain some practice, but if you don't, only you will know. If you wish to remove any pieces of gear, say a helmet, or bracers, simply click on the icon and they will be removed. You will not be able to return them through the traditional search method should you wish to change them later - You will have to update your template as we've done in this guide.
