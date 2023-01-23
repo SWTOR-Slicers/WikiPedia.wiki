@@ -61,11 +61,12 @@ If you want to do this the proper way, you would go through and meticulously cha
 
 Please note: You still will not be able to import gear from after 7.0 as that requires a separate update. This is as it was before the TORCommunity crash.
 
-Finding IPP Paths is quick and easy on TORCommunity. Using the search function on the top right corner of the page, search for the item you want. For this guide we will be defecting from Havoc Squad to the Empire, and therefore will be looking for Imperial Trooper gear, so search for `Imperial Trooper`.
+Finding IPP Paths is quick and easy:
+* **In [TORCommunity.com](https://torcommunity.com/)**: Using the search function on the top right corner of the page, search for the item you want. For this guide we will be defecting from Havoc Squad to the Empire, and therefore will be looking for Imperial Trooper gear, so search for `Imperial Trooper`.
 
-The page will load on the 'Abilities' Tab, you will need to switch it to the 'Items' Tab where you will note 7 found matches. As we're starting with the chest piece, click onto the Imperial Trooper Jacket, and once the page has loaded change to the 'DETAILED DATA' Tab. This phased json file contains the `ipp` path we require, and you can either manually read the file or simply search the page for `ipp`, which should immediately bring you to a line containing:
+    The page will load on the 'Abilities' Tab, you will need to switch it to the 'Items' Tab where you will note 7 found matches. As we're starting with the chest piece, click onto the Imperial Trooper Jacket, and once the page has loaded change to the 'DETAILED DATA' Tab. This phased json file contains the `ipp` path we require, and you can either manually read the file or simply search the page for `ipp`, which should immediately bring you to a line containing: `"Icon": "ipp.custom.keyfob.imperial.imperial_trooper.01.chest"`.
 
-`"Icon": "ipp.custom.keyfob.imperial.imperial_trooper.01.chest"`
+* **In [Jedipedia.net](https://swtor.jedipedia.net/en)**: use any of the search fields to look for the same `Imperial Trooper` set. Of the different sets of results (Abilities, Items, NPCs, etc.) it is the Items block where actual armor parts are listed. Click on `Imperial Trooper Jacket`. A page will open with all related data. The IPP Path is in the first line inside the Appearance block, containing: `ipp.custom.keyfob.imperial.imperial_trooper.01.chest`.
 
 You will want to copy the full `ipp` path between the quotation marks, and then return to the template we've been modifying and replace the existing `ipp` path with the new one we've found - `ipp.custom.keyfob.imperial.imperial_trooper.01.chest`.
 
