@@ -16,13 +16,16 @@ This guide has been created as a short term solution to the ongoing outage with 
 * A text editor capable of reading .json files (Notepad++ is recommended, but Notepad is acceptable).
 
 ### Assumptions:
-* You're familiar with searching for gear on TORCommunity.
-* You're familiar with importing existing characters into the Character Designer on TORCommunity.
+* You are familiar with searching for gear on TORCommunity.
+* You are familiar with importing existing characters into the Character Designer on TORCommunity.
+* You have already created a custom character in the Character Designer on TORCommunity.
 
 ***
 # Getting Started
 
 The very first thing you'll need to do to start this guide, is download a Default Template to modify. This Template .json file is configured to import a BTN Male Character in full Havoc Squad Armor into the Character Designer. The armor used in the template isn't important, however it was chosen for the very specific reason of filling all seven gear slots. It is also an easy to recognize armor, making it quick to identify if your modifications have failed upon importing.
+
+# Understanding The Template, and IMPORT_THIS.json Files
 
 Once you have downloaded the file, open it up in a your preferred text editor and have a quick skim trough the first few sections. Without going into great detail, you should notice the following:
 * The first section details basic information, such as class, gender, race, and customization options.
@@ -30,5 +33,14 @@ Once you have downloaded the file, open it up in a your preferred text editor an
 * Ongoing sections are used for the remaining pieces of armor worn by the character (`chestGear`, `bracerGear`, etc).
 * The final section contains `GU` (Global Unify) and `Dye` information. In the template Global Unify is configured to `true`, so it is enabled.
 
-With some experience you will be able to overwrite the default species, and customization options in this template with your own. All that entails is replacing everything from Lines 2 to 15 with data from an `IMPORT_THIS.json` file from your own character, using all the data from the line above 	`"faceGear": {`
+# Modifying the Template for YOUR Character Customizations
+
+With some careful consideration you will be able to overwrite the default species, and customization options in this template with your own. All that entails is replacing everything from Lines 2 to 15 (From `tClass` to `corruptionLvl`) with data from an `IMPORT_THIS.json` file from your own character, using all the data from the lines `tClass` to `corruptionLvl`. This includes those options.
+
+This is a relatively simple step that involves basic copy and paste skills, although it is worth saving your template here and manually importing the character into the Character Designer. After a few seconds, a character in full Havoc Squad armor should load, and when you remove the helmet by clicking on it's icon, you should see your characters face.
+
+If that worked, congratulations, you did it, and your character is now a proud member of Havoc Squad. We'll fix that egregious conscription of your character by the Republic in the next section. If it didn't work however, redownload the template and try again. If you encounter issues ask on Discord.
+
+# Modifying the Template to Change Armors
+
 
