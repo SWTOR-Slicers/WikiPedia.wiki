@@ -34,7 +34,8 @@ Once you have downloaded the file, open it up in a your preferred text editor an
 * Ongoing sections are used for the remaining pieces of armor worn by the character (`chestGear`, `bracerGear`, etc).
 * The final section contains `GU` (Global Unify) and `Dye` information. In the template Global Unify is configured to `true`, so it is enabled.
 
-  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_manual_armor_010.png)
+|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_manual_armor_010.png)|
+|-
 
 # Modifying the Template for YOUR Character Customizations
 
