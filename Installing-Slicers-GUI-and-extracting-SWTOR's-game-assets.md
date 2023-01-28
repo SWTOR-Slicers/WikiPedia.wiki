@@ -14,7 +14,9 @@ Inside it, we see the usual repository page containing the tool's source code an
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_020.png)|
 |-
 
-**WARNING: Once in the Releases page, check the release's descriptions before selecting one, as the very latest release is meant to be used with the beta of SWTOR 64 bits that BioWare is testing in a PTS (it says "IMPORTANT: For use with the x64 client only"). Get the most recent one that doesn't show that in its description.** To download that installer file, we simply click on the installer under the **Assets** section (if not visible, we twirl the arrow to reveal it). 
+**WARNING: Once in the Releases page, check the release's descriptions before selecting one, as the very latest release is meant to be used with the beta of SWTOR 64 bits that BioWare is testing in a PTS (it says "IMPORTANT: For use with the x64 client only"). DON'T GET THAT ONE!!! Get instead the most recent one that doesn't show that in its description (currently it is [Release 1.11.1](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)).**
+
+To download the installer file, we simply click on the installer under the **Assets** section (if not visible, we twirl the arrow to reveal it). 
 
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_030.png)|
 |-
