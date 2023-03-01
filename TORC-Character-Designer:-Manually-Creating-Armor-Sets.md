@@ -1,10 +1,3 @@
-<h4 align="center">This Guide is still under development but is considered to be in a useable state.
-<br>
-This Guide requires images to be added to help explain the text instructions, which are complete.
-
-***
-
-
 This guide has been created as a short term solution to the ongoing outage with the Character Designer as a result of TORCommunity's recent system issues. This is by no means a perfect solution to creating armored characters for importing into Blender, but it is currently the most user friendly available.
 
 
