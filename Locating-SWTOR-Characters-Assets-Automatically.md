@@ -1,4 +1,12 @@
-## TORCommunity.com's Character Designer's armor gear search works again! (thank you, Hayward 🙂!)
+## SWTOR GAME UPDATE 7.2.1 IS INCOMPATIBLE WITH OUR TOOLS!!! KEEP A BACKUP OF THE GAME'S .TOR FILES PREVIOUS TO THE UPDATE IF YOU CAN. DON'T RE-EXTRACT YOUR GAME ASSETS FROM THE UPDATED GAME FILES UNTIL WE UPDATE THE TOOLS TOO.
+
+The game's "Assets" folder with the .tor files is located at:
+
+* In the Steam installation: `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets>`
+
+* In the traditional installation: `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
+
+## TORCOMMUNITY.COM'S CHARACTER DESIGNER'S ARMOR GEAR SEARCH WORKS AGAIN! (thank you, Hayward 🙂!)
 
 
 Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier, as this guide aims to demonstrate.
