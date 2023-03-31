@@ -1,12 +1,12 @@
-**We don't recommend Noesis as a SWTOR meshes conversion tool, as it destroys the models' Normals information. That said, it still has its uses.**
+**We don't recommend Noesis as a SWTOR meshes conversion tool, as it destroys the models' Normals information and can only handle a single UV map. That said, it still has its uses.**
 
 For a very long while, Noesis, the popular game assets converter tool, was the only means many of us had for converting SWTOR's .gr2 3D models (a custom variation of the "granny" format) to more common ones such as .obj.
 
 Nowadays, things have improved dramatically, to the point that we can completely disregard Noesis as a conversion tool. BUT!!! It can still be useful for a few purposes:
 
-* To browse through our SWTOR assets extraction folders to preview 3D objects… in their fully textured glory (as long as they use non-recolorable materials)!
+* To browse through our SWTOR assets extraction folders to preview 3D objects… in their fully textured glory (as long as they use non-recolorable materials such as Uber and Creature shaders-based ones)!
 
-* To convert a SWTOR object's packed texture files (texture files that store in their RGBA channels disparate information such as opacity, glow, and normals for efficiency sake) to more conventional ones (separate opacity, glow and normal map texture files, etc.).
+* To convert a SWTOR object's packed texture files (texture files that store in their RGBA channels disparate information such as opacity, glow, and normals for efficiency sake) to more conventional ones (separate opacity, glow and "blue" normal map texture files, etc.).
 
 * And, finally, to batch-convert SWTOR's 3D objects to other formats, although, as said, that's not recommended because of some inherent problems (those could be solved by overhauling Noesis' SWTOR script, but it's doubtful it'll be done any soon).
 
