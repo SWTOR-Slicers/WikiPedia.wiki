@@ -1,3 +1,7 @@
+## WARNING: Slicers-GUI, when used on the files in SWTOR's latest Game Update 7.2.1, produces results that aren't compatible with our Blender importer add-on. Until our whole set of tools is updated, we recommend that you work with a backup of a SWTOR installation previous to this recent update (specifically, its .tor files located in its "Assets" folder, which can be downloaded from **[here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)**), using the **[1.11.1 release](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)** of this app.
+
+The version of Slicers GUI to use with such older files is 1.11.1, which you can find here.
+
 ## Slicers GUI's _Installation of Terror._
 
 Downloading and installing the Slicers GUI tool is a bit scary an experience, because in this computer security-conscious world we live in it means watching a few intimidating security warning screens popping up which we can't evade because the only way to avoid them is _paying_! The security certificates Microsoft and others provide to validate apps as coming from a known developer are just too expensive for us.
@@ -14,7 +18,7 @@ Inside it, we see the usual repository page containing the tool's source code an
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_020.png)|
 |-
 
-**WARNING: Once in the Releases page, check the release's descriptions before selecting one, as the very latest release is meant to be used with the beta of SWTOR 64 bits that BioWare is testing in a PTS (it says "IMPORTANT: For use with the x64 client only"). DON'T GET THAT ONE!!! Get instead the most recent one that doesn't show that in its description (currently it is [Release 1.11.1](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)).**
+**WARNING: Once in the Releases page, check the release's descriptions before selecting one, as the very latest release is meant to be used with the Game Update 7.2.1 of SWTOR (it says "IMPORTANT: For use with the x64 client only"). DON'T GET THAT ONE!!! Get instead the most recent one that doesn't show that in its description (currently it is [Release 1.11.1](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)).**
 
 To download the installer file, we simply click on the installer under the **Assets** section (if not visible, we twirl the arrow to reveal it). 
 
