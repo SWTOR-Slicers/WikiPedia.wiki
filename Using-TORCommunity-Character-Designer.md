@@ -81,4 +81,4 @@ The Light Gradient is more of a demonstration of the tool's faithfulness to SWTO
 
 
 
-## Next: [Using TORCommunity's NPCs Database to export Non Playable Characters data.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-NPCs-Database)
+## Next: [Using TORCommunity's NPCs Database to export Non Playable Characters data.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-NPCs-Database)
