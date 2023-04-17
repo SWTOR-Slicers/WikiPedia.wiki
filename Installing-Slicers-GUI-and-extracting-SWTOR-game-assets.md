@@ -1,6 +1,10 @@
-## WARNING: Slicers-GUI, when used on the files in SWTOR's latest Game Update 7.2.1, produces results that aren't compatible with our Blender importer add-on. Until our whole set of tools is updated, we recommend that you work with a backup of a SWTOR installation previous to this recent update (specifically, its .tor files located in its "Assets" folder, which can be downloaded from **[here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)**), using the **[1.11.1 release](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)** of this app.
+## WARNING: our tools aren't yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
+* **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR.**
+* **The .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations is yet to be solved.**
 
-The version of Slicers GUI to use with such older files is 1.11.1, which you can find here.
+**If you need these last specific features, you could keep on using the older versions of the tools on assets from a SWTOR previous to the Game Update, which you can download from [here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
+
+___
 
 ## Slicers GUI's _Installation of Terror._
 
