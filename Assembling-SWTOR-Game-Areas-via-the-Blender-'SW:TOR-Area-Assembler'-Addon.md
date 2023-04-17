@@ -18,10 +18,10 @@ Pleaste note: Just because this guide as been written in a way that makes sense 
 * [You're capable of applying Shaders and Textures to objects in Blender.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-arquitectural-elements,-furniture,-props,-ships,-vehicles-and-weapons)
 
 ***
-# Downloading, Installing and Configuring the Area Assembler Addon
+# Locating Area IDs, and Downloading Area JSONs
 
 ***
-# Locating Area IDs, and Downloading Area JSONs
+# Downloading, Installing and Configuring the Area Assembler Addon
 
 ***
 # Using the Area Assembler Addon
