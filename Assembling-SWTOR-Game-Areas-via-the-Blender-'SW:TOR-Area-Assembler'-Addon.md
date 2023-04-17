@@ -20,6 +20,10 @@ Pleaste note: Just because this guide as been written in a way that makes sense 
 ***
 # Locating Area IDs, and Downloading Area JSONs
 
+The first step of importing an area is knowing what area you want to import. For the sake of this tutorial we're going to be focusing on the Sith Warrior's 'Fury' player ship. The steps for this area will apply to all other areas as well.
+
+1. Navigate to Jedipedia's File Reader and located from the `Player ships` category the `Fury (Sith Warrior)` entry. Simply click on this to populate the area ID in the textbox below the `1. Choose an area` heading as seen below.
+
 ***
 # Downloading, Installing and Configuring the Area Assembler Addon
 
