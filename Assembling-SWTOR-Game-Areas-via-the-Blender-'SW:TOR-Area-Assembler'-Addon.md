@@ -26,10 +26,12 @@ Pleaste note: Just because this guide as been written in a way that makes sense 
 The first step of importing an area is knowing what area you want to import. For the sake of this tutorial we're going to be focusing on the Sith Warrior's 'Fury' player ship. The steps for this area will apply to all other areas as well.
 
 1. Navigate to [Jedipedia's World Viewer](https://swtor.jedipedia.net/viewer) and located from the `Player ships` category the `Fury (Sith Warrior)` entry. Simply click on this to populate the area ID in the textbox below the `1. Choose an area` heading as seen below. Copy this Area ID to the clipboard or a text document for use in the next step. We're not done with the World Viewer!
-[Image of Area here]
+
+<p align="center"><img src="" alt="AreaID Image Here"><br></p>
+
 2. Navigate to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader) and click the `Add Assets` button, then navigate to your `Assets` Directory and select all the `.tor` files within this folder.
-* Steam Install Location: `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
-* SWTOR Launcher Install Location: `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
+   - Steam Install Location: `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
+   - SWTOR Launcher Install Location: `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
 
 
 ***
