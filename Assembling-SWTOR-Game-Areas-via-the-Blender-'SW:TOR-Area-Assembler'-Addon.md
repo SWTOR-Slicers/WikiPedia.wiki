@@ -32,12 +32,14 @@ The first step of importing an area is knowing what area you want to import. For
 2. Navigate to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader) and click the `Add Assets` button, then navigate to your `Assets` Directory and select all the `.tor` files within this folder and open them. Loading can take between 10-60 seconds, so perfect time to check your phone.
    - Steam Install Location: `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
    - SWTOR Launcher Install Location: `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
-3. Once all the `.tor` files have loaded into the File Reader, switch to the 'Files' tab on the top left, and then in the input search box paste or type in the `AreaID` we found earlier. In this case, the `AreaID` is `4611686051284477081`. Doing that will narrow the displayed files to a handful all relating to the `spc_ps_sith_warrior` area.
+3. Once all the `.tor` files have loaded into the File Reader, switch to the 'Files' tab on the top left, and then in the input search box paste or type in the `AreaID` we found earlier. In this case, the `AreaID` is `4611686051284477081`. Doing that will narrow the displayed files to a handful all relating to the `spc_ps_sith_warrior` area, these are the `.dat` files, commonly referred to as `area.dats`.
 
 <p align="center"><img src="" alt="Filtered Search Image Here"><br></p>
 
+4. Whilst you could go through each individual `area.dat` and download them all, in most cases it's quicker and easier to import a whole area unless you know you'll only need a certain section, and are willing to spend the time working out which `area.dat` is the one you require. For this tutorial, we will be importing the entire Sith Warrior's Fury. Continently, the `.dat` file of any area is called `area.dat`, and will encapsulate all subareas such as `ps_sith_exterior.dat`, `ps_sith_int_backkaracks.dat`, `ps_sith_int_captain_room.dat`, etc.
+
 ***
-# Downloading, Installing and Configuring the Area Assembler Addon
+# Configuring the Area Assembler Addon
 
 ***
 # Using the Area Assembler Addon
