@@ -1,3 +1,6 @@
+# Warning: This guide assumes you are using 32bit SWTOR assets extracted from prior to SWTOR Game Update 7.2.1. Whilst in the future the usage of 64bit assets will become mainstream, currently all instructions are written with the legacy assets in mind. This message will be removed when our migration to 64bit asset usage is complete.
+***
+
 This guide will focus on finding and assembling in game areas extracted from SWTOR via Jedipedia's 'File Reader' app which allows us to export assembly instructions in a .json format for the SW:TOR Area Assembler Blender Addon to read when importing .gr2 objects. Included in this guide will be how to find area IDs, how to download the required .json files, and the features and limitions of the addon written by ZeroGravitas and Crunch.
 
 Pleaste note: Just because this guide as been written in a way that makes sense to me, does not mean it will you. Please reach out via the Slicer's Discord if something is confusing, wrong, or could be worded better.
@@ -22,7 +25,12 @@ Pleaste note: Just because this guide as been written in a way that makes sense 
 
 The first step of importing an area is knowing what area you want to import. For the sake of this tutorial we're going to be focusing on the Sith Warrior's 'Fury' player ship. The steps for this area will apply to all other areas as well.
 
-1. Navigate to Jedipedia's File Reader and located from the `Player ships` category the `Fury (Sith Warrior)` entry. Simply click on this to populate the area ID in the textbox below the `1. Choose an area` heading as seen below.
+1. Navigate to [Jedipedia's World Viewer](https://swtor.jedipedia.net/viewer) and located from the `Player ships` category the `Fury (Sith Warrior)` entry. Simply click on this to populate the area ID in the textbox below the `1. Choose an area` heading as seen below. Copy this Area ID to the clipboard or a text document for use in the next step. We're not done with the World Viewer!
+[Image of Area here]
+2. Navigate to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader) and click the `Add Assets` button, then navigate to your `Assets` Directory and select all the `.tor` files within this folder.
+* Steam Install Location: `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
+* SWTOR Launcher Install Location: `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
+
 
 ***
 # Downloading, Installing and Configuring the Area Assembler Addon
