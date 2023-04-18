@@ -10,7 +10,7 @@ Pleaste note: Just because this guide as been written in a way that makes sense 
 ### Tools Required:
 * A Full [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI)
 * GR2/SWTOR Importer Plugin ([Current](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)
-* Area Assembler Plugin ([Current] Link to be provided)
+* Area Assembler Plugin ([Current Version](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases))
 * [Blender](https://www.blender.org/) Software
 * Access to [Jedipedia's World Viewer](https://swtor.jedipedia.net/viewer)
 * Access to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader)
