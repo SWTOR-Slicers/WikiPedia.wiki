@@ -37,7 +37,7 @@ The first step of importing an area is knowing what area you want to import. For
 
 3. Once all the `.tor` files have loaded into the File Reader, switch to the 'Files' tab on the top left, and then in the input search box paste or type in the `AreaID` we found earlier. In this case, the `AreaID` is `4611686051284477081`. Doing that will narrow the displayed files to a handful all relating to the `spc_ps_sith_warrior` area, these are the `.dat` files, commonly referred to as `area.dats`.
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_area_data_020.png"><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_area_data_030.png"><br></p>
 
 4. Whilst you could go through each individual `area.dat` and download them all, in most cases it's quicker and easier to import a whole area unless you know you'll only need a certain section, and are willing to spend the time working out which `area.dat` is the one you require. For this tutorial, we will be importing the entire Sith Warrior's Fury. Continently, the `.dat` file of any area is called `area.dat`, and will encapsulate all subareas such as `ps_sith_exterior.dat`, `ps_sith_int_backkaracks.dat`, `ps_sith_int_captain_room.dat`, etc.
 
