@@ -67,5 +67,11 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 <p align="center"><img src=""><br></p>
 
+5. Once you've set your path, you can close the Preferences Window, and then close and relaunch Blender. Doing so will ensure the add-on is correctly installed, which can be validated by going to `File > Import > SWTOR (area .json)`.
+
+<p align="center"><img src=""><br></p>
+
+6. If the option to import `area.json` files is now in your import menu, congratulations, you're done with another section and can proceed to the final one!
+
 ***
 # Using the Area Assembler Addon
