@@ -57,19 +57,19 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 2. Open Blender and Select from the top Menu Bar `Edit > Preferences... > Add-ons > Install...` which will open a file import navigation window. From this window locate the `SWTOR Area Assembler` zip file that we downloaded in the step above (**NOT** the `Area.dat` ZIP we downloaded in the previous section), select it, and then click `Install Add-on`.
 
-<p align="center"><img src=""><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
 
 3. After a second or two Blender will reload the Add-on's list, and present you with the newly installed Addon. Click in the empty checkbox to enable the Addon, but stay on the page as you will need to populate some information. If Blender doesn't automatically show you the `SWTOR: Area Assembler Addon` as the only result and instead you see the full list of Addons, use the search bar on the top right of the Preferences window to narrow your results until you find it.
 
-<p align="center"><img src=""><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
 
 4. After enabling the Addon and expanding its information box by pressing the small down arrow, you will see a `Preferences` section with a text input box labeled `SWTOR Resources`. In this field you will need to enter the full path to your Slicers GUI or similar SWTOR extraction tool, up to and including the `resources` folder. It should be something like `C:\Users\YOU\Documents\resources` or whatever path you specified when doing your extraction in [this guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets).
 
-<p align="center"><img src=""><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
 
 5. Once you've set your path, you can close the Preferences Window, and then close and relaunch Blender. Doing so will ensure the add-on is correctly installed, which can be validated by going to `File > Import > SWTOR (area .json)`.
 
-<p align="center"><img src=""><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
 
 6. If the option to import `area.json` files is now in your import menu, congratulations, you're done with another section and can proceed to the final one!
 
