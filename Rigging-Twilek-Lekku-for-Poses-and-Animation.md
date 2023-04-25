@@ -1,6 +1,5 @@
 <h4 align="center">This Guide is still under development but is considered to be in a useable state.
 <br>
-Incomplete sections are marked with an exlimation mark (!) before their importance level.
 
 ***
 
@@ -100,3 +99,6 @@ The very first thing we need to do with our `twilek_bfnnew_skeleton` is set the 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/rigging_lekku_029.png"><br></p>
 
 
+### More coming soon...
+
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
