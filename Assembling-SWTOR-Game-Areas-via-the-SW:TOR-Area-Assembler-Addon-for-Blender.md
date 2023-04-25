@@ -9,11 +9,11 @@ Please note: Just because this guide as been written in a way that makes sense t
 
 ### Tools Required:
 * A Full [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI) Extraction (a 'Static' preset-based one might work, too, but that hasn't been thoroughly verified yet).
-* GR2/SWTOR Importer Plugin ([Current Version](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x))
-* Area Assembler Plugin ([Current Version](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases))
-* [Blender](https://www.blender.org/) Software
-* Access to [Jedipedia's World Viewer](https://swtor.jedipedia.net/viewer)
-* Access to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader)
+* GR2/SWTOR Importer addon for Blender ([Current Version](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)).
+* Area Assembler addon for Blender ([Current Version](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases)).
+* The free [Blender](https://www.blender.org/) 3D Software.
+* Access to [Jedipedia's World Viewer](https://swtor.jedipedia.net/viewer).
+* Access to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader).
 
 ### Assumptions:
 * You have a Full and up-to-date Extract of SWTOR from the GUI Slicer tool.
