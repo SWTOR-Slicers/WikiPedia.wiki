@@ -8,7 +8,7 @@ Please note: Just because this guide as been written in a way that makes sense t
 ***
 
 ### Tools Required:
-* A Full [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI) Extraction. A 'Static' preset-based one might work, too, but that hasn't been thoroughly verified yet.
+* A Full [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI) Extraction (a 'Static' preset-based one might work, too, but that hasn't been thoroughly verified yet).
 * GR2/SWTOR Importer Plugin ([Current Version](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x))
 * Area Assembler Plugin ([Current Version](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases))
 * [Blender](https://www.blender.org/) Software
@@ -18,7 +18,7 @@ Please note: Just because this guide as been written in a way that makes sense t
 ### Assumptions:
 * You have a Full and up-to-date Extract of SWTOR from the GUI Slicer tool.
 * You're already familiar with importing GR2 files and Blender's coordinate system.
-* [You're capable of applying Shaders and Textures to objects in Blender, be it manually or through some of out other Blender addons.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-arquitectural-elements,-furniture,-props,-ships,-vehicles-and-weapons)
+* [You're capable of applying Shaders and Textures to objects in Blender](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-arquitectural-elements,-furniture,-props,-ships,-vehicles-and-weapons), be it manually or through some of our other Blender addons.
 
 ***
 # Locating Area IDs, and Downloading Area JSONs
