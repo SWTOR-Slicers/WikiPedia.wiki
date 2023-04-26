@@ -45,13 +45,13 @@ The first step of importing an area is knowing what area you want to import. For
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_area_data_050.png"><br></p>
 
-6. Congratulations, you've completed your first steps. Continue onto the next section to download and install the SWTOR Area Assembler Plugin.
+6. Congratulations, you've completed your first steps. Continue onto the next section to download and install the SWTOR Area Assembler Addon.
 
 ***
 # Configuring the Area Assembler Addon
 It is recommended to use the latest version of Blender which is Blender 3.5, however the following instructions should remain accurate for older, and newer Blender releases.
 
-1. Download the latest version of the Area Assembler Plugin by clicking [here](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases) which is packed in a ZIP Folder and does not require extraction prior to use, as Blender will handle that automatically when we load the Addon. Make sure to save this to an easy to locate location such as your Desktop or Download folder.
+1. Download the latest version of the Area Assembler Addon by clicking [here](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases) which is packed in a ZIP Folder and does not require extraction prior to use, as Blender will handle that automatically when we load the Addon. Make sure to save this to an easy to locate location such as your Desktop or Download folder.
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
 
@@ -91,6 +91,13 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
 
 5. Continue waiting. If you opened the system console you'll likely be able to see a flurry of activity as it sets about importing and processing each .gr2 file. If you didn't open the system console, your Blender has likely gone 'non-responsive' and 'frozen'. Don't be alarmed, its still working in the background. If importing takes more than 10-20 minutes you may want to consider starting again, however - This time open your Blender System Console as per Step 2 in this Section.
+
+    The progress of the importing that the console shows goes through these stages:
+
+    1. A fairly quick one where all the .json files' information is being gathered.
+    2. The actual importing of the objects with some additional diagnostic data: imports, duplications, discardings…
+    3. A parenting pass where child objects are parented to parent objects, inheriting their positions, rotations and sizes accordingly. Some failure warnings are expected here, as the area data doesn't include certain animated objects that would act as parent objects. See the [Known Limitations](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender#known-limitations) and [To Do](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender#to-do) sections at the end of this guide.
+    4. A final object renaming pass.
 
 6. When the Addon has finished processing the files, you should see the untextured model of the Fury, ready for you to apply your own Uber Shaders. This process is outside of the scope of this guide, however for a quick and easy solution, please refer to ZeroGravitas' [ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/) which has a one-click materials application process.
 
