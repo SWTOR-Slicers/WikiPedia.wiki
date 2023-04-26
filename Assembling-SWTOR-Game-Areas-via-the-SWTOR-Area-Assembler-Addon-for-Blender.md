@@ -95,3 +95,50 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 6. When the Addon has finished processing the files, you should see the untextured model of the Fury, ready for you to apply your own Uber Shaders. This process is outside of the scope of this guide, however for a quick and easy solution, please refer to ZeroGravitas' [ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/) which has a one-click materials application process.
 
 7. Congratulations, you've assembled your first area. Now go forth, recreate the game in Blender and enjoy your lag!
+
+## Importing options:
+
+* **Skip dbo Objects** (default=on): Don't import design blockout (DBO) objects such as blockers, portals, etc.
+
+    Those are game engine objects, invisible during gameplay, used by the level designers to set barriers to movement, mob spawning points, etc. Normally, such objects are just a nuisance for the purpose of assembling a game location in Blender, so, the default setting is on.
+
+    However: we aren't fully sure yet about whether some of those objects determine the position, rotation and/or scale values of any visible objects in the scene (that is, they act as their parent objects) or not. Because of that, at the moment we are replacing them with Blender's Empties, which are a nuisance of their own but at least they aren't rendered in the scene. Once we determine they are safe to remove, we'll have this setting do so.
+
+* **Create Scene Lights (default=on)**: automatically create basic scene lighting based on in-game lighting nodes (if their numbers exceed 100, they will be set as excluded from view for Blender responsiveness reasons).
+
+    The area data exported in the .json files contains references to light sources' positions and rotations, but nothing else (so far). As that information might be useful when lighting the locations in Blender, this option produces generic point lights out of that data as a reference. At this moment, things are set so that all the lights in a "room" (a .json file) share settings (light data block) such as type, intensity, color, etc., so, changing them for a light will change them for all the lights in the room. They can always be individualized by using the Object > Relations > Make Single User > Object + Data > Selected Object (or All if you need that) option.
+
+* **Apply Final Rotation (default=on)**: disable to skip final rotation. All objects will need to be rotated in the X Axis 90 Degrees by the user.
+
+    This is more of a diagnostic tool than anything else. Due to Blender's Z-is-up coordinate system being at odds with SWTOR's Y-is-up one, which is a source of complications when using SWTOR objects transformation data and chaining those transformations when parenting objects, we delay the final 90º rotation to the very last moment. Un-ticking this checkbox will bypass that rotation.
+
+* **Apply Scene Scale (default=off)**: automatically scale the entire scene after import by 10x to better match Blender Units.
+
+    SWTOR's objects are internally sized as approximately their real world sizes divided by 10. As many advanced operations in Blender (physics simulations, automatic weighting, etc.) depend on objects having real world sizes, this option would do that for us.
+
+* **Merge Multi-Objects (default=off)**: joins single .gr2 file-originated multi-meshes into single objects.
+
+    Some of SWTOR's .gr2 objects contain several meshes at once. For example, there is an open crate object that has a separate lid and several tools spreaded around it, plus some invisible blocking object to keep a player from walking across it. These are the objects that slow down the importing process the most, despite some attempts at optimizing it. Then again, those are great objects for kitbashing if we keep their sub-meshes separate.
+
+    Still, if one doesn't care for that, this option would just merge the sub-meshes into a single object, easier to pick and move around in Blender. This might marginally speed up the importing process if there are duplicates of this object listed in the .json files.
+
+### Specific options for importing massive location data that can bring Blender's responsiveness to its knees.
+
+* **Hide Objects After Importing (default=off)**: imported Area objects are hidden ('eye' icon in Outliner, 'h' shortcut) to keep Blender more responsive when having massive amounts of objects per individual Collections.
+
+    When a single .json area file weights in the MegaByte range, one can expect Blender's responsiveness to plummet once the importing is finished. Many of Blender 3D View tools check for things like the number of selected objects
+
+Lag could persist if the Outliner is overloaded, but it should be far more tolerable.\n\nRecommended when importing .json files weighting several MegaBytes each",
+
+* **Exclude Collections After Importing (default=off)**:
+    Resulting Collections are excluded (checkbox in Outliner, 'e' shortcut')to keep Blender fully responsive and be able to manage them without lag.
+    Excluded Collections won't list their objects in the Outliner: that's normal.
+
+    Recommended when importing a massive number of areas, such as whole worlds.
+
+    (Excluding Collections resets the hide/show state of the Collections' contents.
+
+    Hide Objects After Importing won't have an effect if this option is on).
+
+
+## Known Limitations: 
