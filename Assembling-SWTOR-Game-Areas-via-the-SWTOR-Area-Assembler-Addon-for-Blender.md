@@ -96,7 +96,7 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
     1. A fairly quick one where all the .json files' information is being gathered.
     2. The actual importing of the objects with some additional diagnostic data: imports, duplications, discardings…
-    3. A parenting pass where child objects are parented to parent objects, inheriting their positions, rotations and sizes accordingly. Some failure warnings are expected here, as the area data doesn't include certain animated objects that would act as parent objects. See the [Known Limitations](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender#known-limitations) and [To Do](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender#to-do) sections at the end of this guide.
+    3. A parenting pass where child objects are parented to parent objects, inheriting their positions, rotations and sizes accordingly. Some failure warnings are expected here, as the area data doesn't include certain animated objects that would act as parents. See the [Known Limitations](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender#known-limitations) and [To Do](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender#to-do) sections at the end of this guide.
     4. A final object renaming pass.
 
 6. When the Addon has finished processing the files, you should see the untextured model of the Fury, ready for you to apply your own Uber Shaders. This process is outside of the scope of this guide, however for a quick and easy solution, please refer to ZeroGravitas' [ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/) which has a one-click materials application process.
@@ -193,3 +193,124 @@ Jedipedia.net's .json files lack some object data, such as MAG-type ones (those 
 
 * Materials-processing addons:
   * There are lots of little materials that we need to cover: animated holograms, vegetation, glass and water…
+
+## Extras:
+
+An old list from a Xentax forum thread post with extensions that match some of the ones inside the data we read from the .json files. Could be useful.
+(See: https://forum.xentax.com/viewtopic.php?p=62258&hilit=engine#p62258 and https://forum.xentax.com/viewtopic.php?p=64104#p64104 )
+
+
+
+File extension: .amk
+Description: /engine/actionmark.amk.
+
+File extension: .bil
+Description: /engine/billboard.bil.
+
+File extension: .bon
+Description: /engine/bonetracker.bon.
+
+File extension: .box
+Description: /engine/genericbox.box.
+
+File extension: .cam
+Description: /engine/placeablecamera.cam.
+
+File extension: .cdr
+Description: /engine/cover/cover_dirty_region.cdr.
+
+File extension: .cvr
+Description: /engine/cover_point.cvr.
+
+File extension: .ext
+Description: /engine/projector.ext.
+
+File extension: .fla
+Description: /engine/flare.fla.
+
+File extension: .fol
+Description: /engine/follower.fol.
+
+File extension: .fxp
+Description: /engine/fxplaceable.fxp.
+
+File extension: .hms
+Description: /engine/heightmap.hms.
+
+File extension: .lit
+Description: /engine/light.lit.
+
+File extension: .mir
+Description: /engine/mirror.mir.
+
+File extension: .osg
+Description: In sectors XML: <CollisionFileName>data3D/sector_1011.osg</CollisionFileName>.
+
+File extension: .p
+Description: /engine/portal.p.
+
+File extension: .phy
+Description: /engine/physics.phy.
+
+File extension: .phj
+Description: /engine/physicsjoint.phj.
+
+File extension: .rbd
+Description: /engine/roombound.rbd.
+
+File extension: .rgn
+Description: /engine/region.rgn.
+
+File extension: .sfq
+Description: /engine/sf_gfx_quad.sfq.
+
+File extension: .spn_activator
+Description: /engine/spawnactivator.spn_activator.
+
+File extension: .spn_c
+Description: /engine/spawn_creature.spn_c.
+
+File extension: .spn_crf
+Description: /engine/spawn_crefac.spn_crf.
+
+File extension: .spn_grp
+Description: /engine/spawn_group.spn_grp.
+
+File extension: .spn_lst
+Description: /engine/spawn_list.spn_lst.
+
+File extension: .spn_med
+Description: /engine/spawn_medcenter.spn_med.
+
+File extension: .spn_mov
+Description: /engine/move_point.spn_mov.
+
+File extension: .spn_p
+Description: /engine/spawn_placeable.spn_p.
+
+File extension: .spn_pt
+Description: /engine/spawn_point.spn_pt.
+
+File extension: .spn_rez
+Description: /engine/spawn_rezpoint.spn_rez.
+
+File extension: .spn_rly
+Description: /engine/rally_point.spn_rly.
+
+File extension: .spn_veh
+Description: /engine/spawn_vehicle.spn_veh.
+
+File extension: .stg
+Description: /engine/stginstance.stg.
+
+File extension: .trg
+Description: /engine/trigger.trg.
+
+File extension: .wtr
+Description: /engine/basewater.wtr.
+
+File extension: .wws
+Description: /engine/wwiseaudio.wws.
+
+File extension: .zzp
+Description: /engine/zap.zzp.
