@@ -126,13 +126,17 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 After importing massive amounts of objects, such as a whole planet's set of .json area files, it's typical that Blender's responsiveness to operations such as a Select All or to launch a material processing on such a selection lags terribly. We are talking half minutes or worse just to respond to our cursor hovering over a button if this button has to do a check for a selection of objects before making itself clickable. Even just moving through an Outliner overloaded with thousands of objects will lag considerably.
 
-The following options mitigate or fully eliminate that problem by hiding the objects in two manners that keep Blender from getting choked and give us a chance to save the project and organize things a little before unhiding them.
+The following options mitigate or fully eliminate that problem by hiding the objects in two manners that keep Blender from getting choked, and give us a chance to save the project and organize things a little before unhiding them.
 
-* **Hide Objects After Importing (default=off)**: imported Area objects are hidden ('eye' icon off in Outliner, 'h' shortcut) to keep Blender more responsive when having massive amounts of objects per individual Collections. **Recommended for dealing with single .json files weighting in the MegaByte range**.
+* **Hide Objects After Importing (default=off)**: imported Area objects are hidden ('eye' icon off in Outliner, 'h' shortcut) to keep Blender more responsive when having massive amounts of objects per individual Collections.
+
+    **Recommended for dealing with single .json files weighting in the MegaByte range**.
 
     Lag could persist, as the Outliner still has to list the objects, but it should be fairly tolerable.
 
-* **Exclude Collections After Importing (default=off)**: imported per area (per .json file) Collections are excluded from the Viewport (checkbox in Outliner off, 'e' shortcut') to keep Blender fully responsive and be able to manage them without any lag at all. **Recommended when importing a massive number of areas, such as whole worlds**.
+* **Exclude Collections After Importing (default=off)**: imported per area (per .json file) Collections are excluded from the Viewport (checkbox in Outliner off, 'e' shortcut') to keep Blender fully responsive and be able to manage them without any lag at all.
+
+    **Recommended when importing a massive number of areas, such as whole worlds**.
 
     Excluded Collections won't list their objects in the Outliner, as usual, which immediately alleviates the Outliner's workload and makes Blender brisky. The idea is to activate the specific area collection or collections we want to tinker with and deactivate them to move on to others instead of having it all active and crush poor Blender and our patience.
 
