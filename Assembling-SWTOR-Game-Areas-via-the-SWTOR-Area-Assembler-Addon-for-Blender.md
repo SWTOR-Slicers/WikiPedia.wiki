@@ -98,7 +98,7 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 # The results
 
-After importing, the areas' objects are organized in Collections. For each area (.json file), we get:
+After importing, the areas' objects are organized in Collections. For each area (.json file), we get this Collection hierarchy:
 
     Area name
 
@@ -107,6 +107,20 @@ After importing, the areas' objects are organized in Collections. For each area 
         Area name - Terrains (if any)
 
         Area name - Objects
+
+### About the lights:
+
+The area data exported in the .json files contains references to light sources' positions and rotations, but nothing else about them (so far). As that information might be useful when lighting the locations in Blender, the addon produces generic point lights out of that data as a reference (this can be disabled via the importing options'checkboxes).
+
+At this moment, things are set so that all the lights in a "room" (a .json file) share settings (light data block) such as type, intensity, color, etc., so, changing them for a light will change them for all the lights in the room. They can always be individualized by using the Object > Relations > Make Single User > Object + Data > Selected Object (or All if you need that) option.
+
+### About the terrains:
+
+We have preliminary support for processing heightmap-based terrain objects reference data. It imports terrain objects exported as .obj files by a tool still in development.
+
+### About the objects:
+
+Similar to the case of lights, many objects are linked duplicates sharing mesh data blocks, as that accelerates importing a whole lot. We are looking at the possibility of making them unlinked and see how that affects importing speed and Blender's responsiveness afterwwards. Meanwhile, any linked duplicate can be turned into a fully independent object through the usual means.
 
 # Importing options:
 
@@ -117,8 +131,6 @@ After importing, the areas' objects are organized in Collections. For each area 
     However: we aren't fully sure yet about whether some of those objects determine the position, rotation and/or scale values of any visible objects in the scene (that is, they act as their parent objects) or not. Because of that, at the moment we are replacing them with Blender's Empties, which are a nuisance of their own but at least they aren't rendered in the scene. Once we determine they are safe to remove, we'll have this setting do so.
 
 * **Create Scene Lights (default=on)**: automatically create basic scene lighting based on in-game lighting nodes (if their numbers exceed 100, they will be set as excluded from view for Blender responsiveness reasons).
-
-    The area data exported in the .json files contains references to light sources' positions and rotations, but nothing else (so far). As that information might be useful when lighting the locations in Blender, this option produces generic point lights out of that data as a reference. At this moment, things are set so that all the lights in a "room" (a .json file) share settings (light data block) such as type, intensity, color, etc., so, changing them for a light will change them for all the lights in the room. They can always be individualized by using the Object > Relations > Make Single User > Object + Data > Selected Object (or All if you need that) option.
 
 * **Apply Final Rotation (default=on)**: disable to skip final rotation. All objects will need to be rotated in the X Axis 90 Degrees by the user.
 
@@ -156,3 +168,19 @@ Excluding Collections resets the hide/show state of the Collections' contents. T
 
 
 ## Known Limitations: 
+
+Jedipedia.net's .json files lack some object data, such as MAG-type ones (those are objects that use SWTOR's facial animation system instead of armatures to be animated, such as, say, 
+
+## To Do:
+* Addon-side:
+  * See if any standard Python module such as NumPy can be applied somehow to accelerate processing the accumulated area data.
+  * Check the implications of making duplicates of imported objects unlinked.
+  * imported objects may have Bone Bounds properties. Their duplicates don't. Investigate (it might have to do with armature-driven elements such as doors).
+  * See if we can entirely disregard the Empties replacing DBOs.
+  * Maybe transplant a materials processor from other addons, with little area-oriented utilities such as a emisive values changer, some Collection management, etc.
+
+* Jedipedia-side:
+  * Export richer data, such as MAGs' references.
+
+* Materials-processing addons:
+  * There are lots of little materials that we need to cover: animated holograms, vegetation, glass and water…
