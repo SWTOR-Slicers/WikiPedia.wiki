@@ -100,10 +100,13 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 After importing, the areas' objects are organized in Collections. For each area (.json file), we get:
 
-> Area name
->     Area name - Lights
->     Area name - Terrains (if there are any)
->     Area name - Objects
+Area name
+
+    Area name - Lights
+
+    Area name - Terrains (if there are any)
+
+    Area name - Objects
 
 # Importing options:
 
