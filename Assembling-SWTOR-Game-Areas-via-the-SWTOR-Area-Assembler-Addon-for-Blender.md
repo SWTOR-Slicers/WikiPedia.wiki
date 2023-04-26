@@ -122,6 +122,8 @@ We have preliminary support for processing heightmap-based terrain objects refer
 
 Similar to the case of lights, many objects are linked duplicates sharing mesh data blocks, as that accelerates importing a whole lot. We are looking at the possibility of making them unlinked and see how that affects importing speed and Blender's responsiveness afterwwards. Meanwhile, any linked duplicate can be turned into a fully independent object through the usual means.
 
+To facilitate debugging, the objects have some Custom Properties keeping some data from the .json files such as object ID, parent's object ID, the name of the .json file it came from, and some positional data that Jedipedia pre-calculated to check against.
+
 # Importing options:
 
 * **Skip dbo Objects** (default=on): Don't import design blockout (DBO) objects such as blockers, portals, etc.
