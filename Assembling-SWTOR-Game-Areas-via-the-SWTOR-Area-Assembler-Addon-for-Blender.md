@@ -171,7 +171,7 @@ Excluding Collections resets the hide/show state of the Collections' contents. T
 
 ## Known Limitations: 
 
-Jedipedia.net's .json files lack some object data, such as MAG-type ones (those are objects that use SWTOR's facial animation system instead of armatures to be animated, such as, say, windmills, or others that one wouldn't expect to be so, such as player spaceship holoprojectors
+Jedipedia.net's .json files lack some object data, such as MAG-type ones (those are objects that use SWTOR's facial animation system instead of armatures to be animated, such as, say, windmills, or others that one wouldn't expect to be so, such as player spaceship holoprojectors, some chairs, etc. Until Jedipedia.net's .json export provides that information, we'll have to look for those objects by other means.
 
 ## To Do:
 * Addon-side:
