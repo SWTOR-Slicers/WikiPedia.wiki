@@ -140,7 +140,7 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
 * **Apply Scene Scale (default=off)**: automatically scale the entire scene after import by 10x to better match Blender Units.
 
-    SWTOR's objects are internally sized as approximately their real world sizes divided by 10. As many advanced operations in Blender (physics simulations, automatic weighting, etc.) depend on objects having real world sizes, this option would do that for us.
+    SWTOR uses decameters as coordinates, so, objects are internally sized as their real world size divided by 10. As many advanced operations in Blender (physics simulations, automatic weighting, etc.) depend on objects having real world sizes, this option will resize the imported areas x10 for us if we need it.
 
 * **Merge Multi-Objects (default=off)**: joins single .gr2 file-originated multi-meshes into single objects.
 
@@ -171,7 +171,7 @@ Excluding Collections resets the hide/show state of the Collections' contents. T
 
 ## Known Limitations: 
 
-Jedipedia.net's .json files lack some object data, such as MAG-type ones (those are objects that use SWTOR's facial animation system instead of armatures to be animated, such as, say, 
+Jedipedia.net's .json files lack some object data, such as MAG-type ones (those are objects that use SWTOR's facial animation system instead of armatures to be animated, such as, say, windmills, or others that one wouldn't expect to be so, such as player spaceship holoprojectors
 
 ## To Do:
 * Addon-side:
