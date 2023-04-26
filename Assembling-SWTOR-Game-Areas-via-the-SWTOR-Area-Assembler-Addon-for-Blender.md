@@ -96,7 +96,16 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 7. Congratulations, you've assembled your first area. Now go forth, recreate the game in Blender and enjoy your lag!
 
-## Importing options:
+# The results
+
+After importing, the areas' objects are organized in Collections. For each area (.json file), we get:
+
+> Area name
+>     Area name - Lights
+>     Area name - Terrains (if there are any)
+>     Area name - Objects
+
+# Importing options:
 
 * **Skip dbo Objects** (default=on): Don't import design blockout (DBO) objects such as blockers, portals, etc.
 
