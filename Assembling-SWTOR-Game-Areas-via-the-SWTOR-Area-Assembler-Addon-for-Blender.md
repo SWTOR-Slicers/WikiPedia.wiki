@@ -78,7 +78,7 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 2. Moving back to Blender, navigate to `Window > Toggle System Console` for Windows Users. This step is technically optional, but highly recommended so you can see your imports progress when we begin, and will also provide some useful debugging and status information as it goes. Opening the system console will open a black text-based window which can be repositioned and resized where ever you want.
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/config_area_assembler_addon_050.png"><br></p>
 
 3. Once you've opened (or not) the System Console, navigate to `File > Import > SWTOR (area .json)` and this time select the `SWTOR (area .json)` option, which will open a navigation window. Whilst here, take note of the import options on the right hand side, which will allow you toggle on/off various quality of life features which have been added. Hovering over the item name with your cursor will display a tool tip giving a brief explanation of its purpose. For now, leave the defaults set.
 
