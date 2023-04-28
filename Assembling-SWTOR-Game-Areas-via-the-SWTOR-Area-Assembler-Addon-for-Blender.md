@@ -105,25 +105,22 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 After importing, the areas' objects are organized in Collections. For each area (.json file), we get this Collection hierarchy:
 
-    Area name
+    > Area name
+        > Area name - Lights
+        > Area name - Terrains (if any)
+        > Area name - Objects
 
-        Area name - Lights
-
-        Area name - Terrains (if any)
-
-        Area name - Objects
-
-### About the lights:
+### How Automatic Lighting Works:
 
 The area data exported in the .json files contains references to light sources' positions and rotations, but nothing else about them (so far). As that information might be useful when lighting the locations in Blender, the addon produces generic point lights out of that data as a reference (this can be disabled via the importing options'checkboxes).
 
 At this moment, things are set so that all the lights in a "room" (a .json file) share settings (light data block) such as type, intensity, color, etc., so, changing them for a light will change them for all the lights in the room. They can always be individualized by using the Object > Relations > Make Single User > Object + Data > Selected Object (or All if you need that) option.
 
-### About the terrains:
+### Adding Terrain:
 
 We have preliminary support for processing heightmap-based terrain objects reference data. It imports terrain objects exported as .obj files by a tool still in development.
 
-### About the objects:
+### General information about Objects Types and Empties:
 
 Similar to the case of lights, many objects are linked duplicates sharing mesh data blocks, as that accelerates importing a whole lot. We are looking at the possibility of making them unlinked and see how that affects importing speed and Blender's responsiveness afterwwards. Meanwhile, any linked duplicate can be turned into a fully independent object through the usual means.
 
@@ -153,7 +150,7 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
     Still, if one doesn't care for that, this option would just merge the sub-meshes into a single object, easier to pick and move around in Blender. This might marginally speed up the importing process if there are duplicates of this object listed in the .json files.
 
-### Specific options for importing massive location data that can bring Blender's responsiveness to its knees.
+### Reducing resources required when importing MASSIVE Areas into Blender
 
 After importing massive amounts of objects, such as a whole planet's set of .json area files, it's typical that Blender's responsiveness to operations such as a Select All or to launch a material processing on such a selection lags terribly. We are talking half minutes or worse just to respond to our cursor hovering over a button if this button has to do a check for a selection of objects before making itself clickable. Even just moving through an Outliner overloaded with thousands of objects will lag considerably.
 
