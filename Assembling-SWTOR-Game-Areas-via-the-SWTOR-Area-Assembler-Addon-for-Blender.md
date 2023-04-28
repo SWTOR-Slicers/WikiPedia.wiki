@@ -63,11 +63,11 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 4. After enabling the Addon and expanding its information box by pressing the small down arrow, you will see a `Preferences` section with a text input box labeled `SWTOR Resources`. In this field you will need to enter the full path to your Slicers GUI or similar SWTOR extraction tool, up to and including the `resources` folder you ought to find in there. It should be something like `C:\Users\YOU\Documents\resources` or whatever path you specified when doing your extraction in [this guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets).
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/config_area_assembler_addon_030.png"><br></p>
 
 5. Once you've set your path, you can close the Preferences Window. It shouldn't be necessary to close and relaunch Blender. Still, doing so will ensure the add-on is correctly installed, which can be validated by going to `File > Import > SWTOR (area .json)`.
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/config_area_assembler_addon_040.png"><br></p>
 
 6. If the option to import `area.json` files is now in your import menu, congratulations, you're done with another section and can proceed to the final one!
 
