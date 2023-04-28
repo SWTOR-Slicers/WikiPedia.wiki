@@ -82,11 +82,11 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 3. Once you've opened (or not) the System Console, navigate to `File > Import > SWTOR (area .json)` and this time select the `SWTOR (area .json)` option, which will open a navigation window. Whilst here, take note of the import options on the right hand side, which will allow you toggle on/off various quality of life features which have been added. Hovering over the item name with your cursor will display a tool tip giving a brief explanation of its purpose. For now, leave the defaults set.
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/config_area_assembler_addon_060.png"><br></p>
 
 4. Navigate to where ever your `area.json` files have been saved, which will be in the directory you created when unzipping the `area.zip` file in Step 1 of this section. Here you can select as many, or as few of the `.json` files as you like. The importer will process whatever you tell it to, however the more files you import, the longer the process will take. For this guide, we will select everything by pressing `A`, or manually highlight all the displayed `.json` files used by the Sith Warrior's Fury. With these files selected, click the `Import Area .json` button, and wait.
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
+<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/config_area_assembler_addon_070.png"><br></p>
 
 5. Continue waiting. If you opened the system console you'll likely be able to see a flurry of activity as it sets about importing and processing each .gr2 file. If you didn't open the system console, your Blender has likely gone 'non-responsive' and 'frozen'. Don't be alarmed, its still working in the background. If importing takes more than 10-20 minutes you may want to consider starting again, however - This time open your Blender System Console as per Step 2 in this Section.
 
