@@ -1,4 +1,4 @@
-# Warning: This guide assumes you are using 32bit SWTOR assets extracted from prior to SWTOR Game Update 7.2.1. Whilst in the future the usage of 64bit assets will become mainstream, currently all instructions are written with the legacy assets in mind. This message will be removed when our migration to 64bit asset usage is complete.
+# Warning: to use this addon with a SWTOR 64 bit asset extraction (post-Game Update 7.2.1), remember to [update your .gr2 Importer Addon to the latest version](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x).
 ***
 
 This guide will focus on finding and assembling in-game areas extracted from SWTOR via Jedipedia's 'File Reader' app, which allows us to export assembly instructions in a .json format for the SW:TOR Area Assembler Blender Addon to read and import .gr2 objects with. Included in this guide will be how to find area IDs, how to download the required .json files, and the features and limitations of the addon written by ZeroGravitas and Crunch.
