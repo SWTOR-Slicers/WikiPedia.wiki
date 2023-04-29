@@ -178,6 +178,7 @@ Jedipedia.net's .json files lack some object data, such as MAG-type ones (those 
 
 # To Do:
 * Addon-side:
+  * Store Preferences at the Blender settings' level, not at the addon's one, so that they survive addon updates.
   * See if any standard Python module such as NumPy can be applied somehow to accelerate processing.
   * Check the implications of making the duplicates of imported objects unlinked (each having their own mesh data) on processing speed and Blender responsiveness.
   * imported objects may have Bone Bounds properties. Their duplicates don't, at the moment. Investigate (it might have to do with armature-driven elements such as doors) and see what else duplicates might be missing and how to solve it.
