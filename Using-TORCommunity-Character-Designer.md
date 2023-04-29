@@ -8,7 +8,7 @@ The way it works is simple: we play with the controls until we have our characte
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_40.png)
 
-The tool asks us for a character's name. We enter it 😛  and confirm.
+The tool asks us for a character's name. We enter it 😛 and click on the `Save` button.
 
 ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_50.png)
 
