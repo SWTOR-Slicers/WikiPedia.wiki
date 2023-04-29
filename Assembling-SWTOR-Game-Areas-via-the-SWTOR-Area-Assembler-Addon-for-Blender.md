@@ -118,7 +118,7 @@ At this moment, things are set so that all the lights in a "room" (a .json file)
 
 ### Adding Terrain:
 
-We have preliminary support for processing heightmap-based terrain objects reference data. It imports terrain objects exported as .obj files and placed in a folder in the Output Folder (`resources\world\heightmaps`) by a tool still in development.
+We have preliminary support for processing heightmap-based terrain objects reference data. It imports terrain objects exported as .obj files and placed in a new folder in the Output Folder (`resources\world\heightmaps`) by a tool still in development.
 
 ### General information about Objects Types and Empties:
 
@@ -150,7 +150,7 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
     Still, if one doesn't care for that, this option would just merge the sub-meshes into a single object, easier to pick and move around in Blender. This might marginally speed up the importing process if there are duplicates of this object listed in the .json files.
 
-### Options for reducing Blender's lag when importing MASSIVE Areas
+## Reducing Blender's lag when importing MASSIVE Areas
 
 After importing massive amounts of objects, such as a whole planet's set of .json area files, it's typical that Blender's responsiveness to operations such as a Select All or to launch a material processing on such a selection lags terribly. We are talking half minutes or worse just to respond to our cursor hovering over a button if this button has to do a check for a selection of objects before making itself clickable. Even just moving through an Outliner overloaded with thousands of objects will lag considerably.
 
