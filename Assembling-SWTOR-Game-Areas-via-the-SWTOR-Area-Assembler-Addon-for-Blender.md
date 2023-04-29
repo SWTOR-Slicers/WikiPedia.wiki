@@ -114,7 +114,7 @@ After importing, the areas' objects are organized in Collections. For each area 
 
 The area data exported in the .json files contains references to light sources' positions and rotations, but nothing else about them (so far). As that information might be useful when lighting the locations in Blender, the addon produces generic point lights out of that data as a reference (this can be disabled via the importing options'checkboxes).
 
-At this moment, things are set so that all the lights in a "room" (a .json file) share settings (light data block) such as type, intensity, color, etc., so, changing them for a light will change them for all the lights in the room. They can always be individualized by using the Object > Relations > Make Single User > Object + Data > Selected Object (or All if you need that) option.
+At this moment, things are set so that all the lights in a "room" (a .json file) share settings (light data block) such as type, intensity, color, etc., so, changing them for a light will change them for all the lights in the room. They can always be individualized by using the `Object > Relations > Make Single User > Object + Data > Selected Object` (or All if you need that) option.
 
 ### Adding Terrain:
 
@@ -128,7 +128,7 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
 # Importing options:
 
-* **Skip dbo Objects** (default=on): Don't import design blockout (DBO) objects such as blockers, portals, etc.
+* **Skip dbo Objects (default=on)**: Don't import design blockout (DBO) objects such as blockers, portals, etc.
 
     Those are game engine objects, invisible during gameplay, used by the level designers to set barriers to movement, mob spawning points, etc. Normally, such objects are just a nuisance for the purpose of assembling a game location in Blender, so, the default setting is on.
 
@@ -156,156 +156,35 @@ After importing massive amounts of objects, such as a whole planet's set of .jso
 
 The following options mitigate or fully eliminate that problem by hiding the objects in two manners that keep Blender from getting choked, and give us a chance to save the project and organize things a little before unhiding them.
 
-* **Hide Objects After Importing (default=off)**: imported Area objects are hidden ('eye' icon off in Outliner, 'h' shortcut) to keep Blender more responsive when having massive amounts of objects per individual Collections.
+* **Hide Objects After Importing (default=off)**: imported Area objects are hidden in the 3D View ('eye' icon off in Outliner, `h` shortcut) to keep Blender more responsive when having massive amounts of objects per individual Collections.
 
     **Recommended for dealing with single .json files weighting in the MegaByte range**.
 
     Lag could persist, as the Outliner still has to list the objects, but it should be fairly tolerable.
 
-* **Exclude Collections After Importing (default=off)**: imported per area (per .json file) Collections are excluded from the Viewport (checkbox in Outliner off, 'e' shortcut') to keep Blender fully responsive and be able to manage them without any lag at all.
+* **Exclude Collections After Importing (default=off)**: imported per area (per .json file) Collections are excluded from the View Layer (checkbox in Outliner off, `e` shortcut') to keep Blender fully responsive and be able to manage them without any lag at all.
 
     **Recommended when importing a massive number of areas, such as whole worlds**.
 
-    Excluded Collections won't list their objects in the Outliner, as usual, which immediately alleviates the Outliner's workload and makes Blender brisky. The idea is to activate the specific area collection or collections we want to tinker with and deactivate them to move on to others instead of having it all active and crush poor Blender and our patience.
+    Excluded Collections won't list their objects in the Outliner, as usual, which immediately alleviates the Outliner's workload and makes Blender brisky. The idea is to activate the specific area Collection or Collections we want to tinker with and deactivate them to move on to others instead of having it all active and crush both poor Blender and our patience.
 
-Excluding Collections resets the hide/show state of the Collections' contents. That means that if we enable both options the Hide Objects After Importing one won't produce any effect.
+Excluding Collections resets the hide/show state of the Collections' contents. That means that, if we enable both options, Hide Objects After Importing won't produce any effect.
 
 
 ## Known Limitations: 
 
-Jedipedia.net's .json files lack some object data, such as MAG-type ones (those are objects that use SWTOR's facial animation system instead of armatures to be animated, such as, say, windmills, or others that one wouldn't expect to be so, such as player spaceship holoprojectors, some chairs, etc. Until Jedipedia.net's .json export provides that information, we'll have to look for those objects by other means.
+Jedipedia.net's .json files lack some object data, such as MAG-type ones (those are objects that use SWTOR's facial animation system instead of armatures to be animated, such as, say, windmills) and similar ones, such as player spaceship holoprojectors, some chairs, etc. Until Jedipedia.net's .json export provides that information, we'll have to look for those objects by other means.
 
 ## To Do:
 * Addon-side:
-  * See if any standard Python module such as NumPy can be applied somehow to accelerate processing the accumulated area data.
-  * Check the implications of making duplicates of imported objects unlinked.
-  * imported objects may have Bone Bounds properties. Their duplicates don't. Investigate (it might have to do with armature-driven elements such as doors).
+  * See if any standard Python module such as NumPy can be applied somehow to accelerate processing.
+  * Check the implications of making the duplicates of imported objects unlinked (each having their own mesh data) on processing speed and Blender responsiveness.
+  * imported objects may have Bone Bounds properties. Their duplicates don't, at the moment. Investigate (it might have to do with armature-driven elements such as doors) and see what else duplicates might be missing and how to solve it.
   * See if we can entirely disregard the Empties replacing DBOs.
-  * Maybe transplant a materials processor from other addons, with little area-oriented utilities such as a emisive values changer, some Collection management, etc.
+  * Maybe transplant a materials processor from other addons, with little area-oriented utilities such as an emisive values changer, some Collection management tools, etc.
 
 * Jedipedia-side:
   * Export richer data, such as MAGs' references.
 
 * Materials-processing addons:
   * There are lots of little materials that we need to cover: animated holograms, vegetation, glass and water…
-
-## Extras:
-
-An old list from a Xentax forum thread post with extensions that match some of the ones inside the data we read from the .json files. Could be useful.
-(See: https://forum.xentax.com/viewtopic.php?p=62258&hilit=engine#p62258 and https://forum.xentax.com/viewtopic.php?p=64104#p64104 )
-
-
-
-File extension: .amk
-Description: /engine/actionmark.amk.
-
-File extension: .bil
-Description: /engine/billboard.bil.
-
-File extension: .bon
-Description: /engine/bonetracker.bon.
-
-File extension: .box
-Description: /engine/genericbox.box.
-
-File extension: .cam
-Description: /engine/placeablecamera.cam.
-
-File extension: .cdr
-Description: /engine/cover/cover_dirty_region.cdr.
-
-File extension: .cvr
-Description: /engine/cover_point.cvr.
-
-File extension: .ext
-Description: /engine/projector.ext.
-
-File extension: .fla
-Description: /engine/flare.fla.
-
-File extension: .fol
-Description: /engine/follower.fol.
-
-File extension: .fxp
-Description: /engine/fxplaceable.fxp.
-
-File extension: .hms
-Description: /engine/heightmap.hms.
-
-File extension: .lit
-Description: /engine/light.lit.
-
-File extension: .mir
-Description: /engine/mirror.mir.
-
-File extension: .osg
-Description: In sectors XML: <CollisionFileName>data3D/sector_1011.osg</CollisionFileName>.
-
-File extension: .p
-Description: /engine/portal.p.
-
-File extension: .phy
-Description: /engine/physics.phy.
-
-File extension: .phj
-Description: /engine/physicsjoint.phj.
-
-File extension: .rbd
-Description: /engine/roombound.rbd.
-
-File extension: .rgn
-Description: /engine/region.rgn.
-
-File extension: .sfq
-Description: /engine/sf_gfx_quad.sfq.
-
-File extension: .spn_activator
-Description: /engine/spawnactivator.spn_activator.
-
-File extension: .spn_c
-Description: /engine/spawn_creature.spn_c.
-
-File extension: .spn_crf
-Description: /engine/spawn_crefac.spn_crf.
-
-File extension: .spn_grp
-Description: /engine/spawn_group.spn_grp.
-
-File extension: .spn_lst
-Description: /engine/spawn_list.spn_lst.
-
-File extension: .spn_med
-Description: /engine/spawn_medcenter.spn_med.
-
-File extension: .spn_mov
-Description: /engine/move_point.spn_mov.
-
-File extension: .spn_p
-Description: /engine/spawn_placeable.spn_p.
-
-File extension: .spn_pt
-Description: /engine/spawn_point.spn_pt.
-
-File extension: .spn_rez
-Description: /engine/spawn_rezpoint.spn_rez.
-
-File extension: .spn_rly
-Description: /engine/rally_point.spn_rly.
-
-File extension: .spn_veh
-Description: /engine/spawn_vehicle.spn_veh.
-
-File extension: .stg
-Description: /engine/stginstance.stg.
-
-File extension: .trg
-Description: /engine/trigger.trg.
-
-File extension: .wtr
-Description: /engine/basewater.wtr.
-
-File extension: .wws
-Description: /engine/wwiseaudio.wws.
-
-File extension: .zzp
-Description: /engine/zap.zzp.
