@@ -83,7 +83,9 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/config_area_assembler_addon_060.png"><br></p>
 
-4. Navigate to where ever your `area.json` files have been saved, which will be in the directory you created when unzipping the `area.zip` file in Step 1 of this section. Here you can select as many, or as few of the `.json` files as you like. The importer will process whatever you tell it to, however the more files you import, the longer the process will take. For this guide, we will select everything by pressing `A`, or manually highlight all the displayed `.json` files used by the Sith Warrior's Fury. With these files selected, click the `Import Area .json` button, and wait.
+4. Navigate to where ever your `area.json` files have been saved, which will be in the directory you created when unzipping the `area.zip` file in Step 1 of this section. Here you can select as many, or as few of the `.json` files as you like. The importer will process whatever you tell it to, however the more files you import, the longer the process will take. We recommend that the first time you try the addon you import a single, big `.json` file, to get a sense of how fast it runs on your PC.
+
+    For this guide, we will select everything by pressing `A`, or manually highlight all the displayed `.json` files used by the Sith Warrior's Fury. With these files selected, click the `Import Area .json` button, and wait.
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/config_area_assembler_addon_070.png"><br></p>
 
