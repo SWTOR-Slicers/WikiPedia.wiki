@@ -18,7 +18,7 @@ Please note: Just because this guide as been written in a way that makes sense t
 ### Assumptions:
 * You have a Full and up-to-date Extract of SWTOR from the GUI Slicer tool.
 * You're already familiar with importing GR2 files and Blender's coordinate system.
-* [You're capable of applying Shaders and Textures to objects in Blender](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-arquitectural-elements,-furniture,-props,-ships,-vehicles-and-weapons), be it manually or through some of our other Blender addons.
+* [You're capable of applying Shaders and Textures to objects in Blender](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons), be it manually or through some of our other Blender addons.
 
 ***
 # Locating Area IDs, and Downloading Area JSONs
