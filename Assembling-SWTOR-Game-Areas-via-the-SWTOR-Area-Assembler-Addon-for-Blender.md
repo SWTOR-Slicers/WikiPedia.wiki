@@ -118,7 +118,7 @@ At this moment, things are set so that all the lights in a "room" (a .json file)
 
 ### Adding Terrain:
 
-We have preliminary support for processing heightmap-based terrain objects reference data. It imports terrain objects exported as .obj files and placed in the Output Folder's `resources\world\heightmaps` by a tool still in development.
+We have preliminary support for processing heightmap-based terrain objects reference data. It imports terrain objects exported as .obj files and placed in a folder in the Output Folder (`resources\world\heightmaps`) by a tool still in development.
 
 ### General information about Objects Types and Empties:
 
