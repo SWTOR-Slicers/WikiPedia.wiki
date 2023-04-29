@@ -124,7 +124,7 @@ We have preliminary support for processing heightmap-based terrain objects refer
 
 Similar to the case of lights, many objects are linked duplicates sharing mesh data blocks, as that accelerates importing a whole lot. We are looking at the possibility of making them unlinked and see how that affects importing speed and Blender's responsiveness afterwwards. Meanwhile, any linked duplicate can be turned into a fully independent object through the usual means.
 
-To facilitate debugging, the objects have some Custom Properties keeping some data from the .json files such as object ID, parent's object ID, the name of the .json file it came from, and some positional data that Jedipedia pre-calculated to check against.
+To facilitate debugging, the objects have some Custom Properties keeping some data from the .json files such as object ID, parent's object ID, the name of the .json file it came from, and some positional data that Jedipedia pre-calculated to check against. Those properties can be found in the Custom Properties section of both the 3D Viewport Editor sidebar's Item tab and the Properties editor's Object Properties tab.
 
 # Importing options:
 
@@ -156,7 +156,7 @@ After importing massive amounts of objects, such as a whole planet's set of .jso
 
 The following options mitigate or fully eliminate that problem by hiding the objects in two manners that keep Blender from getting choked, and give us a chance to save the project and organize things a little before unhiding them.
 
-* **Hide Objects After Importing (default=off)**: imported Area objects are hidden in the 3D View ('eye' icon off in Outliner, `h` shortcut) to keep Blender more responsive when having massive amounts of objects per individual Collections.
+* **Hide Objects After Importing (default=off)**: imported Area objects are hidden in the 3D Viewport ('eye' icon off in Outliner, `h` shortcut) to keep Blender more responsive when having massive amounts of objects per individual Collections.
 
     **Recommended for dealing with single .json files weighting in the MegaByte range**.
 
