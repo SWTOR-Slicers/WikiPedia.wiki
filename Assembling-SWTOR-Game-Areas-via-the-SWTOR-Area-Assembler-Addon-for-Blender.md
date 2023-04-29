@@ -17,7 +17,7 @@ Please note: Just because this guide as been written in a way that makes sense t
 
 ### Assumptions:
 * You have a Full and up-to-date Extraction of SWTOR assets done with the [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI) tool.
-* [You're capable of applying Shaders and Textures to objects in Blender](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons), be it manually or through some of our other [Blender addons](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons#tools-of-the-trade).
+* [You're capable of applying Shaders and Textures to objects in Blender](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons), be it manually or through certain [Blender addons](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons#tools-of-the-trade).
 
 ***
 # Locating Area IDs, and Downloading Area JSONs
