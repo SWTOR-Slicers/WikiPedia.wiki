@@ -98,7 +98,7 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
     3. A parenting pass where child objects are parented to parent objects, inheriting their positions, rotations and sizes accordingly. Some failure warnings are expected here, as the area data doesn't include certain animated objects that could act as parents. See the [Known Limitations](#known-limitations) and [To Do](#to-do) sections at the end of this guide.
     4. A final object renaming pass.
 
-6. When the Addon has finished processing the files, you should see the untextured model of the Fury, ready for you to apply your own Uber Shaders. This process is outside of the scope of this guide, however for a quick and easy solution, please refer to ZeroGravitas' [ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/) which has a one-click materials application process.
+6. When the Addon has finished processing the files, you should see the untextured model of the Fury, ready for you to apply your own Uber Shaders. This process is outside of the scope of this guide, however for a quick and easy solution, please refer to ZeroGravitas' [ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/) which has a one-click materials application process, or to [this guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons) to get a more thorough comprehension of this process.
 
 7. Congratulations, you've assembled your first area. Now go forth, recreate the game in Blender and enjoy your lag!
 
@@ -143,7 +143,7 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
 * **Apply Scene Scale (default=off)**: automatically scale the entire scene after import by 10x to better match Blender Units.
 
-    SWTOR uses decameters as coordinates, so, objects are internally sized as their real world size divided by 10. As many advanced operations in Blender (physics simulations, automatic weighting, etc.) depend on objects having real world sizes, this option will resize the imported areas x10 for us if we need it.
+    SWTOR uses decameters as coordinate units, so, objects are internally sized as their real world size divided by 10. As many advanced operations in Blender (physics simulations, automatic weighting, etc.) depend on objects having real world sizes, this option will resize the imported areas x10 for us if we need it.
 
 * **Merge Multi-Objects (default=off)**: joins single .gr2 file-originated multi-meshes into single objects.
 
@@ -157,13 +157,13 @@ After importing massive amounts of objects, such as a whole planet's set of .jso
 
 The following options mitigate or fully eliminate that problem by hiding the objects in two manners that keep Blender from getting choked, and give us a chance to save the project and organize things a little before unhiding them.
 
-* **Hide Objects After Importing (default=off)**: imported Area objects are hidden in the 3D Viewport ('eye' icon off in Outliner, `h` shortcut) to keep Blender more responsive when having massive amounts of objects per individual Collections.
+* **Hide Objects After Importing (default=off)**: imported Area objects are hidden in the 3D Viewport (as when turning their 'eye' icon off in Outliner or using the `h` shortcut) to keep Blender more responsive when having massive amounts of objects per individual Collections.
 
     **Recommended for dealing with single .json files weighting in the MegaByte range**.
 
     Lag could persist, as the Outliner still has to list the objects, but it should be fairly tolerable.
 
-* **Exclude Collections After Importing (default=off)**: imported per area (per .json file) Collections are excluded from the View Layer (checkbox in Outliner off, `e` shortcut') to keep Blender fully responsive and be able to manage them without any lag at all.
+* **Exclude Collections After Importing (default=off)**: imported per area (per .json file) Collections are excluded from the View Layer (as when unticking their checkboxes in the Outliner or using the `e` shortcut') to keep Blender fully responsive and be able to manage them without any lag at all.
 
     **Recommended when importing a massive number of areas, such as whole worlds**.
 
