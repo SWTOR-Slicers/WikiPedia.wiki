@@ -64,11 +64,11 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/config_area_assembler_addon_030.png"><br></p>
 
-5. Once you've set your path, you can close the Preferences Window. It shouldn't be necessary to close and relaunch Blender. Still, doing so will ensure the add-on is correctly installed, which can be validated by going to `File > Import > SWTOR (area .json)`.
+5. Once you've set your path, you can close the Preferences Window. It shouldn't be necessary to close and relaunch Blender. You can make sure that the add-on is correctly installed by checking that Blender shows it as `File > Import > SWTOR (area .json)`.
 
 <p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/config_area_assembler_addon_040.png"><br></p>
 
-6. If the option to import `area.json` files is now in your import menu, congratulations, you're done with another section and can proceed to the final one!
+6. If it does, congratulations, you're done with another section and can proceed to the final one! If it appears but it is greyed out, check that the path to the `resources` folder is set correctly, and/or that there is a **modern** .gr2 importer addon installed, too (this Area Assembler addon isn't compatible with the Legacy version).
 
 ***
 # Using the Area Assembler Addon
