@@ -94,7 +94,7 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
     1. A fairly quick one where all the .json files' information is being gathered.
     2. The actual importing of the objects with some additional diagnostic data: imports, duplications, discardings…
-    3. A parenting pass where child objects are parented to parent objects, inheriting their positions, rotations and sizes accordingly. Some failure warnings are expected here, as the area data doesn't include certain animated objects that would act as parents. See the [Known Limitations](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender#known-limitations) and [To Do](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender#to-do) sections at the end of this guide.
+    3. A parenting pass where child objects are parented to parent objects, inheriting their positions, rotations and sizes accordingly. Some failure warnings are expected here, as the area data doesn't include certain animated objects that could act as parents. See the [Known Limitations](#known-limitations) and [To Do](#to-do) sections at the end of this guide.
     4. A final object renaming pass.
 
 6. When the Addon has finished processing the files, you should see the untextured model of the Fury, ready for you to apply your own Uber Shaders. This process is outside of the scope of this guide, however for a quick and easy solution, please refer to ZeroGravitas' [ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/) which has a one-click materials application process.
