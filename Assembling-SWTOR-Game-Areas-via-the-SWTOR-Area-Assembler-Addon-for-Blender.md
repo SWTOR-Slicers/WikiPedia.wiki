@@ -150,7 +150,7 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
     Still, if one doesn't care for that, this option would just merge the sub-meshes into a single object, easier to pick and move around in Blender. This might marginally speed up the importing process if there are duplicates of this object listed in the .json files.
 
-## Reducing Blender's lag when importing MASSIVE Areas
+# Reducing Blender's lag when importing MASSIVE Areas
 
 After importing massive amounts of objects, such as a whole planet's set of .json area files, it's typical that Blender's responsiveness to operations such as a Select All or to launch a material processing on such a selection lags terribly. We are talking half minutes or worse just to respond to our cursor hovering over a button if this button has to do a check for a selection of objects before making itself clickable. Even just moving through an Outliner overloaded with thousands of objects will lag considerably.
 
@@ -171,11 +171,11 @@ The following options mitigate or fully eliminate that problem by hiding the obj
 Excluding Collections resets the hide/show state of the Collections' contents. That means that, if we enable both options, Hide Objects After Importing won't produce any effect.
 
 
-## Known Limitations: 
+# Known Limitations: 
 
 Jedipedia.net's .json files lack some object data, such as MAG-type ones (those are objects that use SWTOR's facial animation system instead of armatures to be animated, such as, say, windmills) and similar ones, such as player spaceship holoprojectors, some chairs, etc. Until Jedipedia.net's .json export provides that information, we'll have to look for those objects by other means.
 
-## To Do:
+# To Do:
 * Addon-side:
   * See if any standard Python module such as NumPy can be applied somehow to accelerate processing.
   * Check the implications of making the duplicates of imported objects unlinked (each having their own mesh data) on processing speed and Blender responsiveness.
