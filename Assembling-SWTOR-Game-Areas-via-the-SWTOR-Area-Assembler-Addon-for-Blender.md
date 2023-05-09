@@ -102,15 +102,6 @@ It is recommended to use the latest version of Blender which is Blender 3.5, how
 
 7. Congratulations, you've assembled your first area. Now go forth, recreate the game in Blender and enjoy your lag!
 
-# How the results are organized
-
-After importing, the areas' objects are arranged as Collections. For each area (.json file), we get this Collection hierarchy:
-
-    > Area name
-        > Area name - Lights
-        > Area name - Terrains (if any)
-        > Area name - Objects
-
 ### How Automatic Lighting Works:
 
 The area data exported in the .json files contains references to light sources' positions and rotations, but nothing else about them (so far). As that information might be useful when lighting the locations in Blender, the addon produces generic point lights out of that data as a reference (this can be disabled via the importing options'checkboxes).
@@ -129,14 +120,6 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
 # Importing options:
 
-* **Skip dbo Objects (default=on)**: Don't import design blockout (DBO) objects such as blockers, portals, etc.
-
-    Those are game engine objects, invisible during gameplay, used by the level designers to set barriers to movement, mob spawning points, etc. Normally, such objects are just a nuisance for the purpose of assembling a game location in Blender, so, the default setting is on.
-
-    However: we aren't fully sure yet about whether some of those objects determine the position, rotation and/or scale values of any visible objects in the scene (that is, they act as their parent objects) or not. Because of that, at the moment we are replacing them with Blender's Empties, which are a nuisance of their own but at least they aren't rendered in the scene. Once we determine they are safe to remove, we'll have this setting do so.
-
-* **Create Scene Lights (default=on)**: automatically create basic scene lighting based on in-game lighting nodes (if their numbers exceed 100, they will be set as excluded from view for Blender responsiveness reasons).
-
 * **Apply Final Rotation (default=on)**: disable to skip final rotation. All objects will need to be rotated in the X Axis 90 Degrees by the user.
 
     This is more of a diagnostic tool than anything else. Due to Blender's Z-is-up coordinate system being at odds with SWTOR's Y-is-up one, which is a source of complications when using SWTOR objects transformation data and chaining those transformations when parenting objects, we delay the final 90º rotation to the very last moment. Un-ticking this checkbox will bypass that rotation.
@@ -145,13 +128,31 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
     SWTOR uses decameters as coordinate units, so, objects are internally sized as their real world size divided by 10. As many advanced operations in Blender (physics simulations, automatic weighting, etc.) depend on objects having real world sizes, this option will resize the imported areas x10 for us if we need it.
 
+* **Skip dbo Objects (default=on)**: Don't import design blockout (DBO) objects such as blockers, portals, etc.
+
+    Those are game engine objects, invisible during gameplay, used by the level designers to set barriers to movement, mob spawning points, etc. Normally, such objects are just a nuisance for the purpose of assembling a game location in Blender, so, the default setting is on.
+
+    However: we aren't fully sure yet about whether some of those objects determine the position, rotation and/or scale values of any visible objects in the scene (that is, they act as their parent objects) or not. Because of that, at the moment we are replacing them with Blender's Empties, which are a nuisance of their own but at least they aren't rendered in the scene. Once we determine they are safe to remove, we'll have this setting do so.
+
+* **Create Scene Lights (default=off)**: automatically create basic scene lighting based on in-game lighting nodes (if their numbers exceed 100, they will be set as excluded from view for Blender responsiveness reasons).
+
+* **Separate Object Types in SubCollections (default=off)**: if checked, the areas' objects are further arranged in Area sub-Collections. For each area (.json file), we get this Collection hierarchy:
+
+    > Area name
+        > Area name - Lights (if Create Scene Lights is on)
+        > Area name - Terrains (if any)
+        > Area name - Objects
+
+
 * **Merge Multi-Objects (default=off)**: joins single .gr2 file-originated multi-meshes into single objects.
 
     Some of SWTOR's .gr2 objects contain several meshes at once. For example, there is an open crate object that has a separate lid and several tools spreaded around it, plus some invisible blocking object to keep a player from walking across it. These are the objects that slow down the importing process the most, despite some attempts at optimizing it. Then again, those are great objects for kitbashing if we keep their sub-meshes separate.
 
     Still, if one doesn't care for that, this option would just merge the sub-meshes into a single object, easier to pick and move around in Blender. This might marginally speed up the importing process if there are duplicates of this object listed in the .json files.
 
-# Reducing Blender's lag when importing MASSIVE Areas
+* **Show Full Report In Terminal (default=off): by default, the addon will show the progress of each of the importing job's stages in a concise manner: as single lines (it simply makes the cursor go backwards one line after each line) except for those that have some error report. Ticking this checkbox will show all the progress information, instead. Given the tremendous amount of lines a whole world import can mean, we recommend increasing the console app's (or the one in a debugging environment such as VSCode's) buffer settings to some *ludicrous* size: we are talking about 500 lines per expected .json file or so. This option doesn't make much sense otherwise, as the full report's first half or more would easily get truncated out without an ample buffer size.
+
+## Reducing Blender's lag when importing MASSIVE Areas
 
 After importing massive amounts of objects, such as a whole planet's set of .json area files, it's typical that Blender's responsiveness to operations such as a Select All or to launch a material processing on such a selection lags terribly. We are talking half minutes or worse just to respond to our cursor hovering over a button if this button has to do a check for a selection of objects before making itself clickable. Even just moving through an Outliner overloaded with thousands of objects will lag considerably.
 
@@ -170,7 +171,6 @@ The following options mitigate or fully eliminate that problem by hiding the obj
     Excluded Collections won't list their objects in the Outliner, as usual, which immediately alleviates the Outliner's workload and makes Blender brisky. The idea is to activate the specific area Collection or Collections we want to tinker with and deactivate them to move on to others instead of having it all active and crush both poor Blender and our patience.
 
 Excluding Collections resets the hide/show state of the Collections' contents. That means that, if we enable both options, Hide Objects After Importing won't produce any effect.
-
 
 # Known Limitations: 
 
