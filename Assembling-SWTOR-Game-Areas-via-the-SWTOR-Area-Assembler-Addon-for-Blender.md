@@ -138,10 +138,10 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
 * **Separate Object Types in SubCollections (default=off)**: if checked, the areas' objects are further arranged in Area sub-Collections. For each area (.json file), we get this Collection hierarchy:
 
-    > Area name
-        > Area name - Lights (if Create Scene Lights is on)
-        > Area name - Terrains (if any)
-        > Area name - Objects
+    > Area name  
+        > Area name - Lights (if Create Scene Lights is on)  
+        > Area name - Terrains (if any)  
+        > Area name - Objects  
 
 
 * **Merge Multi-Objects (default=off)**: joins single .gr2 file-originated multi-meshes into single objects.
@@ -150,9 +150,9 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
     Still, if one doesn't care for that, this option would just merge the sub-meshes into a single object, easier to pick and move around in Blender. This might marginally speed up the importing process if there are duplicates of this object listed in the .json files.
 
-* **Show Full Report In Terminal (default=off): by default, the addon will show the progress of each of the importing job's stages in a concise manner: as single lines (it simply makes the cursor go backwards one line after each line) except for those that have some error report. Ticking this checkbox will show all the progress information, instead. Given the tremendous amount of lines a whole world import can mean, we recommend increasing the console app's (or the one in a debugging environment such as VSCode's) buffer settings to some *ludicrous* size: we are talking about 500 lines per expected .json file or so. This option doesn't make much sense otherwise, as the full report's first half or more would easily get truncated out without an ample buffer size.
+* **Show Full Report In Terminal (default=off)**: by default, the addon will show the progress of each of the importing job's stages in a concise manner: as single lines (it simply makes the cursor go backwards one line after each line) except for those that have some error report. Ticking this checkbox will show all the progress information, instead. Given the tremendous amount of lines a whole world import can mean, we recommend increasing the console app's (or the one in a debugging environment such as VSCode's) buffer settings to some *ludicrous* size: we are talking about 500 lines per expected .json file or so. This option doesn't make much sense otherwise, as the full report's first half or more would easily get truncated out without an ample buffer size.
 
-## Reducing Blender's lag when importing MASSIVE Areas
+## Importing options for reducing Blender's lag when importing MASSIVE Areas
 
 After importing massive amounts of objects, such as a whole planet's set of .json area files, it's typical that Blender's responsiveness to operations such as a Select All or to launch a material processing on such a selection lags terribly. We are talking half minutes or worse just to respond to our cursor hovering over a button if this button has to do a check for a selection of objects before making itself clickable. Even just moving through an Outliner overloaded with thousands of objects will lag considerably.
 
