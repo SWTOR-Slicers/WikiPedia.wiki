@@ -174,7 +174,7 @@ Excluding Collections resets the hide/show state of the Collections' contents. T
 
 # Known Limitations: 
 
-Jedipedia.net's .json files lack some object data, such as MAG-type ones (those are objects that use SWTOR's facial animation system instead of armatures to be animated, such as, say, windmills) and similar ones, such as player spaceship holoprojectors, some chairs, etc. Until Jedipedia.net's .json export provides that information, we'll have to look for those objects by other means.
+We just added support for "placeables" (holoprojectors, spaceship cockpits' seats, GTN Booths, etc), but it is incomplete, as some types such as FXspec objects are difficult to position in the scene adequately. We are seeing about making them present at the very least, leaving its correct placement to the user.
 
 # To Do:
 * Addon-side:
@@ -184,9 +184,6 @@ Jedipedia.net's .json files lack some object data, such as MAG-type ones (those 
   * imported objects may have Bone Bounds properties. Their duplicates don't, at the moment. Investigate (it might have to do with armature-driven elements such as doors) and see what else duplicates might be missing and how to solve it.
   * See if we can entirely disregard the Empties replacing DBOs.
   * Maybe transplant a materials processor from other addons, with little area-oriented utilities such as an emisive values changer, some Collection management tools, etc.
-
-* Jedipedia-side:
-  * Export richer data, such as MAGs' references.
 
 * Materials-processing addons:
   * There are lots of little materials that we need to cover: animated holograms, vegetation, glass and water…
