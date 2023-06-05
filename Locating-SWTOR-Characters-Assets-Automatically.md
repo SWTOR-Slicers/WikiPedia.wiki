@@ -1,4 +1,4 @@
-## NEW AVAILABLE TOOL: the SWTOR Character Assembler Blender Addon:
+NEW AVAILABLE TOOL: the SWTOR Character Assembler Blender Addon:
 
 Improving upon the features of the Slicers GUI and the .gr2 Importer Addon, we have now a new one: the [SWTOR Character Assembler Blender Addon](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler). It combines in a single button operation the steps #4 and #5 in this overview, adding a few options of its own.
 It is still recommended that you read these two pages to understand what this new Addon does under the hood.
