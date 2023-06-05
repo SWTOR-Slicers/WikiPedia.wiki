@@ -1,3 +1,8 @@
+## NEW AVAILABLE TOOL: the SWTOR Character Assembler Blender Addon:
+### Improving upon the features of the Slicers GUI and the .gr2 Importer Addon, we have now a new one: the [SWTOR Character Assembler Blender Addon](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler). It combines in a single button operation the character asset-locating function of Slicers GUI described in the previous page with the character importing explained in this one, adding a few options of its own.
+### It is still recommended that you read these two pages to understand what this new Addon does under the hood.
+---
+
 Now that we have the character's folder filled with the assets we need (meshes and textures), we can use one of the features of our [**Blender .gr2 Importer Add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x), which is to read the information in that folder's "paths.json" file to automatically grab its assets, and assemble and texture them for us.
 
 (For those of you who have never used Blender, we recommend you to try at the very least the first four videos of [**Blender Foundation's official YouTube guide to Blender**](https://www.youtube.com/watch?v=MF1qEhBSfq4&list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6): they are very short, friendly, to the point, and will give you a feel for the app's user interface and teach you some basic navigation that will let you move the camera around your assembled character)
