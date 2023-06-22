@@ -1,4 +1,9 @@
-**EasyMYP, as an extraction tool, has been superseded by the [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) app, whose usage is far simpler. Still, you might want to get to know it, as it offers a few extra features, and could work as a fallback tool if Slicers GUI fails for any reason.**
+## WARNING: EasyMYP is not compatible with the 64 bit version of SWTOR (Game Update 7.2.1 onwards) and won't be developed any further. 
+
+* **As an extraction tool, it has been superseded by the [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) app, whose usage is far simpler and faster.**
+
+* **As a .tor file inspection tool, its functionality can be reproduced with [jedipedia.net's File Reader](https://swtor.jedipedia.net/reader).**
+---
 
 EasyMYP is a game assets inspecting and extracting tool that was born out of Warhammer Online fans's needs. A specific SWTOR-compatible version, sometimes alluded to as "TorMYP", was made to allow us to inspect SWTOR's .tor asset files, extract specific items or groups of items from them, and even extract the assets of a whole folder of .tor files in one go.
 
