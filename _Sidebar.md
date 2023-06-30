@@ -3,7 +3,7 @@
 * Getting Help:
   * [The SWTOR Slicers Discord Server.](https://discord.gg/XfHFjSN)
   * [TORCommunity.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)
-  * [Jedipedia and its tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)
+  * [Jedipedia and its online tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)
 
 ***
 
