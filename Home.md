@@ -1,6 +1,6 @@
-## STATE OF PLAY JUL-2023:
+## STATE OF PLAY JULY 2023:
 
-### • Our tools aren't yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1 onwards (SWTOR 64 bits):
+### • Our two most basic tools (many of the rest depend on them) aren't yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1 onwards (SWTOR 64 bits):
 * **Slicers GUI is usable: it both extracts and locates game assets.**
 * **The latest .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations is yet to be solved.**
 
@@ -8,7 +8,7 @@ If you need these last specific features, you could keep on using the older vers
 
 ### • Modding tools don't work yet with SWTOR 64 bits.
 
-### • New Tool: the SWTOR Character Assembler Blender Addon:  
+### • New Tool: the [SWTOR Character Assembler Blender Addon](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler):  
 It combines in a single button operation the character asset-locating function of Slicers GUI and the actual importing into Blender described in the **[Guide to Auto-Extracting and Assembling Player Characters](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)**, adding a few options of its own. More information and link in that guide.
 
 ### • TORCommunity.com's Character Designer's armor search works again!
