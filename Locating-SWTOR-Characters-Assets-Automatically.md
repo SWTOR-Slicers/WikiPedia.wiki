@@ -38,6 +38,7 @@ As usual, if you meet any difficulties, we encourage you to join our [**Discord 
 
 3. [**…Or finding Non Playable Characters to auto-assemble, too!**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-NPCs-Database)
 
+    **WARNING: torc'S NPC EXPORT FUNCTION IS DOWN AT THE MOMENT 🙁.**
     **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the **Character Designer**.
 
 4. [**Gathering the character's assets with the Slicer GUI tool**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character-assets-with-the-Slicer-GUI-tool):
