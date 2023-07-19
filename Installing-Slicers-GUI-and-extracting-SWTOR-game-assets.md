@@ -1,4 +1,4 @@
-## WARNING: our tools aren't yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
+## WARNING: our tools are almost but yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
 * **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR.**
 * **The .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations is yet to be solved.**
 
@@ -24,7 +24,7 @@ Inside it, we see the usual repository page containing the tool's source code an
 |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_020.png)|
 |-
 
-**WARNING: Once in the Releases page, check the release's descriptions before selecting one, as the very latest release is meant to be used with the Game Update 7.2.1 of SWTOR (it says "IMPORTANT: For use with the x64 client only"). DON'T GET THAT ONE!!! Get instead the most recent one that doesn't show that in its description (currently it is [Release 1.11.1](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)).**
+**IMPORTANT: from Game Update 7.2.1 onwards, SWTOR has become a 64 bit app. As of this moment, the only release compatible with SWTOR 64 is 3.5.1 (the one saying "IMPORTANT: For use with the x64 client only")**
 
 To download the installer file, we simply click on the installer under the **Assets** section (if not visible, we twirl the arrow to reveal it). 
 
