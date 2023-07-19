@@ -1,4 +1,4 @@
-## WARNING: our tools are almost but yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
+## WARNING: our tools are almost but not yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
 * **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR.**
 * **The .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations is yet to be solved.**
 
