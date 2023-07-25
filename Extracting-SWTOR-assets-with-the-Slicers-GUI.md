@@ -4,7 +4,7 @@ As during the app's installation we have already told it where the game's "Asset
 
 **WARNING: if the presets menu appears greyed out and you have a French or German language installation of SWTOR, please switch the game to use the English language first** (the language setting is available in the game launcher by clicking on the bottom left settings button. Be advised that this change might involve the download of some 6-8 GB. of additional English language game files). After those have been downloaded, you can set it back to your preferred language. We've identified where the issue lies and we'll make this step an unnecessary one it in our next release.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_010.jpg)
+![](images/slicers_gui_extracting_010.jpg)
 
 The presets are:
 
@@ -28,19 +28,19 @@ The presets are:
 
 So, we choose the preset we need, click on the `Extract` button, and we'll see the Log panel show a progress bar while the app does its job.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_020.png)
+![](images/slicers_gui_extracting_020.png)
 
 Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either very zippy or a little despairingly slow (half an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things far more than sheer size.
 
 **WARNING: Microsoft's Windows Defender might react to the extraction process**. It seems Microsoft has dialed up its paranoia (and rightly so, considering these times, but still…).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_030.png)
+![](images/slicers_gui_extracting_030.png)
 
 Once it's done we can start playing with the resulting files!
 
 ## The results of the extraction.
 
-<img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_040.png" align="left">
+<img src="images/slicers_gui_extracting_040.png" align="left">
 
 If all we are interested in is [**locating characters' assets automatically**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically), there's no need for further reading: we are good to go. Still, there are some details that might be helpful to know.
 

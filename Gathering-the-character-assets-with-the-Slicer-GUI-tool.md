@@ -4,18 +4,18 @@ So, we already had the Slicers GUI's Output Folder pointing to the folder contai
 
 Then we press the **`Locate`** button and wait just a second or two (it's very fast!).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_locating_010.png)
+![](images/slicers_gui_locating_010.png)
 
 The Slicers GUI's log panel tells us that the job is finished. 
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_locating_020.png)
+![](images/slicers_gui_locating_020.png)
 
 How to check that it worked? Simple: the contents of the character's folder should have changed from a few KiloBytes to several MegaBytes.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_locating_030.png)
+![](images/slicers_gui_locating_030.png)
 
 Also, we can dive into the folders and see their contents, filled now with `.gr2` meshes, `.dds` textures, and `.mat` xml files.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_locating_040.png)
+![](images/slicers_gui_locating_040.png)
 
 ## Next: [Using Blender and the SWTOR importer add-on to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)

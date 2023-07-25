@@ -6,7 +6,7 @@ As Windows lacks a Python language interpreter by default, you'll probably need 
 
 If during the installation process a checkbox appears saying "Add Python to PATH" or similar, make sure to tick it: it turns Windows able to launch Python through the command line. For that to make effect **we'll need to reboot Windows after the installation**.
 
-![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/installing_python_10.png)
+![Step 1.png](images/extracting/locator-and-populator/installing_python_10.png)
 
 ## Usage Guide
 
@@ -18,13 +18,13 @@ So, the process for using the tool is relatively straightforward. You will need 
 ### Step 1
 Make sure both folders are unzipped and (for simplicity's sake) on your desktop:
 
-![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_1.png)
+![Step 1.png](images/extracting/locator-and-populator/Step_1.png)
 
 
 ### Step 2
 Next, you are going to want to open the file locator folder, and open the config.json file:
 
-![Step 2.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_2.png)
+![Step 2.png](images/extracting/locator-and-populator/Step_2.png)
 
 
 ### Step 3
@@ -34,21 +34,21 @@ Now that you have opened it, you are going to want to set the path to 2 things:
 
 **The double backslashes as subdirectory separators are required** (they are a peculiarity of the .json format). If you are copy-pasting the folders' paths, make sure to convert every single backslash to double ones. Also, make sure to preserve the final ones, too. Use the following example as a guide:
 
-![Step 3.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_3.png)
+![Step 3.png](images/extracting/locator-and-populator/Step_3.png)
 
 
 ### Step 4
 Now that you have done that, make sure to save (ctrl + S), and then run the _run.bat_ file!
-![Step 4.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_4.png)
+![Step 4.png](images/extracting/locator-and-populator/Step_4.png)
 
 ### Step 5
 You should see a popup like this:
 
-![Step 5-1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_5_1.png)
+![Step 5-1.png](images/extracting/locator-and-populator/Step_5_1.png)
 
 
 give it a few seconds (it's very fast!), and u will see this:
-![Step 5-2.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/locator-and-populator/Step_5_2.png)
+![Step 5-2.png](images/extracting/locator-and-populator/Step_5_2.png)
 
 
 and now your done! go into your toon folder, and under `assets > model > slot` you should find models, and under `assets > material> slot` you should find materials! Happy modeling!

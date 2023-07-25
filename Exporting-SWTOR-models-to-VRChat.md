@@ -44,11 +44,11 @@ When you download these, they will come out as .zip files. DO NOT UNZIP THEM.
 
 In Blender, go to Edit > Preferences
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0010.png)
+![](images/export_to_vrchat_0010.png)
 
 Next, go down to Add-ons and click install at the top right.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0020.png)
+![](images/export_to_vrchat_0020.png)
 
 Then, navigate to where you installed the Cats addon .zip file, and select it. Afterwards, click, “Install Add-on” at the bottom right. Do the same for the material combiner addon.
 
@@ -71,7 +71,7 @@ Once you have unity hub installed, and the SDK downloaded, here’s what you do:
 2. Click “Installs” on the left side
 3. Visit the **[Unity Download Archive](https://unity3d.com/get-unity/download/archive)** and find the correct Unity version.
 4. Click the green “Unity Hub” download button. It should look like this:
-    |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0030.png)|
+    |![](images/export_to_vrchat_0030.png)|
     |-
 5. Your browser might ask you if you’d like to let the website open Unity Hub. **Select YES**.
 6. From there, simply click install in Unity Hub.
@@ -84,11 +84,11 @@ Reminder, you will need to follow the amazing tutorials that I linked near the v
 
 You should have a character bound to a posing skeleton, and your screen should generally look like this.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0040.png)
+![](images/export_to_vrchat_0040.png)
 
 Now, before we begin, i’d recommend saving a backup. This is good to keep long-term, especially if you are trying to do a quest avatar, as you’ll likely need to do some fiddling regarding optimization. Do this by going to File > Save As.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0050.png)
+![](images/export_to_vrchat_0050.png)
 
 Let’s get started, finally.
 
@@ -96,34 +96,34 @@ First, you are going to want to disable the ability to see bones, and enable the
 
 This is not required, but will help you heavily with optimization and the ability to actually see your character.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0060.png)
+![](images/export_to_vrchat_0060.png)
 
 Now, you will want to click the little arrow which borders the area where your skeleton and meshes are, as seen in the image below.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0070.png)
+![](images/export_to_vrchat_0070.png)
 
 Then click “CATS” towards the bottom. This will be one of our best buddies in optimizing our character for use in VRChat.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0080.png) &nbsp; &nbsp; &nbsp; ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0090.png)
+![](images/export_to_vrchat_0080.png) &nbsp; &nbsp; &nbsp; ![](images/export_to_vrchat_0090.png)
 
 First, to prepare for something we’re going to do in the future, we’re going to merge all of the various bits and pieces of the character (for me there’s about 15) and then re-separate them into pieces by material. So for example, you’re going to have a single mesh for your boots, instead of three separate ones.
 
 First, you want to make sure your entire character is selected like so:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0100.png)
+![](images/export_to_vrchat_0100.png)
 
 Then, go to CATS, and select “Model Options” (I’d recommend dragging out the window by clicking and holding on the edge, and dragging it to the left – simply makes it easier to see what you’re clicking.
 
 Then you’ll want to find the “Join Meshes” section, and click “All.”
 Next, find the “Separate by:” section, and click “Materials”
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0110.gif)
+![](images/export_to_vrchat_0110.gif)
 
 Next, you’ll want to check your collection and ensure it looks something like this, with numbers before each of the parts, noting that generally for every piece of clothing or equipment there is only one mesh (orange/yellow triangles)
 
 There should be separate meshes for the eyes (labeled “02 headeye” in mine) and the head (labeled 01 headskinB in mine)
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0120.png)
+![](images/export_to_vrchat_0120.png)
 
 ## Section IV: Baking & Optimization
 
@@ -137,16 +137,16 @@ After you have converted each mesh’s material into an image, it is now time to
 
 First, click the “Shading” tab on the top of the screen, just as you did to bake the images.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0130.png)
+![](images/export_to_vrchat_0130.png)
 
 
 Then, click one of the meshes on the top right
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0140.png)
+![](images/export_to_vrchat_0140.png)
 
 Next, move towards the bottom right and click the little “Circus Ball” (Material Properties) looking icon. It should look like this:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0150.png)
+![](images/export_to_vrchat_0150.png)
 
 Then you’ll do the following things in order:
 
@@ -160,7 +160,7 @@ Find and select the image texture for that specific part.
 
 Optional: Mess with the various settings below, specifically the “Specular” setting, which i’d turn down low – it does not work as well for avatars in my experience, within Unity at least. Click back and forth between the “Layout” and “Shading” tabs to get the look you want, but remember that looks in the blender viewer basically never line up with looks in unity, as far as things such as the shine of boots and whatnot.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0160.gif)
+![](images/export_to_vrchat_0160.gif)
 
 Repeat this for all of your meshes.
 
@@ -175,7 +175,7 @@ Select your entire model oncemore.
 3. Click “Generate Material List” and ensure that all options are selected with the checkbox.
 4. Click “Save Atlas to” and save it in the same folder with your materials. Name it something memorable like “Atlas for SWTOR (Character Name)”
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0170.gif)
+![](images/export_to_vrchat_0170.gif)
 
 
 
@@ -198,7 +198,7 @@ Alright, now finally to export our saved character. First, to save where you’r
 Next, go to File > Export > FBX
 Ensure your settings on the right are the same as the ones to the right here, most importantly scaling your character up to 10x and applying scalings to FBX All – all models that are ripped are about 10x smaller than they should be, so account for that! If you like tall characters, try maybe 10.1 to 10.5 (which is VERY tall)
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0180.png)
+![](images/export_to_vrchat_0180.png)
 
 
 ## Section V: Unity
@@ -213,7 +213,7 @@ Things to keep in mind that are specific for our uses:
 2. I would recommend disabling the jaw if you have any issues. I personally do not know how to set up jaw bones and such. You can likely make it work if you do some finagling.
 3. The bones of the back/spine are a bit unusual in the hierarchy. I’ve found this to work well:
 
-    ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_to_vrchat_0190.png)
+    ![](images/export_to_vrchat_0190.png)
 
 4. Ensure you enforce t-pose when assigning bones by going to Pose > Reset then Pose > Enforce T-Pose. I recommend doing this after you assign the bones as in 1, 2 and 3.
 5. You will have to likely drag in the atlas image that you made into the assets folder and then drag it onto your character, if it’s gray (which it should be) Remember: Drag it into assets folder first, then your character, not directly from your computer’s file explorer to the character.

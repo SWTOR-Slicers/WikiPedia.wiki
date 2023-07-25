@@ -6,7 +6,7 @@ This is a quick and dirty provisional guide before we add screencaps and more de
 
 The animations are stored at `SWTOR Slicers app's Output Folder\resources\anim`. Of the various folders there, it's the one named `\humanoid` where we can find our player characters' animations (and humanoid NPCs'), with subfolders for each body type. The animation files use the `.jba` extensión.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_swtor_animations_05.gif)
+![](images/blender_swtor_animations_05.gif)
 
 Of the animations stored there, the ones that don't seem to work at all (do you want to know what Luke et al. would look like if the trash compactor hadn't been stopped? 😅) are the ones prefixed with an "ad_". Everything else works quite OK, although there are a few animations that result in fairly noticeable distortion: elongated necks and limbs.
 
@@ -18,7 +18,7 @@ So, adding animations to our characters' skeletons is another of those couple-of
 
 • Then we use the .jba import to import an animation. It'll be assigned to that skeleton.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_swtor_animations_10.gif)
+![](images/blender_swtor_animations_10.gif)
 
 And that's it. We can move through any of the animation editors' timelines to watch the animation or look for interesting frames' poses.
 

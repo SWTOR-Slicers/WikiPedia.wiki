@@ -17,15 +17,15 @@ Sadly, we can't get the relationship between an armor part's in-game name (such 
 
 We go to [https://swtor.jedipedia.net/en](https://swtor.jedipedia.net/en), and introduce in any of its search fields the in-game name of the armor part:
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_010.png)
+![](images/extracting_armor_010.png)
 
 It'll result on a list of occurrences (there might be more than one: different tiers, different game update releases, etc.). In this case, there is a single one:
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_020.png)
+![](images/extracting_armor_020.png)
 
 We click on it and get to the armor part's file:
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_030.png)
+![](images/extracting_armor_030.png)
 
 The bit that interests us is the Appearance panel and the data shown there:
 
@@ -52,19 +52,19 @@ Normally, knowing that this is a chest part, we would go to resources > art > dy
 
 Which is this bit tedious. If Windows has done its work indexing our extracted assets files in the background, we should be able to simply paste that number in a Windows search field and instantly locate the .xml file that mentions that number inside (all these IDs are unique, so at most are mentioned in one or two .xml files at once).
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_040.png)
+![](images/extracting_armor_040.png)
 
 There it is!
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_050.png)
+![](images/extracting_armor_050.png)
 
 We open that file, and do a search for the very same ID, 2687044.
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_060.png)
+![](images/extracting_armor_060.png)
 
 …Which leads us to a block of code headed by that ID, enclosed between the `<Asset>` and the `</Asset>` tags.
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_070.png)
+![](images/extracting_armor_070.png)
 
 Let's give it a look.
 
@@ -105,7 +105,7 @@ So, the filename we are going to search for, be it by navigating to the relevant
 
 `chest_jacketskin02_bmn_archetype.gr2`
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_090.png)
+![](images/extracting_armor_090.png)
 
 There it is! We can copy the file to some folder where to group everything concerning this armor part, and go on with the process.
 
@@ -131,7 +131,7 @@ If we take advantage of that, we can put *this* in Windows' search field
 
 …And voilá!
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_100.png)
+![](images/extracting_armor_100.png)
 
 We get them all at once with a single search.
 
@@ -147,11 +147,11 @@ We see there is a Materials block, containing Material sub-blocks, each having a
 
 So, the filename the entry points at is `chest_jacketskin02_med_sm_a01ac01_[gen].mat`. It uses a [gen] gender wildcard. We replace the wildcard with a "m" for male and paste the result in the search field.
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_110.png)
+![](images/extracting_armor_110.png)
 
 Let's open it:
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_120.png)
+![](images/extracting_armor_120.png)
 
 The important parts are:
 
@@ -169,13 +169,13 @@ The important parts are:
 
 Let's get the texture files. Reading their names, you'll see that they all are fairly similar. Typically, either they all are the same save for the suffix before the extension (`_d.dds`, `_h.dds`, etc.), or there are two variants of the name, suffix aside. We can use that to search for all or some of them in a single go or two instead of five searches. So, we copypaste (watch out for wildcards to substitute) and omit the suffix and…
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_150.png)
+![](images/extracting_armor_150.png)
 
 We got three at once, two to go. The ones with the `.tiny.` in their names are lower resolution versions that the game uses in the lower poly variants of the objects (the ones with a `.lod.` in their names). The .tex files are short human-readable .xml files describing some of these textures' properties such as the presence of alpha channels and whatnot. We can prescind of them.
 
 Let's get the rest of them.
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_160.png)
+![](images/extracting_armor_160.png)
 
 OK. We are almost done. What we still lack is the IDs of the re-coloring "palettes" we mentioned before. Ideally, the .xml we have examined would tell us that, but it's not the case: SWTOR stores that information in a most definitely NOT human-readable binary file. To examine it, we need to use either NodeViewer or NodeBrowser, the latter, preferably, as its search system is more capable.
 
@@ -185,13 +185,13 @@ OK. We are almost done. What we still lack is the IDs of the re-coloring "palett
 
 So, we launch PugTools, make sure that the Asset Folder field (top left) points at SWTOR's Assets folder (the rest don't matter) and click on the NodeBrowser button.
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_170.png)
+![](images/extracting_armor_170.png)
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_180.png)
+![](images/extracting_armor_180.png)
 
 We copypaste the FQN of this object, `ipp.mtx.season4.sexy_v08.chest`, on its search field and do the deed.
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_190.png)
+![](images/extracting_armor_190.png)
 
 As we can see, the information "node" gives us most of the same information we got out of the ModelID and related .xml file. What wasn't in that file is these:
 
@@ -205,37 +205,37 @@ The ColorScheme could be even more interesting if we happen to be collecting the
 
 So, we can search our assets collection for 1003504 (by chance, both re-coloring areas use the same color style):
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_210.png)
+![](images/extracting_armor_210.png)
 
 You can see that it appears in two places: in the garmenthue's index.xml folder, and in the ColorScheme too (logical, as the armor part belongs to a set). Let's open the former, and search for the same id inside. We get:
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_230.png)
+![](images/extracting_armor_230.png)
 
 The garmenthue folder is filled with palette information .xml files. As this information says, the one related to the 1003504 id is named `garmenthue_jk_h30_p.xml`. We search for it:
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_240.png)
+![](images/extracting_armor_240.png)
 
 (the index.xml appearing in the search results is the one we just looked into not a moment ago)
 
 …And open it. It has all the palette information we'll need for re-coloring the primary dye area of the object (and, as it happens, the secondary one, too).
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_250.png)
+![](images/extracting_armor_250.png)
 
 By the way: that same palette information can be gleaned through NodeBrowser. It shows in a more tidy manner, and can be exported, but maybe the .xml version is a bit more copypastable later on.
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_260.png)
+![](images/extracting_armor_260.png)
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_270.png)
+![](images/extracting_armor_270.png)
 
 With those, we have all the assets we need to assemble and texture this piece of armor.
 
 In case we intend to collect the complete set, we might want to see the ColorScheme and get all the AppearanceSlotHues' IDs in one go. We do a search for 1492799…
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_280.png)
+![](images/extracting_armor_280.png)
 
 …And open the index.xml file enclosed in the colorscheme folder. Inside, we look for the same id, and a list will appear with all the primary and secondary AppearanceSlotHues' IDs for each armor part of the Casual Vandal set, which we can search for in the GarmentHues' index.xml.
 
-![](https://github.com/SWTOR-Extractors-Modders-Dataminers/WikiPedia/blob/main/images/extracting_armor_290.png)
+![](images/extracting_armor_290.png)
 
 
 ## Conclusion

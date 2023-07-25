@@ -22,25 +22,25 @@ The version of Noesis stored in its creator's website lacks the SWTOR script. We
 
 To download it, we go there, click on the green **`Code`** button and choose the **`Download Zip`** menu option.
 
-|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_010.png)|
+|![](images/extracting/noesis/noesis_010.png)|
 |-
 
 Now, we open the downloaded <NOESIS-Master.zip> file: inside, there is a `NOESIS-Master` folder. **Don't drag'n'drop that to your Desktop yet!** Open it instead and… inside you'll find the NOESIS folder that _actually_ contains the app and its files 😛.
 
 This is, by the way, the actual app: it doesn't require an installation step, so, we can drag this NOESIS folder wherever we want to.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_020.png)
+![](images/extracting/noesis/noesis_020.png)
 
 We need now to let Noesis and its SWTOR script know where do we keep our stash of Slicers GUI or EasyMYP-extracted game assets, so that it can use the texture map files stored there when we look at the game's objects in its 3D viewer.
 
 For that, we need to edit by hand the preference file for that SWTOR script. It's a file located inside `NOESIS\plugins\python`, named `swtor-config.xml`.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_030.png)
+![](images/extracting/noesis/noesis_030.png)
 
 We can open it with any text editor, such as Notepad.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_050.png)
+![](images/extracting/noesis/noesis_050.png)
 
 The bit we have to change is that default `Z:\\2.8`, replacing it with the path to the folder inside of which the extracted game assets <resources> folder resides. If the extraction was done with the Slicers GUI app, the path is the one set as the Output Folder field in that app's window. For example, `C:\Users\my_user_name\SWTOR Stuff`.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/extracting/noesis/noesis_055.png)
+![](images/extracting/noesis/noesis_055.png)

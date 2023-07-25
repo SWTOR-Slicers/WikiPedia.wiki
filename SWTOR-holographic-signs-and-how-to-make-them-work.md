@@ -9,7 +9,7 @@
 
 Have you ever tried importing a holographic advertisement like nar_item_signage_01_02.gr2 from SWTOR into Blender, and it looked like this when you textured it?
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/holosigns_020.jpg)
+![](images/holosigns_020.jpg)
 
 And have you spent sleepless nights wondering how to make this thing work properly so you can use it in your scene?
 
@@ -19,7 +19,7 @@ The importer shaders don’t have a way to get rid of the black background, so t
 
 We’re going to import that as an image texture and hook it up to a Math node which we set to Distance, together with an RGB node, like so:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/holosigns_040.png)
+![](images/holosigns_040.png)
 
 Set the color space of the image texture to sRGB, it’ll look a bit nicer.
 
@@ -29,17 +29,17 @@ The Distance node calculates the “distance” between the two colors, and sinc
 
 We’re going to add a Mix Shader, connect it to the output node, and plug in two nodes. One is an emission, and the other is a Transparent BSDF. Plug them in as you see in this image:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/holosigns_010.png)
+![](images/holosigns_010.png)
 
 **IMPORTANT**: Make sure that the Transparent BSDF is plugged in on top. Bad things happen otherwise.
 
 Next, plug the color of your image texture into the Emission, and the Value of the Distance into the Mix Shader’s factor. Also, make sure the Material’s Blend Mode is set to anything but Opaque.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/holosigns_070.png)
+![](images/holosigns_070.png)
 
 The object might now look like this:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/holosigns_030.png)
+![](images/holosigns_030.png)
 
 What happened?
 
@@ -48,10 +48,10 @@ This still eliminates some of the Red though, so we’ll throw in a Math Node se
 
 ## Finished Node Tree:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/holosigns_050.png)
+![](images/holosigns_050.png)
 
 Now for a hologram, which is supposed to glow, you can raise the Emission’s value to something like 20 (though ultimately up to preference) to make it all shiny, et voila:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/holosigns_060.jpg)
+![](images/holosigns_060.jpg)
 
 This method also works for non-glowy things like Graffiti on the wall, just lower the Emission’s value to something like 0.1 for that purpose.

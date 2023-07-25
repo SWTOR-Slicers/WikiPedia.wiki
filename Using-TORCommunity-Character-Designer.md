@@ -2,23 +2,23 @@
 
 **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** works as a combination of SWTOR's Character Designer screen and the Outfit Designer panel. The controls you see there should be pretty much self-explanatory out of familiarity with the game.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_05.jpg)
+![](images/torc_char_designer_05.jpg)
 
 The way it works is simple: we play with the controls until we have our characters the way we want them, and then export them with the **`File > Save`** menu option:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_40.png)
+![](images/torc_char_designer_40.png)
 
 The tool asks us for a character's name. We enter it 😛  and confirm.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_50.png)
+![](images/torc_char_designer_50.png)
 
 Then it has our web browser produce a save file dialog window so that we can drop the results anywhere in our computer's storage. It'll be in the form of a compressed .zip file with the character's name (if you are using Firefox, it's possible that it will fail to add the ".zip" extension to the file's name. In that case, simply add it manually).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_90.png)
+![](images/torc_char_designer_90.png)
 
 **We need to unzip this .zip file**, typically by double-clicking on it, which will open a window showing its content, a folder, that we can drag and drop somewhere else such as the Desktop. Inside this folder there is an "assets" subfolder with empty sub-subfolders, and several .json files (a human-readable text file format, comparable to .xml) that describe the assets that should go inside those sub-subfolders. We will use the **Slicers GUI** tool to auto-fill them, as explained in the next page of the guide.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_95.png)
+![](images/torc_char_designer_95.png)
 
 (By the way, beware the "IMPORT_THIS.json" file. That one is meant to be imported by TORC's Character Designer as a way to reload our character design (it's an alternative to opening a saved character design URL). For auto-assembling a character into Blender we will use the "paths.json" file inside the "assets" subfolder, instead)
 
@@ -29,7 +29,7 @@ Now, as simple as this is, there are a few tips and recommendations to keep in m
 
 ### Don't skip on selecting the class of your character!!!
 
-![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_10.jpg)
+![Step 1.png](images/torc_char_designer_10.jpg)
 
 BioWare, evil game developer company that it undoubtly is, shuffles several of the characters' attributes between classes, so, the sliders values of your Player Character might mean different things depending on whether they are a Jedi Knight or a Smuggler or an Imperial Agent. We aren't talking just things like having tattoos in the Empire that aren't available in the Republic but actual changes in the order of head shapes or complexions. It is important that you select the class to nail down your characters' looks.
 
@@ -43,7 +43,7 @@ The way BioWare handles the Cartel Market unlocks for new hair styles and the li
 
 When adding armor to a body part slot, its selection panel accepts partial names to search for possible matches. As it remembers our last typed search between slots, by typing the beginning of an armor set once (say, "Callous", for "Callous Conqueror's Armor Set"), we only need to click on the Submit button while in each slot instead of having to retype. Depending on the body part, it'll suggest the matching piece ("Callous Conqueror's Breastplate", "Callous Conqueror's Boots", etc.). If we see that the search doesn't seem to produce anything, just in case we wait for a while before retrying: sometimes TORC's takes a bit of a hit the first time we try.
 
-![Step 1.png](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_70.png)
+![Step 1.png](images/torc_char_designer_70.png)
 
 That said, we better try giving it bits bigger than just three letters to guess on or it will refuse to do it. That's a bit of a problem when looking for dyes: just a "red" is too short, so, we better try, say, "red and" or "and blue" instead. 
 
@@ -53,7 +53,7 @@ TORC's Character Designer exports the information describing exactly what we bui
 
 Given that, it's useful to save them as URLs, too, with the Sharing URL option, as they are a very quick way to recall a variant to further modify it.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_80.png)
+![](images/torc_char_designer_80.png)
 
 They can be recalled through the exported data, too, by using the tool's **`File > Import`** menu option and importing the file named "IMPORT_THIS.json", as we mentioned before, but the URLs are faster to use by just double-clicking them.
 
@@ -74,7 +74,7 @@ As we said, TORC's Character Designer exports the characters as they appear. As 
 
 ### The Light Gradient doesn't affect the exporting of data.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/torc_char_designer_60.png)
+![](images/torc_char_designer_60.png)
 
 The Light Gradient is more of a demonstration of the tool's faithfulness to SWTOR's rendering system. It reproduces the game's "color gradient lighting" and only acts on the tool's 3D view (if you want to know more about it, check [Game Developers Conference 2011: Cinematic Character Lighting in SWTOR.
 ](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Game-Developers-Conference-2011:-Cinematic-Character-Lighting-in-SWTOR))

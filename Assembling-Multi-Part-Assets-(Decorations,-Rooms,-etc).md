@@ -47,7 +47,7 @@ The following section of this guide will explain them so you understand the diff
 
 An example of this is:
  <b><i>\art\static\area\all_all\item\caves\all_item_caves_mushroom_03.gr2</i></b></p></td>
-    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_001.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_001.png"></a></td>
+    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_001.png"><img src="images/assembling_decos_001.png"></a></td>
   </tr>
 </tbody>
 </table>
@@ -66,7 +66,7 @@ An example of this is:
 
 Many screens, consoles and windows are also examples of this which all come with their own MultiUVExtraction object.
 </p></td>
-    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_003.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_003.png"></a></td>
+    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_003.png"><img src="images/assembling_decos_003.png"></a></td>
   </tr>
 </tbody>
 </table>
@@ -82,7 +82,7 @@ Whilst it's perfectly acceptable to simply import all the relevant files in one 
 
 An example of this is:
  <b><i>\art\static\area\spc_ps\sith...</i></b></p></td>
-    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_002.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_002.png"></a></td>
+    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_002.png"><img src="images/assembling_decos_002.png"></a></td>
   </tr>
 </tbody>
 </table>
@@ -99,7 +99,7 @@ Rather than reinvent the wheel however, we can cheat. By using GUI Slicer's Node
 An example of this is is the Egg Incubator Decoration.
 
 The only downside to this method, is SWTOR and Blender use different coordinate systems, which means we not only need to find all the objects, and manipulate them, we also need to translate from SWTOR's coordinates to Blenders as we manually enter every detail.</p></td>
-    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_004.png"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_004.png"></a></td>
+    <td><a href="https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/main/images/assembling_decos_004.png"><img src="images/assembling_decos_004.png"></a></td>
   </tr>
 </tbody>
 </table>
@@ -111,19 +111,19 @@ So, what is a Node? Put simply, a node is a all the data required for an aspect 
 
 This section will focus on the Egg Incubator decoration. The very first thing we need to do is head over to [TORCommunity](https://torcommunity.com/) and do a search for `Egg Incubator`. You should be greeted with the following search results.
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_011.png"><br></p>
+<p align="center"><img src="images/assembling_decos_011.png"><br></p>
 
 It's important to make sure you have the Decoration tab selected (highlighted in green), and not any other tab. Once you've double checked you have, click on the link to the Egg Incubator's database entry and swap to the 'Detailed Data' tab. A large majority of this code is useless when it comes to this guide, but there's a very specific thing we're looking for; the node tree. You can find this under the `DecorationFqn` heading.
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_012.png"><br></p>
+<p align="center"><img src="images/assembling_decos_012.png"><br></p>
 
 Now we know were to find the Node you should copy the path to the clipboard and then open up Slicers GUI and load the Node Viewer. Simply start up the program like you would when doing an extraction, and click the 'Node Viewer' button.
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_013.png"><br></p>
+<p align="center"><img src="images/assembling_decos_013.png"><br></p>
 
 Please be aware that SWTOR has a _lot_ of nodes to process, so it could take a couple seconds for all of them to fully load. You'll know it's done loading when the number next to the 'Node Tree' heading stops racing towards zero, and vanishes fully. You can now begin to navigate down to the decoration's node, which you found the path for earlier (you did find it yourself, right? Just reading from the screenshot won't help you long term!). If you did find it yourself, and copied it to the clipboard as recommended, you can also jump straight to the node by pasting it into the 'Node-Loader' box at the top of the node tree, and then pressing enter. The node should load up straight away, and you'll now see the following screen. Take a few moments to read through the first dozen or so rows of the table, see what sticks out to you, and then continue on.
 
-<br><p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_014.png"><br></p>
+<br><p align="center"><img src="images/assembling_decos_014.png"><br></p>
 
 This Node can be exported to be opened with your favorite text editor, but for the sake of this guide we're going to use the Node Viewer directly. During your read through you may have noticed four fields of interest.
 
@@ -140,7 +140,7 @@ When dealing with coordinate systems, there are four main types made up of two d
 
 <br>
 <p align="center">
-<img width="600" src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_010.jpg"><br>
+<img width="600" src="images/assembling_decos_010.jpg"><br>
 <a href="https://twitter.com/FreyaHolmer/status/1325556229410861056?s=20&t=y21Wdf27yFxAaAhi7eFsCw">Created by @FreyaHolmer on Twitter</a>
 </p>
 
@@ -221,13 +221,13 @@ The below table contains the rules you need to know when translating SWTOR's Nod
 # Assembling Your First Asset (Tutorial)
 So whilst we've looked into the Egg Incubator decoration a lot, the first asset we assemble is going to be far more simple - the Imperial Crate Pallet decoration. For a first time assembly experience it's the perfect mix of complex, yet easy to visualize, and you'll be exposed to every combination of Position, Rotation and Scale. All together its nine pieces, so a reasonable amount, but shouldn't take too long to finish and several are duplicates.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_031.png)
+![](images/assembling_decos_031.png)
 
 We're not going to go over how to find the asset information for this decoration again as the steps to finding this assets Node is the same as the Egg Incubator. If you're not sure, scroll back up and have a read through [Nodes, dynValues, and Where to Find Them (Critical)](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-Multi-Part-Assets-(Decorations,-Rooms,-etc)#nodes-dynvalues-and-where-to-find-them-critical). Once you've loaded up the Node in Node Viewer, we can get started.
 
 The very first `dynVisualFqn` object we're going to add will be the Imperial Locker (`item_con_locker_imperial.gr2`). You'll notice it has a `dynPosition` and `dynScale` row, but no `dynRotation`. This is a good time to remember that when a dynValue row isn't present, it's treated as 0, except for the X Rotation in Blender which should remain at the default 90d. Make sure your using the Rule Table to translate the dyn X/Y/Z values to the Blender X/Y/Z values, if you're not, you'll realize pretty quickly. Once you've finished with that, you can move onto the next `dynVisualFqn` object - Oh look, its another Imperial Locker. As we already have one in scene, you can either duplicate it, or simply import another one; the choice is yours. Translate the relevant dynValues to Blender values and hopefully they're now sitting next to each other, ready for the third `dynVisualFqn` object.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_032.png)
+![](images/assembling_decos_032.png)
 
 Adding the pallet base should have your asset looking incomplete, but properly aligned like the above picture. If you find that the Imperial Crates are sticking through the Pallet base, or the crates are on the wrong side of the Pallet when viewed from the -Y Scene perspective in Blender, you've made a mistake, and now is the time to double check your translations from dynValues to blenderValues.
 
@@ -241,7 +241,7 @@ There's no more hidden tricks with this asset, finish adding in all the objects,
 2. Select `kor_vodl_item_shipping_pallet` as the Primary Object so it has glowing yellow boarder (SHIFT + L-Click in the Viewport Display, or CTRL + L-Click in the Outliner)
 3. Press CTRL + P and Select 'Object'.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_033.png)
+![](images/assembling_decos_033.png)
 
 Once you've done that, clicking and moving the Pallet should move everything with it, and your Objects should all get stored under the parent `kor_vodl_item_shipping_pallet` in the Outliner as well making for a cleaner space.
 
@@ -251,14 +251,14 @@ Congratulations, you've assembled your first asset and hopefully without any maj
 # Assembling Your Second Asset !(Advanced Tutorial)
 Now you've successfully completed your first Asset, it's time for something more difficult; the Egg Incubator decoration. This whole guide was put together _because_ of this decoration, and it's complexities. Whilst it generally follows the rules outlined in the above section, there is at least one object that, for some reason, does not. You will notice the occasional oddity when assembling assets where a dynValue just won't line up as you'd expect it to from the Node Viewer. In this case, we have to manually intervene much like with the Imperial Pallet.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_040.png)
+![](images/assembling_decos_040.png)
 
 As this is such a complex asset built with so many individual assets, this tutorial will focus on some "best practices" to help make assembly of the asset easier.
 
 ### Organizing Objects
 The more objects you have to import to create an asset, the harder it becomes to manage and find different parts should you need to make adjustments. Additionally, when it comes to appending your created asset into a new scene, it can become even more messy. To keep everything organized, we're going to utilize Blender's Collections feature. From the Outliner window, right click, then select `New Collection`. Name your new collection `Egg Incubator`. Once that's done, right click your `Egg Incubator` Collection and create another three; they should automatically nest under your existing collection. Name these three `Base`, `Pipes`, `Battery`.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_041.png)
+![](images/assembling_decos_041.png)
 
 Whenever importing new objects, you should sort them into one of these three sub-categories, or import them directly under the `Egg Incubator` category and manually sort them once you know their purpose. You can also create as many categories as you feel is appropriate, and things can always be reorganized later. Using a `Pipes` category will also speed up assembly later on as it will allow us to simply duplicate a whole collection to create the mirrored counterpart on the opposite side of the base.
 
@@ -270,4 +270,4 @@ You'll very quickly notice when you begin importing GR2 files from the Node that
 
 Start by importing and positioning these three objects, and you'll now have an easy to visualize base for your asset.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/assembling_decos_042.png)
+![](images/assembling_decos_042.png)

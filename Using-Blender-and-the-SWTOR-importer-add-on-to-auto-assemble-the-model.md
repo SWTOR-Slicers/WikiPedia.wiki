@@ -4,23 +4,23 @@ Now that we have the character's folder filled with the assets we need (meshes a
 
 This add-on's installation follows Blender's usual conventions: download the add-on's .zip file, **DON'T decompress it** (Blender uses it as such .zip), and install it via Edit menu > Preferences > Add-ons > Install. Activate it by clicking on its checkbox (no need to relaunch Blender) and it'll show up in the File menu > Import and Export submenus:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_autoassembling_10.png)
+![](images/blender_autoassembling_10.png)
 
 ## Make sure of choosing the "paths.json" file instead of the "IMPORT_THIS.json" one.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_autoassembling_20.png)
+![](images/blender_autoassembling_20.png)
 
 (The latter is meant to be imported by TORCommunity.com's Character Designer as a means to reload the character for further modification, instead)
 
 After a few seconds, the character will appear, assembled and textured. They'll show up very tiny, as if a tenth of their "real world" measurements, so, we'll have to zoom in or do a Fit To View to fully appreciate the results (if we didn't delete the default cube in the scene, the character surely will be lost inside it).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_autoassembling_25.png)
+![](images/blender_autoassembling_25.png)
 
 (We can always scale the character up by, say, x10, later on)
 
 And if the character appears as a textureless, greyscale model, most probably the 3D viewport's shading mode is set to solid mode. To change it to Material Preview mode we click on the Viewport Shading buttons row's second ball from the right.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/blender_autoassembling_30.jpg)
+![](images/blender_autoassembling_30.jpg)
 
 ## DON'T IMPORT SEVERAL CHARACTERS IN THE SAME BLENDER PROJECT. Use a separate project for each character and later append them or link them together if you need to.
 

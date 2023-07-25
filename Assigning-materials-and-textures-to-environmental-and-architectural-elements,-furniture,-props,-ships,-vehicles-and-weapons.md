@@ -25,23 +25,23 @@ Let's try an example.
 
 This is a section of a Copero building, stored in `resources/art/static/area/cop_copero/arch` as a file named `cop_arch_building_01.gr2`. Once imported through any of our .gr2 importer add-ons, we can see that it is composed of two meshes, one with four materials assigned to it, and the other one with a single one (by the way: sometimes a material is shared by several objects for efficiency's sake). Each material covers a non-overlapping set of polygons in the mesh they belong to.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_010.jpg)
+![](images/uber_mats_010.jpg)
 
 If we check the materials in the Shader editor, we'll notice that Blender, by default, has filled them with a generic Principled BSDF Shader and Material Output Node. That's useless to us, but the names of the materials are very much useful: we are going to search for those names in the assets extraction folder where SWTOR stores their descriptions, in `resources\art\shaders\materials`.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_020.png)
+![](images/uber_mats_020.png)
 
 ### Locating the materials' information:
 
 Let's go for the "cop_arch_building_trims_01" one. The quickest way to do it is through Windows' File Explorer's instant Search. We just copy the material's name from Blender, then paste it in Explorer's search field, add to the name the `.mat` extension (as there might be other files sharing the name, such as texturemaps, which _not always are_ the ones belonging to this material), and there it is!
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_030.png)
+![](images/uber_mats_030.png)
 
 (If for some reason Windows Search doesn't seem to find it or is taking it too much time, maybe out of some indexing hiccup, we can navigate to `resources\art\shaders\materials` and do the search there, or just locate it following the alphabetical order)
 
 Let's open this `cop_arch_building_trims_01.mat` file with, say, Notepad. This is what we see: a series of opening and closing tags indicating the types of information they enclose, and the information as such. Let's check the most important ones.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_040.png)
+![](images/uber_mats_040.png)
 
 ### What does it all mean:
 
@@ -95,17 +95,17 @@ With his data, we can proceed to turn the material into a SWTOR Uber-type one!
 
 2. In this example we are working with the latest version of the .gr2 importer add-on, so, we add an Uber Shader by either pressing shift-a or using the `add` menu, and link it to the Material Output node.
 
-  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_050.png)
+  ![](images/uber_mats_050.png)
 
 3. Then we use the data we gathered from the .mat file to set the Uber Shader's options.
 
-  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_060.png)
+  ![](images/uber_mats_060.png)
 
    As we see, the Derived menu option is already set to `Uber` (the Shader can be set to other material types, but it would be very rare to ever need to).
 
    The Shader's default Alpha Mode is `None`, so, it matches what we need. If the `.mat`'s data would have told us to use 'Test', choosing that option in the Shader's menu would produce a Alpha Test Value slider so that we would be able to adjust it if needed:
 
-  ![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_070.png)
+  ![](images/uber_mats_070.png)
 
    It's not necessary in this particular case.
 
@@ -113,7 +113,7 @@ With his data, we can proceed to turn the material into a SWTOR Uber-type one!
 
 Once we are done, we get the areas of the object covered by this material already showing their proper looks.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_080.jpg)
+![](images/uber_mats_080.jpg)
 
 And from there it's lather, rinse, and repeat for each material. Which is a little terrible thing to contemplate. Which is why we have a couple of tools to do it for us.
 
@@ -160,15 +160,15 @@ But there are cases in which it can be extremely useful to have Blender treat si
 
 For example, this is the Jedi corvette's interior, sans her outer hull. Trying to place characters and other stuff inside would require us to switch to Viewport Shading mode with X-rays toggled on, which wouldn't be that great to look at, or create a Booleaning object to open holes to peek through. That, or put the camera inside and try to move around without constantly pushing ourselves through some wall that blocks our view.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_090.jpg)
+![](images/uber_mats_090.jpg)
 
 Well, this is what we'd see by temporarily activating Backface Culling in their materials. Everything single-sided in nature, when showing their back at us, would become invisible, letting us see through where it counts.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_100.jpg)
+![](images/uber_mats_100.jpg)
 
 You can find the `Backface Culling` switch in the `Properties Editor > Material Properties tab > Settings section`.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/uber_mats_110.png)
+![](images/uber_mats_110.png)
 
 
 ### Weapons.

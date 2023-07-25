@@ -10,34 +10,34 @@ So, we'll walk through the process to show what comes up in that regard.
 
 As with the rest of our tools, the Slicers GUI is available at this repository in [**our GitHub**](https://github.com/SWTOR-Slicers):
 
-|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_010.png)|
+|![](images/slicers_gui_install_010.png)|
 |-
 
 Inside it, we see the usual repository page containing the tool's source code and a description. Instead of downloading that code, we need to use the link in the description, which takes us to the releases for the project:
 
-|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_020.png)|
+|![](images/slicers_gui_install_020.png)|
 |-
 
 **WARNING: Once in the Releases page, check the release's descriptions before selecting one, as the very latest release is meant to be used with the Game Update 7.2.1 of SWTOR (it says "IMPORTANT: For use with the x64 client only"). DON'T GET THAT ONE!!! Get instead the most recent one that doesn't show that in its description (currently it is [Release 1.11.1](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)).**
 
 To download the installer file, we simply click on the installer under the **Assets** section (if not visible, we twirl the arrow to reveal it). 
 
-|![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_030.png)|
+|![](images/slicers_gui_install_030.png)|
 |-
 
 The download of this tool's latest versions weights around 450 MB (Slicers GUI is an Electron-type app, the likes of the popular Discord. Those contain whole internet browsers inside to facilitate web-style programming, which makes them rather big. On top of that, the tool now provides background music!). Once done, there we have our installer (obviously, the version number will vary with each new release):
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_050.png)
+![](images/slicers_gui_install_050.png)
 
 We double-click on it aaaaand…
 
 Okay, that feels a little ominous, and leaves us apparently stuck, with no options to go on. Well, they are hidden under that link. If we click on it…
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_060.png)
+![](images/slicers_gui_install_060.png)
 
 …We'll get a means to go on with the installation anyway:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_070.png)
+![](images/slicers_gui_install_070.png)
 
 
 **NOTE ON ANTIVIRUS SOFTWARE: if you use an antivirus such as, say, Avast or Microsoft's Windows Defender (the one built in Windows 10), and notice that some of the steps already described or the next ones don't work, check if the antivirus has quarantined some element of the app and, if so, have it OK it back into place. They seem to be extra paranoid with the app's `extraction.exe` element, classifying it as Ransomware.**
@@ -52,7 +52,7 @@ And that's the issue: the results, depending on what we want, could fill up to 7
 
 So, knowing that, let's see what the installer is asking us for (it shows tooltips if we hover over the labels and fields, by the way):
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_080.png)
+![](images/slicers_gui_install_080.png)
 
 * **The Resources Folder:**
 
@@ -68,7 +68,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
 
-  |![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_090.png)|
+  |![](images/slicers_gui_install_090.png)|
   |-
 
   If we installed the game through **Steam**, the default location is:
@@ -103,13 +103,13 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
 After we have selected the locations and options for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_100.png)
+![](images/slicers_gui_install_100.png)
 
 And that's it! On finishing, the installer will launch the app for us.
 
 As we can see, it's an all-in-one kind of affair, with a few features already working and others pending implementation. It shows the setup directories that we are allowed to change, as aforementioned, plus another that is meant to point to game character folders exported by **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** or by its database's 3D viewer.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_install_110.png)
+![](images/slicers_gui_install_110.png)
 
 ***
 
@@ -121,7 +121,7 @@ As we can see, it's an all-in-one kind of affair, with a few features already wo
 
 As during the app's installation we have already told it where the game's "Assets" folder is located and where we want to store the results of its usage (although we can change that in any moment), the only thing left to do is select whether we want to extract all the assets or just the subset that better fits our needs and available space in our hard disks or SSD.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_010.jpg)
+![](images/slicers_gui_extracting_010.jpg)
 
 The presets are:
 
@@ -145,19 +145,19 @@ The presets are:
 
 Then we click on the **`Extract`** button, and we'll see the Log panel show a progress bar while the app does its job.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_020.png)
+![](images/slicers_gui_extracting_020.png)
 
 Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either fairly zippy or rather despairingly slow (up to an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things down far more than sheer size.
 
 **WARNING: Microsoft's Windows Defender might react to the extraction process**. It seems Microsoft has dialed up its paranoia (and rightly so, considering these times, but still…).
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_030.png)
+![](images/slicers_gui_extracting_030.png)
 
 Once it's done we can move on to the next page of the guide.
 
 ### The results of the extraction.
 
-<img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/slicers_gui_extracting_040.png" align="left">
+<img src="images/slicers_gui_extracting_040.png" align="left">
 
 If all we are interested in is assembling our character, there's no need to read this: we are good to go to the next section. Still, there are some details that might be helpful to know.
 

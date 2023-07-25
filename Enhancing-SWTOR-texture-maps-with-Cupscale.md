@@ -34,28 +34,28 @@
 
 6. Run Cupscale, let it do own business and then press the settings button (top right) and use settings from the picture below. Your “Model Path” will be different, this is the folder where you unpacked your model or models from the previous step. The second important thing here is “Enable Alpha”. RTX and CUDA stuff are for NVIDIA cards so you may skip it if you don’t have this hardware.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/upscaling_textures_cupscale_040.png)
+![](images/upscaling_textures_cupscale_040.png)
 
 7. Pick the model from the list and check transparency flag in Cupscale to enable alpha.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/upscaling_textures_cupscale_060.png)
+![](images/upscaling_textures_cupscale_060.png)
 
 8. Drag and drop your textures to Cupscale, their names will appear in “batch upscale” tab.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/upscaling_textures_cupscale_050.png)
+![](images/upscaling_textures_cupscale_050.png)
 
 9. Go to lower left corner of Cupscale, check the settings. I suggest using .png or stay with .dds.
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/upscaling_textures_cupscale_080.png)
+![](images/upscaling_textures_cupscale_080.png)
 
 10. Check the result with Texture Tools, most textures use alpha channel, see example below:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/upscaling_textures_cupscale_070.jpg)
+![](images/upscaling_textures_cupscale_070.jpg)
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/upscaling_textures_cupscale_020.jpg)
+![](images/upscaling_textures_cupscale_020.jpg)
 
 11. Change files in Blender, my example is not perfect but details are more clear now:
 
-![](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/upscaling_textures_cupscale_030.jpg)
+![](images/upscaling_textures_cupscale_030.jpg)
 
 (A/B slider view: [https://www.instarestoration.com/slider/view/1d14fc20-0f64-4616-a6d9-2a71ccb5dbeb](https://www.instarestoration.com/slider/view/1d14fc20-0f64-4616-a6d9-2a71ccb5dbeb))
