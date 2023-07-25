@@ -1,7 +1,14 @@
-## WARNING: our tools aren't yet compatible with files extracted from the recent SWTOR Game Update 7.2.1. Until they are, you can keep on using them on assets from older versions of the game (which can be extracted from the game files in a system drive backup, if available, or downloaded from **[here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)**).
+## NEW AVAILABLE TOOL: the SWTOR Character Assembler Addon:
+### Improving upon the features of the Slicers GUI and the .gr2 Importer Addon, we have now a new one: the [SWTOR Character Assembler Addon for Blender](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler). It combines in a single button operation the steps #4 and #5 in this overview, adding a few options of its own.
+### It is still recommended that you read those two pages to understand what this new Addon does under the hood.
 
-## TORCOMMUNITY.COM'S CHARACTER DESIGNER'S ARMOR GEAR SEARCH WORKS AGAIN! (thank you, Hayward 🙂!)
+___
+## WARNING: our tools aren't yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
+* **Slicers GUI is usable: it both extracts and locates game assets.**
+* **The .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations is yet to be solved.**
 
+**If you need these last specific features, you could keep on using the older versions of the tools on assets from a SWTOR previous to the Game Update, which you can download from [here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
+___
 
 Until very recently, the workflow to extract, assemble, texture, and pose SWTOR's game assets was rather convoluted and required some knowledge of the assets' organization. Now, everything has become far, _far_ easier, as this guide aims to demonstrate.
 
@@ -30,6 +37,8 @@ As usual, if you meet any difficulties, we encourage you to join our [**Discord 
     Please read this part of the guide before going to TORCommunity.com: it contains both a direct link to the tool's page and some necessary advice on its usage.
 
 3. [**…Or finding Non Playable Characters to auto-assemble, too!**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-NPCs-Database)
+
+    **WARNING: TORC'S NPC EXPORT FUNCTION IS DOWN AT THE MOMENT 🙁.**
 
     **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the **Character Designer**.
 

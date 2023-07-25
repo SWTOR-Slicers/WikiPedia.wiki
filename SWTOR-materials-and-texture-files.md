@@ -13,8 +13,8 @@ So, each of the following entries are written as: suffix or prefix in filename, 
 
 | Prefix/Suffix|Label| description|
 |:-:|:-|-|
-|[**`_d`**](#_d-diffusemap-objects-diffuse-color-as-rgb)|DiffuseMap|diffuse color as RGB, plus optional extra information in the alpha|
-|[**`_h`**](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)|PaletteMap|diffuse color as Hue/Saturation/Lightness + Ambient Occlusion|
+|[**`_d`**](#_d-diffusemap-objects-diffuse-color-as-rgb)|DiffuseMap|diffuse color as RGB, plus optional extra information in the alpha channel|
+|[**`_h`**](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)|PaletteMap|diffuse color as Hue/Saturation/Lightness + Ambient Occlusion (not in that order)|
 |[**`_m`**](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-metallic-reflectivity-mask)|PaletteMaskMap|primary and secondary hueing masks plus metallic reflectivity mask|
 |[**`_n`**](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)|RotationMap|normal map, plus emissiveness and opacity maps|
 |[**`_s`**](#_s-glossmap-objects-glossiness)|GlossMap|specular color and shininess (not PBR-style!)|
@@ -39,7 +39,7 @@ The way the game's materials system uses them can get to be a bit convoluted. Th
 
 The diffuse color texture is shown in full in objects that use the Creature and Uber shader material (creatures, furniture, architectural and landscape objects, mainly). For objects that are recolorable (either pre-colored or dyeable), the game masks areas of the object and uses a more complicated system to color them, leaving the DiffuseMap show in the unmasked areas if any.
 
-Regarding the alpha channel (if present), it seems to have different uses depending on the object it belongs to and the shader which will use it. In the case of the Skin shader and characters' head objects, it masks the eyes, nostrils, and mouth areas to keep them from being affected by SWTOR's simulated rim lighting (an effect not yet implemented in Blender but already tested in Unreal).
+Regarding the alpha channel (if present): it's very rarely used for opacity (which is usually stored in the "RotationMap" files). It has different meanings depending on the shader which will use it. In the case of the Skin shader and characters' head objects, it masks the eyes, nostrils, and mouth areas to keep them from being affected by SWTOR's simulated rim lighting (an effect not yet implemented in Blender but already tested in Unreal).
 
 ---
 

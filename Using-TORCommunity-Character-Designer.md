@@ -8,7 +8,7 @@ The way it works is simple: we play with the controls until we have our characte
 
 ![](images/torc_char_designer_40.png)
 
-The tool asks us for a character's name. We enter it 😛  and confirm.
+The tool asks us for a character's name. We enter it 😛 and click on the `Save` button.
 
 ![](images/torc_char_designer_50.png)
 
@@ -81,4 +81,4 @@ The Light Gradient is more of a demonstration of the tool's faithfulness to SWTO
 
 
 
-## Next: [Using TORCommunity's NPCs Database to export Non Playable Characters data.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-NPCs-Database)
+## Next: [Using TORCommunity's NPCs Database to export Non Playable Characters data.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-NPCs-Database)

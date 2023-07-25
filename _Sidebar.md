@@ -1,9 +1,9 @@
 # Table of Contents
 * [Home.](https://github.com/SWTOR-Slicers/WikiPedia/wiki)
 * Getting Help:
-  * [The SWTOR Slicers Discord Server.](https://discord.gg/XfHFjSN)
-  * [TORCommunity.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)
-  * [Jedipedia.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)
+  * [Link to the SWTOR Slicers Discord Server.](https://discord.gg/XfHFjSN)
+  * [TORCommunity and its online tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)
+  * [Jedipedia and its online tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)
 
 ***
 
@@ -34,6 +34,9 @@
     * [Baking Normals into real 3D detailing](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Baking-Normals)
 
 ***
+### ASSEMBLING GAME LOCATIONS AUTOMATICALLY:
+
+* [Assembling SWTOR Game Areas with Jedipedia.net data and the SWTOR Area Assembler Addon](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender).
 
 ### LOCATING AND ASSEMBLING ASSETS MANUALLY:
 

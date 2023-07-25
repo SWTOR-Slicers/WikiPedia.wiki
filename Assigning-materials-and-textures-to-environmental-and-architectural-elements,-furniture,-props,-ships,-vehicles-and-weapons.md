@@ -2,7 +2,7 @@ In this guide we'll show you how to find the materials and texturemaps of SWTOR 
 
 Those models are characterized by their use of the simplest SWTOR material type, named Uber. Uber only needs three types of texturemap files and a few settings, whose data can very easily be found among our assets extraction files and read with any text editor.
 
-Which makes it the easiest to automate, by the way: we have a couple of add-ons that are able to do that at the click of a button. Still, we'll show you how the process works, because that can help you understand SWTOR's ways, solve any unexpected trouble, and even encourage you to try building your own tools.
+Which makes it the easiest to automate, by the way: **[we have a couple of add-ons that are able to do that at the click of a button](#tools-of-the-trade)**. Still, we'll show you how the process works, because that can help you understand SWTOR's ways, solve any unexpected trouble, and even encourage you to try building your own tools.
 
 ### Overview:
 
@@ -130,7 +130,7 @@ So far we have two. They mostly replicate the manual work we just went through, 
 
   Aside from the usage guide in the add-on's repository, there is this one created by Crunch that includes some screencaptures: [How to use the SWTOR Materials Reader](https://docs.google.com/document/d/1Sy7wc_jpN_Ill36OUCBFyi_MqQJHQxI2baplP3R4GkE/edit#heading=h.i5eu4nhe0zt0).
 
-* [**ZeroGravitas' SWTOR Tools**](https://github.com/SWTOR-Slicers/zg_swtor_tools): this add-on is meant to group several disparate tools that I find useful to have around. One of them is an Uber Materials Processor.
+* [**ZeroGravitas' SWTOR Tools**](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools): this add-on is meant to group several disparate tools that I find useful to have around. One of them is an Uber Materials Processor.
 
   * Its main feature is that it's meant to work within the confines of a resources folder, and so, it takes advantage of knowing its structure and using the .mat file's filepath information to get any needed asset directly, without the need to traverse folders and subfolders. That makes it very quick.
 

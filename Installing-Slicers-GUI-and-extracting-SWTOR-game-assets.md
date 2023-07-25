@@ -1,6 +1,12 @@
-## WARNING: Slicers-GUI, when used on the files in SWTOR's latest Game Update 7.2.1, produces results that aren't compatible with our Blender importer add-on. Until our whole set of tools is updated, we recommend that you work with a backup of a SWTOR installation previous to this recent update (specifically, its .tor files located in its "Assets" folder, which can be downloaded from **[here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)**), using the **[1.11.1 release](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)** of this app.
+## WARNING: our tools are almost but not yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
+* **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR. As locating character assets is this bit buggy at the moment, we recommend using the [SWTOR Character Assembler Addon](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) for this process, instead.**
+* **The .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations is yet to be solved.**
 
-The version of Slicers GUI to use with such older files is 1.11.1, which you can find here.
+**It can import older SWTOR 32 bit versions of those, though. If you need these last specific features, you could replace the related assets with the ones extracted from a SWTOR previous to the Game Update (whose files you can download from [here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
+___
+## WARNING: there is a bug that makes Slicers GUI miss extracting a crucial file: "black.dds" (the typical symptom is that Locate processes don't finish instantly, and the results of processing a character folder are incomplete).
+### After doing a game assets extraction, get the missing file from **[here](https://github.com/SWTOR-Slicers/WikiPedia/raw/main/files/black.dds)** and put it inside your Output Folder's resources\art\defaultassets subfolder. With that, locating characters assets ought to work correctly 🙂.
+___
 
 ## Slicers GUI's _Installation of Terror._
 
@@ -18,7 +24,7 @@ Inside it, we see the usual repository page containing the tool's source code an
 |![](images/slicers_gui_install_020.png)|
 |-
 
-**WARNING: Once in the Releases page, check the release's descriptions before selecting one, as the very latest release is meant to be used with the Game Update 7.2.1 of SWTOR (it says "IMPORTANT: For use with the x64 client only"). DON'T GET THAT ONE!!! Get instead the most recent one that doesn't show that in its description (currently it is [Release 1.11.1](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)).**
+**IMPORTANT: from Game Update 7.2.1 onwards, SWTOR has become a 64 bit app. As of this moment, the only release compatible with SWTOR 64 is 3.5.1 (the one saying "IMPORTANT: For use with the x64 client only")**
 
 To download the installer file, we simply click on the installer under the **Assets** section (if not visible, we twirl the arrow to reveal it). 
 
