@@ -34,8 +34,8 @@ There's much to add to this guide yet. We'll be filling the holes and updating i
 
 ***
 
-Last update: 29 April, 2023
-*  **New guide: [Assembling SWTOR Game Areas with Jedipedia.net data and the SWTOR Area Assembler Addon](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender)](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender).**
+Last update: 27 jul 2023
+*  **Revised Player Character/NPC Importing guide based on new tools**
 
 ***
 
