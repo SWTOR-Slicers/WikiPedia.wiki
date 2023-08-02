@@ -1,16 +1,17 @@
-## WARNING: our tools are almost but not yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
+### WARNING: our tools are almost but not yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
 * **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR. As locating character assets is this bit buggy at the moment, we recommend using the [SWTOR Character Assembler Addon](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) for this process, instead.**
 * **The .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations is yet to be solved.**
 
 **It can import older SWTOR 32 bit versions of those, though. If you need these last specific features, you could replace the related assets with the ones extracted from a SWTOR previous to the Game Update (whose files you can download from [here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
 ___
-## WARNING: there is a bug that makes Slicers GUI miss extracting a crucial file: "black.dds" (the typical symptom is that Locate processes don't finish instantly, and the results of processing a character folder are incomplete).
-### After doing a game assets extraction, get the missing file from **[here](https://github.com/SWTOR-Slicers/WikiPedia/raw/main/files/black.dds)** and put it inside your Output Folder's resources\art\defaultassets subfolder. With that, locating characters assets ought to work correctly 🙂.
+### WARNING: there is a bug that makes Slicers GUI miss extracting a crucial file: "black.dds". The typical symptom is that Slicers GUI's Locate process doesn't finish instantly, and the results of processing a character folder are incomplete (the SWTOR Character Assembler Add-on corrects that by putting a copy of the file in the correct place).
+  
+  **If you aren't using that add-on, get the missing file from **[here](https://github.com/SWTOR-Slicers/WikiPedia/raw/main/files/black.dds)** and put it inside your Output Folder's resources\art\defaultassets subfolder to prevent issues with other tools.**
 ___
 
 ## Slicers GUI's _Installation of Terror._
 
-Downloading and installing the Slicers GUI tool is a bit scary an experience, because in this computer security-conscious world we live in it means watching a few intimidating security warning screens popping up which we can't evade because the only way to avoid them is _paying_! The security certificates Microsoft and others provide to validate apps as coming from a known developer are just too expensive for us.
+Downloading and installing the Slicers GUI tool is a bit scary an experience because of the intimidating security warning screens popping up, which we can't evade because the only way to avoid them is paying for the security certificates needed to validate apps as coming from a known developer.
 
 So, we'll walk through the process to show what comes up in that regard.
 
@@ -19,14 +20,14 @@ As with the rest of our tools, the Slicers GUI is available at this repository i
 |![](images/slicers_gui_install_010.png)|
 |-
 
-Inside it, we see the usual repository page containing the tool's source code and a description. Instead of downloading that code, we need to use the link in the description, which takes us to the releases for the project:
+Inside it, we see the usual repository page containing the tool's source code and a description. Instead of directly downloading that code, we use the link in the description, which takes us to the releases for the project:
 
 |![](images/slicers_gui_install_020.png)|
 |-
 
-**IMPORTANT: from Game Update 7.2.1 onwards, SWTOR has become a 64 bit app. As of this moment, the only release compatible with SWTOR 64 is 3.5.1 (the one saying "IMPORTANT: For use with the x64 client only")**
+**IMPORTANT: from Game Update 7.2.1 onwards, SWTOR has become a 64 bit app. As of this moment, our only release compatible with SWTOR 64 is 1.12.0 (the one saying "IMPORTANT: For use with the x64 client only"). This release maintains full compatibility with older SWTOR 32 bit files, too.**
 
-To download the installer file, we simply click on the installer under the **Assets** section (if not visible, we twirl the arrow to reveal it). 
+To download the installer file, we simply click on the link to the executable file under the **Assets** section (if not visible, we twirl the arrow to reveal it). The . 
 
 |![](images/slicers_gui_install_030.png)|
 |-
@@ -85,7 +86,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
 * **The Output Folder.**
 
-  It asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, **for assembling Player Characters we'll need around 32 GBs.**, but if we intend to grow beyond that the worst case scenario (extracting _just everything_) means around 72 GBs., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats). Still, we can begin with those 32 GB. and move and expand them around later on.
+  It asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, **for assembling Player Characters we'll need almost 39 GBs.**, but if we intend to grow beyond that the worst case scenario (extracting _just everything_) means around 88 GBs., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats). Still, we can begin with those 32 GB. and move and expand them around later on.
 
   **This setting can be changed afterwards**, so that the results of the extraction can be moved around if needed.
 
@@ -131,15 +132,15 @@ As during the app's installation we have already told it where the game's "Asset
 
 The presets are:
 
-* **`All`**: all assets. It fills **about 72 GB.** of storage space.
+* **`All`**: all assets. It fills **about 88 GB.** of storage space.
 
 * **`Node`**: this is an information-only extraction. We can disregard it.
 
-* **`Dynamic`: all assets related to Player and Non-Player Characters**. It includes not just body parts and armor gear but weapons and vehicles (from speeders to spaceships), creatures, droids and the like. It fills **about 32 GB.** of storage space.
+* **`Dynamic`: all assets related to Player and Non-Player Characters**. We included not just the strictly dynamic-type assets (humanoid body parts and armor gear, plus NPC creatures) but weapons and vehicles, too, as we expect you would want to have them at hand. It fills **almost 39 GB.** of storage space.
 
-* **`Static`**: all assets related to locations and environments. It shares with the **`Dynamic`** preset some stuff like speeders and vehicles. **About 29 GB.**
+* **`Static`**: all assets related to locations and environments. It shares with the **`Dynamic`** preset some stuff like speeders and vehicles. **Almost 46 GB.**
 
-    **As there are many shared assets between both the **`Dynamic`** and **`Static`** presets, extracting both sets will result in 55 GB. of filled storage** (about 6 less than expected).
+    **As there are many shared assets between both our **`Dynamic`** and **`Static`** presets, extracting both sets in succession will result in 73 GB. of filled storage instead of the sum of about 85 GB.**.
 
 * **`Sound`**: all music and sound effects (note that they'll require further conversion in order to become usable). **Around 5 GB.**
 
@@ -153,7 +154,7 @@ Then we click on the **`Extract`** button, and we'll see the Log panel show a pr
 
 ![](images/slicers_gui_extracting_020.png)
 
-Depending on the preset and the speed of our computers' storage (traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either fairly zippy or rather despairingly slow (up to an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things down far more than sheer size.
+Depending on the preset and the speed of our computers (modern processors, traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either fairly zippy (less than five minutes) or rather despairingly slow (half an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things down far more than sheer size, specially in mechanical drives.
 
 **WARNING: Microsoft's Windows Defender might react to the extraction process**. It seems Microsoft has dialed up its paranoia (and rightly so, considering these times, but still…).
 
