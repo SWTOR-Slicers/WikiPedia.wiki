@@ -27,7 +27,7 @@ Inside it, we see the usual repository page containing the tool's source code an
 
 **IMPORTANT: from Game Update 7.2.1 onwards, SWTOR has become a 64 bit app. As of this moment, our only release compatible with SWTOR 64 is 1.12.0 (the one saying "IMPORTANT: For use with the x64 client only"). This release maintains full compatibility with older SWTOR 32 bit files, too.**
 
-To download the installer file, we simply click on the link to the executable file under the **Assets** section (if not visible, we twirl the arrow to reveal it). The . 
+To download the installer file, we simply click on the link to the executable file under the **Assets** section (if not visible, we twirl the arrow at its side to reveal it). 
 
 |![](images/slicers_gui_install_030.png)|
 |-
