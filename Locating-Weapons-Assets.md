@@ -127,19 +127,11 @@ There it is:
 
 ![](images/extracting_weapons_130.png)
 
-So, we open it in our favorite text editor and… Uh oh, what's this?
-
-![](images/extracting_weapons_140.png)
-
-Hmm, it certainly looks like each character in the file is accompanied by a "¿" one. So, we can make this more readable by simply doing a search and replacement of all "¿" with nothing (we copypaste the character from the text into the search field and leave the replace field empty):
-
-![](images/extracting_weapons_150.png)
-
-Better!
+So, we open it in Notepad or any other text editor:
 
 ![](images/extracting_weapons_160.png)
 
-And now we can search for any mention of any mesh file, that is, filenames with a ".gr2" extension. We search for that extension…
+And we search for any mention of any mesh file, that is, filenames with a ".gr2" extension. We search for that extension…
 
 ![](images/extracting_weapons_170.png)
 
