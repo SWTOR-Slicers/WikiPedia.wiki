@@ -101,4 +101,4 @@ The very first thing we need to do with our `twilek_bfnnew_skeleton` is set the 
 
 ### More coming soon...
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/under_construction_000.png"><br></p>
+<p align="center"><img src="images/under_construction_000.png"><br></p>
