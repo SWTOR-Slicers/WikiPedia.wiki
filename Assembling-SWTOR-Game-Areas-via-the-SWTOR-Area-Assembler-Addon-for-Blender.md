@@ -47,9 +47,9 @@ The first step of importing an area is knowing what area you want to import. For
 
 ***
 # Configuring the Area Assembler Addon
-It is recommended to use the latest version of Blender which is Blender 3.5, however the following instructions should remain accurate for older, and newer Blender releases.
+It is recommended to use the latest version of Blender (or, at the very least, Blender 3.1 or higher), as there are no guarantees of a perfect operation of the addon with older ones.
 
-1. Download the latest version of the Area Assembler Addon by clicking [here](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases) which is packed in a ZIP Folder and does not require extraction prior to use, as Blender will handle that automatically when we load the Addon. Make sure to save this to an easy to locate location such as your Desktop or Download folder.
+1. Download the latest version of the Area Assembler Addon by clicking [here](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases) which is packed in a ZIP Folder. **DON'T UNZIP IT!** Blender handles that automatically when we install the Addon.
 
 2. Open Blender and Select from the top Menu Bar `Edit > Preferences... > Add-ons > Install...` which will open a file import navigation window. From this window locate the `SWTOR Area Assembler` zip file that we downloaded in the step above (**NOT** the `Area.dat` ZIP we downloaded in the previous section), select it, and then click `Install Add-on`.
 
