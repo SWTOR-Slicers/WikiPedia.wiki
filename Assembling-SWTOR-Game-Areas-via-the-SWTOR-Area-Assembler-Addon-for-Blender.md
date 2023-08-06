@@ -1,23 +1,22 @@
-# Warning: to use this addon with a SWTOR 64 bit asset extraction (post-Game Update 7.2.1), remember to [update your .gr2 Importer Addon to the latest version](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x).
+## Warning: to use this addon with a SWTOR 64 bit asset extraction (post-Game Update 7.2.1), remember to [update your .gr2 Importer Addon to the latest version](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x).
+
 ***
 
-This guide will focus on finding and assembling in-game areas extracted from SWTOR via Jedipedia's 'File Reader' app, which allows us to export assembly instructions in a .json format for the SW:TOR Area Assembler Blender Addon to read and import .gr2 objects with. Included in this guide will be how to find area IDs, how to download the required .json files, and the features and limitations of the addon written by ZeroGravitas and Crunch.
+The SWTOR Area Assembler Addon for Blender, written by ZeroGravitas and Crunch, assembles SWTOR's in-game areas based on the information produced by **Jedipedia.net's World Viewer and File Reader online tools**. Those tools are able to export lists of objects in an human-readable-ish .json format, which the Area Assembler Blender Addon uses to import the objects and position them correctly.
 
-Please note: Just because this guide as been written in a way that makes sense to me, does not mean it will to you. Please reach out via the Slicer's Discord if something is confusing, wrong, or could be worded better.
+In this guide we will show you how to use Jedipedia's tools to find and download the game location data in .json format, how to feed it to the addon, and the possibilities and limitations of the addon.
+
+**(This addon will import the objects but it won't auto-texture them. For that, we recommend the [ZG SWTOR Tools Addon](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)'s Process Named Materials tool)**
 
 ***
 
 ### Tools Required:
-* A Full [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI) Extraction (a 'Static' preset-based one might work, too, but that hasn't been thoroughly verified yet).
-* The free [Blender](https://www.blender.org/) 3D Software.
-* GR2/SWTOR Importer addon for Blender ([Current Version](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)).
-* Area Assembler addon for Blender ([Current Version](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases)).
-* Access to [Jedipedia's World Viewer](https://swtor.jedipedia.net/viewer).
-* Access to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader).
-
-### Assumptions:
-* You have a Full and up-to-date Extraction of SWTOR assets done with the [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI) tool.
-* [You're capable of applying Shaders and Textures to objects in Blender](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons), be it manually or through certain [Blender addons](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons#tools-of-the-trade).
+* A full assets extraction produced with **[Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI)**'s 'Full' preset (a 'Static' preset-based one might work, too, but that hasn't been thoroughly verified yet).
+* The free **[Blender](https://www.blender.org/)** 3D Software, version 3.1 or above.
+* The latest **[.gr2 Importer addon for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**.
+* The **[SWTOR Area Assembler addon for Blender](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases)**.
+* Visiting **[Jedipedia.net's World Viewer](https://swtor.jedipedia.net/viewer)** webpage.
+* Visiting **[Jedipedia.net's File Reader](https://swtor.jedipedia.net/reader)** webpage.
 
 ***
 # Locating Area IDs, and Downloading Area JSONs
@@ -32,7 +31,7 @@ The first step of importing an area is knowing what area you want to import. For
    - Steam Install Location: `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
    - SWTOR Launcher Install Location: `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
 
-<p align="center"><img src="https://github.com/SWTOR-Slicers/WikiPedia/blob/main/images/export_area_data_020.png"><br></p>
+<p align="center"><img src="images/export_area_data_020.png"><br></p>
 
 3. Once all the `.tor` files have loaded into the File Reader, switch to the 'Files' tab on the top left, and then, in the input search box, paste or type in the `AreaID` we found earlier. In this case, the `AreaID` is `4611686051284477081`. Doing that will narrow the displayed files to a handful, all relating to the `spc_ps_sith_warrior` area: these are the `.dat` files, commonly referred to as `area.dats`.
 
