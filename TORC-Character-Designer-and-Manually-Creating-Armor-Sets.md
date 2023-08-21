@@ -1,4 +1,4 @@
-This guide has been created as a short term solution to the ongoing outage with the Character Designer as a result of TORCommunity's recent system issues. This is by no means a perfect solution to creating armored characters for importing into Blender, but it is currently the most user friendly available.
+This guide has been created as a short term solution to the recurring outages with the Character Designer as a result of TORCommunity's server issues. This is by no means a perfect solution to creating armored characters for importing into Blender, but it is currently the most user friendly available.
 
 
 
@@ -82,6 +82,41 @@ The new section should look like this:
 ```
 
 Save your template, and import it again. If you've made the correct changes, when the character loads he or she will be wearing an Imperial Trooper chest piece, and the rest of their armor will be the Havoc Squad set. You will note that the icons, tooltips, and other ancillary aspects of the character designer will be wrong. This doesn't matter, our only goal is to have the character in the viewport display wearing the right piece of armor.
+
+# Dealing with Dyes
+
+As we typically dye our Player Characters, we use a similar method to fool TORC's Character Designer into processing dye IDs in the template file. Obtaining them is a little involved, as we need to use **Jedipedia's File Reader** tool.
+
+1. First, locate the dyes you wish to use on **[Jedipedia's Search](https://swtor.jedipedia.net/en)**, and take note of their **`FQNs`**. For example:  
+   
+    **[Black and Dark Purple Dye Module](https://swtor.jedipedia.net/en/itm/black-and-dark-purple-dye-module)**  
+	**FQN: itm.mtx.dye_pack.black_deeppurple**
+
+    ![Alt text](images/locating-dyes-data-010.png)
+
+2. Using **[Jedipedia's File Reader](https://swtor.jedipedia.net/reader)**, add all your .tor files in the usual manner and navigate to the 'Nodes' tab, and then search for the **`FQN`** found above.
+
+    ![Alt text](images/locating-dyes-data-015.png)
+
+	Select the dye to open its item information, and locate the **`itmDyeSlotId` number**:  
+
+	**itmDyeSlotId: 190**
+
+    ![Alt text](images/locating-dyes-data-020.png)
+
+3. Clear your previous search and whilst still in the 'Nodes' tab search for **`itmAppearanceColorsPrototype`**. Open the only file displayed, and search through the list for the **`itmDyeSlotId` number** on the left hand side under the 'Field Name' column.
+
+	![Alt text](images/locating-dyes-data-030.png)
+
+4. Locate the **`itmAppColorSchemeId`** field which we will use for our IPP ID:  
+	Black and Dark Purple Dye Module.  
+
+	**itmAppColorSchemeId: 2742031**
+
+    ![Alt text](images/locating-dyes-data-040.png)
+
+5.  In the **Import_This.json** template replace the **`ippPath`** located in the dye section.
+
 
 At this point you know all you need to know to start manually building a custom file to import into the Character Designer. I would recommend as part of this tutorial to finish converting the default gearset from Havoc Squad to Imperial just to gain some practice, but if you don't, only you will know. If you wish to remove any pieces of gear, say a helmet, or bracers, simply click on the icon and they will be removed. You will not be able to return them through the traditional search method should you wish to change them later - You will have to update your template as we've done in this guide.
 

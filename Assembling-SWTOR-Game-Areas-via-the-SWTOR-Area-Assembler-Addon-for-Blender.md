@@ -8,18 +8,34 @@ In this guide we will show you how to use Jedipedia's tools to find and download
 
 **(This addon will import the objects but it won't auto-texture them. For that, we recommend the [ZG SWTOR Tools Addon](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)'s Process Named Materials tool)**
 
+
+- [Required Tools.](#required-tools)
+- [Locating Area IDs, and Downloading Area JSONs.](#locating-area-ids-and-downloading-area-jsons)
+- [Configuring the Area Assembler Addon.](#configuring-the-area-assembler-addon)
+- [Using the Area Assembler Addon.](#using-the-area-assembler-addon)
+  - [How Automatic Lighting Works.](#how-automatic-lighting-works)
+  - [Adding Terrain.](#adding-terrain)
+  - [General information about Objects Types and Empties.](#general-information-about-objects-types-and-empties)
+- [Importing options.](#importing-options)
+  - [Options for reducing Blender's lag when importing MASSIVE Areas.](#options-for-reducing-blenders-lag-when-importing-massive-areas)
+- [Texturing the objects.](#texturing-the-objects)
+- [Known Limitations.](#known-limitations)
+- [To Do.](#to-do)
+
+
 ***
 
-### Tools Required:
+# Required Tools.
 * A full assets extraction produced with **[Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI)**'s 'Full' preset (a 'Static' preset-based one might work, too, but that hasn't been thoroughly verified yet).
 * The free **[Blender](https://www.blender.org/)** 3D Software, version 3.1 or above.
 * The latest **[.gr2 Importer addon for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**.
 * The **[SWTOR Area Assembler addon for Blender](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases)**.
+* The **[ZeroGravitas' SWTOR Tools addon for Blender](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**.
 * Visiting **[Jedipedia.net's World Viewer](https://swtor.jedipedia.net/viewer)** webpage.
 * Visiting **[Jedipedia.net's File Reader](https://swtor.jedipedia.net/reader)** webpage.
 
 ***
-# Locating Area IDs, and Downloading Area JSONs
+# Locating Area IDs, and Downloading Area JSONs.
 
 The first step of importing an area is knowing what area you want to import. For the sake of this tutorial we're going to be focusing on the Sith Warrior's 'Fury' player ship. The steps for this area will apply to all other areas as well.
 
@@ -46,7 +62,7 @@ The first step of importing an area is knowing what area you want to import. For
 6. Congratulations, you've completed your first steps. Continue onto the next section to download and install the SWTOR Area Assembler Addon.
 
 ***
-# Configuring the Area Assembler Addon
+# Configuring the Area Assembler Addon.
 It is recommended to use the latest version of Blender (or, at the very least, Blender 3.1 or higher), as there are no guarantees of a perfect operation of the addon with older ones.
 
 1. Download the latest version of the Area Assembler Addon by clicking [here](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases) which is packed in a ZIP Folder. **DON'T UNZIP IT!** Blender handles that automatically when we install the Addon.
@@ -70,7 +86,7 @@ It is recommended to use the latest version of Blender (or, at the very least, B
 6. If it does, congratulations, you're done with another section and can proceed to the final one! If it appears but it is greyed out, check that the path to the `resources` folder is set correctly, and/or that there is a **modern** .gr2 importer addon installed, too (this Area Assembler addon isn't compatible with the Legacy version).
 
 ***
-# Using the Area Assembler Addon
+# Using the Area Assembler Addon.
 
 1. The very first step of importing an area is remembering where you downloaded the `Area.zip` file to, once you've located it, extract its entire contents so the containing .json files are accessible in their own directory. If you downloaded a `Area.json` file directly, then you can skip this step as there's nothing to unzip.
 
@@ -101,23 +117,23 @@ It is recommended to use the latest version of Blender (or, at the very least, B
 
 7. Congratulations, you've assembled your first area. Now go forth, recreate the game in Blender and enjoy your lag!
 
-### How Automatic Lighting Works:
+## How Automatic Lighting Works.
 
 The area data exported in the .json files contains references to light sources' positions and rotations, but nothing else about them (so far). As that information might be useful when lighting the locations in Blender, the addon produces generic point lights out of that data as a reference (this can be disabled via the importing options'checkboxes).
 
 At this moment, things are set so that all the lights in a "room" (a .json file) share settings (light data block) such as type, intensity, color, etc., so, changing them for a light will change them for all the lights in the room. They can always be individualized by using the `Object > Relations > Make Single User > Object + Data > Selected Object` (or All if you need that) option.
 
-### Adding Terrain:
+## Adding Terrain.
 
 We have preliminary support for processing heightmap-based terrain objects reference data. It imports terrain objects exported as .obj files and placed in a new folder in the Output Folder (`resources\world\heightmaps`) by a tool still in development.
 
-### General information about Objects Types and Empties:
+## General information about Objects Types and Empties.
 
 Similar to the case of lights, many objects are linked duplicates sharing mesh data blocks, as that accelerates importing a whole lot. We are looking at the possibility of making them unlinked and see how that affects importing speed and Blender's responsiveness afterwwards. Meanwhile, any linked duplicate can be turned into a fully independent object through the usual means.
 
 To facilitate debugging, the objects have some Custom Properties keeping some data from the .json files such as object ID, parent's object ID, the name of the .json file it came from, and some positional data that Jedipedia pre-calculated to check against. Those properties can be found in the Custom Properties section of both the 3D Viewport Editor sidebar's Item tab and the Properties editor's Object Properties tab.
 
-# Importing options:
+# Importing options.
 
 * **Apply Final Rotation (default=on)**: disable to skip final rotation. All objects will need to be rotated in the X Axis 90 Degrees by the user.
 
@@ -151,7 +167,7 @@ To facilitate debugging, the objects have some Custom Properties keeping some da
 
 * **Show Full Report In Terminal (default=off)**: by default, the addon will show the progress of each of the importing job's stages in a concise manner: as single lines (it simply makes the cursor go backwards one line after each line) except for those that have some error report. Ticking this checkbox will show all the progress information, instead. Given the tremendous amount of lines a whole world import can mean, we recommend increasing the console app's (or the one in a debugging environment such as VSCode's) buffer settings to some *ludicrous* size: we are talking about 500 lines per expected .json file or so. This option doesn't make much sense otherwise, as the full report's first half or more would easily get truncated out without an ample buffer size.
 
-## Importing options for reducing Blender's lag when importing MASSIVE Areas
+## Options for reducing Blender's lag when importing MASSIVE Areas.
 
 After importing massive amounts of objects, such as a whole planet's set of .json area files, it's typical that Blender's responsiveness to operations such as a Select All or to launch a material processing on such a selection lags terribly. We are talking half minutes or worse just to respond to our cursor hovering over a button if this button has to do a check for a selection of objects before making itself clickable. Even just moving through an Outliner overloaded with thousands of objects will lag considerably.
 
@@ -171,13 +187,17 @@ The following options mitigate or fully eliminate that problem by hiding the obj
 
 Excluding Collections resets the hide/show state of the Collections' contents. That means that, if we enable both options, Hide Objects After Importing won't produce any effect.
 
-# Known Limitations: 
+# Texturing the objects.
+
+In order to texture the imported objects, we recommend the use of the **[ZG SWTOR Tools Addon](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**'s **Process Named Materials** tool (instructions in the addon's page's wiki). We are considering transplanting it to this addon to simplify things.
+
+# Known Limitations.
 
 We can't do successive imports inside a same Blender project: due to coordinate system issues, we do a final 90º rotation of the scene at the end of each import, and that would tumble any previously imported objects. We are seeing about some better way to solve this.
 
 We just added support for "placeables" (holoprojectors, spaceship cockpits' seats, GTN Booths, etc), but it is incomplete, as some types such as FXspec objects are difficult to position in the scene adequately. We are seeing about making them present at the very least, leaving its correct placement to the user.
 
-# To Do:
+# To Do.
 * Addon-side:
   * Store Preferences at the Blender settings' level, not at the addon's one, so that they survive addon updates.
   * See if any standard Python module such as NumPy can be applied somehow to accelerate processing.
