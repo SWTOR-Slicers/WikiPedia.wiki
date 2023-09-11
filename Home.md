@@ -1,5 +1,7 @@
 ## STATE OF PLAY:
 
+### • **[Jedipedia-derived up-to-date Hash File link](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)** for asset extractions through Slicers GUI.
+
 ### • TORCommunity.com's Character Designer's armor search is working again! 🙂
 **Remember that it only covers pre-Game Update 7.0 items**. Anything afterwards will require using Jedipedia data to find the relevant meshes, textures, and palette info.
 
