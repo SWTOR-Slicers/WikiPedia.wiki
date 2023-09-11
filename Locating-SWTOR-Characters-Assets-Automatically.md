@@ -25,14 +25,14 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
     
     [**…Or finding Non Playable Characters to auto-assemble, too!**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-NPCs-Database)
 
-    (**WARNING: TORC'S NPC EXPORT FUNCTION IS DOWN AT THE MOMENT 🙁**)
+    (**TORC'S NPC EXPORT FUNCTION IS BACK 🙂**)
 
     **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the **Character Designer**.
 
 
 3. [**Using our Blender add-ons to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on):
 
-    Finally, we have **Blender** _automagically_ assemble the assets through the use of our **SWTOR Character Assembler add-on**! By importing that .json file in the now populated folder, the add-on will read the data, fill the subfolders with the required the assets, and auto-assemble and texture the character all by itself.
+    Finally, we have **Blender** _automagically_ find and assemble the assets through the use of our **SWTOR Character Assembler add-on**! By importing that .json file, the add-on will read the data, fill the subfolders with the required assets, and auto-assemble and texture the character all by itself.
 
 
 ## Further possibilities
