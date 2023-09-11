@@ -1,5 +1,11 @@
 This guide has been created as a short term solution to the recurring outages with the Character Designer as a result of TORCommunity's server issues. This is by no means a perfect solution to creating armored characters for importing into Blender, but it is currently the most user friendly available.
 
+- [Getting Started.](#getting-started)
+- [Understanding The Template, and IMPORT\_THIS.json Files.](#understanding-the-template-and-import_thisjson-files)
+- [Modifying the Template for YOUR Character Customizations.](#modifying-the-template-for-your-character-customizations)
+- [Modifying the Template to Change Armors.](#modifying-the-template-to-change-armors)
+- [Dealing with Dyes.](#dealing-with-dyes)
+- [Final Export and Importing Into Blender.](#final-export-and-importing-into-blender)
 
 
 ***
@@ -15,11 +21,11 @@ This guide has been created as a short term solution to the recurring outages wi
 * You have already created a custom character in the Character Designer on TORCommunity.
 
 ***
-# Getting Started
+# Getting Started.
 
 The very first thing you'll need to do to start this guide, is download a [Default Template](https://raw.githubusercontent.com/SWTOR-Slicers/WikiPedia/c460238a74122cbec1692461636e86a05f36dc2b/files/TORC_Armor_Template.json) to modify - `Right Click > Save Link As`. This Template .json file is configured to import a BTN Male Character in full Havoc Squad Armor into the Character Designer. The armor used in the template isn't important, however it was chosen for the very specific reason of filling all seven gear slots. It is also an easy to recognize armor, making it quick to identify if your modifications have failed upon importing.
 
-# Understanding The Template, and IMPORT_THIS.json Files
+# Understanding The Template, and IMPORT_THIS.json Files.
 
 Once you have downloaded the file, open it up in a your preferred text editor and have a quick skim trough the first few sections. Without going into great detail, you should notice the following:
 * The first section details basic information, such as class, gender, race, and customization options.
@@ -30,7 +36,7 @@ Once you have downloaded the file, open it up in a your preferred text editor an
 |![](images/torc_char_designer_manual_armor_010.png)|
 |-
 
-# Modifying the Template for YOUR Character Customizations
+# Modifying the Template for YOUR Character Customizations.
 
 With some careful consideration you will be able to overwrite the default species, and customization options in this template with your own. All that entails is replacing everything from Lines 2 to 15 (From `tClass` to `corruptionLvl`) with data from an `IMPORT_THIS.json` file from your own character, using all the data from the lines `tClass` to `corruptionLvl`. This includes those options.
 
@@ -38,7 +44,7 @@ This is a relatively simple step that involves basic copy and paste skills, alth
 
 If that worked, congratulations, you did it, and your character is now a proud member of Havoc Squad. We'll fix that egregious conscription of your character by the Republic in the next section. If it didn't work however, redownload the template and try again. If you encounter issues ask on Discord.
 
-# Modifying the Template to Change Armors
+# Modifying the Template to Change Armors.
 
 Things get a little more time consuming and involved here. The high level overview of it is, as the search function of the Character Designer doesn't currently work, but it loads armors without issue from existing files, we need to update the Template file you've created to trick it into loading what we want.
 
@@ -83,7 +89,7 @@ The new section should look like this:
 
 Save your template, and import it again. If you've made the correct changes, when the character loads he or she will be wearing an Imperial Trooper chest piece, and the rest of their armor will be the Havoc Squad set. You will note that the icons, tooltips, and other ancillary aspects of the character designer will be wrong. This doesn't matter, our only goal is to have the character in the viewport display wearing the right piece of armor.
 
-# Dealing with Dyes
+# Dealing with Dyes.
 
 As we typically dye our Player Characters, we use a similar method to fool TORC's Character Designer into processing dye IDs in the template file. Obtaining them is a little involved, as we need to use **Jedipedia's File Reader** tool.
 
@@ -109,7 +115,6 @@ As we typically dye our Player Characters, we use a similar method to fool TORC'
 	![Alt text](images/locating-dyes-data-030.png)
 
 4. Locate the **`itmAppColorSchemeId`** field which we will use for our IPP ID:  
-	Black and Dark Purple Dye Module.  
 
 	**itmAppColorSchemeId: 2742031**
 
@@ -120,7 +125,7 @@ As we typically dye our Player Characters, we use a similar method to fool TORC'
 
 At this point you know all you need to know to start manually building a custom file to import into the Character Designer. I would recommend as part of this tutorial to finish converting the default gearset from Havoc Squad to Imperial just to gain some practice, but if you don't, only you will know. If you wish to remove any pieces of gear, say a helmet, or bracers, simply click on the icon and they will be removed. You will not be able to return them through the traditional search method should you wish to change them later - You will have to update your template as we've done in this guide.
 
-# Final Export and Importing Into Blender
+# Final Export and Importing Into Blender.
 
 Once you've finished converting your character to wear the correct armor, save it again using the `File > Save` feature of the Character Designer. The exported ZIP File will contain a perfect `IMPORT_THIS.json` file, with all the paths correctly exported, not just the lazily modified `ipp` paths we've used to trick the Character Designer into loading what we want. Make sure to keep this safe, because you always modify and update the `IMPORT_THIS.json` file the same way we did the default provided template from this guide, rather than starting the whole process over again.
 
