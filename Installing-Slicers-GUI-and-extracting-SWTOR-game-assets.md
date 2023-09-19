@@ -4,7 +4,7 @@
 
 **It can import older SWTOR 32 bit versions of those, though. If you need these last specific features, you could replace the related assets with the ones extracted from a SWTOR previous to the Game Update (whose files you can download from [here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
 ___
-### WARNING: there is a bug that makes Slicers GUI miss extracting a crucial file: "black.dds". The typical symptom is that Slicers GUI's Locate process doesn't finish instantly, and the results of processing a character folder are incomplete (the SWTOR Character Assembler Add-on corrects that by putting a copy of the file in the correct place).
+### WARNING: there is a bug that makes Slicers GUI miss extracting a crucial file: "black.dds". The typical symptom is that Slicers GUI's Locate process doesn't finish instantly, and the results of processing a character folder are incomplete (the [SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) corrects that by putting a copy of the file in the correct place).
   
   **If you aren't using that add-on, get the missing file from **[here](https://github.com/SWTOR-Slicers/WikiPedia/raw/main/files/black.dds)** and put it inside your Output Folder's resources\art\defaultassets subfolder to prevent issues with other tools.**
 ___
@@ -122,7 +122,7 @@ As we can see, it's an all-in-one kind of affair, with a few features already wo
 
 ## Extracting SWTOR's assets.
 
-(**NOTE: if you extracted the game assets with the old EasyMYP tool, don't discard its results!!!** You can use them just by placing the resulting "resources" folder, and the rest of the folders containing uncatalogued assets too, if you want to, inside the Output Folder we just mentioned, and skip this assets extraction step altogether. That said, Slicers GUI usually comes with the latest hash file available. Both EasyMYP and Slicers GUI respect the resources folder's subfolders structure and can overwrite it to update it without making a mess)
+(**NOTE: if you extracted the game assets with the old EasyMYP tool, don't discard its results!!!** You can use them just by placing the resulting "resources" folder, and the rest of the folders containing uncatalogued assets too, if you want to, inside the Output Folder we just mentioned, and skip this assets extraction step altogether. That said, Slicers GUI usually comes with **[the latest hash file available](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)**. Both EasyMYP and Slicers GUI respect the resources folder's subfolders structure and can overwrite it to update it without making a mess)
 
 [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) provides with a very simple, two-clicks way to extract and store SWTOR's assets.
 
