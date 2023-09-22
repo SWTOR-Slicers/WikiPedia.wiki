@@ -15,7 +15,7 @@
   - [Online tools.](#online-tools)
     - [At **Jedipedia.net**.](#at-jedipedianet)
     - [At **TORCommunity.com**.](#at-torcommunitycom)
-    - [Deprecated app tools.](#deprecated-app-tools)
+  - [Deprecated app tools.](#deprecated-app-tools)
 
 
 # Extracting the game's assets first.
@@ -173,7 +173,7 @@ Still, we are using a little of that in some tools such as the SWTOR Area Assemb
   **By searching for NPCs, we can get not only data but a 3D visor with a button that exports a definition file which lets us auto-import and assemble them in the same way we do our Player Characters**.
 
 
-### Deprecated app tools.
+## Deprecated app tools.
 
 * **EasyMYP**.  
   Not compatible with SWTOR 64 bits.
