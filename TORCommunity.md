@@ -8,4 +8,4 @@ At TORCommunity.com we can find a few crucial tools.
 
   **By searching for NPCs, we can get not only data but a 3D visor with a button that exports a definition file that lets us auto-import and assemble them in the same way we do our Player Characters**.
 
-### Sadly, TORCommunity.com suffered months ago a server mishap which affected its functionality. The Character Designer works, but the NPC exporting doesn't. We keep in the Discord Server a thread where we host definition files of the most popular companions and NPCs for the time being.
+### Sadly, TORCommunity.com is down again due to another server mishap. It's being taken care of, but it'll take a while due to the size of the information that was retrieved from a backup and will have to be uploaded again.
