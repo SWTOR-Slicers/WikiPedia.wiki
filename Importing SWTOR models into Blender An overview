@@ -21,7 +21,6 @@ Once with them at hand, we can automate the gathering of assets for a given mode
 (There are means to extract single specific assets from SWTOR: an object, a texture, a sound… but at the moment that's only possible using some web tools, which isn't a very practical approach. As an example: assembling a simple bald player character in their underwear would involve five objects, each with its own materials requiring at least five texturemaps each. Add hair, facial hair, armor, weapons, and the work multiplies. Getting the files one by one would be arduous)
 
 
-
 # What's easy to do? What's harder?
 
 ### Recreating Player Characters and companions? Automated and super-easy!
