@@ -10,6 +10,12 @@
   - [Directly accessible, human-readable data.](#directly-accessible-human-readable-data)
   - [Non-human-readable binary data files that require online reader tools.](#non-human-readable-binary-data-files-that-require-online-reader-tools)
   - [A middle ground, in progress.](#a-middle-ground-in-progress)
+- [Available Tools. (WIP)](#available-tools-wip)
+  - [Apps and Blender add-ons.](#apps-and-blender-add-ons)
+  - [Online tools.](#online-tools)
+    - [At **Jedipedia.net**.](#at-jedipedianet)
+    - [At **TORCommunity.com**.](#at-torcommunitycom)
+    - [Deprecated app tools.](#deprecated-app-tools)
 
 
 # Extracting the game's assets first.
@@ -102,3 +108,75 @@ Using those is the most basic way to find what assets to use to assemble charact
 
 Still, we are using a little of that in some tools such as the SWTOR Area Assembler Add-on, and we are looking at other possible uses.
 
+# Available Tools. (WIP)
+
+## Apps and Blender add-ons.
+
+* **[Slicers GUI Windows app](https://github.com/SWTOR-Slicers/Slicers-GUI)**:  
+  Stand-alone app providing several disparate tools. The most fundamental of them is the **game assets extraction** one, and the **character asset locating** one (nowadays superseded by a new Blender add-on).  
+
+  (The rest of the tools were in a diverse state of completion but SWTOR's migration to a 64 bit app broke them)
+
+* **[SWTOR's .gr2 Importer Add-on for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**:  
+  (AKA "Granny2-Plug-In-Blender-2.8x"). This is the importer/exporter of SWTOR's custom variant of the .gr2 ("granny") 3D model file format. It is also able to process game characters' information exported by TORCommunity.com's tools for automatic reconstruction, SWTOR's rigging skeleton objects, animation files, and has an experimental attempt at importing the game's cloth physics.  
+
+  Also, this add-on builds on the fly replicas of the game's basic shaders for objects, creatures, skin, eyes, hair, and armor.
+
+  Out of all those features, only object and character import are compatible with SWTOR 64 bit at the moment, but one can use the 32 bit version of skeletons and animations on them without trouble.
+    
+  **This add-on's importing features are used by other add-ons**, which build upon them more advanced features or more user-friendly processes, such as importing locations or applying in-game name conventions to imported characters' armor gear. It's typical to require its presence for other add-ons to work.
+
+* **[SWTOR Character Assembler Add-on for Blender](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler)**:  
+  Processes Player Character and NPC information exported by TORCommunity.com's Character Designer Tool and the NPC database. It enhances the aforementioned .gr2 importer add-on's features (and obviates the need to use the Slicers GUI app's character assets Locate tool first). It's the preferred automatic character importing, assembling, and texturing tool.
+
+* **[SWTOR Area Assembler Add-on for Blender](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler)**:  
+  Processes SWTOR's locations information exported by jedipedia.net's tools to import and assemble all their objects save for a few exceptions. Texturing is currently done in a separate add-on, but the functionality will probably be added to this one, too.
+
+* **[ZeroGravitas SWTOR Tools Add-on for Blender](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**:  
+  A miscellanea of tools that can come in handy when playing with imported SWTOR assets. Among those, there are:
+
+  * **Process Named Materials**: it is **able to auto-texture objects based on the name of their materials**, either embedded in the imported game objects or copypasted. Applying it usually suffices to autotexture creatures, weapons, locations, etc.  
+
+  * **Convert to Custom SWTOR Shaders**: converts the .gr2 importer add-on's SWTOR shaders to tricked out versions that offer some more flexibility and can be further modified.
+
+  It includes the character assembler's functionality, and it'll probably incorporate the location assembler's one in the near future.
+
+
+## Online tools.
+
+### At **[Jedipedia.net](https://swtor.jedipedia.net/en)**.
+
+* **[SWTOR Database](https://swtor.jedipedia.net/en)**:  
+  it lets us search for any in-game term (characters' names, armor gear, locations, etc.), returning a list of entries covering all the ways the item is mentioned in the database: 3D object references, codex entries, abilities, etc. Delving in them, we can get identifiers and paths for finding those in SWTOR's internal data structure and in our game asset extraction files, helping us automate processes to some extent such as autotexturing objects in Blender.
+
+* **[File Reader](https://swtor.jedipedia.net/reader)**:  
+  it replaces the functionality on many really old apps such as EasyMYP (to inspect the contents of SWTOR's .tor files), NodeViewer (to explore the data in SWTOR's node tree) or PugTools (to view and export game assets). By feeding it the .tor files (all of them at once, typically), it lets us explore just *everything* and how it is interconnected. What's more, it lets us visualize and export objects, textures, music, area data, etc.).
+
+**We rely on both of those tools to manually identify and locate everything that we can't automate**.
+
+* **[World Viewer](https://swtor.jedipedia.net/viewer)**:  
+  it lists all the game areas in the database and, by feeding it the .tor files, reconstructs them in 3D and lets us flyby them! The list **includes the areas' IDs that will let us export area data from the File Reader to feed the Area Assembler Add-on**. 
+
+
+### At **[TORCommunity.com](https://torcommunity.com/)**.
+
+* **[Character Designer](https://torcommunity.com/tools/character-designer):  
+   This is a fundamental tool for Player Character exporting and assembling! It imitates both SWTOR's Character Creator and Outfit Designer, letting us recreate our characters and export a definition file that our tools can use to auto-import and assemble the character in one click!**
+
+* **[SWTOR Database](https://torcommunity.com/database)**:  
+  It lets us search for any in-game term (characters' names, armor gear, locations, etc.), returning a list of entries covering all the ways the item is mentioned in the database: 3D object references, codex entries, abilities, etc. Delving in them, we can get identifiers and paths for finding those in SWTOR's internal data structure and in our game asset extraction files, helping us automate processes to some extent such as autotexturing objects in Blender.
+
+  It's limited to data previous to SWTOR's Game Update 7.0, though.
+
+  Compared to Jedipedia.net's own database, it offers more detailed information upfront (through its Detailed Data tab) in .json and .php format, amenable to parsing, and at times sparing us a trip to Jedipedia's File Reader just by giving it a read or by using the web browser's text search. 
+
+  **By searching for NPCs, we can get not only data but a 3D visor with a button that exports a definition file which lets us auto-import and assemble them in the same way we do our Player Characters**.
+
+
+### Deprecated app tools.
+
+* **EasyMYP**.  
+  Not compatible with SWTOR 64 bits.
+
+* **Noesis**.  
+  Not compatible with SWTOR 64 bits.
