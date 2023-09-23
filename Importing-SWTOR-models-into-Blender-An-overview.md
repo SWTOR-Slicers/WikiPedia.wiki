@@ -1,4 +1,4 @@
-**This is just an overview of the current state of SWTOR "slicing" 😛 as it regards importing models and recreating them in Blender 3D, so that you may get a general idea of how things work.**
+This is just an overview of the current state of SWTOR "slicing" 😛 as it regards importing models and recreating them in the free, open-source Blender 3D app, so that you may get a general idea of how things work.
 
 - [Extracting the game's assets first.](#extracting-the-games-assets-first)
 - [What's easy to do? What's harder?](#whats-easy-to-do-whats-harder)
@@ -12,10 +12,49 @@
   - [A middle ground, in progress.](#a-middle-ground-in-progress)
 - [Available Tools. (WIP)](#available-tools-wip)
   - [Apps and Blender add-ons.](#apps-and-blender-add-ons)
+    - Slicers GUI.
+    - SWTOR's .gr2 Importer Add-on for Blender.
+    - SWTOR Character Assembler Add-on for Blender.
+    - SWTOR Area Assembler Add-on for Blender.
+    - ZeroGravitas SWTOR Tools Add-on for Blender.
   - [Online tools.](#online-tools)
     - [At **Jedipedia.net**.](#at-jedipedianet)
+      - SWTOR Database.
+      - File Reader.
+      - World Viewer.
     - [At **TORCommunity.com**.](#at-torcommunitycom)
-  - [Deprecated app tools.](#deprecated-app-tools)
+      - Character Designer.
+      - SWTOR Database.
+  - [Deprecated tools.](#deprecated-tools)
+      - EasyMYP.
+      - Noesis.
+
+
+
+<!-- Block to copypaste back into the ToC, as regenerating it
+will delete the bulleted non-anchor items -->
+
+<!--
+- [Available Tools. (WIP)](#available-tools-wip)
+  - [Apps and Blender add-ons.](#apps-and-blender-add-ons)
+    - Slicers GUI.
+    - SWTOR's .gr2 Importer Add-on for Blender.
+    - SWTOR Character Assembler Add-on for Blender.
+    - SWTOR Area Assembler Add-on for Blender.
+    - ZeroGravitas SWTOR Tools Add-on for Blender.
+  - [Online tools.](#online-tools)
+    - [At **Jedipedia.net**.](#at-jedipedianet)
+      - SWTOR Database.
+      - File Reader.
+      - World Viewer.
+    - [At **TORCommunity.com**.](#at-torcommunitycom)
+      - Character Designer.
+      - SWTOR Database.
+  - [Deprecated tools.](#deprecated-tools)
+      - EasyMYP.
+      - Noesis.
+-->
+
 
 
 # Extracting the game's assets first.
@@ -166,17 +205,23 @@ Still, we are using a little of that in some tools such as the SWTOR Area Assemb
 * **[SWTOR Database](https://torcommunity.com/database)**:  
   It lets us search for any in-game term (characters' names, armor gear, locations, etc.), returning a list of entries covering all the ways the item is mentioned in the database: 3D object references, codex entries, abilities, etc. Delving in them, we can get identifiers and paths for finding those in SWTOR's internal data structure and in our game asset extraction files, helping us automate processes to some extent such as autotexturing objects in Blender.
 
-  It's limited to data previous to SWTOR's Game Update 7.0, though.
+  **It's limited to data previous to SWTOR's Game Update 7.0, though.**
 
   Compared to Jedipedia.net's own database, it offers more detailed information upfront (through its Detailed Data tab) in .json and .php format, amenable to parsing, and at times sparing us a trip to Jedipedia's File Reader just by giving it a read or by using the web browser's text search. 
 
   **By searching for NPCs, we can get not only data but a 3D visor with a button that exports a definition file which lets us auto-import and assemble them in the same way we do our Player Characters**.
 
 
-## Deprecated app tools.
+## Deprecated tools.
 
 * **EasyMYP**.  
-  Not compatible with SWTOR 64 bits.
+  **Not compatible with SWTOR 64 bits.**
+  
+  Works with SWTOR 32 bit, though, so, it can be used to examine legacy SWTOR .tor files and extract assets from them (such as 32 bit skeleton objects and animation files that the .gr2 Importer Add-on and Blender can use) in a more selective manner that Slicers GUI.
 
 * **Noesis**.  
-  Not compatible with SWTOR 64 bits.
+  **Not compatible with SWTOR 64 bits.**
+
+  In general, Noesis has always been suboptimal for converting SWTOR objects: it mangles their normals and doesn't support the cases where they carry multiple UV maps. Where it was most useful as of late was as a 3D object viewer (able to show textures for non-recolorable objects) and as a single object exporter (not so much for the mesh conversion but for converting SWTOR's multichannel "packed" texturemaps to more conventional ones alongside the mesh, too).
+
+
