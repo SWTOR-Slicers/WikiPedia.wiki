@@ -6,7 +6,7 @@ This is just an overview of the current state of SWTOR "slicing" 😛 as it rega
     - [Rigging and animating: super-easy, too… but there are issues.](#rigging-and-animating-super-easy-too-but-there-are-issues)
     - [Weapons and the like mean manual work.](#weapons-and-the-like-mean-manual-work)
     - [Recreating game locations: automated and easy, if imperfect.](#recreating-game-locations-automated-and-easy-if-imperfect)
-- [Going deeper: accesing the game's information.](#going-deeper-accesing-the-games-information)
+- [Going deeper: accessing the game's information.](#going-deeper-accesing-the-games-information)
   - [Directly accessible, human-readable data.](#directly-accessible-human-readable-data)
   - [Non-human-readable binary data files that require online reader tools.](#non-human-readable-binary-data-files-that-require-online-reader-tools)
   - [A middle ground, in progress.](#a-middle-ground-in-progress)
@@ -109,7 +109,7 @@ We choose a location from the ones listed in **Jedipedia's World Viewer**, copy-
 In general, it is good enough for now and there is margin for making it better, but it'll take its time.
 
 
-# Going deeper: accesing the game's information.
+# Going deeper: accessing the game's information.
 
 From our SWTOR game's installation we can extract and read both the assets and the **information** necessary to our "slicing" endeavors (reusing the game's 2D and 3D assets for fan art purposes, modding them back into the game or just telling the game to substitute some with some other ones, theorycrafting research…). **We won't be able to do everything *locally* (solely through tools installed on our computers), though: we'll have to use online ones, too**.
 
