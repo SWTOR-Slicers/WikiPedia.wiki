@@ -1,3 +1,12 @@
+This guide needs redoing, but it explains the basics of how baking works in Blender and the issues that our SWTOR materials lead to.
+
+As it points out, baking works better with the Legacy version of our shaders instead of the current ones. This used to require us to install the "Legacy" version of the .gr2 Importer Add-on. Not anymore 🙂: we've added a Modern-to-Legacy materials converter to the **[SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler)** which also adds a baking target to each material. It's just a single click operation, as explained in its guide.
+
+![](images/swtor_char_assembler_010.png)
+
+We are seeing about developing that into a fully featured, FBX-ready, baked texturemaps and Principled shader materials converter (that also allows to simply save the textures to some directory if needed). It'll take time, though. 
+
+
 ## Baking models with the Legacy shaders:
 
 1. Select a body part by clicking.
