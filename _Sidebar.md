@@ -12,8 +12,7 @@
   
   (**Check that intro first. Afterwards, you can jump directly to the guides on extracting PCs, NPCs and others**, but eventually you'll want to check these ones for each of the current tools, which are):  
   * Slicers GUI (Windows app).
-  * Blender 3D (free, open source app)  
-    **How to install Blender Add-ons.**
+  * Blender 3D (free, open source app): **How to install Blender Add-ons.**
   * SWTOR's .gr2 Importer Add-on.
   * SWTOR Character Assembler Add-on.
   * [SWTOR Area Assembler Add-on](Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender.md).
