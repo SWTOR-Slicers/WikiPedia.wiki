@@ -28,7 +28,6 @@ This section groups all tools related to SWTOR materials stuff. Some of them hav
 
 ---
 
-
 # Process Named Materials
 
 ![](images/zg_swtor_tools_030.png)

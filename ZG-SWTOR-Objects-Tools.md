@@ -11,7 +11,6 @@ Tools useful when modifying SWTOR objects for "prettification" (such as turning 
 - [Modifiers Tools](#modifiers-tools)
   - [Requirements](#requirements-3)
 
-
 ---
 
 ![Alt text](images/zg_swtor_tools_objects_tools.png)
