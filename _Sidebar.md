@@ -16,7 +16,7 @@
   * SWTOR's .gr2 Importer Add-on.
   * [SWTOR Character Assembler Add-on.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on)
   * [SWTOR Area Assembler Add-on](Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender.md).
-  * [ZeroGravitas SWTOR Tools Add-on](zg_swtor_tools\home.md).
+  * [ZeroGravitas SWTOR Tools Add-on](ZG-SWTOR-Tools-Home.md).
   * Jedipedia.net:
     * SWTOR Database.
     * File Reader.
