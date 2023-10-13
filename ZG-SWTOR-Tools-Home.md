@@ -6,7 +6,7 @@
 
 ## Table of contents:
 
-**[Installation, Preferences, and Status Panel ](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Installation-and-Status-Panel)**
+**[Installation, Preferences, and Status Panel ](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Installation-and-Status-Panel)**
 - [Installation and Preferences Settings](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Installation-and-Status-Panel#installation-and-preferences-settings)
 - [Status Information Panel](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Installation-and-Status-Panel#status-information-panel)
 ---
