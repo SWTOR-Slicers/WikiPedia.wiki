@@ -25,8 +25,8 @@
     * SWTOR Database.
     * Character Designer.
     * NPC viewer's Exporter.
-  * EasyMYP (Windows app, deprecated).
-  * Noesis (Windows app, deprecated).
+  * [EasyMYP (Windows app, **deprecated**).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR-assets-with-EasyMYP)
+  * Noesis (Windows app, **deprecated**).
 
 ***
 
