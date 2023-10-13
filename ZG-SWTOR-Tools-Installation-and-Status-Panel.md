@@ -31,7 +31,7 @@ The Add-on's tools will appear in the 3D Viewport's Sidebar ('n' key), in the "Z
 
 ![](images/zg_swtor_tools_020.png)
 
-
+ 
 
 ## Status Information Panel
 
