@@ -97,25 +97,6 @@
 
 ***
 
-### AVAILABLE TOOLS (needs updating)
-
-* [Tools overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Tools-overview)
-* Slicers GUI: unified tool for viewing, extracting, converting and modding SWTOR assets and data:
-  * [Slicers GUI overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-overview)
-  * [Installation.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation)
-  * [Extracting SWTOR's assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR-assets-with-the-Slicers-GUI)
-  * Viewing and converting extracted assets.
-* EasyMYP: tool for extracting SWTOR assets (OBSOLETE if still useful. We recommend using Slicers GUI instead):
-  * [Extracting SWTOR's assets with EasyMYP.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR-assets-with-EasyMYP)
-* Noesis: assets viewer and converter (OBSOLETE FOR MODEL CONVERSIONS. We recommend using Blender and our .gr2 importer add-on instead):
-  * Noesis overview.
-  * Viewing assets with their textures (at times) with Noesis.
-  * Converting SWTOR models (badly) and "unpacking" their textures.
-  * Batch-converting SWTOR models (painfully).
-  * Batch-converting SWTOR textures. 
-
-***
-
 ### SWTOR TECHNICAL INFORMATION:
 * File Formats
   * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/File-Formats)
