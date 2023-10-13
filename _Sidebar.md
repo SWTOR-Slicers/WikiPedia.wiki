@@ -8,7 +8,24 @@
 
 ***
 
-* [**IMPORTING SWTOR MODELS INTO BLENDER: AN OVERVIEW**.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-SWTOR-models-into-Blender-An-overview)
+* [**IMPORTING SWTOR MODELS INTO BLENDER: AN OVERVIEW**.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-SWTOR-models-into-Blender-An-overview)  
+  
+  (**Check that intro first. Afterwards, you can jump directly to the guides on extracting PCs, NPCs and others**, but eventually you'll want to check these ones for each of the current tools, which are):  
+  * Blender 3D (Windows/Mac/Linux free, open source app)  
+    **Check this guide about how to install Blender Add-ons.**
+  * Slicers GUI (Windows app).
+  * SWTOR's .gr2 Importer Add-on for Blender.
+  * SWTOR Character Assembler Add-on for Blender.
+  * [SWTOR Area Assembler Add-on for Blender](Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender.md).
+  * ZeroGravitas SWTOR Tools Add-on for Blender.
+  * Jedipedia.net:
+    * SWTOR Database.
+    * File Reader.
+    * World Viewer.
+  * TORCommunity.com (currently unavailable):
+    * SWTOR Database.
+    * Character Designer.
+    * NPC viewer's Exporter.
 
 ***
 
