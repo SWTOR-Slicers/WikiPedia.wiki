@@ -21,7 +21,7 @@
     * SWTOR Database.
     * File Reader.
     * World Viewer.
-  * TORCommunity.com (currently unavailable):
+  * TORCommunity.com (currently unavailable: server outage):
     * SWTOR Database.
     * Character Designer.
     * NPC viewer's Exporter.
