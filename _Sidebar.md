@@ -14,7 +14,7 @@
   * [Slicers GUI (Windows app).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)
   * Blender 3D (free, open source app): **How to install Blender Add-ons.**
   * SWTOR's .gr2 Importer Add-on.
-  * SWTOR Character Assembler Add-on.
+  * [SWTOR Character Assembler Add-on.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on)
   * [SWTOR Area Assembler Add-on](Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender.md).
   * ZeroGravitas SWTOR Tools Add-on.
   * Jedipedia.net:
