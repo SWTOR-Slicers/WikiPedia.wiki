@@ -1,1 +1,48 @@
-(Filler)
+Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), fully featured, complete 3D production environment. It does not only 3D (including modeling, rigging, animation, simulation, 3D-painting, sculpting, etc.) but video editing and compositing, too.
+
+You can download Blender at **[blender.org](https://www.blender.org/)**.
+
+---
+
+- [Which Blender version.](#which-blender-version)
+- [How much do you need to know to work with Blender.](#how-much-do-you-need-to-know-to-work-with-blender)
+- [How to install an Add-on.](#how-to-install-an-add-on)
+
+---
+
+## Which Blender version.
+
+**Preferably, download the 3.6 version**, or no version earlier than 3.1. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
+
+(Blender's last radical, very compatibility-breaking version change happened in 2019, from 7.9 to 8.0. We still keep a 7.9-compatible SWTOR Model importer around, but no texturer)
+
+**The 4.x series, meant to be launched in November 2023, is meant to come with some backwards compatibility-breaking changes** that we will have to check our tools against. Given that, once it is out don't rely on them working correctly on it until we validate them.
+
+**You can have several versions at once without problems: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other.**
+
+**Blender works on Mac and Linux, too**: I've personally used Blender and my stash of extracted SWTOR assets on my Mac for years. All our SWTOR-related Blender add-ons work on those Operating Systems.
+
+## How much do you need to know to work with Blender.
+If you don't know Blender, it's easy to be overwhelmed by its user interface, but you can get some basic results, as in importing your SWTOR player character or game location, with very little knowledge. You just need to know how to install our Blender add-ons (the equivalent to "extensions" or "plugins" in other apps) and some basic camera movement (rotation, pan, zoom) to enjoy looking at them from any angle and in real time, textured and lighted, no need to wait for lenghtly renders.
+
+To learn those basics, we encourage you to check the Blender Foundation's own **[Blender Fundamentals YouTube playlist](https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6), the first three or five ones at the very least**: we are talking fifteen to thirty minutes of very concise and to the point information.
+
+(You might be tempted to try the infamous **[Donut Tutorial by Andrew "Blender Guru" Price](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD)**, which is perfectly fine if not for being a deep, hours-long, kinda meandering dive that might tax your patience if all you want is to import and watch SWTOR models. We suggest getting those initial Blender Fundamentals clips under your belt first)
+
+
+
+## How to install an Add-on.
+Add-ons are typically distributed as .zip files or as .py ones, containing code (in the Python language) that extends Blender's functionality.
+
+This is an example of how one of ours is installed. The ample majority of Blender add-ons' installation follows this method. It's quite simple, really:
+
+1. We download the Add-on. If it is in the form of a .zip file, we **don't unZip it**: it's used as such .zip.
+2. In Blender, we go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
+3. Then we select the Add-on in the resulting file browser window and click on the `Install Add-on button`.
+4. The Add-on will appear in the Add-ons list with its checkbox un-ticked. **Tick it to enable the Add-on**.
+5. **Just in case, twirl the arrow preceding the check-box to reveal any additional information and, most importantly, any Add-on's Preference settings**. Filling those is crucial for some of our tools to work correctly.
+
+
+	![](images/zg_swtor_tools_010.png)
+
+
