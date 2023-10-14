@@ -20,11 +20,12 @@ We encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN), w
 
 ***
 
-* [**IMPORTING SWTOR MODELS INTO BLENDER: AN OVERVIEW**.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-SWTOR-models-into-Blender-An-overview)  
+* [**IMPORTING SWTOR MODELS INTO BLENDER: A BRIEF OVERVIEW**.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-SWTOR-models-into-Blender-An-overview)  
   
   (**Check that intro first. Afterwards, you can jump directly to the guides on extracting PCs, NPCs and others**, but eventually you'll want to check these ones for each of the current tools, which are):  
   * [Slicers GUI (Windows app).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)
-  * Blender 3D (free, open source app): **How to install Blender Add-ons.**
+  * [Blender 3D](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Blender) (free, open source app):  
+    **How to install our Blender Add-ons.**
   * SWTOR's .gr2 Importer Add-on.
   * [SWTOR Character Assembler Add-on.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on)
   * [SWTOR Area Assembler Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender).
@@ -33,7 +34,7 @@ We encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN), w
     * SWTOR Database.
     * File Reader.
     * World Viewer.
-  * TORCommunity.com (currently unavailable out of server outage):
+  * TORCommunity.com (currently unavailable out of a server outage):
     * SWTOR Database.
     * Character Designer.
     * NPC viewer's Exporter.
@@ -95,6 +96,7 @@ We encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN), w
   * [Other Extracting Strategies (needs updating).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-strategies)
   * SWTOR Materials recipes:
     * [SWTOR’s holosigns: how to make them work in Blender.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/SWTOR-holographic-signs-and-how-to-make-them-work)
+
 ***
 
 ### MODDING (to do)
@@ -121,4 +123,4 @@ We encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN), w
 
 ### OTHER RESOURCES:
 * [Articles, lectures and talks about SWTOR's development.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Articles,-lectures-and-talks)
-* [**Playing SWTOR on MacOS and Linux.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems)
+* [**Playing SWTOR on macOS and Linux.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems)
