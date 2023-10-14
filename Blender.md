@@ -16,7 +16,7 @@ You can download Blender at **[blender.org](https://www.blender.org/)**.
 
 (Blender's last radical, very compatibility-breaking version change happened in 2019, from 7.9 to 8.0. We still keep a 7.9-compatible SWTOR Model importer around, but no texturer)
 
-**The 4.x series, meant to be launched in November 2023, is meant to come with some backwards compatibility-breaking changes** that we will have to check our tools against. Given that, once it is out don't rely on them working correctly on it until we validate them.
+**The 4.x series, to be launched in November 2023, is meant to come with some backwards compatibility-breaking changes** that we will have to check our tools against. Given that, once it is out don't rely on them working correctly on it until we validate them.
 
 **You can have several versions at once without problems: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other.**
 
