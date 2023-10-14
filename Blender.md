@@ -39,7 +39,7 @@ This is an example of how one of ours is installed. The ample majority of Blende
 1. We download the Add-on. If it is in the form of a .zip file, we **don't unZip it**: it's used as such .zip.
 2. In Blender, we go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
 3. Then we select the Add-on in the resulting file browser window and click on the `Install Add-on button`.
-4. The Add-on will appear in the Add-ons list with its checkbox un-ticked. **Tick it to enable the Add-on**.
+4. After a few seconds, the Add-on will appear in the Add-ons list with its checkbox un-ticked. **Tick it to enable the Add-on**.
 5. **Just in case, twirl the arrow preceding the check-box to reveal any additional information and, most importantly, any Add-on's Preference settings**. Filling those is crucial for some of our tools to work correctly.
 
 
