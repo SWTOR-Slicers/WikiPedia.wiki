@@ -25,7 +25,7 @@ You can download Blender at **[blender.org](https://www.blender.org/)**.
 ## How much do you need to know to work with Blender.
 If you don't know Blender, it's easy to be overwhelmed by its user interface, but you can get some basic results, as in importing your SWTOR player character or game location, with very little knowledge. You just need to know how to install our Blender add-ons (the equivalent to "extensions" or "plugins" in other apps) and some basic camera movement (rotation, pan, zoom) to enjoy looking at them from any angle and in real time, textured and lighted, no need to wait for lenghtly renders.
 
-To learn those basics, we encourage you to check the Blender Foundation's own **[Blender Fundamentals YouTube playlist](https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6), the first three or five ones at the very least**: we are talking fifteen to thirty minutes of very concise and to the point information.
+To learn those basics, we encourage you to check the Blender Foundation's own **[Blender Fundamentals YouTube playlist](https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6), the first three or five clips at the very least**: we are talking fifteen to thirty minutes of very concise and to the point information.
 
 (You might be tempted to try the infamous **[Donut Tutorial by Andrew "Blender Guru" Price](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD)**, which is perfectly fine if not for being a deep, hours-long, kinda meandering dive that might tax your patience if all you want is to import and watch SWTOR models. We suggest getting those initial Blender Fundamentals clips under your belt first)
 

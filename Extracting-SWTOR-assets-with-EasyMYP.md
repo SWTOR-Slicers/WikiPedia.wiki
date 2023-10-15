@@ -1,4 +1,4 @@
-## WARNING: EasyMYP is not compatible with the 64 bit version of SWTOR (Game Update 7.2.1 onwards) and won't be developed any further. 
+## WARNING: EasyMYP is not compatible with the 64 bit version of SWTOR (Game Update 7.2.1 onwards) and looks like it won't be developed any further. 
 
 * **As an extraction tool, it has been superseded by the [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) app, whose usage is far simpler and faster.**
 
