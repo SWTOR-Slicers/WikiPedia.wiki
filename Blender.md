@@ -12,7 +12,7 @@ You can download Blender at **[blender.org](https://www.blender.org/)**.
 
 ## Which Blender version.
 
-**Preferably, download the 3.6 version**, or no version earlier than 3.1. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
+**Preferably, download the 3.6 version**, or no version older than 3.1. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
 
 (Blender's last radical, very compatibility-breaking version change happened in 2019, from 7.9 to 8.0. We still keep a 7.9-compatible SWTOR Model importer around, but no texturer)
 
@@ -32,13 +32,13 @@ To learn those basics, we encourage you to check the Blender Foundation's own **
 
 
 ## How to install an Add-on.
-Add-ons are typically distributed as .zip files or as .py ones, containing code (in the Python language) that extends Blender's functionality.
+Add-ons are typically distributed as .zip files containing human-readable Python code that extends Blender's functionality.
 
-This is an example of how one of ours is installed. The ample majority of Blender add-ons' installation follows this method. It's quite simple, really:
+This is an example of how one of ours is installed. The ample majority of Blender add-ons' installs follows this method. It's quite simple, really:
 
-1. We download the Add-on. If it is in the form of a .zip file, we **don't unZip it**: it's used as such .zip.
-2. In Blender, we go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
-3. Then we select the Add-on in the resulting file browser window and click on the `Install Add-on button`.
+1. Download the Add-on. If it is in the form of a .zip file, **don't unZip it**: Blender will deal with that.
+2. In Blender, go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
+3. Then select the Add-on in the resulting file browser window and click on the `Install Add-on button`.
 4. After a few seconds, the Add-on will appear in the Add-ons list with its checkbox un-ticked. **Tick it to enable the Add-on**.
 5. **Just in case, twirl the arrow preceding the check-box to reveal any additional information and, most importantly, any Add-on's Preference settings**. Filling those is crucial for some of our tools to work correctly.
 
