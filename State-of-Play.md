@@ -1,15 +1,11 @@
-# October 2023
+# November 2023
 
 ## Online tools
 
-## TORCommunity.com (where the Player Character Designer and NPC export tools are) is down, due to a storage mishap. It's being solved, but it is taking time because a full backup had to be downloaded. We'll keep you posted about it.
+## TORCommunity.com (where the Player Character Designer and NPC export tools are) is half-back from the storage mishap that kept it down these last months. Sadly, its database still doesn't work, which means both the Character Designer and NPC exporter don't, either. Hoping for a quick-ish resolution, now that at the very least the site is back
 
-* TORCommunity.com's Character Designer's armor search works again. **Remember that it only covers pre-Game Update 7.0 items**. Anything afterwards will require using Jedipedia data to find the relevant meshes, textures, and palette info.
 
-* TORCommunity.com's NPC Database's 3D viewer and exporter is working again.  
-  The .zip files exported by it ought to work OK even if the previsualization fails. Also, we keep a stash of exported NPC definition files in the Discord Server.
-
-## PC Tools
+## PC-based tools
 
 Our tools are almost but not yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1 onwards (SWTOR 64 bit):
 
@@ -19,4 +15,7 @@ Our tools are almost but not yet fully compatible with files extracted from the 
     
   **It can import older SWTOR 32 bits versions of those, though**. If you need these last specific features, you could replace the related assets with the ones extracted from a SWTOR previous to the Game Update (whose files you can download from **[here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
 
-**Modding tools don't work yet with SWTOR 64 bits.**
+
+## Modding tools don't work yet with SWTOR 64 bits.
+
+Getting modded assets back into the game's new version of the .tor files is revealing itself a really difficult chore, so, this is going to take *long*. If your main interest is modding, keep an eye on the #community-news channel and be patient.
