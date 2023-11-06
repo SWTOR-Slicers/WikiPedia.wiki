@@ -97,6 +97,7 @@
 ***
 
 ### MODDING (to do)
+**Modding isn't working at the moment due to SWTOR's change to a 64bit codebase. It's going to take a while 🙁.**
 * Overview.
 * Tools.
 
