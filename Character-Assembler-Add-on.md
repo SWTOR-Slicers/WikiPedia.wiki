@@ -77,11 +77,11 @@ Processing the character is a matter of a couple of seconds.
 
 (Something to take into account: SWTOR objects are all scaled down to a 10% of their real world counterparts. If you happen not to have deleted Blender's default cube, your character might have ended up inside it 😅)
 
-![Alt text](images\blender_autoassembling_25.png)
+![Alt text](images/blender_autoassembling_25.png)
 
 With the default settings, the results are somewhat tidier than the plain .gr2 Importer Add-on's, as this one is able to read the TORCommunity.com Character Designer preset stored in the folder, which happens to hold the in-game names of the armor gear. This is an example of those results, with a main Collection named after the character's folder name as saved from TORC's Character Designer, and with each armor piece's objects collected by in-game name, plus a BODY Collection holding any non-armored bodypart (typically the head at the very least).
 
-![Alt text](images\swtor_char_assembler_045.png)
+![Alt text](images/swtor_char_assembler_045.png)
 
 
 ## Baking-friendly Material Converter
