@@ -1,15 +1,24 @@
-# SWTOR Character Assembler Add-on
-
 **This Blender Add-on allows for the processing of [TORCommunity.com's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-Character-Designer)'s .zipped SWTOR characters folders directly from Blender.**
 
 **It combines the previous two-steps functionality of the [Slicers GUI Tool](https://github.com/SWTOR-Slicers/Slicers-GUI)'s Locate feature and the [.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)'s Character Importer as an automated one-button process. It also comes with a quick Objects / Materials / Collections prefixer to be able to do multiple imports in a single Blender project, and with a Materials converter to facilitate (to a little extent) baking operations for exporting SWTOR characters to other apps.**
 
+**[Download the Add-on's latest release](https://github.com/SWTOR-Slicers/SWTOR-Character-Locator/releases/latest)**
+
+---
+
+- [Requirements](#requirements)
+- [Features](#features)
+- [Importing options](#importing-options)
+- [Installation](#installation)
+- [Operation](#operation)
+- [Baking-friendly Material Converter](#baking-friendly-material-converter)
+- [Limitations](#limitations)
+
+---
 
 ![Alt text](images/swtor_char_assembler_010.png)
 
-## **[Download the Add-on's latest release](https://github.com/SWTOR-Slicers/SWTOR-Character-Locator/releases/latest)**
-
-## Requirements:
+## Requirements
 * **An enabled ["Modern" .gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**, as this one calls it to execute the actual character importing and assembling.
 * **A SWTOR assets extraction** performed via Slicers GUI (with either the "Dynamic" or "All" presets) or EasyMYP.
 * **TORCommunity.com's Character Designer-exported (unzipped) folders**, or non-Creature-type NPCs ones exported from its NPC database (which is down at the moment, sadly 🙁. We keep a stash of those in our Discord server, though).  
@@ -113,12 +122,3 @@ We recommend being careful when thinking about saving the project after doing th
 
 
 **This Add-on reports its progress and errors through Blender's Console**. If anything goes wrong, we can use Window > Toggle System Console to be able to retry and check for any error message: the Add-on lists all the files it detects and copies, letting us see if any entry in the paths.file is malformed or leads to an inexistent file.
-
-## Importing options
-The Add-on's importing options are:
-* **Gather Assets Only**: it only locates and copies the asset files to the character folder, without importing them.
-* **Don't Overwrite Assets**: if an asset already exists in the folder, it preserves it instead of overwriting it. Useful if the files in the folder have been modified in some manner, such as retouching a texture, without changing the name (you *should* change the name when doing something like that).
-* **Collect By In-Game Name**: it places each armor part's objects inside a Collection named after the armor's in-game name (say, "Canderous Ordo's Vest"). It does that by finding a `preset.json` file inside the character's folder. If unchecked, it just places all the objects in a common Collection named after the character folder's name.
-* **Import Armor Gear Only**: discards the non armor-body parts of the character, expediting the creation of multiple sets of armor for a same character.
-* **Import Rigging Skeleton**: imports the character's skeleton, without binding the character's objects to it. **WARNING: remember we aren't compatible with SWTOR 64 bit's skeletons just yet**. Unless you replace the skeletons subfolder in the resources folder with one from an older SWTOR, don't tick this checkbox.
-* **Bind Objects To Skeleton**: binds the character's objects to the imported skeleton. Ditto on SWTOR 64 bit's issues.
