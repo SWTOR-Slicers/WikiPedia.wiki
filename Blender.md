@@ -1,6 +1,6 @@
 Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), fully featured, complete 3D production environment. It does not only 3D (including modeling, rigging, animation, simulation, 3D-painting, sculpting, etc.) but video editing and compositing, too.
 
-You can download Blender at **[blender.org](https://www.blender.org/)**.
+You can check its extensive features in the official site at **[blender.org](https://www.blender.org/)**.
 
 ---
 
@@ -12,13 +12,15 @@ You can download Blender at **[blender.org](https://www.blender.org/)**.
 
 ## Which Blender version.
 
-**Preferably, download the 3.6 version**, or no version older than 3.1. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
+**For the time being, [DOWNLOAD THE 3.6 VERSION](https://www.blender.org/download/lts/3-6/)**, or no version older than 3.1. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
 
 (Blender's last radical, very compatibility-breaking version change happened in 2019, from 7.9 to 8.0. We still keep a 7.9-compatible SWTOR Model importer around, but no texturer)
 
-**The 4.x series, to be launched in November 2023, is meant to come with some backwards compatibility-breaking changes** that we will have to check our tools against. Given that, once it is out don't rely on them working correctly on it until we validate them.
+**The 4.x series comes with some backwards compatibility-breaking changes that has broken some of our tools. Please be patient while we solve that**.
 
-**You can have several versions at once without problems: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other.**
+**You can have several versions pf Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other.
+
+(If you want to take advantage of 4.0's features right now, you could try preparing your SWTOR elements in a 3.6 project and then open it on 4.0. No guarantees, though)
 
 **Blender works on Mac and Linux, too**: I've personally used Blender and my stash of extracted SWTOR assets on my Mac for years. All our SWTOR-related Blender add-ons work on those Operating Systems.
 
