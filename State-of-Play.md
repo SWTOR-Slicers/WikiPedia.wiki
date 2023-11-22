@@ -1,8 +1,13 @@
 # November 2023
+## WARNING: our tools fail on Blender 4.0
+
+4.0 is a compatibility-breaking update of Blender. Please wait until we review them and solve the issue 😞.
+
+(That said, you can install 4.0 alongside 3.6: Blender keeps the preferences and add-ons of each version completely separate so that they can coexist without interfering with each other 🙂)
 
 ## Online tools
 
-## TORCommunity.com (where the Player Character Designer and NPC export tools are) is half-back from the storage mishap that kept it down these last months. Sadly, its database still doesn't work, which means both the Character Designer and NPC exporter don't, either. Hoping for a quick-ish resolution, now that at the very least the site is back
+## TORCommunity.com (where the Player Character Designer and NPC export tools are) is down again 😂😭
 
 
 ## PC-based tools
