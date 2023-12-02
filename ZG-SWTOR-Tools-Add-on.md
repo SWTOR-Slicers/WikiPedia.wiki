@@ -10,8 +10,8 @@
 
 [**INSTALLATION AND TOOLS STATUS PANEL**](ZG-SWTOR-Tools-Installation-and-Status-Panel)
 
-- [Add-on installation and Preferences settings.](#add-on-installation-and-preferences-settings)
-- [Status Information Panel.](#status-information-panel)
+- [Add-on installation and Preferences settings.](ZG-SWTOR-Tools-Installation-and-Status-Panel#add-on-installation-and-preferences-settings)
+- [Status Information Panel.](ZG-SWTOR-Tools-Installation-and-Status-Panel#status-information-panel)
 
 
 [**AREA TOOLS**](ZG-SWTOR-Area-Tools)
