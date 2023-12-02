@@ -1,52 +1,56 @@
 This section groups all tools related to SWTOR materials stuff. Some of them have equivalents in the Shader Editor.
 
----
-
-![Alt text](images/zg_swtor_tools_materials_tools.png)
+![Alt text](images/zg_swtor_tools_subpanel_materials.png)
 
 ---
 
-- [Process Named Materials](#process-named-materials)
-  - [Requirements](#requirements)
-  - [Introduction](#introduction)
-  - [Limitations](#limitations)
-  - [Options](#options)
-- [Customizable SWTOR Shaders](#customizable-swtor-shaders)
-  - [Requirements](#requirements-1)
-  - [Introduction](#introduction-1)
-  - [Add Custom SWTOR Shaders](#add-custom-swtor-shaders)
-  - [Convert to Custom SWTOR Shaders](#convert-to-custom-swtor-shaders)
-    - [About the included custom shaders](#about-the-included-custom-shaders)
-    - [Custom Shader Extras](#custom-shader-extras)
-    - [Make them your own](#make-them-your-own)
-- [Character's Skin Settings "control panel" Nodegroup](#characters-skin-settings-control-panel-nodegroup)
-  - [Requirements](#requirements-2)
-    - [In the 3D Viewer](#in-the-3d-viewer)
-    - [In the Shader Editor](#in-the-shader-editor)
-- [Deduplicate Scene's Materials and Nodegroups](#deduplicate-scenes-materials-and-nodegroups)
-- [Set Backface Culling On/Off](#set-backface-culling-onoff)
+- [Process Named Materials.](#process-named-materials)
+  - [Requirements.](#requirements)
+  - [Introduction.](#introduction)
+  - [Limitations.](#limitations)
+  - [Options.](#options)
+- [Convert to Legacy Materials.](#convert-to-legacy-materials)
+  - [Requirements.](#requirements-1)
+- [Customizable SWTOR Shaders.](#customizable-swtor-shaders)
+  - [Requirements.](#requirements-2)
+  - [Introduction.](#introduction-1)
+  - [Just Add Shaders To Project.](#just-add-shaders-to-project)
+  - [Convert to Custom SWTOR Shaders.](#convert-to-custom-swtor-shaders)
+    - [About the included custom shaders.](#about-the-included-custom-shaders)
+    - [Custom Shader Extras.](#custom-shader-extras)
+    - [Make them your own.](#make-them-your-own)
+- [Character's Skin Settings "control panel" Nodegroup.](#characters-skin-settings-control-panel-nodegroup)
+  - [Requirements.](#requirements-3)
+    - [In the 3D Viewer.](#in-the-3d-viewer)
+    - [In the Shader Editor.](#in-the-shader-editor)
+    - [Other Node Tools in the Shader Editor.](#other-node-tools-in-the-shader-editor)
+      - [Link Matching Inputs/Outputs.](#link-matching-inputsoutputs)
+      - [Copy Matching Inputs/Outputs' values.](#copy-matching-inputsoutputs-values)
+- [Deduplicate Scene's Materials and Nodegroups.](#deduplicate-scenes-materials-and-nodegroups)
+- [Set all .dds to Non-Color.](#set-all-dds-to-non-color)
+  - [Requirements.](#requirements-4)
+- [Set Backface Culling On/Off.](#set-backface-culling-onoff)
+  - [Requirements.](#requirements-5)
 
 ---
 
-# Process Named Materials
+# Process Named Materials.
 
-![](images/zg_swtor_tools_030.png)
+![Alt text](images/zg_swtor_materials_tools_proc_named_mats_010.png)
 
-*(Formerly "Process Uber Materials", its functionality has been extended now to all the major SWTOR shaders for Blender, plus the few odd additional ones)*
+(Formerly "Process Uber Materials", its functionality has been extended now to all the six basic SWTOR shaders for Blender, plus the few odd additional ones)
 
 
-## Requirements
+## Requirements.
+
 * Selecting a "resources" folder in this Add-on's preferences settings.
-
 * An enabled SWTOR .gr2 Add-on:
-  * If it is the Legacy .gr2 Importer Addon, it'll only handle the Uber and EmissiveOnly shaders.
-  * If it is the modern .gr2 Importer Addon, I'll handle all the six basic SWTOR shaders from that Addon plus any other implemented ones.
 
-## Introduction
+## Introduction.
 
-This tool processes all the materials detected in a selection of objects or in all objects in a scene (that is, it reads their materials' names, looks for `.mat` material definition files with matching names inside an extracted SWTOR assets stash, and parses them), locating their texturemaps and linking them to the relevant SWTOR shaders. It's quite speedy, as all the material definition files are centralized in a single folder at `resources\art\shaders\materials`.
+This tool processes all the materials detected in a selection of objects or in all objects in a scene (that is, it reads their materials' names, looks for `.mat` material definition files with matching names inside an extracted SWTOR assets stash, and parses them), locating their texture maps and linking them to the relevant SWTOR shaders. It's quite speedy, as all the material definition files are centralized in a single folder at `resources\art\shaders\materials`.
 
-It processes the basic SWTOR shaders (Uber, Creature, Garment, SkinB, HairC and Eyes) plus a few extra ones typical in environmental objects such as EmissiveOnly (glass, holograms), AnimatedUV (animated computer screens, holograms, and others), etc. The list is growing, given that the recently created Area Assembler Addon produces lots of objects with special shader needs
+It processes the basic SWTOR shaders (Uber, Creature, Garment, SkinB, HairC and Eyes) plus a few extra ones typical in environmental objects such as EmissiveOnly (glass, holograms), AnimatedUV (animated computer screens, holograms, and others), etc. The list is growing, given that the recently created Area Assembler Add-on produces lots of objects with special shader needs
 
 (You can see the way it works internaly by reading **[this guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons)**)
 
@@ -56,43 +60,65 @@ Typically, smallish settings such as a player character's spaceship will be proc
 
 **If a SWTOR object imported into Blender shows materials with generic names (such as "default", "01 chestSkinB", etc.) that don't exist in the shaders folder, we can rename those materials with ones that *do* exist in that folder, to have them processed**. For example, it's typical for creature-type models such as Akk Dogs to have several material variants, which is why the objects use generic names on import.
 
-## Limitations
+## Limitations.
 
-The information in the material definition files has its limitations: it covers the basic texturemaps, but not the recoloring information necessary to produce armor variations, dye applications, player character skin colors, complexion textures, etc. That means that Uber and Creature materials will be fully realized, but everything else will be a partial solution at best, better solved through tools like the Character Assembler (TORCommunity.com's Character Designer has access to a database of SWTOR data that provides the missing information so that the Character Assembler can fill those gaps). Still, sometimes having the textures at hand and fiddling with the shader's color controls can produce usable results that are better than nothing at all.
+The information in the material definition files has its limitations: it covers the basic texture maps, but not the recoloring information necessary to produce color variations in armors, dye applications, player character skin colors, complexion textures, etc. That means that Uber and Creature materials will be fully realized, but everything else will be a partial solution at best, better solved through tools like the Character Assembler (TORCommunity.com's Character Designer has access to a database of SWTOR data that provides the missing information so that the Character Assembler can fill those gaps. We can also use Jedipedia's File Viewer to locate what's missing).
 
-## Options
-* **Overwrite Materials** (off by default): overwrites already present objects's materials, which allows for regenerating materials that might have lost texturemaps, and also for converting Uber materials from Legacy to modern and viceversa, etc.
+Still, sometimes having the textures at hand and fiddling with the shader's palette controls can produce usable results that are better than nothing at all.
 
-* **Collect Collider Objects** (on by default): adds all objects with an "Util_collision_hidden" material type or texturemap to a Collection named "Collider Objects". Those are normally invisible objects used by the game engine as barriers, typically a nuisance we rather isolate and delete.
+## Options.
+* **Overwrite Materials** (off by default): overwrites already present objects's materials, which allows for regenerating materials that might have lost texture maps, or to apply better versions if they happen to have been advanced in new releases of our tools.
 
-
-
+* **Collect Collider Objects** (on by default): adds all objects with an "Util_collision_hidden" material type or texture map to a Collection named "Collider Objects". Those are normally invisible objects used by the game engine as barriers, typically a nuisance we rather isolate and delete.
 
 ---
 
-# Customizable SWTOR Shaders
-![](images/zg_swtor_tools_040.png)
+# Convert to Legacy Materials.
 
-## Requirements
+![Alt text](images/zg_swtor_materials_tools_legacy_mats_010.png)
 
-* **Blender 3.x.**
-* **Selecting a custom SWTOR shaders-holding .blend file in this Add-on's preferences settings.**
-* **An enabled latest version of the SWTOR .gr2 Add-on, only needed at the very moment this tool is being used (supporting the Legacy one is being considered).**
-* **A selection of objects.**
+The SWTOR shaders from the modern version of the .gr2 Importer Add-on are quite faithful to the game's ones, but, to achieve that, they reproduce the way SWTOR calculates certain material attributes, such as specularity, which doesn't work well with Blender's baking workflow.
 
-## Introduction
+The older, "Legacy" versions of the shaders weren't as good, but happened to be **more baking-friendly** (they were based on the Principled BSDF shader or the Glossy one, which Blender favors for such tasks). So, we've included this simple converter: it converts materials in the Blender project that use any of the basic SWTOR shaders (Uber, Creature, Garment, SkinB, Eye, HairC), and also adds a texture map node (set as the Active node in the material), with a preloaded blank image, set to the resolution of the material's diffuse map. With such setup, one can just select, say, a character's objects, set the baking parameters, and launch a bake process. The resulting texture maps' names will appear with a "BAKED-" prefix.
 
-As convenient as our modern, *smart* SWTOR shaders for Blender are, especially for the novice (no dangling texturemap nodes, not having to manually adjust Material or texturemap images' settings, no risk of overwriting template materials), they are a little harder to customize than the previous, now Legacy ones. Both versions, being generated programmatically (the .gr2 Add-ons' code produce them on the fly while importing SWTOR object files), are harder to customize in a reusable manner, too: most modifications can be done once applied to objects, but those modifications have to be redone or copied (if feasible) between projects.
+(This baking assist isn't much of an user-friendly solution, true. We are thinking of a more fully-featured one, but that is *lots* of work.)
+
+![Alt text](images/zg_swtor_materials_tools_legacy_mats_020.png)
+
+It should be pointed out that this conversion works for any type of SWTOR objects using those basic six shaders, not just character ones. On the other hand, there are some other SWTOR shaders that we've added rather recently, such as AnimatedUV, that aren't covered yet.
+
+## Requirements.
+
+* Objects with Modern .gr2 Add-on-based SWTOR materials.
+
+* **There's no need to use the deprecated Legacy .gr2 Add-on anymore**. Its shaders are included inside this Add-on as a .blend project file to automatically copy them from. You can pick that file to give them a look and tinker with them, if you want to.
+
+---
+
+# Customizable SWTOR Shaders.
+
+![Alt text](images/zg_swtor_materials_tools_custom_shaders_010.png)
+
+## Requirements.
+
+* **Selecting a custom SWTOR shaders-holding .blend file in this Add-on's preferences settings (the Add-on uses an Internal one by default).**
+* **An enabled latest version of the SWTOR .gr2 Add-on, only needed at the very moment this tool is being used.**
+
+## Introduction.
+
+As convenient as our modern, *smart* SWTOR shaders for Blender are, especially for the novice (no dangling texture map nodes, not having to manually adjust Material or texture map images' settings, no risk of overwriting template materials), they are a little harder to customize than the previous, now Legacy ones. Both versions, being generated programmatically (the .gr2 Add-ons' code produce them on the fly while importing SWTOR object files), are harder to customize in a reusable manner, too: most modifications can be done once applied to objects, but those modifications have to be redone or copied (if feasible) between projects.
 
 So, what we've done here is two things:
 
-* We've "dumbed down" the modern shaders: no smarts, the texturemap nodes are back to dangling from the SWTOR Shader nodegroups (so allowing to interpose color correction nodes and stuff as usual), no automatic adjustment of texturemap images and materials' settings (although the converter tool has that sorted).
+* We've "dumbed down" the modern shaders: no smarts, the texture map nodes are back to dangling from the SWTOR Shader nodegroups (so allowing to interpose color correction nodes and stuff as usual), no automatic adjustment of texture map images and materials' settings (although the converter tool has that sorted).
 
-* Instead of having an Add-on code generate the shaders on the fly, the shaders are stored in a .blend file, and the Add-on replaces the normal modern shaders with these dumb ones, placing the involved texturemaps' nodes alongside and linking them correctly.
+* Instead of having an Add-on code generate the shaders on the fly, the shaders are stored in a .blend file, and the Add-on replaces the normal modern shaders with these dumb ones, placing the involved texture maps' nodes alongside and linking them correctly.
+  
+  This Add-on comes with such a file inside already, preselected, but we can select an external one, even alternate between several external ones and the internal file.
 
 What are the advantages to this?
 
-* The most important one is that any modifications to this SWTOR shaders "library" Blender file can be tried and saved quickly just by playing in that Blender project. What's more: if we choose to have the Add-on replace the modern shaders in a given object with these dumb ones by **linking** to them instead of **appending** them, any improvement done to the shaders in the future will become available to older projects using linked shaders automatically. And if we need to do a per-project custom work, we can always convert a linked shader into a permanent one (with Blender's Make Local option).
+* The most important one is that any modifications to these SWTOR shaders "library" files can be tried and saved quickly just by tinkering with them. What's more: if we choose to have the Add-on replace the modern shaders in a given object with these dumb ones by **linking** to them instead of **appending** them, any improvement done to the shaders in the future will become available to older projects using linked shaders automatically. And if we need to do a per-project custom work, we can always convert a linked shader into a permanent one (with Blender's Make Local option).
 
 * **These customizable shaders can coexist with the modern, automated ones**. What's more: one can keep both in a given material and alternate linking them to the Material Output node for comparison sake (or by putting a Mix Shader in-between) or as a backup of sorts.
 
@@ -102,29 +128,30 @@ What are the advantages to this?
 
 So, how does this work on a practical level? The available tools are:
 
-## Add Custom SWTOR Shaders
+## Just Add Shaders To Project.
 
-This tool is only needed if we want to add the shaders to a Blender project that has no previously textured SWTOR objects we could just convert. It simply adds them to the currently open Blender project: they'll become available through add > Group submenu (the ones in the add > SWTOR submenu are the usual modern shaders, instead). This tool is disabled if we happen to be editing the .blend file we selected as a library in the Add-on's preference settings, to avoid accidental duplications or loopbacks. Its options are:
+**This tool is only needed if we want to add the shaders to a Blender project without actually converting any SWTOR material**. It simply adds them to the currently open Blender project: they'll become available through the `add > Group` submenu (the ones in the `add > SWTOR` submenu are the usual modern shaders, instead). This tool is disabled if we happen to be editing the .blend file we selected as a library in the Add-on's preference settings, to avoid accidental duplications or loopbacks. Its options are:
 
 * **Link instead of Append**: as explained, Append adds a fully modifiable copy of the shaders. Link, instead, inserts instances of the shaders stored in the library .blend project. We can adjust their settings normally, but we won't be able to modify the nodes inside their nodegroups. There are ways to edit both the library and the working project at once, by using two instances of Blender, each opening each file, and saving-and-reverting the working project every time we save a change in the library one.
 
 	This option is on by default except when editing a library file, in which case it wouldn't make sense to use linking.
 
-## Convert to Custom SWTOR Shaders
+## Convert to Custom SWTOR Shaders.
 
-**Doesn't require to previously use the Add Custom SWTOR Shaders: it does that by itself.**
+**Doesn't require to previously use the Just Add Shaders To Project tool: it does that by itself.**
 
-It goes through all the materials in a selection of objects, detects the presence of the modern SWTOR shaders, and inserts the customizable versions with the same settings plus the needed texturemap nodes. Its options are:
+It goes through either all the materials or only those in a selection of objects, detects the presence of the modern SWTOR shaders, and inserts the customizable versions with the same settings plus the needed texture map nodes. Its options are:
 
 * **Link instead of Append**: it works exactly like in the previous tool.
 
 * **Preserve Original Shaders**: it doesn't delete the original modern shaders, simply pushing them aside inside the material, unlinked. If anything were to go wrong sometime further on in our experimentations, we can always unlink the customizable ones and relink the originals. This option is on by default.
 
-![](images/zg_swtor_tools_050.png)
+(these screenshots might not reflect all the extra features, as they are constantly evolving)
+![Alt text](images/zg_swtor_materials_tools_custom_shaders_020.png)
 
-We can regenerate the customizable shader in a material by deleting it and its texturemaps and Converting the material again, as long as the original shader still exists in it. That's why preserving them is on by default.
+We can regenerate the customizable shader in a material by deleting it and its texture maps and Converting the material again, as long as the original shader still exists in it. That's why preserving them is on by default.
 
-### About the included custom shaders
+### About the included custom shaders.
 Alongside this Add-on's .zip file, there comes a sample .blend file holding just the customizable shaders. It can be renamed and stored wherever however and wherever we want, although we should decide a stable location for it and its derivatives, as moving it somewhere else after being applied in linked mode would lead to having to tell each Blender project using it where it was been moved to.
 
 The only rule for the [**Convert to Custom SWTOR Shaders**](#convert-to-custom-swtor-shaders) tool not to fail is to keep the names of the shaders intact. These are:
@@ -138,15 +165,16 @@ The only rule for the [**Convert to Custom SWTOR Shaders**](#convert-to-custom-s
 
 All the auxiliary custom shaders inside their nodegroups have been renamed by adding a "SW Aux - " prefix (e.g.: "SW Aux - ManipulateHSL"). Such renaming helps us avoid conflicts with the original .gr2 Add-on's own shaders, as we might want to modify the auxiliary shaders, too (some are already modified). Strictly speaking, in the case of these auxiliary shaders, they only need to have different names to the originals. it's in the main ones' case where we need to keep the names stated above.
 
-These shader library Blender projects don't need to be kept empty of objects and texturemaps. Actually, the most convenient thing to do would be to populate them with objects representative of the shaders' usage, so that we can try stuff on them. Say, some ship interiors for the Uber shader; some animals for the Creature one; Player Characters of diverse species for SkinB, HairC and Eye, some armor sets for the Garment shader… We haven't pre-populated the downloadable sample project in this repository because of both copyright-related reasons and file sizes.
+These shader library Blender projects don't need to be kept empty of objects and texture maps. Actually, the most convenient thing to do would be to populate them with objects representative of the shaders' usage, so that we can try stuff on them. Say, some ship interiors for the Uber shader; some animals for the Creature one; Player Characters of diverse species for SkinB, HairC and Eye, some armor sets for the Garment shader… We haven't pre-populated the downloadable sample project in this repository because of both copyright-related reasons and file sizes.
 
-### Custom Shader Extras
+### Custom Shader Extras.
 Just as a first example of adding custom stuff to the shaders, the ones included in the .blend file come with a few extras already, not just in their inputs and settings but in their outputs, too. They are rather tentative and far from perfect, mostly a suggestion of what can be done.
 
-![](images/zg_swtor_tools_060.png)
+(these screenshots might not reflect all the extra features, as they are constantly evolving)
+![Alt text](images/zg_swtor_materials_tools_custom_shaders_030.png)
 
 Extra Inputs, in most shaders:
-* **Direction Map**: a DirectionMap provides with a kind of colorful anisotropic (directional) gloss that is applied to hairs, the skin and fur of some species (such as Cathar and Nautolan) and creatures, and even in weapons. As it requires feeding them some vector information calculations, the shaders able to use it output such vector data as an auxiliar output to be linked to these texturemap nodes' vector inputs. This Add-on's converter tool does that for us.
+* **Direction Map**: a DirectionMap provides with a kind of colorful anisotropic (directional) gloss that is applied to hairs, the skin and fur of some species (such as Cathar and Nautolan) and creatures, and even in weapons. As it requires feeding them some vector information calculations, the shaders able to use it output such vector data as an auxiliar output to be linked to these texture map nodes' vector inputs. This Add-on's converter tool does that for us.
 
   It's been tested in hairs and creatures so far. TORCommunity.com's Character Designer doesn't annotate the DirectionMap data in the paths.json file it saves inside the character's .zip file, but when collecting the assets it copies in each material subfolder a .mat file that has the DirectionMap's filepath. By opening it with any text editor we can read that data and locate them. They are stored in `resources\art\lookuptables`.
 
@@ -177,9 +205,9 @@ Extra Inputs, in most shaders:
 A few additional, shader-specific inputs:
 
 In the **SkinB Shader**:
-* **Complexion Strength**: it controls the contrast of a character's complexion texturemap without the need for the old trick of switching its Color Space to sRGB or interposing some color correction node. Internally, it uses a Photoshop's Levels-like Gamma value.
+* **Complexion Strength**: it controls the contrast of a character's complexion texture map without the need for the old trick of switching its Color Space to sRGB or interposing some color correction node. Internally, it uses a Photoshop's Levels-like Gamma value.
 
-* **FacePaint Strength**: it's a mixing value for a character's make-up, tattoo, pattern and others in the FacePaint texturemap. Not only allows for fading those but it can be raised above 1 and give their alpha channels more density and, so, more opacity, especially in cases like tattoos where the alphas aren't fully opaque but a little transparent and noisy to suggest skin detail underneath.
+* **FacePaint Strength**: it's a mixing value for a character's make-up, tattoo, pattern and others in the FacePaint texture map. Not only allows for fading those but it can be raised above 1 and give their alpha channels more density and, so, more opacity, especially in cases like tattoos where the alphas aren't fully opaque but a little transparent and noisy to suggest skin detail underneath.
 
 * **Multiplied Tattoos Color, Mask, and Strength**: these are a simpler way to make tattoos that works very well with Blender's 3D texture painting system. Instead of using images with alpha channels to stamp make-up or tattoo images over the base skin texture, it applies them in the style of Photoshop's Multiply layer transfer mode. At its simplest, we choose a color (say, black), load a greyscale image as the mask, and adjust its opacity to taste. As it's not an opaque layer but a multiplied one, it ought to reinforce all the skin texture detail underneath. And, being the mask a simple greyscale image instead of the alpha of a RGBA one, it's easier to use by the 3D painting system in Blender. White or grey in the mask means ink, just as SWTOR's FacePaint alpha channels do, but that could be changed if you feel it's counterintuitive.
 
@@ -193,7 +221,7 @@ In the **SkinB Shader**:
 
   A problem with its Density input is that such density is dependent on the object's base size (independent of object scaling): for example, a head object will need a far lower density figure than a joined single mesh full body. Experimentation is advised.
   
-  As the diverse channels of information in SWTOR's textures can only do so much in a generalized way, there is a Skin Pores Holdout Mask that allows for manually (or through custom channel mixing trickery) protecting areas of skin from the pores effect. For example: if we use the blue channel of a Devaronian's PaletteMaskMap (`_h`) texturemap and contrast it a little, we can isolate the horns and keep them from showing pores. Black or dark occludes the effect.
+  As the diverse channels of information in SWTOR's textures can only do so much in a generalized way, there is a Skin Pores Holdout Mask that allows for manually (or through custom channel mixing trickery) protecting areas of skin from the pores effect. For example: if we use the blue channel of a Devaronian's PaletteMaskMap (`_h`) texture map and contrast it a little, we can isolate the horns and keep them from showing pores. Black or dark occludes the effect.
 
 In the **Eye Shader**:
 
@@ -220,7 +248,7 @@ These channels are mostly there for experimenting with adding our own node trees
 
 * **DirectionMap Vector**: as DirectionMaps require pre-calculated data that is internally generated in the automatic modern shaders, this is a bit of a kludgey way to produce that information and link it to the DirectionMaps' vector input. The Converter tool adds those links by itself. Even if such setup looks like a looping circuit, it really isn't. Blender seems to tolerate it well.
 
-### Make them your own
+### Make them your own.
 We should point out that these shaders, as such, are meant to be further customized and evolved by any of us based on our particular interests. For example, the current implementation of glossiness is meant to replicate SWTOR's own, but someone might prefer to discard that and do their own Blender Specular node or Principled BSDF node-based one, or substitute SWTOR's Flush Tone-based pseudo-subsurface scattering effect with Blender's own, add adjustable noise-based skin pores, etc.
 
 The downloadable shader library file is just an example of a starting point. The sky is the limit.
@@ -230,13 +258,12 @@ The downloadable shader library file is just an example of a starting point. The
 
 ---
 
-# Character's Skin Settings "control panel" Nodegroup
+# Character's Skin Settings "control panel" Nodegroup.
 
-![Alt text](images/zg_swtor_tools_070.png)
+![Alt text](images/zg_swtor_materials_tools_skinsettings_010.png)
 
-## Requirements
+## Requirements.
 
-* **Blender 3.x.**
 * **Skin materials using the Customizable SWTOR Shaders.**
 * **A selection of objects some of which use such materials.**
 
@@ -248,26 +275,33 @@ We can take advantage of Blender's Nodegroups by storing all those values in one
 
 This tool has two versions: a fully automated one in the 3D Viewer, and another in the Shader Editor that allows for applying its steps manually. The way they work is as follows:
 
-### In the 3D Viewer
+### In the 3D Viewer.
 
   We type a name for the Nodegroup we want to generate (typically the character's name) in the **PC-NPC name** field, and select the objects of a character (all of them or just some specific ones).
 
-  ![](images/zg_swtor_tools_080.jpg)
+  ![](images/zg_swtor_materials_tools_skinsettings_020.jpg)
 
   Upon clicking the **Apply New Skin Settings Group** button, the Add-on will:
   1. Create a Skin Settings Nodegroup labelled following a "NAME's Skin Settings" scheme. It is important not to ever delete the "Skin Settings" part of the name, as that will allow for further automation in the future.
 
-  2. If it finds among the selected objects any material containing the word "head", it'll copy all the non-texturemap values in the material's SkinB Shader to the Nodegroup. If it doesn't it will copy any other skin material.
+  2. If it finds among the selected objects any material containing the word "head", it'll copy all the non-texture map values in the material's SkinB Shader to the Nodegroup. If it doesn't it will copy any other skin material.
 
   3. It will add an instance of the Nodegroup to every skin material and link its outputs to the SkinB Shader's inputs.
- 
-     (If the **Override Twi'lek GlossMaps** checkbox is ticked, it'll unlink the GlossMap texturemap nodes and link instead common Nodegroup values to those. This is meant to be used for Twi'lek characters, as BioWare did something to their glossiness maps that produces noticeable diferences in shininess between their heads and the rest of their bodies. It's clearly visible ingame.
+  
+  ![](images/zg_swtor_materials_tools_skinsettings_030.jpg)
 
-  ![](images/zg_swtor_tools_090.jpg)
+  (If the **Override Twi'lek GlossMaps** checkbox is ticked, it'll unlink the GlossMap texture map nodes and link instead common Nodegroup values to those.
+  
+  ![Alt text](images/zg_swtor_materials_tools_skinsettings_060.png)
+
+  ![Alt text](images/zg_swtor_materials_tools_skinsettings_070.png)
+  
+  This is meant to be used for Twi'lek characters, as BioWare did something to their glossiness maps that produces noticeable diferences in shininess between their heads and the rest of their bodies. It's clearly visible ingame.
+
 
   To modify the character's skin settings, we just need to enter the Skin Settings Nodegroup present in all the involved Skin materials (or by using some Add-on that lets us jump directly into any Nodegroup in the Blender file, such as [**Greg Zaal's excellent Matalogue Add-on**](https://github.com/gregzaal/Matalogue)) and begin tweaking values, watching how all the skin parts react at once.
 
-  ![](images/zg_swtor_tools_100.png)
+  ![](images/zg_swtor_materials_tools_skinsettings_040.png)
 
 Something to note is that, once created, we can add our own fields to the bottom of the Nodegroup. For example, we might add hair recolor palette values and manually add the Nodegroup to the hair materials and link such values to the relevant HairC Shader inputs. We could add more nodes inside to build more complex data, such as noise generators to produce FacePaint (tattoo, make-up, etc.) patterns, etc.
 
@@ -275,9 +309,9 @@ Something to note is that, once created, we can add our own fields to the bottom
 
   What's important about this detail is that one can do those custom additions to the Skin Settings Nodegroup to the customizable shaders library Blender project, so that all applications afterwards add such additions.
 
-### In the Shader Editor
+### In the Shader Editor.
 
-  ![](images/zg_swtor_tools_110.png)
+  ![](images/zg_swtor_materials_tools_skinsettings_050.png)
 
   Most of the same functionality is available in the Shader Editor, too, if separated in pieces. We can:
 
@@ -293,38 +327,71 @@ Something to note is that, once created, we can add our own fields to the bottom
 
 Ideally, we would have some kind of menu for selecting and applying already existing Skin Settings Nodegroups in a more elegant manner… but I'm still learning how to 😅. Anyway, plans for the future include doing something similar for the Garment and HairC Shaders, and maybe simpler Dye Settings Nodegroups. We'll see.
 
+
+### Other Node Tools in the Shader Editor.
+
+#### Link Matching Inputs/Outputs.
+
+![Alt text](images/zg_swtor_materials_tools_nodetools_010.png)
+
+It simply links nodes' sockets based on matching names. The Active (last to be selected) node is the one receiving the links. Useful for connecting nodegroups that act as "control panels" holding common values for several materials' shaders.
+
+It omits sockets with hidden values or only dashes in their names (used as input and/or output separators, typically)
+
+
+#### Copy Matching Inputs/Outputs' values.
+
+![Alt text](images/zg_swtor_materials_tools_nodetools_020.png)
+
+It copies nodes' values' based on their sockets' matching names. It has a generic Nodegroup To Nodegroup version, and another meant to be used with Skin Settings Groups and future similar settings groups.
+
 ---
 
-# Deduplicate Scene's Materials and Nodegroups
+# Deduplicate Scene's Materials and Nodegroups.
 
-![](images/zg_swtor_tools_140.png)
+![Alt text](images/zg_swtor_materials_tools_deduplicate_010.png)
 
-**Requirements: none.**
-
-Consolidates all duplicates of a node or a material in the scene ("node.001", "node.002", "material.001", etc.) so that they all become instances of a single original instead of independent ones. The copies are marked as "zero users" so that, after saving the project, the next time it is opened they will be discarded. They can be eliminated more immediately by purging all orphan data in the Blender project file, although one must be sure of not having any other zero users data of any kind that might be unintendedly deleted alongside. This purger button is the same as the one at the Outliner's Orphan Data view, but it works in recursive mode (it cycles through the operation until there is no orphan data left. It seems Blender will set that mode as default in newer releases).
-
-* It acts on all the nodes of a scene, so, it doesn't require a selection of objects.
+**Requirements: none.**  
+(It acts on all the nodes of a scene, so, it doesn't require a selection of objects)
 
 
+Consolidates all duplicates of a node or a material in the scene ("node.001", "node.002", "material.001", etc.) so that they all become instances of a single original instead of independent ones. The copies are marked as "zero users" so that, after saving the project, the next time it is opened they will be discarded. They can be eliminated more immediately by purging all orphan data in the Blender project file, although one must be sure of not having any other zero users data of any kind that might be unintendedly deleted alongside. This purger button is the same as the one at the Outliner's Orphan Data view.
+
+---
+
+# Set all .dds to Non-Color.
+
+![Alt text](images/zg_swtor_materials_tools_noncolor_140.png)
+
+## Requirements.
+* It acts on all the images of a scene, so, it doesn't require a selection of objects.
+
+It sets all images in the blender project whose names use the .dds extension (as the case is in SWTOR's texture map images) to `Color Space: Non-Color`, and `Alpha: Channel Packed`, which are the settings our SWTOR shaders expect in order to work properly.
+
+In previous versions the tool set them to "Raw", but Blender 4.0 has discarded this option, so, we are moving to this alternative. "Non-color" is functionally identical (it doesn't apply any colorspace processing to the texture map data, and treats the alpha as just another data channel). The meaning isn't quite the same (strictly speaking, it means that no image processing must be applied because the texture map data is *not* image data, such as the case of a normal map or a height map), although it could be argued that, in a sense, it is. Semantics 😐.
+
+(It's typical to set some texture map images, such as complexion maps, to sRGB because that makes them appear a little bit darker, something that this tool would revert. Such trick should be no longer necessary by using the new customizable shaders' extra Complexion Gamma settings).
 
 
 ---
 
-# Set Backface Culling On/Off
+# Set Backface Culling On/Off.
 
-![](images/zg_swtor_tools_150.png)
+![Alt text](images/zg_swtor_materials_tools_backface_010.png)
 
-**Requirements: use Eevee in the 3D viewport for the effect to be visible.**
+## Requirements.
+
+* Use Eevee in the 3D viewport for the effect to be visible.**
 
 It sets all the materials in the selected objects' Backface Culling setting to on or off (the setting is fully reversible). Many SWTOR objects, especially floors, walls, and ceilings of spaceships and some buildings, are single-sided by nature, which ought to make their sides facing away from the camera invisible. Blender, by default, renders single-sided objects as double-sided unless Backface Culling is enabled.
 
-* It **doesn't** depend on the presence of a .gr2 importer Add-on: this setting works in any kind of Blender material, no matter if SWTOR-based or any other kind.
+* It **doesn't** depend on the materials being SWTOR ones: this setting works in any kind.
 
 * **The setting only acts through the Eevee renderer** (either while in Viewport Shading mode or as a final renderer). Cycles enforces double-sidedness, no matter if we tick the Material Properties Inspector's Backface Culling checkbox. If the intention is to do the final render through Cycles, a dual 3D Viewer setup, one in Material Preview mode (Eevee) and the other displaying the Render Preview might be the best way to finetune lighting and texturing. 
 
 The usefulness of this tool becomes apparent when having to deal with interior scenes such as spaceship rooms, where we have to place models (characters, furniture, props.) while having the walls and ceilings occluding our view. There are cumbersome solutions to that, such as hiding polygons, playing with the camera clipping settings, or using a booleaning object to "eat" walls or ceilings away. This is simpler and faster. Also, it doesn't affect the rendering when placing the camera inside, as in there the one-sided objects are facing the camera in the intended manner.
 
-![](images/zg_swtor_tools_160.jpg)
+![Alt text](images/zg_swtor_materials_tools_backface_020.jpg)
 
-When assembling multi-object locations, it's typical that a same material is shared between several objects. That can lead to unselected objects showing the effects of this tool as if they would have been included in the selection. This is an expected behavior. The only way to avoid this would be to isolate the material we don't want to be affected by changing its name.
+When assembling multi-object locations, it's typical that some materials are shared between several objects. That can lead to unselected objects showing the effects of this tool as if they would have been included in the selection. This is an expected behavior. The only way to avoid this would be to isolate the material we don't want to be affected by changing its name.
 

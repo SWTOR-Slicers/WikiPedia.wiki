@@ -1,26 +1,28 @@
-Tools useful when modifying SWTOR objects for "prettification" (such as turning them into single mesh bodies, smoothing them with Subdivision modifiers, autoweighting additions to their armatures, etc.).
+Tools useful when modifying SWTOR objects for "prettification" (such as turning them into single mesh bodies, smoothing them with Subdivision modifiers, autoweighting additions to their armatures, etc.). You can see some of their uses in the [Tips and Tricks section of the wiki](Blender-and-SWTOR-Tips-and-Tricks) (which needs some tender loving care 😓).
+
+![Alt text](images/zg_swtor_tools_subpanel_objects.png)
 
 ---
 
-- [Quickscaler](#quickscaler)
-  - [Requirements](#requirements)
-- [Merge Double Vertices](#merge-double-vertices)
-  - [Requirements](#requirements-1)
-- [Merge Selected Double Vertices](#merge-selected-double-vertices)
-  - [Requirements](#requirements-2)
-- [Modifiers Tools](#modifiers-tools)
-  - [Requirements](#requirements-3)
+- [Quickscaler.](#quickscaler)
+  - [Requirements.](#requirements)
+- [Apply Transformations.](#apply-transformations)
+  - [Requirements.](#requirements-1)
+- [Merge Double Vertices.](#merge-double-vertices)
+  - [Requirements.](#requirements-2)
+- [Merge Selected Double Vertices.](#merge-selected-double-vertices)
+  - [Requirements.](#requirements-3)
+- [Modifiers Tools.](#modifiers-tools)
+  - [Requirements.](#requirements-4)
 
 ---
 
-![Alt text](images/zg_swtor_tools_objects_tools.png)
+# Quickscaler.
 
----
+![Alt text](images/zg_swtor_obj_tools_quickscaler_010.png)
 
-## Quickscaler
-![](images/zg_swtor_tools_170.png)
+## Requirements.
 
-### Requirements
 * A selection of objects in the 3D Viewer.
 
 Scales all selected objects up or down by a factor, preserving their relative distances if their origins don't match. The idea behind the tool is to be able to quickly upscale all objects of a character or a scene to real life-like sizes (1 Blender unit = 1 m. or equivalent), as Blender requires such sizes to successfully calculate things like automatic weightmaps, physics simulations, etc.
@@ -37,10 +39,25 @@ The tool includes buttons for making any current transformations permanent, if s
 
 ---
 
-## Merge Double Vertices
-![](images/zg_swtor_tools_180.png)
+# Apply Transformations.
 
-### Requirements
+![Alt text](images/zg_swtor_obj_tools_applytransforms_010.png)
+
+## Requirements.
+
+* A selection of objects in the 3D Viewer.
+
+Blender keeps objects' transformations relative to their original positions, rotations and scalings. This tool applies them so that they become their new "original" ones (it's just some of the options available in the `Object > Apply` menu).
+
+One must be careful when deciding to use this tool on SWTOR objects, specially on characters. For one, all SWTOR objects are imported pre-applying a 90º x-axis rotation to solve the differences between Blender and SWTOR's coordinate systems. Also, there's the matter of scaling up to "real world" Blender sizes, specially if dealing with parenting to skeletons. These things, if "applied", can have consequences when trying to use animations and other things.
+
+On the other hand, environments are far less prone to become problematic, as they are usually fixed objects in the scene. 
+
+# Merge Double Vertices.
+
+![Alt text](images/zg_swtor_obj_tools_mergeverts_010.png)
+
+## Requirements.
 * A selection of objects.
 * When selecting multiple objects, the tool acts on each of them separately so as not to merge vertices of different objects by accident.
 
@@ -52,25 +69,27 @@ If we intend to subdivide objects such as weapons or some bits of armor that hap
 
 ---
 
-## Merge Selected Double Vertices
-![](images/zg_swtor_tools_182.png)
+# Merge Selected Double Vertices.
 
-### Requirements
+![Alt text](images/zg_swtor_obj_tools_mergeselectedverts_010.png)
+
+## Requirements.
 * A single object in Edit Mode.
 * A selection of vertices (or edges or faces).
 
-The problem with merging duplicate vertices is that the tolerance that would guarantee no seams between joined limbs is lax enough to accidentally produce fused lips or teeth. So, the above mentioned Merge Double Vertices tool uses a 0.00001 tolerance that prevents such accidents, but sometimes it fails to solve the appearance of seams, specially in the base of the neck where head objects join torso ones.
+The problem with merging duplicate vertices is that the tolerance that would guarantee no seams between joined limbs is lax enough to accidentally fuse lips or teeth. So, the previous Merge Double Vertices tool uses a 0.00001 tolerance that prevents such accidents, but sometimes it fails to solve the appearance of seams, specially in the base of the neck where head objects join torso ones.
 
-![](images/zg_swtor_tools_184.png)
+![Alt text](images/zg_swtor_obj_tools_mergeselectedverts_020.png)
 
 What this tool allows us is to coarsely select the involved vertices (or edges and faces: it'll convert the selection to vertices anyway), no need to be overly precise, and apply a "Merge By Distance" with a tolerance high enough to solve the issue. The only requisite is to avoid the densest areas of the object such as the face, mouth, eyes, etc.
 
 ---
 
-## Modifiers Tools
-![](images/zg_swtor_tools_190.png)
+# Modifiers Tools.
 
-### Requirements
+![Alt text](images/zg_swtor_obj_tools_modifiers_010.png)
+
+## Requirements.
 * A selection of one or several objects.
 * The Armature Modifier re-ordering buttons don't work by selecting Armature objects but by selecting objects that have received Armature Modifiers.
 
