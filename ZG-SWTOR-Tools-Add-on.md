@@ -1,4 +1,6 @@
-**This Blender Add-on provides with a miscellanea of tools to use on Star Wars: The Old Republic's game assets, including Character and Game Area importers, and a SWTOR Materials Processor. It grows in features as new ideas come up. Quality of code-wise, "this is not a place of honor": It Just (Kinda) Works™.**
+### WARNING: this Add-on isn't yet Blender 4.0-compatible.
+---
+**The ZeroGravitas (ZG) SWTOR Tools Add-on provides with a miscellanea of tools to use on Star Wars: The Old Republic's game assets, including Character and Game Area importers, and a SWTOR Materials Processor. It grows in features as new ideas come up. Quality of code-wise, "this is not a place of honor": It Just (Kinda) Works™.**
 
 (This Add-on relies on foundational efforts by fellow slicers, such as the **[.gr2 Importer Addon](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**, which works under the hood in places, and the **[Slicers GUI Tool](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-https://github.com/SWTOR-Slicers/Slicers-GUI)**, which allows for extracting the game assets we play with)
 
