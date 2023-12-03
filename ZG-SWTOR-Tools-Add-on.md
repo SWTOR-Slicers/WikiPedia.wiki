@@ -8,7 +8,7 @@ This Add-on relies on foundational efforts by fellow slicers, such as the **[.gr
 
 ---
 
-## Table of contents:
+### Table of contents:
 
 [**INSTALLATION AND TOOLS STATUS PANEL**](ZG-SWTOR-Tools-Installation-and-Status-Panel)
 
@@ -102,3 +102,7 @@ This Add-on relies on foundational efforts by fellow slicers, such as the **[.gr
 
 - [Item Names Prefixer.](ZG-SWTOR-Miscellaneous-Tools#item-names-prefixer)
   - [Requirements.](ZG-SWTOR-Miscellaneous-Tools#requirements)
+
+---
+
+<img src="images/zg_swtor_tools_collapsed.png" align=left> <img src="images/zg_swtor_tools_expanded.png">
