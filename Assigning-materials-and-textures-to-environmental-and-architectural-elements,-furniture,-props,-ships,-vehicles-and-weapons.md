@@ -121,6 +121,12 @@ And from there it's lather, rinse, and repeat for each material. Which is a litt
 
 So far we have two. They mostly replicate the manual work we just went through, and both of them can work with the most recent version of our shaders and the legacy ones, but there are a couple of differences making each of them suitable to different styles of organization and work.
 
+* [**ZeroGravitas' SWTOR Tools**](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools): this add-on is meant to group several disparate tools that I find useful to have around. One of them is a Named Materials Processor.
+
+  * Its main feature is that it's meant to work within the confines of a resources folder, and so, it takes advantage of knowing its structure and using the .mat file's filepath information to get any needed asset directly, without the need to traverse folders and subfolders. That makes it very quick.
+
+  * Other than that, it adds some conveniences, such as a provisional Principled Shader-based glass-like material for the bits of static objects that contain non-Uber materials meant to look like glass; or the ability to collect collision objects so that they are easy to find and delete. It also covers other basic materials like the Creature shader-based ones, which are applied at times where some extra metallic-like looks are needed in an object.
+
 * [**SWTOR Material Linker**](https://github.com/zedorcic08/swtor_mat_reader_addon): authored by Silver Ranger ([**zedorcic08**](https://github.com/zedorcic08)), this add-on offers a few distinct features:
   * It allows for having the .mat files and texturemaps involved outside the resources folder's organization, and inside our own arbitrary one. What this means is that, once we have collected both the `.mat` file and the texturemaps, we can move them somewhere else and get rid of the resources folder if it is filling just too much storage space. This add-on doesn't rely on filepaths: only on the filenames. By giving it a directory as a starting position in its preferences, it will scan its contents (nested subfolders included) until finding what it needs.
 
@@ -130,17 +136,11 @@ So far we have two. They mostly replicate the manual work we just went through, 
 
   Aside from the usage guide in the add-on's repository, there is this one created by Crunch that includes some screencaptures: [How to use the SWTOR Materials Reader](https://docs.google.com/document/d/1Sy7wc_jpN_Ill36OUCBFyi_MqQJHQxI2baplP3R4GkE/edit#heading=h.i5eu4nhe0zt0).
 
-* [**ZeroGravitas' SWTOR Tools**](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools): this add-on is meant to group several disparate tools that I find useful to have around. One of them is an Uber Materials Processor.
-
-  * Its main feature is that it's meant to work within the confines of a resources folder, and so, it takes advantage of knowing its structure and using the .mat file's filepath information to get any needed asset directly, without the need to traverse folders and subfolders. That makes it very quick.
-
-  * Other than that, it adds some conveniences, such as a provisional Principled Shader-based glass-like material for the bits of static objects that contain non-Uber materials meant to look like glass; or the ability to collect collision objects so that they are easy to find and delete.
-
 ## Hints & Tips:
 
 ### Non-Uber materials in static objects.
 
-Even if the major materials in static objects are typically Uber (I believe I've seen BioWare use a Creature material in them at least once, as it adds reflectivity maps), there are a few ones that we have no Shaders built for, yet:
+Even if the major materials in static objects are typically Uber (or Creature in a few cases, as it adds reflectivity maps), there are a few ones that we have no Shaders built for, yet:
 
 * **`EmissiveOnly`**: several ships' cockpit windows are made out of them, and are mostly transparent with a bit of tinted opacity in their edges and corners, using just a single Diffuse Map texture file. They are easy to simulate with a few shader nodes.
 
