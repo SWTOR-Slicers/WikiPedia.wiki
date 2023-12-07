@@ -15,12 +15,13 @@ This guide will provide a basic rundown on how to find the relevant gr2 objects 
 * Access to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader)
 
 ### Assumptions:
+* [You're familar with SWTOR's body type names (BFN, BMS, etc).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Replacing-body-parts-with-gear-vs.-putting-gear-on-top-of-body-parts#wear-no-underwear)
 * You're already familiar with importing GR2 files into Blender.
 * [You're capable of applying Shaders and Textures to objects in Blender.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-arquitectural-elements,-furniture,-props,-ships,-vehicles-and-weapons)
 
 ***
 The PSC Node
-1. This guide assumes you have a character customization already created from within SWTOR. For the duration of this guide, we will be using the following example:
+1. It is recommended to open a word processor to take notes as you go, as you will be copying and searching a lot throughout this guide. Excel, Wordpad or Notepad are all perfectly suitable. This guide also assumes you have a character customization already created from within SWTOR. For the duration of this guide, we will be using the example below, however you can use your own character.
 
 <p align="center"><img src="images/under_construction_000.png"><br></p>
 
@@ -30,6 +31,14 @@ The PSC Node
 
 <p align="center"><img src="images/export_area_data_020.png"><br></p>
 
-3. Once all the `.tor` files have loaded into the File Reader, switch to the 'Nodes' tab on the top left, and then, in the input search box `psc.` and navigate to the correct class, gender and then race for your character. In this case, the character example is a Bounty Hunter, Female, Human. If you're familiar with the nodes you can also type the full node path into the search box, for example. `pcs.bounty_hunter.female.human`.
+3. Once all the `.tor` files have loaded into the File Reader, switch to the 'Nodes' tab on the top left, and then, in the input search box `psc.` and navigate to the correct class, gender and then select the race for your character. Please note it can take a few seconds for the node to fully load.
+
+In this case, the character example is a Bounty Hunter, Female, Human. If you're familiar with the nodes you can also type the full node path into the search box, for example. `pcs.bounty_hunter.female.human`.
+
+<p align="center"><img src="images/under_construction_000.png"><br></p>
+
+4. When the psc node loads press `Ctrl + F` and do a search for your characters appropriate body type. For the example used in this guide we'll be searching for `bfn`. Two results will be found, you want to navigate to the section that has a number of entries below the body type ranging from 1 up and not the section that mentions `appPcsSkeletonDisplayList`.
+
+These are the Head IDs, and are critical for every step after this. Compare the In Game Head Slider value to the Field Name column in this table, and take note of the Value associated with it. For our example, the head Field name is `16` and the value (Head Index ID) is `1184`. Write this down and clearly label it as `Head Index ID: 1184` or whatever your ID may be.
 
 <p align="center"><img src="images/under_construction_000.png"><br></p>
