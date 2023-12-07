@@ -27,6 +27,7 @@ This guide will provide a basic rundown on how to find the relevant gr2 objects 
 
 You may also want to start your note taking by creating a layout similar to this table, with three columns for `Field Name`, `Slider Value`, and `Index ID` as headings. `Head Index ID` will be required regardless of class, gender or race so ensure that is your first row. The other rows will be created/filled in as you follow this section of the guide, as they may be different depending on your class, genders and races.
 
+<p align="center">
 <table>
 <thead>
   <tr>
@@ -53,6 +54,7 @@ You may also want to start your note taking by creating a layout similar to this
   </tr>
 </tbody>
 </table>
+</p>
 
 2. Navigate to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader) (the link is available at the top left corner of the World Viewer page, too) and click the `Add Assets` button, then navigate to your SWTOR game files' `Assets` Directory and select all the `.tor` files within this folder, then open them. Loading can take between 10-60 seconds (there are progress indicators), so perfect time to check your phone.
    - Steam Install Location: `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
@@ -76,6 +78,7 @@ These are the Head IDs, and are critical for every step after this. Compare the 
 
 For every category under your Head Index ID (`1184`), go through and record the Field name, and the appropriate index value for each category. After you've gone through the list you should end up with notes or a table that looks like this:
 
+<p align="center">
 <table>
 <thead>
   <tr>
@@ -127,6 +130,7 @@ For every category under your Head Index ID (`1184`), go through and record the 
   </tr>
 </tbody>
 </table>
+</p>
 
 6. Congratulations, you now know all the Index IDs required for your character. The next section of the guide will explain how to locate them.
 ***
