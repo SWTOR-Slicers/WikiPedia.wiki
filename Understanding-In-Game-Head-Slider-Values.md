@@ -42,3 +42,54 @@ In this case, the character example is a Bounty Hunter, Female, Human. If you're
 These are the Head IDs, and are critical for every step after this. Compare the In Game Head Slider value to the Field Name column in this table, and take note of the Value associated with it. For our example, the head Field name is `16` and the value (Head Index ID) is `1184`. Write this down and clearly label it as `Head Index ID: 1184` or whatever your ID may be.
 
 <p align="center"><img src="images/under_construction_000.png"><br></p>
+
+5. Using the `Head Index ID` we just found, perform another search until you come to the section that has Field Names of `appSlotAge`, `appSlotComplexion`, etc. These are the other sliders that make up your characters unique look. Each category makes up one of the sliders, as different classes and races have slightly different sliders, we're not going to go through them all, but the principles are the same, and most names are self explanatory. Please note the one obvious exception to the 'names just make sense' rule is appSlotAge, which is actually the characters scars.
+
+For every category under your Head Index ID (`1184`), go through and record the Field name, and the appropriate index value for each category. After you've gone through the list you should end up with notes or a table that looks like this:
+
+<table>
+<thead>
+  <tr>
+    <th>Field Name</th>
+    <th>Slider Value</th>
+    <th>Index ID Value</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>appSlotAge</td>
+    <td>12</td>
+    <td>1204</td>
+  </tr>
+  <tr>
+    <td>appSlotComplexion</td>
+    <td>12</td>
+    <td>1222</td>
+  </tr>
+  <tr>
+    <td>appSlotEyeColor</td>
+    <td>2</td>
+    <td>1070</td>
+  </tr>
+  <tr>
+    <td>appSlotFacePaint</td>
+    <td>7</td>
+    <td>1119</td>
+  </tr>
+  <tr>
+    <td>appSlotHair</td>
+    <td>67</td>
+    <td>5419</td>
+  </tr>
+  <tr>
+    <td>appSlotHairColor</td>
+    <td>16</td>
+    <td>5375</td>
+  </tr>
+  <tr>
+    <td>appSlotSkinColor</td>
+    <td>20</td>
+    <td>1108</td>
+  </tr>
+</tbody>
+</table>
