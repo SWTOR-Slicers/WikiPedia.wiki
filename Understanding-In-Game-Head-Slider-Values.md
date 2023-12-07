@@ -242,7 +242,7 @@ For every category under your Head Index ID (`1184`), go through and record the 
 
 ***
 # Understanding Index IDs and Index.xml Files
-Each of the Categories/Field Names we found above will have an associated `index.xml` file. These `xml` files are human readable instructions for the game which denote things such as `.mat.`, `gr2` and color `xml` files.
+Each of the Categories/Field Names we found above will have an associated `index.xml` file. These `.xml` files are human readable instructions for the game which denote things such as `.mat.`, `.gr2` and color specific `.xml` files.
 
 There is no right or wrong way to go about this section when it comes to taking notes vs finding the files immediately. This guide will assume you're noting down the files found throughout the various `index.xml` files and locating `.gr2` and `.mat` files at the end. However if you would prefer to locate the files as you go, it is recommended to open up a second copy of the File Reader in a new Browser Window so you can move between them without closing your `index.xml` search that is covered in Step 1 of this section.
 
