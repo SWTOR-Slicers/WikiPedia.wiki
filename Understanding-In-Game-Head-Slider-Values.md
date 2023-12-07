@@ -23,7 +23,7 @@ This guide will provide a basic rundown on how to find the relevant gr2 objects 
 # The PSC Node and Index IDs
 1. It is recommended to open a word processor to take notes as you go, as you will be copying and searching a lot throughout this guide. Excel, Wordpad or Notepad are all perfectly suitable. This guide also assumes you have a character customization already created from within SWTOR. For the duration of this guide, we will be using the example below, however you can use your own character.
 
-<p align="center"><img src="images/under_construction_000.png"><br></p>
+<p align="center">![manual_cha_export_slider_001](https://github.com/SWTOR-Slicers/WikiPedia/assets/101841425/09e38fa6-54dc-4aa1-8916-9fe221d3e2ba)<br></p>
 
 You may also want to start your note taking by creating a layout similar to this table, with three columns for `Field Name`, `Slider Value`, and `Index ID` as headings. `Head Index ID` will be required regardless of class, gender or race so ensure that is your first row. The other rows will be created/filled in as you follow this section of the guide, as they may be different depending on your class, genders and races.
 
