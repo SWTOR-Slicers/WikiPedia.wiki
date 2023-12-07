@@ -12,15 +12,15 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 ## Which Blender version.
 
-**For the time being, [DOWNLOAD THE 3.6 VERSION](https://www.blender.org/download/lts/3-6/)**, or no version older than 3.1. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
+**For the time being, [DOWNLOAD THE 3.6 VERSION as your primary one](https://www.blender.org/download/lts/3-6/)**, or no version older than 3.1. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
 
-(Blender's last radical, very compatibility-breaking version change happened in 2019, from 7.9 to 8.0. We still keep a 7.9-compatible SWTOR Model importer around, but no texturer)
+(Blender's last radical, extremely compatibility-breaking version change happened in 2019, from 7.9 to 8.0. We still keep a 7.9-compatible SWTOR Model importer around, but no texturer)
 
-**The 4.x series comes with some backwards compatibility-breaking changes that has broken some of our tools. Please be patient while we solve that**.
+**[You can ALSO download the current 4.x series version](https://www.blender.org/download/), BUT: that one comes with some backwards compatibility-breaking changes that has broken some of our tools**. Please be patient while we solve that.
 
-**You can have several versions pf Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other.
+**You can have several versions of Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other.
 
-(If you want to take advantage of 4.0's features right now, you could try preparing your SWTOR elements in a 3.6 project and then open it on 4.0. No guarantees, though)
+(If you want to take advantage of 4.0's features right now, you could try importing and preparing your SWTOR elements in a 3.6 project and then open it on 4.0)
 
 **Blender works on Mac and Linux, too**: I've personally used Blender and my stash of extracted SWTOR assets on my Mac for years. All our SWTOR-related Blender add-ons work on those Operating Systems.
 
@@ -29,7 +29,7 @@ If you don't know Blender, it's easy to be overwhelmed by its user interface, bu
 
 To learn those basics, we encourage you to check the Blender Foundation's own **[Blender Fundamentals YouTube playlist](https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6), the first three or five clips at the very least**: we are talking fifteen to thirty minutes of very concise and to the point information.
 
-(You might be tempted to try the infamous **[Donut Tutorial by Andrew "Blender Guru" Price](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD)**, which is perfectly fine if not for being a deep, hours-long, kinda meandering dive that might tax your patience if all you want is to import and watch SWTOR models. We suggest getting those initial Blender Fundamentals clips under your belt first)
+(You might be tempted to try the infamous **[Donut Tutorial by Andrew "Blender Guru" Price](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD)**, which is perfectly fine if not for being a deep, hours-long, kinda meandering dive that might tax your patience if all you want is to import and watch SWTOR models. We suggest getting those initial Blender Fundamentals clips under your belt first, and then try Price or any other YouTuber's material. There's excellent stuff out there a search away. Just make sure that it isn't very old: that it goes from Blender 8.x upwards).
 
 
 
@@ -44,7 +44,5 @@ This is an example of how one of ours is installed. The ample majority of Blende
 4. After a few seconds, the Add-on will appear in the Add-ons list with its checkbox un-ticked. **Tick it to enable the Add-on**.
 5. **Just in case, twirl the arrow preceding the check-box to reveal any additional information and, most importantly, any Add-on's Preference settings**. Filling those is crucial for some of our tools to work correctly.
 
-
-	![](images/zg_swtor_tools_010.png)
-
+	![Alt text](images/zg_swtor_tools_prefs_010.png)
 
