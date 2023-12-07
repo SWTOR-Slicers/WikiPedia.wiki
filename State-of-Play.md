@@ -1,26 +1,33 @@
-# November 2023
-## WARNING: our tools fail on Blender 4.0
+# State of Play December 2023
 
-4.0 is a compatibility-breaking update of Blender. Please wait until we review them and solve the issue 😞.
+## Jedipedia is already covering SWTOR Game Update 7.4.
 
-(That said, you can install 4.0 alongside 3.6: Blender keeps the preferences and add-ons of each version completely separate so that they can coexist without interfering with each other 🙂)
+You can download the **[updated hash file](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)** to extract the assets with Slicers GUI.
+
+## Our Blender Add-ons need to be revised to work on Blender 4.0.
+
+**The basic .gr2 Importer Add-on for 4.0 is close to being solved**. The Character Assembler should work immediately afterwards. The rest will need more work.
+
+**That doesn't mean that you can't install 4.0**: each version of Blender keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. You can prep SWTOR projects on 3.6 and open them on 4.0.
+
+## Modding tools don't work yet with SWTOR 64 bits.
+
+We've posted a **[Modding Status Report](https://discord.com/channels/751218867258392696/751219834104315966/1172001159586795602)** in the #modding channel. This is going to take quite long, so, please be patient. If you feel you are competent enough to colaborate on coding (serious callers only :slight_smile:) please signal us so and we'll unlock the channel.
 
 ## Online tools
 
-## TORCommunity.com (where the Player Character Designer and NPC export tools are) is down again 😂😭
+### TORCommunity.com (where the Player Character Designer and NPC export tools are) is half-back from the storage mishap that kept it down these last months. Sadly, its database still doesn't work, which means both the Character Designer and NPC exporter don't, either.
 
+Hoping for a quick-ish resolution, now that at the very least the site is back.
+
+(We keep a stash of popular NPC exports in the #sharing channel that you can feed to the SWTOR Character Assembler)
 
 ## PC-based tools
 
-Our tools are almost but not yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1 onwards (SWTOR 64 bit):
+Our tools are almost but not yet fully compatible with files extracted from SWTOR Game Update 7.2.1 (SWTOR 64 bit) onwards:
 
-* **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR. As locating character assets is this bit buggy at the moment, we recommend using the [SWTOR Character Assembler Addon](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) for this process, instead. The guides have been updated to reflect that**  
+* **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR. As processing ("locating") character data folders is this bit buggy at the moment, we recommend using the [SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) or its equivalent in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools) for this, instead. The guides have been updated to reflect that**  
 
 * **The .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations from SWTOR 64 bits is yet to be solved.**  
     
   **It can import older SWTOR 32 bits versions of those, though**. If you need these last specific features, you could replace the related assets with the ones extracted from a SWTOR previous to the Game Update (whose files you can download from **[here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
-
-
-## Modding tools don't work yet with SWTOR 64 bits.
-
-Getting modded assets back into the game's new version of the .tor files is revealing itself a really difficult chore, so, this is going to take *long*. If your main interest is modding, keep an eye on the #community-news channel and be patient.
