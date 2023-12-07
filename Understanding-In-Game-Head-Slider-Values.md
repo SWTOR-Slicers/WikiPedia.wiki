@@ -250,5 +250,5 @@ There is no right or wrong way to go about this section when it comes to taking 
 
 2. When the index file loads press `Ctrl + F` and do a search for your characters Head Model ID. For the example used in this guide we found the value of `1000970` so we'll look for that. The Model ID should appear only once in the correct `index.xml` file, and in this case is associated with a `BaseFile` of `head_human_bfn_asian_a02.gr2`.
 
-3. As this asset has multiple material options, we're going to refer to the `Material Index` value we found to find which `.mat` file is correct. The head used in this guide has a `Material Index` of `1583915`, so if we look for tha we'll find the correct `.mat` file is `head_human_asian_a02c01_f.mat`
+3. As this asset has multiple material options, we're going to refer to the `Material Index` value we found to find which `.mat` file is correct. The head used in this guide has a `Material Index` of `1583915`, so if we look for that we'll find the correct `.mat` file is `head_human_asian_a02c01_f.mat`
 
