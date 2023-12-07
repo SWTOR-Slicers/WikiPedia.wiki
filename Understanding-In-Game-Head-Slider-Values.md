@@ -244,6 +244,11 @@ For every category under your Head Index ID (`1184`), go through and record the 
 # Understanding Index IDs and Index.xml Files
 Each of the Categories/Field Names we found above will have an associated `index.xml` file. These `xml` files are human readable instructions for the game which denote things such as `.mat.`, `gr2` and color `xml` files.
 
+There is no right or wrong way to go about this section when it comes to taking notes vs finding the files immediately. This guide will assume you're noting down the files found throughout the various `index.xml` files and locating `.gr2` and `.mat` files at the end. However if you would prefer to locate the files as you go, it is recommended to open up a second copy of the File Reader in a new Browser Window so you can move between them without closing your `index.xml` search that is covered in Step 1 of this section.
+
 1. Back on Jedipedia's File Reader switch to the 'Files' tab on the top left, and then, in the input search box type `index.xml`. Allow it a second to load, and then have a quick read through the various options below the `dynamic` category. To start, we'll find your characters head, so navigate to `Dynamic > Head > index.xml` and select that file. Index files can be large, so allow them a few seconds to load.
 
-2. When the index file loads press `Ctrl + F` and do a search for your characters Head Index ID. For the example used in this guide we found the value of `1184` so we'll look for that..
+2. When the index file loads press `Ctrl + F` and do a search for your characters Head Model ID. For the example used in this guide we found the value of `1000970` so we'll look for that. The Model ID should appear only once in the correct `index.xml` file, and in this case is associated with a `BaseFile` of `head_human_bfn_asian_a02.gr2`.
+
+3. As this asset has multiple material options, we're going to refer to the `Material Index` value we found to find which `.mat` file is correct. The head used in this guide has a `Material Index` of `1583915`, so if we look for tha we'll find the correct `.mat` file is `head_human_asian_a02c01_f.mat`
+
