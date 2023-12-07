@@ -25,7 +25,7 @@ This guide will provide a basic rundown on how to find the relevant gr2 objects 
 
 <p align="center"><img src="images/under_construction_000.png"><br></p>
 
-You may also want to start your note taking by creating a layout similar to this table, with three columns for `Field Name`, `Slider Value`, and `Index ID` as headings.
+You may also want to start your note taking by creating a layout similar to this table, with three columns for `Field Name`, `Slider Value`, and `Index ID` as headings. `Head Index ID` will be required regardless of class, gender or race so ensure that is your first row. The other rows will be created/filled in as you follow this section of the guide, as they may be different depending on your class, genders and races.
 
 <table>
 <thead>
@@ -42,12 +42,12 @@ You may also want to start your note taking by creating a layout similar to this
     <td></td>
   </tr>
   <tr>
-    <td></td>
+    <td>Nothing yet...</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
-    <td></td>
+    <td>Nothing yet...</td>
     <td></td>
     <td></td>
   </tr>
