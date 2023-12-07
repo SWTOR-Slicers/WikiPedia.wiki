@@ -93,8 +93,8 @@ For every category under your Head Index ID (`1184`), go through and record the 
     <th>Field Name</th>
     <th>Slider Value</th>
     <th>Index ID Value</th>
-    <th>Model ID Value</th>
-    <th>Material ID Value</th>
+    <th>Model ID</th>
+    <th>Material Index</th>
   </tr>
 </thead>
 <tbody>
@@ -161,7 +161,9 @@ For every category under your Head Index ID (`1184`), go through and record the 
 6. Congratulations, you now know all the Index IDs required for your character. The next section of the guide will explain how to locate them.
 ***
 # Understanding Index IDs and Locating Model and Material IDs
-1. This section 
+1. This section will involve a lot more searching, and copy-pasting in the `psc` node we've been exploring. To start we're going to locate the head Model and Material IDs To do this, press `Ctrl + F` and search for the `Head Index ID` we found earlier, for the character example of this guide it is `1184`. Record the values for `appAppearanceSlotModelID` and `appAppearanceSlotMaterialIndex` in your notes, `1000970` and `1583915` respectively.
+
+2.
 
 ***
 # Understanding Index IDs and Index.xml Files
