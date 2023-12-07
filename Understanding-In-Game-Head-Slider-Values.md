@@ -163,9 +163,10 @@ For every category under your Head Index ID (`1184`), go through and record the 
 # Understanding Index IDs and Locating Model and Material IDs
 1. This section will involve a lot more searching, and copy-pasting in the `psc` node we've been exploring. To start we're going to locate the head Model and Material IDs To do this, press `Ctrl + F` and search for the `Head Index ID` we found earlier, for the character example of this guide it is `1184`. Record the values for `appAppearanceSlotModelID` and `appAppearanceSlotMaterialIndex` in your notes, `1000970` and `1583915` respectively.
 
-2. You will need to repeat Step 1 of this section for every Index ID Value you've found for each respective category. Not every Index ID Value will have an associated `appAppearanceSlotMaterialIndex`, in which case you can leave that blank in your notes.
+2. You will need to repeat Step 1 of this section for every Index ID Value you've found for each respective category. Not every Index ID Value will have an associated `appAppearanceSlotMaterialIndex`, in which case you can leave that blank in your notes. Some categories will have a field called `appAppearanceSlotType` which will give you an indication that you've found the right section, although not all do so use this as an aid not a requirement only. 
 
 3. When you have completed finding all the required Model IDs and Material Index values, your notes should look like this:
+<p align="center">
 <p align="center">
 <table>
 <thead>
@@ -182,60 +183,61 @@ For every category under your Head Index ID (`1184`), go through and record the 
     <td>bfn (Head Index ID)</td>
     <td>16</td>
     <td>1184</td>
-    <td></td>
-    <td></td>
+    <td>1000970</td>
+    <td>1583915</td>
   </tr>
   <tr>
     <td>appSlotAge</td>
     <td>12</td>
     <td>1204</td>
-    <td></td>
+    <td>1003688</td>
     <td></td>
   </tr>
   <tr>
     <td>appSlotComplexion</td>
     <td>12</td>
     <td>1222</td>
-    <td></td>
+    <td>1415003</td>
     <td></td>
   </tr>
   <tr>
     <td>appSlotEyeColor</td>
     <td>2</td>
     <td>1070</td>
-    <td></td>
+    <td>1001083</td>
     <td></td>
   </tr>
   <tr>
     <td>appSlotFacePaint</td>
     <td>7</td>
     <td>1119</td>
-    <td></td>
+    <td>1003494</td>
     <td></td>
   </tr>
   <tr>
     <td>appSlotHair</td>
     <td>67</td>
     <td>5419</td>
-    <td></td>
-    <td></td>
+    <td>3053962</td>
+    <td>3053940</td>
   </tr>
   <tr>
     <td>appSlotHairColor</td>
     <td>16</td>
     <td>5375</td>
-    <td></td>
+    <td>1721482</td>
     <td></td>
   </tr>
   <tr>
     <td>appSlotSkinColor</td>
     <td>20</td>
     <td>1108</td>
-    <td></td>
+    <td>1001053</td>
     <td></td>
   </tr>
 </tbody>
 </table>
+</p>
 </p>
 
 ***
