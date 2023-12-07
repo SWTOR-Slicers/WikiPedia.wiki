@@ -20,7 +20,7 @@ This guide will provide a basic rundown on how to find the relevant gr2 objects 
 * [You're capable of applying Shaders and Textures to objects in Blender.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-arquitectural-elements,-furniture,-props,-ships,-vehicles-and-weapons)
 
 ***
-The PSC Node
+The PSC Node and Index IDs
 1. It is recommended to open a word processor to take notes as you go, as you will be copying and searching a lot throughout this guide. Excel, Wordpad or Notepad are all perfectly suitable. This guide also assumes you have a character customization already created from within SWTOR. For the duration of this guide, we will be using the example below, however you can use your own character.
 
 <p align="center"><img src="images/under_construction_000.png"><br></p>
@@ -56,6 +56,11 @@ For every category under your Head Index ID (`1184`), go through and record the 
   </tr>
 </thead>
 <tbody>
+  <tr>
+    <td>bfn (Head Index ID)</td>
+    <td>16</td>
+    <td>1184</td>
+  </tr>
   <tr>
     <td>appSlotAge</td>
     <td>12</td>
@@ -93,3 +98,7 @@ For every category under your Head Index ID (`1184`), go through and record the 
   </tr>
 </tbody>
 </table>
+
+6. Congratulations, you now know all the Index IDs required for your character. The next section of the guide will explain how to locate them.
+***
+Understanding Index IDs and Index.xml Files
