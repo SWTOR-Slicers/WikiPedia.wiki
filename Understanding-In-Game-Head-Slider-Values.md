@@ -25,15 +25,15 @@ This guide will provide a basic rundown on how to find the relevant gr2 objects 
 
 <p align="center"><img src="images/under_construction_000.png"><br></p>
 
-2. Navigate to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader) (the link is available at the top left corner of the World Viewer page, too) and click the `Add Assets` button, then navigate to your SWTOR game files' `Assets` Directory and select all the `.tor` files within this folder, then open them. Loading can take between 10-60 seconds (there are progress indicators), so perfect time to check your phone.
+2. <p>Navigate to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader) (the link is available at the top left corner of the World Viewer page, too) and click the `Add Assets` button, then navigate to your SWTOR game files' `Assets` Directory and select all the `.tor` files within this folder, then open them. Loading can take between 10-60 seconds (there are progress indicators), so perfect time to check your phone.
    - Steam Install Location: `C:\Program Files (86)\Steam\steamapps\common\Star Wars – The Old Republic\Assets`
-   - SWTOR Launcher Install Location: `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`
+   - SWTOR Launcher Install Location: `C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets`</p>
 
 <p align="center"><img src="images/export_area_data_020.png"><br></p>
 
-3. Once all the `.tor` files have loaded into the File Reader, switch to the 'Nodes' tab on the top left, and then, in the input search box `psc.` and navigate to the correct class, gender and then select the race for your character. Please note it can take a few seconds for the node to fully load.
+3. <p>Once all the `.tor` files have loaded into the File Reader, switch to the 'Nodes' tab on the top left, and then, in the input search box `psc.` and navigate to the correct class, gender and then select the race for your character. Please note it can take a few seconds for the node to fully load.
 
-In this case, the character example is a Bounty Hunter, Female, Human. If you're familiar with the nodes you can also type the full node path into the search box, for example. `pcs.bounty_hunter.female.human`.
+In this case, the character example is a Bounty Hunter, Female, Human. If you're familiar with the nodes you can also type the full node path into the search box, for example. `pcs.bounty_hunter.female.human`.</p>
 
 <p align="center"><img src="images/under_construction_000.png"><br></p>
 
