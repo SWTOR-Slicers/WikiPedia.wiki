@@ -34,6 +34,8 @@ You may also want to start your note taking by creating a layout similar to this
     <th>Field Name</th>
     <th>Slider Value</th>
     <th>Index ID Value</th>
+    <th>Model ID Value</th>
+    <th>Material ID Value</th>
   </tr>
 </thead>
 <tbody>
@@ -41,14 +43,20 @@ You may also want to start your note taking by creating a layout similar to this
     <td>Head Index ID</td>
     <td></td>
     <td></td>
-  </tr>
-  <tr>
-    <td>Nothing yet...</td>
     <td></td>
     <td></td>
   </tr>
   <tr>
     <td>Nothing yet...</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Nothing yet...</td>
+    <td></td>
+    <td></td>
     <td></td>
     <td></td>
   </tr>
@@ -85,6 +93,8 @@ For every category under your Head Index ID (`1184`), go through and record the 
     <th>Field Name</th>
     <th>Slider Value</th>
     <th>Index ID Value</th>
+    <th>Model ID Value</th>
+    <th>Material ID Value</th>
   </tr>
 </thead>
 <tbody>
@@ -92,41 +102,57 @@ For every category under your Head Index ID (`1184`), go through and record the 
     <td>bfn (Head Index ID)</td>
     <td>16</td>
     <td>1184</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>appSlotAge</td>
     <td>12</td>
     <td>1204</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>appSlotComplexion</td>
     <td>12</td>
     <td>1222</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>appSlotEyeColor</td>
     <td>2</td>
     <td>1070</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>appSlotFacePaint</td>
     <td>7</td>
     <td>1119</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>appSlotHair</td>
     <td>67</td>
     <td>5419</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>appSlotHairColor</td>
     <td>16</td>
     <td>5375</td>
+    <td></td>
+    <td></td>
   </tr>
   <tr>
     <td>appSlotSkinColor</td>
     <td>20</td>
     <td>1108</td>
+    <td></td>
+    <td></td>
   </tr>
 </tbody>
 </table>
@@ -134,4 +160,13 @@ For every category under your Head Index ID (`1184`), go through and record the 
 
 6. Congratulations, you now know all the Index IDs required for your character. The next section of the guide will explain how to locate them.
 ***
+# Understanding Index IDs and Locating Model and Material IDs
+1. This section 
+
+***
 # Understanding Index IDs and Index.xml Files
+Each of the Categories/Field Names we found above will have an associated `index.xml` file. These `xml` files are human readable instructions for the game which denote things such as `.mat.`, `gr2` and color `xml` files.
+
+1. Back on Jedipedia's File Reader switch to the 'Files' tab on the top left, and then, in the input search box type `index.xml`. Allow it a second to load, and then have a quick read through the various options below the `dynamic` category. To start, we'll find your characters head, so navigate to `Dynamic > Head > index.xml` and select that file. Index files can be large, so allow them a few seconds to load.
+
+2. When the index file loads press `Ctrl + F` and do a search for your characters Head Index ID. For the example used in this guide we found the value of `1184` so we'll look for that..
