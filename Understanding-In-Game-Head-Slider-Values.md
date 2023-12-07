@@ -238,7 +238,7 @@ For every category under your Head Index ID (`1184`), go through and record the 
 </tbody>
 </table>
 </p>
-</p>
+4. Congratulations, the easy part is over and we're done with the `pcs` node. You can close it using `Shift + W` and move onto the next section of the guide.
 
 ***
 # Understanding Index IDs and Index.xml Files
