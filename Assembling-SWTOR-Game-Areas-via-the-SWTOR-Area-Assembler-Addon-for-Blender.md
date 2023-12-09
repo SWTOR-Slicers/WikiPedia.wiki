@@ -1,4 +1,4 @@
-## Warning: to use this addon with a SWTOR 64 bit asset extraction (post-Game Update 7.2.1), remember to [update your .gr2 Importer Addon to the latest version](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x).
+### Notice: this Add-on's tools are also available in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools), with some improvements including auto-texturing (which soon will be backported to this one).
 
 ***
 

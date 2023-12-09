@@ -10,7 +10,7 @@ This is just an overview of the current state of SWTOR "slicing" 😛 as it rega
   - [Directly accessible, human-readable data.](#directly-accessible-human-readable-data)
   - [Non-human-readable binary data files that require online reader tools.](#non-human-readable-binary-data-files-that-require-online-reader-tools)
   - [A middle ground, in progress.](#a-middle-ground-in-progress)
-- [Available Tools. (WIP)](#available-tools-wip)
+[Available Tools. (WIP)](#available-tools)
   - [Apps and Blender add-ons.](#apps-and-blender-add-ons)
     - Slicers GUI.
     - SWTOR's .gr2 Importer Add-on for Blender.
@@ -35,7 +35,7 @@ This is just an overview of the current state of SWTOR "slicing" 😛 as it rega
 will delete the bulleted non-anchor items -->
 
 <!--
-- [Available Tools. (WIP)](#available-tools-wip)
+[Available Tools. (WIP)](#available-tools)
   - [Apps and Blender add-ons.](#apps-and-blender-add-ons)
     - Slicers GUI.
     - SWTOR's .gr2 Importer Add-on for Blender.
@@ -84,7 +84,7 @@ Caveats:
 
 * Physics-based skeleton bones aren't included in those skeleton files, so, things like lekku, capes, long hair, flaps, etc. have to be rigged manually. Knowing a little about Blender's rigging ways makes it easy-ish, even easy to recycle the results between models. One can go more advanced and apply some physics to them by using Blender's tools and/or some quite nice free add-ons that are around.
 
-* There are some imperfections in our processes that lead so some noticeable distortion when applying animations (that one could use to not animate but to just find interesting poses), specially to Body Type 1 characters. Stuff like necks becoming this bit too elongated and such. Easily correctable in static poses but a nuisance in animations.
+* There are some imperfections in our processes that lead so some noticeable distortion when applying animations (that one could use to not animate but to just find interesting poses), specially to Body Type 1 characters. Stuff like necks becoming this bit too elongated and such. Easily correctable in static poses (reset any translations and re-adjust a little) but a nuisance in animations.
 
 * There is a whole category of animations that don't work and result in bodies becoming a horror movie's puddle of flesh: additive animations (that are supposed to work on top of other ones). Luckily, the rest are more than enough stuff to have fun with.
 
@@ -102,7 +102,7 @@ We choose a location from the ones listed in **Jedipedia's World Viewer**, copy-
 
 * Terrain patches are most definitely a work in progress: a Windows executable to process them and save them as .obj files, no UVs yet, seaming issues…
 
-* Also, **auto-texturing (with a different add-on) is imperfect, too, as there are many types of material shaders we haven't recreated yet**. Let's say we are 75%-80% there for mostly big architectural and landscape stuff, 95%-100% for spaceship interiors.
+* Also, **auto-texturing is imperfect, too, as there are many types of material shaders we haven't recreated yet**. Let's say we are 75%-80% there for mostly big architectural and landscape stuff, 95%-100% for interiors.
 
 * Finally, we end up with too many Blender "empties" (invisible utility objects for setting transformation hierarchies, also known as "nulls", "dummies", etc. in other 3D and 2D apps). And importing whole planets, which is something everyone does *just because* 😁, can drive Blender to its knees (there are strategies and importing options to avoid that).
 
@@ -119,7 +119,7 @@ Mainly, **we have two kinds of game information elements**: directly human-reada
 
 It's in the form of **.xml files spread through the directories of the extracted game assets**. We can just use Notepad or any other text editor to open those files and read what they say: objects' IDs, their meshes' filepaths, material definition IDs that lead to material type information, texturemaps' filepaths, etc.  
 
-Using those is the most basic way to find what assets to use to assemble characters and their armor, if rather laborious (for every model involved, we have to read the info in one file, that leads us to other file, that leads us to yet another file, etc.). Also, it is the easiest to automate by locally installed tools such as **Blender add-ons** and scripts, small apps, etc., as those can read ("parse") that information and do all that file jumping and reading for us.
+Using those is the most basic way to find what assets to use to assemble characters and their armor, if rather laborious (for every model involved, we have to read the info in one file, that leads us to other file, that leads us to yet another file, etc.). Also, it is the easiest to automate by locally installed tools such as **Blender add-ons** and scripts, small apps, etc., as those can read ("parse") that information and do all that file jumping and reading and gathering for us.
 
 **Sadly, the information they provide is incomplete:**
 
@@ -131,23 +131,25 @@ Using those is the most basic way to find what assets to use to assemble charact
   
 * And so on and so forth.
 
+To fill those holes, we have to recourse to reading binary files through our online tools.
+
 ## Non-human-readable binary data files that require online reader tools.
 
 **They hold the whole game's data! The most fundamental of it all is the relationship between in-game names and internal IDs**. Without them, things are just *very painful* to do, through trial and error. For example, importing our Player Characters in an exact manner would require eyeballing many of their features: which head model, which complexion, which skin color…
 
-* **Some of those tools depend on those sites' internal databases**, built out of that data: from their **search tools** to look for things by in-game names, to **TORC's Character Designer** and both TORC and Jedipedia's **3D Model Viewers**.
+* **Some of those tools depend on those sites' internal databases**, built out of that data: from their **search tools** to look for things by in-game name, to **TORC's Character Designer** and both TORC and Jedipedia's **3D Model Viewers**.
 
-* **Others can work directly with the game's files without needing a previous asset extraction, and even directly export individual assets** (an object, a texture, a sound…), but still we have to use their online webpages to do their processing. The most important one is **Jedipedia's File Reader**.
+* **Others can directly read the game's files without needing a previous asset extraction, and even extract individual assets** (an object, a texture, a sound…), but still we have to use their online webpages to do their processing. The most important one is **Jedipedia's File Reader**.
 
 ## A middle ground, in progress.
 
 **One of our tools lets us export part of that binary data in human-readable formats (.json and/or .xml files)** to keep around and maybe automate its processing. The results are rather bulky, though, which makes distribution hard (in some cases, Blender add-ons would balloon in size to the hundreds of MBs.). Also, they would require constant regeneration to keep pace with the game's updates.
 
-**The new 64 bit version of SWTOR made things even more difficult, as it broke that exporter tool, so, we are restricted to stuff previous to Game Update 7.2.1.**
+**The new 64 bit version of SWTOR made everything even more difficult, as it broke that exporter tool, so, we are restricted to stuff previous to Game Update 7.2.1 for certain things.**
 
 Still, we are using a little of that in some tools such as the SWTOR Area Assembler Add-on, and we are looking at other possible uses.
 
-# Available Tools. (WIP)
+# Available Tools.
 
 ## Apps and Blender add-ons.
 
@@ -155,6 +157,14 @@ Still, we are using a little of that in some tools such as the SWTOR Area Assemb
   Stand-alone app providing several disparate tools. The most fundamental of them is the **game assets extraction** one, and the **character asset locating** one (nowadays superseded by a new Blender add-on).  
 
   (The rest of the tools were in a diverse state of completion but SWTOR's migration to a 64 bit app broke them)
+
+* **[Blender](https://www.blender.org/):**  
+Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), fully featured, complete 3D production environment. It does not only 3D (including modeling, rigging, animation, simulation, 3D-painting, sculpting, etc.) but video editing and compositing, too. You can check its extensive features in the official site at **[blender.org](https://www.blender.org/)**.
+
+
+  One of its virtues is that it is automatable through the use of the Python programming language. Blender scripts and Add-ons (equivalent to "plug-ins", "extensions" and similar in other apps) are relatively easy to write. We have a few that automate some of the drudgery of dealing with SWTOR assets.
+
+  (Before downloading the app, check **[this post](Blender)** for some considerations on which app versions to use and how to get to speed with it without investing too much time)  
 
 * **[SWTOR's .gr2 Importer Add-on for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**:  
   (AKA "Granny2-Plug-In-Blender-2.8x"). This is the importer/exporter of SWTOR's custom variant of the .gr2 ("granny") 3D model file format. It is also able to process game characters' information exported by TORCommunity.com's tools for automatic reconstruction, SWTOR's rigging skeleton objects, animation files, and has an experimental attempt at importing the game's cloth physics.  
@@ -169,17 +179,19 @@ Still, we are using a little of that in some tools such as the SWTOR Area Assemb
   Processes Player Character and NPC information exported by TORCommunity.com's Character Designer Tool and the NPC database. It enhances the aforementioned .gr2 importer add-on's features (and obviates the need to use the Slicers GUI app's character assets Locate tool first). It's the preferred automatic character importing, assembling, and texturing tool.
 
 * **[SWTOR Area Assembler Add-on for Blender](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler)**:  
-  Processes SWTOR's locations information exported by jedipedia.net's tools to import and assemble all their objects save for a few exceptions. Texturing is currently done in a separate add-on, but the functionality will probably be added to this one, too.
+  Processes SWTOR's locations information exported by jedipedia.net's tools to import, assemble, and texture their objects save for a few exceptions.
 
-* **[ZeroGravitas SWTOR Tools Add-on for Blender](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**:  
-  A miscellanea of tools that can come in handy when playing with imported SWTOR assets. Among those, there are:
+* **[ZeroGravitas (ZG) SWTOR Tools Add-on for Blender](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**:  
+  A miscellanea of tools (almost an All-in-One) that can come in handy when playing with imported SWTOR assets. Among those, there are:
+
+  * Integrated **SWTOR Area Assembler**.
+
+  * Integrated **SWTOR Character Assembler**.
 
   * **Process Named Materials**: it is **able to auto-texture objects based on the name of their materials**, either embedded in the imported game objects or copypasted. Applying it usually suffices to autotexture creatures, weapons, locations, etc.  
 
   * **Convert to Custom SWTOR Shaders**: converts the .gr2 importer add-on's SWTOR shaders to tricked out versions that offer some more flexibility and can be further modified.
-
-  It includes the character assembler's functionality, and it'll probably incorporate the location assembler's one in the near future.
-
+  
 
 ## Online tools.
 
@@ -217,11 +229,11 @@ Still, we are using a little of that in some tools such as the SWTOR Area Assemb
 * **EasyMYP**.  
   **Not compatible with SWTOR 64 bits.**
   
-  Works with SWTOR 32 bit, though, so, it can be used to examine legacy SWTOR .tor files and extract assets from them (such as 32 bit skeleton objects and animation files that the .gr2 Importer Add-on and Blender can use) in a more selective manner that Slicers GUI.
+  Works with SWTOR 32 bit, though, so, it can be used to examine legacy SWTOR .tor files and extract assets from them (such as 32 bit skeleton objects and animation files that the .gr2 Importer Add-on and Blender can use) in a more selective manner that Slicers GUI. Save for the extracting part, Jedipedia's File Reader can work as a replacement.
 
 * **Noesis**.  
   **Not compatible with SWTOR 64 bits.**
 
-  In general, Noesis has always been suboptimal for converting SWTOR objects: it mangles their normals and doesn't support the cases where they carry multiple UV maps. Where it was most useful as of late was as a 3D object viewer (able to show textures for non-recolorable objects) and as a single object exporter (not so much for the mesh conversion but for converting SWTOR's multichannel "packed" texturemaps to more conventional ones alongside the mesh, too).
+  In general, Noesis has always been suboptimal for converting SWTOR objects: it mangles their normals and doesn't support the cases where they carry multiple UV maps. Where it was most useful as of late was as a 3D object viewer (able to show textures for non-recolorable objects) and as a single object exporter (not so much for the mesh conversion but for converting SWTOR's multichannel "packed" texturemaps to more conventional ones alongside the mesh, too). Jedipedia's File Reader, if not as agile, can work as an even better object viewer.
 
 
