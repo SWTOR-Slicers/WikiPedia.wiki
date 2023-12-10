@@ -47,7 +47,7 @@ We encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN), w
     * SWTOR Database.
     * File Reader.
     * World Viewer.
-  * [TORCommunity.com](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity) (currently unavailable out of a server outage):
+  * [TORCommunity.com](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity):
     * SWTOR Database.
     * Character Designer.
     * NPC viewer's Exporter.

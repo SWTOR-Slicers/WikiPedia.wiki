@@ -1,10 +1,22 @@
 # State of Play December 2023
 
+<!--
+### TORCommunity.com (where the Player Character Designer and NPC export tools are) is half-back from the storage mishap that kept it down these last months. Sadly, its database still doesn't work, which means both the Character Designer and NPC exporter don't, either.
+
+Hoping for a quick-ish resolution, now that at the very least the site is back.
+
+(We keep a stash of popular NPC exports in the #sharing channel that you can feed to the SWTOR Character Assembler)
+-->
+
+## TORCommunity.com IS BACK!!!
+
+The **Character Designer** and the **NPC database** are available again. Our thanks to @Hayward / swtor_hamster!
+
 ## Jedipedia is already covering SWTOR Game Update 7.4.
 
 You can download the **[updated hash file](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)** to extract the assets with Slicers GUI.
 
-## Our Blender Add-ons need to be revised to work on Blender 4.0.
+## Our Blender Add-ons need to be updated for Blender 4.0.
 
 **The basic .gr2 Importer Add-on for 4.0 is close to being solved**. The Character Assembler should work immediately afterwards. The rest will need more work.
 
@@ -14,17 +26,10 @@ You can download the **[updated hash file](https://swtor.jedipedia.net/ajax/getF
 
 We've posted a **[Modding Status Report](https://discord.com/channels/751218867258392696/751219834104315966/1172001159586795602)** in the #modding channel. This is going to take quite long, so, please be patient. If you feel you are competent enough to colaborate on coding (serious callers only :slight_smile:) please signal us so and we'll unlock the channel.
 
-## Online tools
 
-### TORCommunity.com (where the Player Character Designer and NPC export tools are) is half-back from the storage mishap that kept it down these last months. Sadly, its database still doesn't work, which means both the Character Designer and NPC exporter don't, either.
+## SWTOR 64 bits and our tools and Blender Add-ons
 
-Hoping for a quick-ish resolution, now that at the very least the site is back.
-
-(We keep a stash of popular NPC exports in the #sharing channel that you can feed to the SWTOR Character Assembler)
-
-## PC-based tools
-
-Our tools are almost but not yet fully compatible with files extracted from SWTOR Game Update 7.2.1 (SWTOR 64 bit) onwards:
+They are almost but not yet fully compatible with files extracted from SWTOR Game Update 7.2.1 (SWTOR 64 bit) onwards:
 
 * **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR. As processing ("locating") character data folders is this bit buggy at the moment, we recommend using the [SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) or its equivalent in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools) for this, instead. The guides have been updated to reflect that**  
 

@@ -8,4 +8,7 @@ At TORCommunity.com we can find a few crucial tools.
 
   **By searching for NPCs, we can get not only data but a 3D visor with a button that exports a definition file that lets us auto-import and assemble them in the same way we do our Player Characters**.
 
+A limitation in TORC's tools is that **it only has data previous to SWTOR's Game Update 7.0**. Still, that covers a whole lot of PC, NPC, and armor assets that can be used witht he rest of our tools.
+<!--
 ### Sadly, TORCommunity.com is down again due to another server mishap. It's being taken care of, but it'll take a while due to the size of the information that was retrieved from a backup and will have to be uploaded again.
+-->
