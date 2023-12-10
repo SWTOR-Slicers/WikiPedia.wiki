@@ -18,8 +18,8 @@ So, each of the following entries are written as: suffix or prefix in filename, 
 |[**`_m`**](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-metallic-reflectivity-mask)|PaletteMaskMap|primary and secondary hueing masks plus metallic reflectivity mask|
 |[**`_n`**](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)|RotationMap|normal map, plus emissiveness and opacity maps|
 |[**`_s`**](#_s-glossmap-objects-glossiness)|GlossMap|specular color and shininess (not PBR-style!)|
-|[**`facepaint_`<br>`pattern_`<br>`tattoo_`<br>`makeup_`**](#facepaint_--pattern_--tattoo_--makeup_-facepaintmap-tattoos-and-make-ups-twilek-lekku-and-cathar-fur-patterns-npcs-skin-aging-and-markings)|FacepaintMap|tattoos, make-ups, skin and fur patterns, etc.|
-|[**`complexion_`**](#complexion_-complexionmap)|ComplexionMap|complexion and Dark Side corruption maps|
+|[**`facepaint_`<br>`pattern_`<br>`tattoo_`<br>`makeup_`**](#facepaint_--pattern_--tattoo_--makeup_-facepaintmap-tattoos-and-make-ups-twilek-lekku-and-cathar-fur-patterns-npcs-skin-aging-and-markings)|FacepaintMap|tattoos, make-ups, skin and fur patterns, etc., as RGB plus alpha channels|
+|[**`complexion_`**](#complexion_-complexionmap)|ComplexionMap|complexion as RGB applied through multiplication, and Dark Side corruption maps|
 |[**`age_`**](#age_-agemap-scars-normal-maps-see-rotationmap)|AgeMap|scars and age wrinkles' normal maps|
 |[**`facehair_`**](#facehair_-facehair)|FaceHair|for anisotropic-like hair and metal sheen|
 |[**`wrinkles_ _w`<br>`wrinkles_ _wm`**](#wrinkles_-maps-for-facial-wrinkle-animations)|AnimatedWrinkleMap<br>AnimatedWrinkleMask|animated facial wrinkles|
