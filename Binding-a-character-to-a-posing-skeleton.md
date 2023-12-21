@@ -1,4 +1,6 @@
-Binding an imported SWTOR character to a posing skeleton or "armature" is the simplest thing, a ten seconds or less-long operation! It goes like this:
+Our latest Character Assembler tools can automate the importing of skeletons ("armatures") and the binding of player characters and NPCs' parts to it, but it happens to be a **VERY EASY** thing to do manually, which we still need to know in order to rig, pose and animate Creature-type NPCs.
+
+It's the simplest thing, a ten seconds or less-long operation! And it goes like this:
 
 1. Import the correct skeleton object.
 2. Select all the character's objects.
@@ -33,7 +35,7 @@ If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its pla
 
 ![](images/blender_binding_001.png)
 
-**DON'T IMPORT IT INTO BLENDER**: we haven't automated that yet. Open it with a text editor such as Notepad, instead: you'll find inside it the path to the file you need to use, relative to the "resources" subfolder within your Slicers GUI output folder.
+**DON'T IMPORT THAT FILE INTO BLENDER**: Open it with a text editor such as Notepad, instead: you'll find inside it the path to the file you need to use, relative to the "resources" subfolder within your Slicers GUI output folder.
 
 ![](images/blender_binding_002.png)
 

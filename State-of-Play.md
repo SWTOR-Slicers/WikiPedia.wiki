@@ -8,6 +8,10 @@ Hoping for a quick-ish resolution, now that at the very least the site is back.
 (We keep a stash of popular NPC exports in the #sharing channel that you can feed to the SWTOR Character Assembler)
 -->
 
+## .gr2 Importer Add-on updated to 3.5.3, supporting 64 bit skeletons now!!!
+
+Please download this version from **[HERE](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/releases/latest)**.
+
 ## TORCommunity.com IS BACK!!!
 
 The **Character Designer** and the **NPC database** are available again. Our thanks to @Hayward / swtor_hamster!
@@ -33,6 +37,6 @@ They are almost but not yet fully compatible with files extracted from SWTOR Gam
 
 * **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR. As processing ("locating") character data folders is this bit buggy at the moment, we recommend using the [SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) or its equivalent in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools) for this, instead. The guides have been updated to reflect that**  
 
-* **The .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations from SWTOR 64 bits is yet to be solved.**  
+* **The .gr2 Importer Addon is almost there: it imports objects and skeletons, and applies materials correctly, but the handling of animations from SWTOR 64 bits is yet to be solved.**  
     
-  **It can import older SWTOR 32 bits versions of those, though**. If you need these last specific features, you could replace the related assets with the ones extracted from a SWTOR previous to the Game Update (whose files you can download from **[here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
+  **It can import older SWTOR 32 bits files, though**. If you need these, you could replace the animation files folder with the one extracted from a SWTOR previous to the Game Update (whose files you can download from **[here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)**. Only the ones with an "anim" in their names are needed). You'll need to use an **[older version of Slicers GUI, 1.11.1](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)**, to do the extraction, though.

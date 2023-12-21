@@ -1,12 +1,14 @@
-### WARNING: our tools are almost but not yet fully compatible with files extracted from the recent SWTOR Game Update 7.2.1:
+### WARNING: our tools are almost but not yet fully compatible with files extracted from SWTOR Game Update 7.2.1 onwards (SWTOR 64 bits):
 * **Slicers GUI is usable: it both extracts and locates game assets in any version of SWTOR. As locating character assets is this bit buggy at the moment, we recommend using the [SWTOR Character Assembler Addon](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) for this process, instead.**
-* **The .gr2 Importer Addon is half-way there: it imports objects and applies materials correctly, but the handling of skeletons and animations is yet to be solved.**
+* **The .gr2 Importer Addon is half-way there: it imports objects, characters, their skeletons, and applies materials correctly, but the handling of animations is yet to be solved.**
 
-**It can import older SWTOR 32 bit versions of those, though. If you need these last specific features, you could replace the related assets with the ones extracted from a SWTOR previous to the Game Update (whose files you can download from [here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
+**It can import older SWTOR 32 bit versions of those, though. If you need them, you could replace the `resources/anim` folder in your 64 bits assets extraction with the one from a SWTOR extraction previous to the Game Update (whose files you can download from [here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing). Only the files with an "anim" in their filenames are needed). You'll need to use an [older version of Slicers GUI, 1.11.1](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)**
 ___
-### WARNING: there is a bug that makes Slicers GUI miss extracting a crucial file: "black.dds". The typical symptom is that Slicers GUI's Locate process doesn't finish instantly, and the results of processing a character folder are incomplete (the [SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) corrects that by putting a copy of the file in the correct place).
+### WARNING: there is a bug that makes Slicers GUI miss extracting a crucial file: "black.dds". The typical symptom is that Slicers GUI's Locate process doesn't finish instantly, and the results of processing a character folder are incomplete. 
+
+  * **The [SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) and the one integrated in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools) correct that by putting a copy of the file in the correct place).**
   
-  **If you aren't using that add-on, get the missing file from **[here](https://github.com/SWTOR-Slicers/WikiPedia/raw/main/files/black.dds)** and put it inside your Output Folder's resources\art\defaultassets subfolder to prevent issues with other tools.**
+  * **If you aren't using those add-ons, get the missing file from **[here](https://github.com/SWTOR-Slicers/WikiPedia/raw/main/files/black.dds)** and put it inside your Output Folder's resources\art\defaultassets subfolder to prevent issues with other tools.**
 ___
 
 ## Slicers GUI's _Installation of Terror._
