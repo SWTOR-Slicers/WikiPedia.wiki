@@ -22,11 +22,9 @@ This tool combines the functionality of the **[Slicers GUI Tool](https://github.
 
 ## Requirements.
 
-* **A SWTOR assets extraction** performed via Slicers GUI (with either the "Dynamic" or "All" presets) or EasyMYP. It can work with assets from both the deprecated 32 bit version of SWTOR or the current 64 bit one (**for the time being, its additional skeletons-handling features only work with 32 bit skeletons**, which can be used alongside the 64 bit assets, anyway).
+* **A SWTOR assets extraction** performed via Slicers GUI (with either the "Dynamic" or "All" presets) or EasyMYP. This Add-on can work with assets from both the deprecated 32 bit version of SWTOR or the current 64 bit one.
 
 * **TORCommunity.com's Character Designer-exported description folders**, or non-Creature-type NPCs ones exported from its NPC database.
-
-  (TORC is down at the moment, sadly 🙁. We keep a stash of such NPC files in our Discord for times like these).  
   
 * **THERE'S NO LONGER THE NEED TO PROCESS THE FOLDERS WITH SLICERS GUI'S LOCATE FEATURE**. It's the whole point of this new tool 🙂.
 
@@ -68,7 +66,7 @@ The Character Assembler:
   
 * **Import Armor Gear Only**: discards the non armored body parts, expediting the creation of multiple sets of armor for a same character (take into account that there is armor that includes skin materials to simulate areas where the skin is exposed: those are considered armored body parts).
   
-* **Import Rigging Skeleton**: imports the character's skeleton, without binding the character's objects to it. **TAKE INTO ACCOUNT THAT THE .GR2 IMPORTER ADD-ON ISN'T COMPATIBLE WITH SWTOR 64 BIT'S SKELETONS YET**. Don't use this option and the next one until that has been solved. It works with SWTOR 32 bit's skeletons, though. Replacing the relevant folder in the "resources" folder with the older one would solve the issue for the time being.
+* **Import Rigging Skeleton**: imports the character's skeleton, without binding the character's objects to it.
   
 * **Bind Objects To Skeleton**: binds the character's objects to the imported skeleton.
 
@@ -78,8 +76,8 @@ Typical result of a character import with the default settings:
 
 ## About multiple importings in a same Blender project.
 
-As the text following the options checkboxes points out, it is advisable to rename the imported character's objects and materials in some fashion, as that will allow for importing more characters or armor gear sets in the same project while avoiding objects and materials' naming conflicts (the .gr2 Importer Add-on which is doing the heavy lifting underneath doesn't cater to those, so, it's something we have to take care for by ourselves).
+As the text following the options checkboxes points out, it is advisable to rename the imported character's objects and materials (and the Collections they are in, too) in some fashion, as that will allow for importing more characters or armor gear sets in the same project while avoiding naming conflicts (the .gr2 Importer Add-on which is doing the heavy lifting underneath doesn't cater to those, so, it's something we have to take care for by ourselves).
 
 If we keep a single import result per Blender project, this renaming isn't strictly necessary for combining already imported characters in a new scene: Blender, when combining assets (via appending, linking, or its Asset catalog equivalents), uses ".00x" suffixes to avoid naming conflicts. Of course, the result of that is rather untidy, so, it's still convenient to rename things.
 
-For that, there is a **Prefixer tool** in the SWTOR Misc. Tools section that allows us to select objects in both the 3D View and the Outliner (including Collections) and prefix their names with, say, the character's name. **It is smart enough to prefix the names of the materials assigned to those objects, too**.
+For that, there is a **Prefixer tool** in the SWTOR Misc. Tools section that allows us to select objects (in both the 3D View and the Outliner) and Collections, and prefix their names with, say, the character's name. **It is smart enough to prefix the names of the materials assigned to those objects, too**.
