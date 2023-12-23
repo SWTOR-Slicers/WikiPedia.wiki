@@ -34,13 +34,11 @@ In Blender's Outliner, with the default options, things should show up fairly ti
 
 ## Limitations
 
-* **At the moment, this Add-on requires to have the "resources" folder always available to it (the version in the ZG SWTOR Tools Add-on doesn't have this limitation)**, which shouldn't be necessary when dealing with a character folder that has been processed sometime in the past already (and, so, has all the necessary assets gathered inside). We'll solve that in some newer release.
-
-  Darth Atroxa's .gr2 Importer Add-on (which this one calls under the hood) doesn't have this limitation, so, one can use it directly if in a pickle. It's at File > Import > SW:TOR (.JSON). That said, it lacks the little extras such as the organization into Collections by in-game names.
+* **This Add-on no longer requires to have the "resources" folder available to it**, and will attempt to work in its absence, but that shifts the responsibility of having all the assets of a character in its folder to us: **if a single one is missing, the importing will fail. It shouldn't typically happen, though**.
 
 * **Be careful when doing multiple character imports in a same Blender project**. SWTOR recycles lots of objects and materials, which means that the chance of importing new elements that have the same names as previous ones is almost assured, messing things up.
 
-  To avoid that, the Add-on comes with an **Items Prefixer**: it lets us add a prefix to any item selected in the 3D View or the Outliner including any Collections (it's important to rename them, too). What's more, **it's smart enough to prefix any selected object's materials without needing to explicitly select them, too, plus any skeleton's internal data-block**. Doing this to the results of a character import lets us make all those names unique enough **to be able to import several characters to the same Blender project** (for example, different sets of armor) without making an utter mess of their materials.
+  To avoid that, the Add-on comes with an **Items Prefixer**: it lets us add a prefix to any item selected in the 3D View or the Outliner **including any Collections (it's important to rename them, too)**. What's more, **it's smart enough to prefix any selected object's materials without needing to explicitly select them, too, plus any skeleton's internal data-block**. Doing this to the results of a character import lets us make all those names unique enough **to be able to import several characters to the same Blender project** (for example, different sets of armor) without making an utter mess of their materials.
 
   (If our renaming needs are more complex than that, then it's Blender's own Batch Renaming tool's turn. Just remember that **it is crucial that the Materials are renamed, too**, not just the objects)
 
@@ -53,10 +51,10 @@ In Blender's Outliner, with the default options, things should show up fairly ti
 The Add-on's importing options are:
 * **Gather Assets Only**: it only locates and copies the asset files to the character folder, without importing them.
 * **Don't Overwrite Assets**: if an asset already exists in the folder, it preserves it instead of overwriting it. Useful if the files in the folder have been modified in some manner, such as retouching a texture, without changing the name (you *should* change the name when doing something like that).
-* **Collect By In-Game Name**: it places each armor part's objects inside a Collection named after the armor's in-game name (say, "Canderous Ordo's Vest"). It does that by finding a `preset.json` file inside the character's folder. If unchecked, it just places all the objects in a common Collection named after the character folder's name.
+* **Collect By In-Game Name**: it places each armor part's objects inside a Collection named after the armor's in-game name (say, "Canderous Ordo's Vest"). It does that by finding a **`preset.json`** file inside the character's folder. If unchecked, it just places all the objects in a common Collection named after the character folder's name.
 * **Import Armor Gear Only**: discards the non armor-body parts of the character, expediting the creation of multiple sets of armor for a same character.
 * **Import Rigging Skeleton**: imports the character's skeleton, without binding the character's objects to it.
-* **Bind Objects To Skeleton**: binds the character's objects to the imported skeleton. Ditto on SWTOR 64 bit's issues.
+* **Bind Objects To Skeleton**: binds the character's objects to the imported skeleton.
 
 ## Conclusion
 

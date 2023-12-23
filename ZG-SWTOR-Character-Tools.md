@@ -44,7 +44,7 @@ The Character Assembler:
   
   * **WrinklesMaps**, meant to be used in heads' SkinB Shaders to animate facial wrinkles. Our version of SWTOR's skin shader for Blender doesn't support them yet, but some experiments are being carried in order to implement their use).
 
-* **Under the hood, the tool calls Darth Atroxa's .gr2 Importer Add-on's Character Import feature** to assemble the character. It should be pointed out that this means this tool has the same limitations regarding Creature-type (single mesh) NPCs, and its current lack of support for SWTOR 64 bit's skeletons and other file types.
+* **Under the hood, the tool calls Darth Atroxa's .gr2 Importer Add-on's Character Import feature** to assemble the character. It should be pointed out that this means this tool has the same limitations regarding Creature-type (single mesh) NPCs.
   
 * It adds a series of "quality of life" options to the process, such as **collecting armor parts by their in-game names**.
   
@@ -52,7 +52,7 @@ The Character Assembler:
 
 ## Limitations.
 
-* **The old limitation of requiring setting a 'resources' folder even if a character's assets were already collected in some previous session has been eliminated**. That said, this means that any missing asset (objects, textures, or material definition files) will produce an error and cancel the importing process. The solution is, of course, to set the 'resources' folder to let it gather the missing assets, or get them and put them manually into the character's relevant subfolders). 
+* **The old limitation of requiring setting a 'resources' folder even if a character's assets were already collected in some previous session has been eliminated**. That said, this means that any missing asset (objects, textures, or material definition files) will produce an error and cancel the importing process. Typically, it shouldn't happen to characters previously imported with this tool. If it does, the solution is, of course, to set the 'resources' folder to let it gather the missing elements, or get them and put them manually into the character's relevant subfolders). 
 
 
 
@@ -62,7 +62,7 @@ The Character Assembler:
   
 * **Don't Overwrite Assets**: if an asset already exists in the folder, it preserves it instead of overwriting it. Useful if the files in the folder have been modified in some manner, such as retouching a texture, without changing the name (you *should* change the name when doing something like that).
   
-* **Collect By In-Game Name**: it places each armor part's objects inside a Collection named after the armor's in-game name (say, "Canderous Ordo's Vest"). It does that by finding a `presets.json` file inside the character's folder. If unchecked, it just places all the objects in a common Collection named after the character folder's name.
+* **Collect By In-Game Name**: it places each armor part's objects inside a Collection named after the armor's in-game name (say, "Canderous Ordo's Vest"). It does that by finding a **`presets.json`** file inside the character's folder. If unchecked, it just places all the objects in a common Collection named after the character folder's name.
   
 * **Import Armor Gear Only**: discards the non armored body parts, expediting the creation of multiple sets of armor for a same character (take into account that there is armor that includes skin materials to simulate areas where the skin is exposed: those are considered armored body parts).
   
@@ -76,8 +76,8 @@ Typical result of a character import with the default settings:
 
 ## About multiple importings in a same Blender project.
 
-As the text following the options checkboxes points out, it is advisable to rename the imported character's objects and materials (and the Collections they are in, too) in some fashion, as that will allow for importing more characters or armor gear sets in the same project while avoiding naming conflicts (the .gr2 Importer Add-on which is doing the heavy lifting underneath doesn't cater to those, so, it's something we have to take care for by ourselves).
+As the text following the options checkboxes points out, it is advisable to rename the imported character's objects and materials (**and the Collections they are in, too**) in some fashion, as that will allow for importing more characters or armor gear sets in the same project while avoiding naming conflicts (the .gr2 Importer Add-on which is doing the heavy lifting underneath doesn't cater to those, so, it's something we have to take care for by ourselves).
 
 If we keep a single import result per Blender project, this renaming isn't strictly necessary for combining already imported characters in a new scene: Blender, when combining assets (via appending, linking, or its Asset catalog equivalents), uses ".00x" suffixes to avoid naming conflicts. Of course, the result of that is rather untidy, so, it's still convenient to rename things.
 
-For that, there is a **Prefixer tool** in the SWTOR Misc. Tools section that allows us to select objects (in both the 3D View and the Outliner) and Collections, and prefix their names with, say, the character's name. **It is smart enough to prefix the names of the materials assigned to those objects, too**.
+For that, there is a **Prefixer tool** in the SWTOR Misc. Tools section that allows us to select objects (in both the 3D View and the Outliner) **and Collections**, and prefix their names with, say, the character's name. **It is smart enough to prefix the names of the materials assigned to those objects, too**.
