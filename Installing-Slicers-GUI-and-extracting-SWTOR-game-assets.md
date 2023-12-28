@@ -6,7 +6,7 @@
 ___
 ### WARNING: there is a bug that makes Slicers GUI miss extracting a crucial file: "black.dds". The typical symptom is that Slicers GUI's Locate process doesn't finish instantly, and the results of processing a character folder are incomplete. 
 
-  * **The [SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) and the one integrated in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools) correct that by putting a copy of the file in the correct place).**
+  * **The [SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) and the one integrated in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools) solve that by putting a copy of the file in the correct place if they detect it's missing).**
   
   * **If you aren't using those add-ons, get the missing file from **[here](https://github.com/SWTOR-Slicers/WikiPedia/raw/main/files/black.dds)** and put it inside your Output Folder's resources\art\defaultassets subfolder to prevent issues with other tools.**
 ___

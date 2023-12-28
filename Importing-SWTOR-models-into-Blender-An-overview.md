@@ -139,7 +139,9 @@ To fill those holes, we have to recourse to reading binary files through our onl
 
 * **Some of those tools depend on those sites' internal databases**, built out of that data: from their **search tools** to look for things by in-game name, to **TORC's Character Designer** and both TORC and Jedipedia's **3D Model Viewers**.
 
-* **Others can directly read the game's files without needing a previous asset extraction, and even extract individual assets** (an object, a texture, a sound…), but still we have to use their online webpages to do their processing. The most important one is **Jedipedia's File Reader**.
+* **Some of them can directly read the game's files without needing to do a lengthy and PC storage space-heavy asset extraction process, and even extract and save individual assets** (a single object, a texture, a sound…), but still we have to use their online webpages to do their processing. The most important one is **Jedipedia's File Reader**.
+
+* **Jedipedia.net's File names tool is fundamental** for the whole endeavor: as the game's archives don't store the assets by names but by identifiers (file hashes), we depend on this tool to generate a names-to-hashes list: the hash file that our Slicer GUI tool uses to extract and name the game assets (typically, each release of Slicers GUI includes an updated hash file, but Jedipedia.net can generate fully up-to-date ones on the fly).
 
 ## A middle ground, in progress.
 
@@ -202,6 +204,11 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
 
 * **[File Reader](https://swtor.jedipedia.net/reader)**:  
   it replaces the functionality on many really old apps such as EasyMYP (to inspect the contents of SWTOR's .tor files), NodeViewer (to explore the data in SWTOR's node tree) or PugTools (to view and export game assets). By feeding it the .tor files (all of them at once, typically), it lets us explore just *everything* and how it is interconnected. What's more, it lets us visualize and export objects, textures, music, area data, etc.).
+
+* **[File Names](https://swtor.jedipedia.net/en/file-names)**:
+  This page keeps track of the latest additions to the list of known game assets and their internal identifiers, which our Slicers GUI tool uses to extract and name them in an usable manner. There are links to download the list (a simple text file: **`hash_file.txt`**) combining the most recently released Game Update of SWTOR with those of the Public Test Servers ("**[Live](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)**"). There's also the one from the game's betas before its original release ("**[Beta](https://swtor.jedipedia.net/ajax/getFileNames.php?env=beta&format=easymyp)**"), and both combined ("**[All](https://swtor.jedipedia.net/ajax/getFileNames.php?env=all&format=easymyp)**").
+  
+  (Slicers GUI has an extraction preset that let us export unnamed assets, too, appearing as long numbers-named files. If we recognize them, we can contribute to the list through this page)
 
 **We rely on both of those tools to manually identify and locate everything that we can't automate**.
 
