@@ -22,7 +22,7 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 (If you want to take advantage of 4.0's features right now, you could try importing and preparing your SWTOR elements in a 3.6 project and then open it on 4.0)
 
-**Blender works on Mac and Linux, too**: I've personally used Blender and my stash of extracted SWTOR assets on my Mac for years. All our SWTOR-related Blender add-ons work on those Operating Systems.
+**Our Blender tools work on Mac and Linux, too**: I've personally used Blender and my stash of extracted SWTOR assets on my Mac for years. All our SWTOR-related Blender add-ons work on those Operating Systems.
 
 ## How much do you need to know to work with Blender.
 If you don't know Blender, it's easy to be overwhelmed by its user interface, but you can get some basic results, as in importing your SWTOR player character or game location, with very little knowledge. You just need to know how to install our Blender add-ons (the equivalent to "extensions" or "plugins" in other apps) and some basic camera movement (rotation, pan, zoom) to enjoy looking at them from any angle and in real time, textured and lighted, no need to wait for lenghtly renders.
