@@ -154,7 +154,7 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
 
   One of its virtues is that it is automatable through the use of the Python programming language. Blender scripts and Add-ons (equivalent to "plug-ins", "extensions" and similar in other apps) are relatively easy to write. We have a few that automate some of the drudgery of dealing with SWTOR assets.
 
-  (Before downloading the app, check **[this post](Blender)** for some considerations on which app versions to use and how to get to speed with it without investing too much time)  
+  (Before downloading the app, check **[this post](Blender)** for some considerations on which app versions to use and how to get up to speed with it without investing too much time)  
 
 * **[SWTOR's .gr2 Importer Add-on for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**:  
   (AKA "Granny2-Plug-In-Blender-2.8x"). This is the importer/exporter of SWTOR's custom variant of the .gr2 ("granny") 3D model file format. It is also able to process game characters' information exported by TORCommunity.com's tools for automatic reconstruction, SWTOR's rigging skeleton objects, animation files, and has an experimental attempt at importing the game's cloth physics.  
