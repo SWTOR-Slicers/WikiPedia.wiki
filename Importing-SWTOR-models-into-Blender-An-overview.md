@@ -68,7 +68,7 @@ Applying the game's animations to those skeletons? Select the skeleton, import t
 
 Caveats:
 
-* The biggest one is that SWTOR 64 bit (Game Update 7.2.1 onwards) broke the importing of skeletons and animations. BUT! The ones from older SWTOR asset extractions are still applicable (we keep a downloadable copy of the game files to be able to extract those and keep them around).
+* The biggest one is that SWTOR 64 bit (Game Update 7.2.1 onwards) broke the importing of animations. BUT! The ones from older SWTOR asset extractions are still applicable (we keep a downloadable copy of the game files to be able to extract those and keep them around).
 
 * Physics-based skeleton bones aren't included in those skeleton files, so, things like lekku, capes, long hair, flaps, etc. have to be rigged manually. Knowing a little about Blender's rigging ways makes it easy-ish, even easy to recycle the results between models. One can go more advanced and apply some physics to them by using Blender's tools and/or some quite nice free add-ons that are around.
 
