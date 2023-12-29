@@ -161,7 +161,7 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
 
   Also, this add-on builds on the fly replicas of the game's basic shaders for objects, creatures, skin, eyes, hair, and armor.
 
-  Out of all those features, only object and character import are compatible with SWTOR 64 bit at the moment, but one can use the 32 bit version of skeletons and animations on them without trouble.
+  Out of all those features, only objects, skeleton objects, and characters importing are compatible with SWTOR 64 bit at the moment, but one can use the 32 bit version of animations on them without trouble.
     
   **This add-on's importing features are used by other add-ons**, which build upon them more advanced features or more user-friendly processes, such as importing locations or applying in-game name conventions to imported characters' armor gear. It's typical to require its presence for other add-ons to work.
 
