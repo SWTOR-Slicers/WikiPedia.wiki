@@ -6,28 +6,16 @@ This is just an overview of the current state of SWTOR "slicing" 😛 as it rega
     - [Rigging and animating: super-easy, too… but there are issues.](#rigging-and-animating-super-easy-too-but-there-are-issues)
     - [Weapons and the like mean manual work.](#weapons-and-the-like-mean-manual-work)
     - [Recreating game locations: automated and easy, if imperfect.](#recreating-game-locations-automated-and-easy-if-imperfect)
-- [Going deeper: accessing the game's information.](#going-deeper-accesing-the-games-information)
+- [Going deeper: accessing the game's information.](#going-deeper-accessing-the-games-information)
   - [Directly accessible, human-readable data.](#directly-accessible-human-readable-data)
   - [Non-human-readable binary data files that require online reader tools.](#non-human-readable-binary-data-files-that-require-online-reader-tools)
   - [A middle ground, in progress.](#a-middle-ground-in-progress)
-[Available Tools. (WIP)](#available-tools)
+- [Available Tools.](#available-tools)
   - [Apps and Blender add-ons.](#apps-and-blender-add-ons)
-    - Slicers GUI.
-    - SWTOR's .gr2 Importer Add-on for Blender.
-    - SWTOR Character Assembler Add-on for Blender.
-    - SWTOR Area Assembler Add-on for Blender.
-    - ZeroGravitas SWTOR Tools Add-on for Blender.
   - [Online tools.](#online-tools)
     - [At **Jedipedia.net**.](#at-jedipedianet)
-      - SWTOR Database.
-      - File Reader.
-      - World Viewer.
     - [At **TORCommunity.com**.](#at-torcommunitycom)
-      - Character Designer.
-      - SWTOR Database.
   - [Deprecated tools.](#deprecated-tools)
-      - EasyMYP.
-      - Noesis.
 
 
 
