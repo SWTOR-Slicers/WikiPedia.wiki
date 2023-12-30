@@ -198,7 +198,7 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
   
   (Slicers GUI has an extraction preset that let us export unnamed assets, too, appearing as long numbers-named files. If we recognize them, we can contribute to the list through this page)
 
-**We rely on both of those tools to manually identify and locate everything that we can't automate**.
+**We rely on those tools to manually identify and locate everything that we can't automate**.
 
 * **[World Viewer](https://swtor.jedipedia.net/viewer)**:  
   it lists all the game areas in the database and, by feeding it the .tor files, reconstructs them in 3D and lets us flyby them! The list **includes the areas' IDs that will let us export area data from the File Reader to feed the Area Assembler Add-on**. 
