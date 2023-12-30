@@ -14,7 +14,8 @@ Please download this version from **[HERE](https://github.com/SWTOR-Slicers/Gran
 
 ## TORCommunity.com IS BACK!!!
 
-The **Character Designer** and the **NPC database** are available again. Our thanks to @Hayward / swtor_hamster!
+The **Character Designer** and the **NPC database** are available again. Our thanks to @Hayward / swtor_hamster!  
+(Warning: it's running quite slowly lately, as in dozens of seconds to react. Be patient)
 
 ## Jedipedia is already covering SWTOR Game Update 7.4.
 
