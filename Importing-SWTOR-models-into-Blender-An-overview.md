@@ -62,7 +62,7 @@ We just use **TORCommunity.com's Character Designer** (which imitates both SWTOR
 
 ### Rigging and animating: super-easy, too… but there are issues.
 
-Applying the game's animating skeletons to game characters is literally a matter of importing the skeleton object, parenting the character's objects to it, and bam! you are done.
+Applying the game's animating skeletons to game characters is literally a matter of importing the skeleton object, parenting the character's objects to it, and bam! you are done. Our tools automate that, too.
 
 Applying the game's animations to those skeletons? Select the skeleton, import the animation. That's it.
 
