@@ -47,7 +47,7 @@ will delete the bulleted non-anchor items -->
 
 # Extracting the game's assets first.
 
-To be able to do anything at all, **we have to extract all the assets we might need from SWTOR** beforehand: **either the whole game** (88 GB), or **all the character-related assets** (39 GB), or **all the environmental ones** (46 GB), etc. (there's some overlapping between those last two). These big extractions could be redone every time there is a new release of the game with new characters and locations.
+To be able to do anything at all, **we have to extract all the assets we might need from SWTOR** beforehand: **either the whole game** (almost 100 GB), or **all the character-related assets** (around 40-50 GB), or **all the environmental ones** (ditto), etc. (there's some overlapping between those last two). These big extractions could be redone every time there is a new release of the game with new characters and locations.
 
 Once with them at hand, we can automate the gathering of assets for a given model, or quickly search and preview them manually through our computers' desktop search.
 

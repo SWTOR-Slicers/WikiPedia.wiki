@@ -76,7 +76,7 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
 * **The Output Folder.**
 
-  It asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, **for assembling Player Characters we'll need around 32 GBs.**, but if we intend to grow beyond that the worst case scenario (extracting _just everything_) means around 72 GBs., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats). Still, we can begin with those 32 GB. and move and expand them around later on.
+  It asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, **for assembling Player Characters we'll need around 40-50 GBs.**, but if we intend to grow beyond that the worst case scenario (extracting _just everything_) means almost 100 GBs., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats). Still, we can begin with those 32 GB. and move and expand them around later on.
 
   **This setting can be changed afterwards**, so that the results of the extraction can be moved around if needed.
 
