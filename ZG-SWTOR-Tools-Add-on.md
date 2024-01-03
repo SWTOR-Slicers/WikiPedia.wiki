@@ -1,6 +1,6 @@
 ### WARNING: this Add-on isn't yet Blender 4.0-compatible.
 ---
-**The [ZeroGravitas (ZG) SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools) provides with a miscellanea of tools to use on Star Wars: The Old Republic's game assets, including Character and game Area importers, and a SWTOR Materials Processor. It grows in features as new ideas come up.**
+**The [ZeroGravitas (ZG) SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools) provides with a miscellanea of tools to use on Star Wars: The Old Republic's game assets, including Character and game Area Assemblers, and a SWTOR Materials Processor. It grows in features as new ideas come up.**
 
 (Quality of code-wise, "this is not a place of honor": It Just (Kinda) Works™ 😓)
 
