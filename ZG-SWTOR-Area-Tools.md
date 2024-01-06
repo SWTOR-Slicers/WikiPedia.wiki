@@ -238,6 +238,8 @@ The results of the Area Assembler tool appear as Collections whose names follow 
 
 This tool groups areas/Collections inside new Collections named after those branch names, and we can choose how many levels of nesting to do. Usually one level suffices to make things more manageable.
 
+(**NOTICE**: it's probable that, instead of offering multiple levels of nesting, a future version of the tool will use the level parameter to select the position of a single separator to group from, as that seems more practical, given the kind of area names we are getting from SWTOR. That, and letting us apply to all or to a selection of Collections)
+
 The tool isn't smart at all about it, though, so, we must give the Collections' names a look to predict the results and see if we would need two levels of grouping instead, or even more of them (some locations have all their areas starting with a "space_" word, which isn't terribly useful).
 
 (A nuisance is the fact that Collections in a project must have distinct names. If out of the grouping operation we end up with Collections with matching names, Blender will add the usual ugly ".00x"-style suffixes)

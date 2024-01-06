@@ -1,4 +1,4 @@
-This panel holds the SWTOR Character Assembler.
+This panel holds the SWTOR Character Assembler and related tools.
 
 
 ---
@@ -9,6 +9,8 @@ This panel holds the SWTOR Character Assembler.
   - [Limitations.](#limitations)
   - [Importing options.](#importing-options)
   - [About multiple importings in a same Blender project.](#about-multiple-importings-in-a-same-blender-project)
+- [Item Names Prefixer.](#item-names-prefixer)
+  - [Requirements.](#requirements-1)
 
 ---
 
@@ -24,9 +26,9 @@ This tool combines the functionality of the **[Slicers GUI Tool](https://github.
 
 * **A SWTOR assets extraction** performed via Slicers GUI (with either the "Dynamic" or "All" presets) or EasyMYP. This Add-on can work with assets from both the deprecated 32 bit version of SWTOR or the current 64 bit one.
 
-* **TORCommunity.com's Character Designer-exported description folders**, or non-Creature-type NPCs ones exported from its NPC database.
+* **TORCommunity.com's Character Designer-exported description folders, or non-Creature-type NPCs ones exported from its NPC database**.
   
-* **THERE'S NO LONGER THE NEED TO PROCESS THE FOLDERS WITH SLICERS GUI'S LOCATE FEATURE**. It's the whole point of this new tool 🙂.
+* **THERE'S NO LONGER THE NEED TO PROCESS THE FOLDERS WITH SLICERS GUI'S LOCATE FEATURE**. It's the point of this new tool 🙂.
 
 
 ## Features.
@@ -60,13 +62,13 @@ The Character Assembler:
 
 * **Gather Assets Only**: it only locates and copies the asset files to the character folder, without importing them.
   
-* **Don't Overwrite Assets**: if an asset already exists in the folder, it preserves it instead of overwriting it. Useful if the files in the folder have been modified in some manner, such as retouching a texture, without changing the name (you *should* change the name when doing something like that).
+* **Don't Overwrite Assets**: if an asset already exists in the folder, it preserves it instead of overwriting it. Useful if the files in the folder have been modified in some manner, such as retouching a texture, without changing the name (you *should* change the name when doing something like that, though, to avoid the risk of an accidental overwrite).
   
-* **Collect By In-Game Name**: it places each armor part's objects inside a Collection named after the armor's in-game name (say, "Canderous Ordo's Vest"). It does that by finding a **`presets.json`** file inside the character's folder. If unchecked, it just places all the objects in a common Collection named after the character folder's name.
+* **Collect By In-Game Name**: it places each armor part's objects inside a Collection named after the armor's in-game name (say, "Canderous Ordo's Vest"). It does that by finding a **`presets.json`** file inside the character's folder. If unchecked, it just places all the objects in a common Collection.
   
-* **Import Armor Gear Only**: discards the non armored body parts, expediting the creation of multiple sets of armor for a same character (take into account that there is armor that includes skin materials to simulate areas where the skin is exposed: those are considered armored body parts).
+* **Import Armor Gear Only**: discards the non armored body parts, expediting the creation of multiple sets of armor for a same character (take into account that there is armor that includes skin materials to simulate areas where the skin is exposed: those are considered armor gear, too).
   
-* **Import Rigging Skeleton**: imports the character's skeleton, without binding the character's objects to it.
+* **Import Rigging Skeleton**: imports the character's skeleton, without binding the character's objects to it unless we tick the next option:
   
 * **Bind Objects To Skeleton**: binds the character's objects to the imported skeleton.
 
@@ -80,4 +82,22 @@ As the text following the options checkboxes points out, it is advisable to rena
 
 If we keep a single import result per Blender project, this renaming isn't strictly necessary for combining already imported characters in a new scene: Blender, when combining assets (via appending, linking, or its Asset catalog equivalents), uses ".00x" suffixes to avoid naming conflicts. Of course, the result of that is rather untidy, so, it's still convenient to rename things.
 
-For that, there is a **Prefixer tool** in the SWTOR Misc. Tools section that allows us to select objects (in both the 3D View and the Outliner) **and Collections**, and prefix their names with, say, the character's name. **It is smart enough to prefix the names of the materials assigned to those objects, too**.
+For that, there is the **Item Names Prefixer tool**:
+
+---
+
+# Item Names Prefixer.
+
+![Alt text](images/zg_swtor_misc_tools_prefixer_010.png)
+
+## Requirements.
+
+* **A selection of items, which can include Collections**, be it in the 3D View or the Outliner.
+  
+It allows for adding a prefix to any item selected in the 3D View or in the Outliner (**where we can select and prefix Collections, too**). What's more, **it's smart enough to prefix any selected object's materials and skeletons' inner data-blocks without needing to explicitly select them**.
+
+The motivation behind those specific features is to apply them to SWTOR character imports done by the Character Assembler tool. That lets us make all their names unique enough to be able to do several imports in a same Blender project (for example, different sets of armor) without making an utter mess of their objects and, especially, of their materials.
+
+**Don't forget: for multiple character imports, Collections must be renamed too, or the results of successive imports will end up disorganized.**
+
+(If our renaming needs are more complex than simple prefixing, then it's Blender's own Batch Renaming tool's turn)

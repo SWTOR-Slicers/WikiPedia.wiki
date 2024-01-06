@@ -30,7 +30,7 @@ The installation of the ZG SWTOR Tools Add-on in Blender is quite simple:
 
         **By default, a .blend file contained inside the Add-on will be used**, but we can select an external file, too, by clicking on the file icon to produce a file browser window, or by typing or pasting its path inside the filepath field.
 
-		If a external file (or no file at all) is selected, a button will appear to let us easily revert to the internal one.
+		If a external file (or no file at all) is selected, a button lets us easily revert to the internal one.
 
     	![Alt text](images/zg_swtor_tools_prefs_020.png)
 		        
@@ -53,10 +53,12 @@ As some of the tools rely on having certain resources at hand (set in either thi
   * The **Legacy version** (only compatible with SWTOR 32 bit), **which this Add-on no longer supports directly**: its usefulness was lately reduced to providing baking-friendly SWTOR shaders (that we've preserved: they are now available in the SWTOR Materials Tools subpanel) which were also easier to modify (the Customizable SWTOR Shaders are just as easy and add yet more features).
 
 * **'resources' Folder**: this refers to the folder containing the game assets extracted from SWTOR via the Slicers GUI app (it typically is inside the folder designated as Output Folder in that app) or the old EasyMYP.
+  
+  **Notice that we can have several 'resources' folders and switch between them at will**. There are reasons why we would want that: Broadsword is doing some "renovating" in the game, replacing objects and materials, such as the giant statues on Korriban, without keeping the original ones. We could want to preserve them and keep them at hand (once imported into a Blender project, Blender will keep track of what came from where, which lets us keep on switching 'resources' folders at will). 
 
 * **Custom Shaders**: it refers to the .blend file holding the Customizable versions of the current modern SWTOR shaders that is included inside the Add-on (but can also be an external file). Normally, this file will be selected by default, satisfying the requirement.
 
-When lacking any of the resources, the panel will say so and produce a button to quickly go to the Add-on's preferences. **Not all tools require those resources: any specific tool that needs any of those resources will color itself red when they aren't present**. Hover the cursor over them to produce helping tooltips showing what their needs are.
+When lacking any of the resources, the panel will say so. We can use the **`Add-on's Preferences`** button to go directly to this Add-on's preferences to correct the situation. **Not all tools require those resources: any specific tool that needs any of those resources will color itself red when they aren't present**. Hover the cursor over them to produce helping **tooltips** showing what their needs are.
 
 ![Alt text](images/zg_swtor_tools_subpanel_status_020.png)
 
