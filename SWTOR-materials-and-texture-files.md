@@ -86,7 +86,7 @@ Conversely, to build a conventional "blue" Normal Map out of that data, one woul
 * R: RotationMap's Alpha channel.
 * G: RotationMap's Green channel (inverted when used in OpenGL-type apps like Blender).
 * B: 1.0 (white) value. **This is actually a hack that produces passable results** and can be easily implemented via 3D apps' material nodes or image editing apps such as Photoshop or GIMP. **The correct formula for Blender would be:  
-  B: sqrt ( 1^2 - RotationMap's Alpha channel ^2 + RotationMap'a Green channel ^2 )**  
+  B: sqrt ( 1 - RotationMap's Alpha channel ^2 + RotationMap'a Green channel ^2 )**  
   (this can vary depending on the target app's 3D engine. We know it's different for, say, GMod)
 
 The reason SWTOR's normal maps are "green" instead of the conventional "blue" is actually out of common Windows DirectX game development practices regarding the DDS image format: as the specific .dds variant used in SWTOR uses lossy compression with different degrees of compression per channel (it takes advantage of our eyes' different sensitivity to red, green and blue color resolution), it's typical to rearrange the normal map's channels to avoid the ones where compression is most damaging. See: http://wiki.polycount.com/wiki/Normal\_Map\_Compression
