@@ -7,6 +7,11 @@ Hoping for a quick-ish resolution, now that at the very least the site is back.
 
 (We keep a stash of popular NPC exports in the #sharing channel that you can feed to the SWTOR Character Assembler)
 -->
+## Blender 3.6.7 LTS (Long Time Support) is the preferred version to work with as of this moment.
+
+Please stay on Blender 3.6.7 LTS or not much earlier. If you are coming back to playing with Blender (and with our tools, too) after being even just a few months away, please check your installation and update app (and our add-ons) accordingly: much has changed in just last year.
+
+If you need to stay on Blender versions older than 3.1 for third party add-on compatibility issues, we suggest installing 3.6.7 alongside, anyway (Blender lets us have multiple versions at once without issues), to test things against it, and maybe use it as an interchange version.
 
 ## .gr2 Importer Add-on updated to 3.5.3, supporting 64 bit skeletons now!!!
 
