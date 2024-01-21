@@ -66,7 +66,7 @@ The Add-on's importing options are:
 * **Don't Overwrite Assets**: if a located asset already exists in the folder, it preserves it instead of overwriting it. Useful if the files in the folder have been modified in some manner, such as retouching a texture, without changing the name (you *should* change the name when doing something like that).
 * **Collect By In-Game Name**: it places each armor part's objects inside a Collection named after the armor's in-game name (say, "Canderous Ordo's Vest"). It does that by finding a `presets.json` file inside the character's folder. If unchecked, it just places all the objects in a common Collection named after the character folder's name.
 * **Import Armor Gear Only**: discards the non armor-body parts of the character, expediting the creation of multiple sets of armor for a same character.
-* **Import Rigging Skeleton**: imports the character's skeleton, without binding the character's objects to it. **As the current .gr2 Importer Add-on isn't compatible yet with SWTOR 64 bits, this option will fail unless the skeletons subfolder in the game assets extraction is replaced with one coming from an older, 32 bits SWTOR extraction**.
+* **Import Rigging Skeleton**: imports the character's skeleton, without binding the character's objects to it.
 * **Bind Objects To Skeleton**: binds the character's objects to the imported skeleton.
 
 ## Installation
