@@ -40,7 +40,7 @@ The SWTOR Character Assembler:
   * **WrinklesMaps**, meant to be used in heads' SkinB Shaders to animate facial wrinkles. Our version of the shader doesn't support them yet, but some experiments are being carried in order to implement their use).
 
 
-* Under the hood, the Add-on calls Darth Atroxa's .gr2 Importer Add-on's Character Import feature to assemble the character. It should be pointed out that this means this Add-on has the same limitations regarding Creature-type (single mesh) NPCs, and some bugs importing body and armor parts with two materials, such as underwear ones (the latter seems to be solved and is waiting for a revision before release).
+* Under the hood, the Add-on calls Darth Atroxa's .gr2 Importer Add-on's Character Import feature to assemble the character. It should be pointed out that this means this Add-on has the same limitations regarding Creature-type (single mesh) NPCs.
 
 * **It reports its progress and errors through Blender's Console**. It is recommended to keep it open to check for any error message, as it lists all the files it detects and copies, showing if any entry is malformed or leads to an inexistent file.
 
