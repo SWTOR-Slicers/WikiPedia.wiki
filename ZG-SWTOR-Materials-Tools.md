@@ -216,7 +216,9 @@ In the **SkinB Shader**:
   
   This Multiplied tattoo layer sits under the FacePaint one, so, one can use both at once.
 
-* **Scar Strength, Color and Normal Strength**, to adjust scars and age maps in intensity (Gamma), color, and appearance of bumpiness through Normal map strength. There is a secondary Normal Strength and associated mask, too: it's meant to isolate a region of the body, easy to determine by observing the diffuse maps and UVs, and apply a different strength (for example, one could want to enhance the muscles of the body but keep the face at its original normal strength.
+* **Scar Strength, Color and Normal Strength**, to adjust scars and age maps in intensity (Gamma), color, and appearance of bumpiness through Normal map strength.
+
+* There is a **secondary Normal Strength and associated mask**, too: it's meant to isolate a region of the body, easy to determine by observing the diffuse maps and UVs, and apply a different strength (for example, one could want to enhance the muscles of the body but keep the face at its original normal strength.
 
 * **Skin Pores Density, Strength, and auxiliary Holdout Mask**: it's a Voronoi noise-based bump effect that simulates skin pores with a certain amount of success. It takes advantage of other already existing texture channels to attenuate its effect in regions of the face where it's obvious it doesn't work too well, like the lips, and it's mostly an illusion of skin pores that holds up if one squints a lot 😅.
 
@@ -297,7 +299,7 @@ This tool has two versions: a fully automated one in the 3D Viewer, and another 
 
   ![](images/zg_swtor_materials_tools_skinsettings_020.jpg)
 
-  Upon clicking the **Create And AZpply To Selection** button, the Add-on will:
+  Upon clicking the **Apply New Skin Settings Group** button, the Add-on will:
   1. Create a Skin Settings Nodegroup labelled following a "USER INPUT Skin Settings" scheme. It is advised not to ever delete the "Skin Settings" part of the name, as that will allow for further automation in the future.
 
   2. If it finds among the selected objects any material containing the word "head", it'll copy all the non-texture map values in the material's SkinB Shader to the Nodegroup. If it doesn't it will copy any other skin material.
