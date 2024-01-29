@@ -37,15 +37,15 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 
 4. [**Rigging the character for posing and animation**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton):
 
-    As our importer add-on preserves the rigging information embedded in SWTOR's models (vertex groups and weight maps), we can directly apply the game's skeletons. **It's extremely easy!**
-
-    **IMPORTANT: at this moment, our importer addons aren't yet compatible with the skeletons and animations files of SWTOR 64 bit (Game Update 7.2.1 and above)**. That said, **the ones from previous versions of the game do work, though**. We keep a stash of SWTOR 32 bit's .tor files in **[this GDrive](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)** from which to extract them.
+    As our importer add-on preserves the rigging information embedded in SWTOR's models (vertex groups and weight maps), **our tools are able to import and apply the relevant armatures ("skeletons") automatically** to rig the characters. That said, **applying them manually is extremely easy**, a couple of clicks away, so, it's something worth learning.**
 
 5. [**Applying SWTOR animations to the character**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton):
 
-    This should interest to those who only intend **to produce static images, too**. Not only it's a very simple process (select the skeleton, import the animation file, and that's it): it's the easiest way to find interesting poses and collect difficult to set ones for our characters, the same way we screencapture interesting frames from the game's cinematics.
+    **This should interest to those who only intend to produce static images, too**. Not only it's a very simple process (select the skeleton, import the animation file, and that's it): **it's the easiest way to find interesting poses** and collect difficult to set ones for our characters, the same way we screencapture interesting frames from the game's cinematics.
 
     Also, there are other ways to get similar results, such as free online rigging and animating services like Mixamo, or those available for Blender itself.
+
+    **IMPORTANT: at this moment, our importer addons aren't yet compatible with the animation files of SWTOR 64 bit (Game Update 7.2.1 and above)**. That said, **the ones from previous versions of the game do work, though**. We keep a stash of SWTOR 32 bit's .tor files in **[this GDrive](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)** from which to extract them.
 
 6. **Other sections follow**: adding bones to clothes and lekku, even physics, auto-hooking weapons to hands, etc.
 
