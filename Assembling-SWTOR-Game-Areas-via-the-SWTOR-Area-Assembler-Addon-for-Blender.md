@@ -23,7 +23,12 @@ In this guide we will show you how to use Jedipedia's tools to find and download
     - [General information about Objects Types and Empties.](#general-information-about-objects-types-and-empties)
     - [Known Limitations.](#known-limitations)
     - [To Do.](#to-do)
-[Enable/Disable All Collections.](#process-named-materials)
+- [Process Named Materials.](#process-named-materials)
+  - [Requirements.](#requirements-1)
+  - [Introduction.](#introduction)
+  - [Limitations.](#limitations)
+  - [Options.](#options)
+- [Outliner Collections' Visibility.](#outliner-collections-visibility)
 
 ---
 
