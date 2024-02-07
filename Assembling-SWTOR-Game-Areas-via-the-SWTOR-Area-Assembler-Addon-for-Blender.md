@@ -69,7 +69,9 @@ And to obtain SWTOR areas' data, we'll have to:
 
 <p align="center"><img src="images/config_area_assembler_addon_030.png"><br></p>
 
-5. Once you've set your path, you can close the Preferences Window. It isn't necessary to close and relaunch Blender. You can make sure that the add-on is correctly installed by checking in its panel's header that everything is "SET".
+5. Once you've set your path, you can close the Preferences Window. It isn't necessary to close and relaunch Blender.
+
+**The Add-on will appear as the "SWTOR Area Tools" tab in Blender's 3D View's Sidebar**. You can make sure that these steps were correctly done by checking in its panel's header that everything is "SET".
 
 
 ## Importing options.

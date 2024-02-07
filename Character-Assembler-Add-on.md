@@ -58,6 +58,16 @@ The SWTOR Character Assembler:
 
   It should be pointed out that this conversion works for any type of SWTOR objects, not just character ones. On the other hand, there are some other SWTOR shaders that we've added rather recently, such as AnimatedUV, that aren't covered yet.
   
+## Installation
+The installation process is the typical for any standard Blender Add-on: in Preferences > Add-Ons, install the Add-on's .zip file, and then enable it by ticking its checkbox. The Add-on will be available in the 3D Viewport's Sidebar as a "SWTOR Character Tools" tab.
+
+In order to work, it requires us to set the path to a SWTOR assets extraction's `resources` folder. We do that in its Preferences panel.
+
+![Alt text](images/swtor_char_assembler_020.png)
+
+**The Add-on will appear as the "SWTOR Character Tools" tab in Blender's 3D View's Sidebar**. If its Preferences aren't set, the Add-on's Status information will tell us that it is missing, and set the concerned tools to red. Generally, the tools' tooltips will explain what they do and what their requisites are.
+
+![Alt text](images/swtor_char_assembler_030.png)
 
 
 ## Importing options
@@ -68,17 +78,6 @@ The Add-on's importing options are:
 * **Import Armor Gear Only**: discards the non armor-body parts of the character, expediting the creation of multiple sets of armor for a same character.
 * **Import Rigging Skeleton**: imports the character's skeleton, without binding the character's objects to it.
 * **Bind Objects To Skeleton**: binds the character's objects to the imported skeleton.
-
-## Installation
-The installation process is the typical for any standard Blender Add-on: in Preferences > Add-Ons, install the Add-on's .zip file, and then enable it by ticking its checkbox. The Add-on will be available in the 3D Viewport's Sidebar as a "SWTOR Character Tools" tab.
-
-In order to work, it requires us to set the path to a SWTOR assets extraction's `resources` folder. We do that in its Preferences panel.
-
-![Alt text](images/swtor_char_assembler_020.png)
-
-If not set, the Add-on's Status information will tell us what is missing, and set the affected tools to red. Generally, the tools' tooltips will explain what they do and what their requisites are.
-
-![Alt text](images/swtor_char_assembler_030.png)
 
 ## Operation
 
@@ -112,9 +111,7 @@ We recommend being careful when thinking about saving the project after doing th
 
 ## Limitations
 
-* **At the moment, this Add-on requires to have the "resources" folder always available to it**, which shouldn't be necessary when dealing with a character folder that has been processed sometime in the past already (and, so, has all the necessary assets gathered inside). We'll solve that in some newer release.
-
-  Darth Atroxa's .gr2 Importer Add-on (which this one calls under the hood) doesn't have this limitation, so, one can use it directly if in a pickle. It's at File > Import > SW:TOR (.JSON). That said, it lacks the little extras such as the organization into Collections by in-game names.
+* **The Add-on no longer requires to have the "resources" folder always available to it** to import a character, but it'll fail if any of a character's required assets isn't present in that character's folder (which typically won't happen if it was processed by this tool in the past).
 
 * **Be careful when doing multiple character imports in a same Blender project**. SWTOR recycles lots of objects and materials, which means that the chance of importing new elements that have the same names as previous ones is almost assured, messing things up.
 
@@ -125,4 +122,4 @@ We recommend being careful when thinking about saving the project after doing th
   **In general, do one Blender project per character, and be careful to give unique names to everything**. When creating scenes combining several characters, just append or link them from those individual projects: if any naming conflict happens at that stage, Blender will do its usual .001, .002., etc.-suffixing dance and everything will be okay.
 
 
-**This Add-on reports its progress and errors through Blender's Console**. If anything goes wrong, we can use Window > Toggle System Console to be able to retry and check for any error message: the Add-on lists all the files it detects and copies, letting us see if any entry in the paths.file is malformed or leads to an inexistent file.
+**This Add-on reports its progress and errors through Blender's Console**. If anything goes wrong, we can use **`Window > Toggle System Console`** to be able to retry and check for any error message: the Add-on lists all the files it detects and copies, letting us see if any entry in the paths.file is malformed or leads to an inexistent file.
