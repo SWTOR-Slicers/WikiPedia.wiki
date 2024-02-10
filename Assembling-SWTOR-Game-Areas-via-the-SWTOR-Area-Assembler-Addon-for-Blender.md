@@ -186,6 +186,9 @@ The first step of importing an area is knowing what area we want to import. For 
 
 2. We adjust any importing options we need (all checkboxes have tooltips) and click on the `Select Area's json Files` button, which will open a file browser.
 
+    ![Alt text](images/zg_swtor_area_tools_assembler_015.png)
+
+
     ![Alt text](images/zg_swtor_area_tools_assembler_020.png)
 
 3. Then we navigate to where ever our `area.json` files have been saved, which will be in the directory we created when unzipping the `area.zip` file in Step 1 of this section. Here we can select as many, or as few of the `.json` files as we like. The importer will process whatever we tell it to. Obviously, the more files we import, and the bigger they are, the longer the process will take. We recommend that, the first time you try the tool, import a single, big `.json` file, to get a sense of how fast it runs on your PC.
