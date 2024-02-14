@@ -61,7 +61,7 @@ Keep the downloaded STEAreaAssemblerVersion.exe file anywhere you want.
 And that's it: we are done 🙂.
 
 
-(Alternatively, you could launch Windows' **cmd.exe** application, drop STEAreaAssemblerVersion.exe inside its window to auto-type its filepath, press **Enter**, and do the same steps. The only advantage is that cmd.exe won't auto-close, so, you will be able to see the tool showing a notice of having finished its task. It's bulletproof enough to not need to, though)
+(Alternatively, you could launch Windows' **cmd.exe** application, drop STEAreaAssemblerVersion.exe inside its window to auto-type its filepath, press **Enter**, and do the same steps. The only advantage is that cmd.exe won't auto-close, so, you will be able to see the tool showing a notice of having finished its task. It's bulletproof enough not to need to, though)
 
 ## Terrains and the Area Assembler tools.
 
