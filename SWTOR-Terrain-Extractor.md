@@ -20,13 +20,7 @@ Go to the tool's Github repository's **[Releases page](https://github.com/Ultima
 |![alt text](images/terrain_extractor_005.png)|
 -|
 
-There are two versions of the tool:
-
-* **STEAreaAssemblerVersion.exe: DOWNLOAD THIS FILE ONLY**.
-  
-* **STEConsole.exe**: **DO NOT USE THIS ONE** unless you are comfortable dealing with changing cmd.exe's working directory and setting command options. It's mostly interesting for converting individual areas. It requires downloading the **areaids.txt** file, too, to know how to give the results game-like names instead of ID numbers.
-
-Keep the downloaded STEAreaAssemblerVersion.exe file anywhere you want.
+Among the files listed, there is **STEAreaAssemblerVersion.exe**. Download it and save it anywhere you want in your PC.
 
 ![alt text](images/terrain_extractor_010.png)
 
@@ -36,7 +30,7 @@ Keep the downloaded STEAreaAssemblerVersion.exe file anywhere you want.
    
     ![alt text](images/terrain_extractor_020.png) ![alt text](images/terrain_extractor_030.png)
 
-    A command line window (from the cmd.exe application) will appear:
+    A command line window (from Windows' cmd.exe application) will appear:
 
     ![alt text](images/terrain_extractor_040.png)
 
@@ -52,16 +46,16 @@ Keep the downloaded STEAreaAssemblerVersion.exe file anywhere you want.
     ![alt text](images/terrain_extractor_060.png)
 
 
-4. Pressing **``y``** ("yes") will launch the conversion. It only takes about one minute in a modern PC with decently fast NVMe storage drives.
+4. Pressing **``y``** ("yes") will launch the conversion.
 
     ![alt text](images/terrain_extractor_070.png)
-
-5. When the tool is finished, it'll auto-close the command line window.
    
-And that's it: we are done 🙂.
+    It only takes about a couple of minutes in a modern PC with decently fast NVMe storage drives.
 
+    ![alt text](images/terrain_extractor_075.png)
 
-(Alternatively, you could launch Windows' **cmd.exe** application, drop STEAreaAssemblerVersion.exe inside its window to auto-type its filepath, press **Enter**, and do the same steps. The only advantage is that cmd.exe won't auto-close, so, you will be able to see the tool showing a notice of having finished its task. It's bulletproof enough not to need to, though)
+    And that's it: we are done 🙂. We can press **``Enter``** to close the command line window.
+
 
 ## Terrains and the Area Assembler tools.
 
