@@ -15,7 +15,7 @@ The **SWTOR Terrain Extractor** is a Windows **command line executable** tool th
 
 ## Installation.
 
-Go to the tool's Github repository's **[Releases page](https://github.com/UltimaKaosXIII/STE2/releases)** and check its first, most recent post (STE2 Beta 2.2 as of this moment). **DISREGARD THE RELEASE'S INSTRUCTIONS** (they aren't relevant to our use case) and go directly to the bottom of the post: there is a **Releases section** listing the downloadable files available (if it isn't showing its contents, click on the "Assets" line).
+Go to the tool's Github repository's **[Releases page](https://github.com/UltimaKaosXIII/STE2/releases)** and check its first, most recent post (STE2 Beta 2.2 as of this moment). **DISREGARD THE RELEASE'S INSTRUCTIONS** (they aren't relevant to our use case) and go directly to the bottom of the post: there is an **Assets** section listing the downloadable files available (if it isn't showing its contents, click on the "Assets" line).
 
 |![alt text](images/terrain_extractor_005.png)|
 -|
