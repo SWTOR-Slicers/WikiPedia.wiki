@@ -2,7 +2,7 @@ The **SWTOR Terrain Extractor** is a Windows **command line executable** tool th
 
 **This guide is about how to use this tool to convert all the terrain maps in the game so that our Area Assemblers can automatically import them. It's something that hardly takes one or two minutes in a modern PC with SSD storage, and we only need to do it every time a Game Update adds new locations to SWTOR**.
 
-**WARNING: the results of the conversion take about 8.3 GB. Check that you have enough storage space in the drive where your assets extraction resides, as they can't be moved elsewhere**.
+**WARNING: the results of the conversion take about 8.3 GB. Check that you have enough storage space in the drive where your assets extraction resides, as they can't be moved elsewhere unless as part of a whole ``resources`` folder**.
 
 ---
 
