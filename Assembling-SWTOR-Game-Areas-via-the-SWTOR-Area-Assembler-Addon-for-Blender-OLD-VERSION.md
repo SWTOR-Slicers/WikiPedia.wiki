@@ -125,7 +125,7 @@ At this moment, things are set so that all the lights in a "room" (a .json file)
 
 ## Adding Terrain.
 
-We have preliminary support for processing heightmap-based terrain objects reference data. The add-on imports terrain objects exported as .obj files and placed in a new folder in the Output Folder at `resources\world\heightmaps` by a command line tool still in development by fellow Slicer UltimaKaosXIII: **[SWTOR Terrain Extractor](https://github.com/UltimaKaosXIII/STE2)**. The tool is able to process all the terrains in the game in one go in a few minutes, the results occupying some 7/8 GB.
+We have preliminary support for processing heightmap-based terrain objects reference data. The Add-on imports terrain objects exported as .obj files and placed in a new folder at `resources\world\heightmaps` by a Windows command line tool still in development by fellow Slicer UltimaKaosXIII: **[SWTOR Terrain Extractor](SWTOR-Terrain-Extractor)**. The tool is able to process all the terrains in the game in one go in a few minutes, the results occupying some 8.3 GB.
 
 There are some caveats, such as gaps between some terrain patches and the lack of UV information to apply textures correctly.
 

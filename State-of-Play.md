@@ -1,34 +1,19 @@
-# State of Play January 2024
+# State of Play February 2024
 
-<!--
-### TORCommunity.com (where the Player Character Designer and NPC export tools are) is half-back from the storage mishap that kept it down these last months. Sadly, its database still doesn't work, which means both the Character Designer and NPC exporter don't, either.
+## New version and guide of the SWTOR Terrain Extractor command line executable.
 
-Hoping for a quick-ish resolution, now that at the very least the site is back.
+For converting SWTOR height maps to terrain objects that our Area Assemblers can read. Check the guide **[here](SWTOR-Terrain-Extractor)**.
 
-(We keep a stash of popular NPC exports in the #sharing channel that you can feed to the SWTOR Character Assembler)
--->
-## Blender 3.6.7 LTS (Long Time Support) is the preferred version to work with as of this moment.
+## Blender 3.6.7 LTS (Long Time Support) is the preferred version to work with for the time being.
 
 Please stay on Blender 3.6.7 LTS or not much earlier. If you are coming back to playing with Blender (and with our tools, too) after being even just a few months away, please check your installation and update app (and our add-ons) accordingly: much has changed in just last year.
 
 If you need to stay on Blender versions older than 3.1 for third party add-on compatibility issues, we suggest installing 3.6.7 alongside, anyway (Blender lets us have multiple versions at once without issues), to test things against it, and maybe use it as an interchange version.
 
-## .gr2 Importer Add-on updated to 3.5.3, supporting 64 bit skeletons now!!!
-
-Please download this version from **[HERE](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/releases/latest)**.
-
-## TORCommunity.com IS BACK!!!
-
-The **Character Designer** and the **NPC database** are available again. Our thanks to @Hayward / swtor_hamster!  
-(Warning: it's running quite slowly lately, as in dozens of seconds to react. Be patient)
-
-## Jedipedia is already covering SWTOR Game Update 7.4.
-
-You can download the **[updated hash file](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)** to extract the assets with Slicers GUI.
 
 ## Our Blender Add-ons need to be updated for Blender 4.0.
 
-**The basic .gr2 Importer Add-on for 4.0 is close to being solved**. The Character Assembler should work immediately afterwards. The rest will need more work.
+**The basic .gr2 Importer Add-on for 4.0 is close to being solved (check the beta version!)**.
 
 **That doesn't mean that you can't install 4.0**: each version of Blender keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. You can prep SWTOR projects on 3.6 and open them on 4.0.
 

@@ -88,7 +88,7 @@ We choose a location from the ones listed in **Jedipedia's World Viewer**, copy-
 
 * The results are around 90%-95% accurate. The issue here is that many objects' position and orientation depend on those of other objects, and we aren't able to cover all types (FX-driven ones, specially). In practice, this means that some minor furniture elements might appear in the wrong place, size, and orientation, or not appear at all.
 
-* Terrain patches are most definitely a work in progress: a Windows executable to process them and save them as .obj files, no UVs yet, seaming issues…
+* Terrain patches are most definitely a work in progress: we have a provisional Windows command line executable to process them and save them as .obj filesthat our Area Assemblers auto-import. No UVs yet, though, and there are severe seaming issues.
 
 * Also, **auto-texturing is imperfect, too, as there are many types of material shaders we haven't recreated yet**. Let's say we are 75%-80% there for mostly big architectural and landscape stuff, 95%-100% for interiors.
 
@@ -170,6 +170,8 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
 
 * **[SWTOR Area Assembler Add-on for Blender](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler)**:  
   Processes SWTOR's locations information exported by jedipedia.net's tools to import, assemble, and texture their objects save for a few exceptions.
+
+  Companion **[SWTOR Terrain Exporter](SWTOR-Terrain-Extractor)** Windows command line tool: converts SWTOR heightmaps to .obj format models, in an usable though quite imperfect manner.
 
 * **[ZeroGravitas (ZG) SWTOR Tools Add-on for Blender](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**:  
   A miscellanea of tools (almost an All-in-One) that can come in handy when playing with imported SWTOR assets. Among those, there are:
