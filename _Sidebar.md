@@ -18,7 +18,7 @@
 ### TOOLS
 **No need to read this section right now: each extracting/assembling guide explains its required tools anyway.**
 
-- Applications and Blender Add-on tools:
+#### Applications and Blender Add-on tools:
   * [Slicers GUI](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets) (Windows app).
   * [Blender 3D](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Blender) (multiplatform app):  
     **Which version. How to learn. Installing our Add-ons.**
@@ -30,7 +30,7 @@
   * [ZeroGravitas SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on).  
   **Includes Character and Area Assemblers plus other diverse tools**.
 
-- Online Tools:
+#### Online Tools:
   * [Jedipedia.net](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia):
     * SWTOR Database.
     * File Reader.
@@ -40,7 +40,7 @@
     * Character Designer.
     * NPC viewer's Exporter.
   
-- Deprecated Tools:
+#### Deprecated Tools:
   * [EasyMYP](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR-assets-with-EasyMYP) (Windows app).
   * Noesis (Windows app).
 
