@@ -12,15 +12,16 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 ## Which Blender version.
 
-**For the time being, [DOWNLOAD THE 3.6 VERSION as your primary one](https://www.blender.org/download/lts/3-6/)**, or no version older than 3.1. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
+**For the time being, [DOWNLOAD THE 3.6.7 VERSION as your primary one](https://www.blender.org/download/lts/3-6/)** (scroll down the linked page to find the 3.6.7 downloads). **DON'T USE 3.6.8 or 3.6.9!!!** They seem to have introduced a bug or an API change that broke something and we are still trying to know why.
+
+
+As for older versions, don't get any older than 3.1 if you can avoid it. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
 
 (Blender's last radical, extremely compatibility-breaking version change happened in 2019, from 7.9 to 8.0. We still keep a 7.9-compatible SWTOR Model importer around, but no texturer)
 
-**[You can ALSO download the current 4.x series version](https://www.blender.org/download/), BUT: that one comes with some backwards compatibility-breaking changes that has broken some of our tools**. Please be patient while we solve that.
+**[You can ALSO download the current 4.x series version](https://www.blender.org/download/), BUT: that one comes with some backwards compatibility-breaking changes that has broken some of our tools even worse**. Please be patient while we solve that.
 
-**You can have several versions of Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other.
-
-(If you want to take advantage of 4.0's features right now, you could try importing and preparing your SWTOR elements in a 3.6 project and then open it on 4.0)
+**You can have several versions of Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other. For example, if you want to take advantage of 4.0's features right now, you could try importing and preparing your SWTOR elements in a 3.6 project and then open it on 4.0)
 
 **Our Blender tools work on Mac and Linux, too**: I've personally used Blender and my stash of extracted SWTOR assets on my Mac for years. All our SWTOR-related Blender add-ons work on those Operating Systems.
 

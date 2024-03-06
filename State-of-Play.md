@@ -4,18 +4,17 @@
 
 For converting SWTOR height maps to terrain objects that our Area Assemblers can read. Check the guide **[here](SWTOR-Terrain-Extractor)**.
 
-## Blender 3.6.7 LTS (Long Time Support) is the preferred version to work with for the time being.
+## Blender 3.6.7 LTS (Long Time Support) is the preferred version to work with for the time being. Our tools fail on Blender 3.6.8, 3.6.9 and 4.0.
+
+* On 3.6.8 and 3.6.9, our SWTOR Shaders' controls disappear and the models show up as untextured black (even if the nodegroups and the textures are intact). We are investigating the issue.
+* For 4.0 we have a beta that doesn't suffer from that, but it doesn't let us add SWTOR Shaders manually (they don't appear in the Shader Editor's Add menu). Remember that even without the beta **you can install 4.0, though**: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. You can prep SWTOR projects on 3.6 and open them on 4.0.
 
 Please stay on Blender 3.6.7 LTS or not much earlier. If you are coming back to playing with Blender (and with our tools, too) after being even just a few months away, please check your installation and update app (and our add-ons) accordingly: much has changed in just last year.
 
 If you need to stay on Blender versions older than 3.1 for third party add-on compatibility issues, we suggest installing 3.6.7 alongside, anyway (Blender lets us have multiple versions at once without issues), to test things against it, and maybe use it as an interchange version.
 
 
-## Our Blender Add-ons need to be updated for Blender 4.0.
 
-**The basic .gr2 Importer Add-on for 4.0 is close to being solved (check the beta version!)**.
-
-**That doesn't mean that you can't install 4.0**: each version of Blender keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. You can prep SWTOR projects on 3.6 and open them on 4.0.
 
 ## Modding tools don't work yet with SWTOR 64 bits.
 
