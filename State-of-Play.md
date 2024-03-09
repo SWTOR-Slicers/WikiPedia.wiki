@@ -4,7 +4,7 @@
 
 For converting SWTOR height maps to terrain objects that our Area Assemblers can read. Check the guide **[here](SWTOR-Terrain-Extractor)**.
 
-## Blender 3.6.7 LTS (Long Time Support) is the preferred version to work with for the time being. Our tools fail on Blender 3.6.8, 3.6.9 and 4.0.
+## Blender 3.6.7 LTS (Long Time Support) is the preferred version to work with for the time being (you can find it in [this list](https://ftp.nluug.nl/pub/graphics/blender//release/Blender3.6/)). Our tools fail on Blender 3.6.8, 3.6.9 and 4.0.
 
 * On 3.6.8 and 3.6.9, our SWTOR Shaders' controls disappear and the models show up as untextured black (even if the nodegroups and the textures are intact). We are investigating the issue.
 * For 4.0 we have a beta that doesn't suffer from that, but it doesn't let us add SWTOR Shaders manually (they don't appear in the Shader Editor's Add menu). Remember that even without the beta **you can install 4.0, though**: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. You can prep SWTOR projects on 3.6 and open them on 4.0.
