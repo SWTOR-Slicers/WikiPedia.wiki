@@ -1,4 +1,4 @@
-Our latest Character Assembler tools can automate the importing of skeletons ("armatures") and the binding of player characters and NPCs' parts to it, but it happens to be a **VERY EASY** thing to do manually, which we still need to know in order to rig, pose and animate Creature-type NPCs.
+Our latest Character Assembler tools can automate the importing of skeletons ("armatures") and the binding of player characters and NPCs' parts to it, but it happens to be a **VERY EASY** thing to do manually (which we still need to know in order to rig, pose and animate Creature-type NPCs).
 
 It's the simplest thing, a ten seconds or less-long operation! And it goes like this:
 
@@ -35,11 +35,11 @@ If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its pla
 
 ![](images/blender_binding_001.png)
 
-**DON'T IMPORT THAT FILE INTO BLENDER**: Open it with a text editor such as Notepad, instead: you'll find inside it the path to the file you need to use, relative to the "resources" subfolder within your Slicers GUI output folder.
+**DON'T IMPORT THAT FILE INTO BLENDER**: that will result in an error message. Open it with a text editor such as Notepad, instead: you'll find inside it the path to the file you need to use, relative to the "resources" subfolder within your Slicers GUI output folder.
 
 ![](images/blender_binding_002.png)
 
-We can follow the path, which would be: `our SWTOR Slicers app's Output Folder` `\resources` `\art\dynamic\spec\bmnnew_skeleton.gr2`(yes, SWTOR is a little inconsistent in its use of pathname directory separators, Windows backslashes vs. Unix slashes. Always use or convert to backslashes while in Windows).
+We can follow the path, which would be: `our SWTOR Slicers app's Output Folder` `\resources\art\dynamic\spec\bmnnew_skeleton.gr2`(yes, SWTOR is a little inconsistent in its use of pathname directory separators, Windows backslashes vs. Unix slashes. Always use or convert to backslashes while in Windows).
 
 Or instead we can do a File Explorer search for `bmnnew_skeleton.gr2` and spare us all the drilling through so many subfolders.
 
@@ -69,9 +69,7 @@ To bind the objects to the skeleton we need to select them all while making sure
 
 ![](images/blender_binding_015.png)
 
-Tip: in Blender, shift-clicking on an already selected object doesn't immediately deselect it: it turns it into the active object, (requiring a second shift-click to actually deselect it). So, it's easier to just marquee-select all the character's parts including the skeleton and, if the skeleton didn't end up as the active object, shift-click it to turn it into such.
-
-(That said, check if marquee-selecting everything sets the skeleton as the "active" item. The latest versions of Blender seem to be smarter and prioritize it automagically) 
+Tip: in Blender, shift-clicking on an already selected object doesn't immediately deselect it: it turns it into the active object, (requiring a second shift-click to actually deselect it). So, it's easier to just marquee-select all the character's parts including the skeleton (or do a plain Select All) and, if the skeleton didn't end up as the active object, shift-click it to turn it into such.
 
 And now we do the binding itself: press `ctrl-p` (`Parent` operation) and select the `Armature Deform` option (select that option directly, without using any of its sub-options). Alternatively, do the same from the `Object > Parent > Armature Deform` menu option.
 
@@ -107,7 +105,5 @@ There are a few lackings, although they aren't showstoppers at all:
 * The game's skeletons don't contain the bones needed for physics-driven parts such as capes, flaps, lekku, some bits of hair and the like: those are defined through physics-related files data we haven't covered with our tools yet. That said, it's not that difficult to add our own bones to the game's skeletons to solve those without breaking anything (in the sense of still being able to apply game animations to the results), and they can be transplanted to other characters to save work. We also have a provisional guide on how to apply physics to those objects without the need for bones: [**Making capes and hair work, manually and through Cloth Simulation**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Making-capes-and-hair-work,-manually-and-through-Cloth-Simulation).
 
 * These are forward kinematics ("FK") skeletons. One can use Blender's Auto IK tool to simulate inverse kinematics ("IK") characteristics or modify the skeleton to have proper ones by following any Blender tutorials on the matter. We have a few pre-made IK skeletons [**here**](https://github.com/SWTOR-Slicers/BlenderUtils) for you to try.
-
-### Coming soon: assigning SWTOR animations to a skeleton, adding new bones to control capes, lekku, et cetera.
 
 ## Next: [Applying SWTOR's animations to a character's skeleton (WIP):](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton)
