@@ -58,6 +58,6 @@ The Add-on's importing options are:
 
 ## Conclusion
 
-At this point, we have our character done. Further steps are marginally more complex: rigging them with the game's skeleton and posing them with its animations is suprisingly super-easy, just a click or two, but there are little nagging issues, such as dealing with objects that are driven by SWTOR's physics engine (capes, skirts, long hair…), some animation types that don't work at the moment, importing weapons which are a fully manual process for the time being…
+At this point, we have our character done. Further steps are marginally more complex: using the rigging skeleton to pose the character manually or by applying game animations is suprisingly super-easy, but there are little nagging issues, such as dealing with objects that are driven by SWTOR's physics engine (capes, skirts, long hair…), some animation types that don't work at the moment, importing weapons which are a fully manual process for the time being…
 
 Check the guides following this one in the sidebar's Table of Contents: you'll find there further information on how to proceed about those.
