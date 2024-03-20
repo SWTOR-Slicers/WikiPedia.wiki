@@ -26,11 +26,11 @@ Processing the character is a matter of a couple of seconds.
 
 Something to take into account: SWTOR objects are all scaled down to a 10% of their real world counterparts. If you happen not to have deleted Blender's default cube, your character might have ended up inside it.
 
-![Alt text](images\blender_autoassembling_25.png)
+![Alt text](images/blender_autoassembling_25.png)
 
 In Blender's Outliner, with the default options, things should show up fairly tidy, with a main Collection named after the character's folder name as saved from TORC's Character Designer, and with each armor piece's objects collected by in-game name, plus a BODY Collection holding any non-armored bodypart.
 
-![Alt text](images\swtor_char_assembler_045.png)
+![Alt text](images/swtor_char_assembler_045.png)
 
 ## Limitations
 
