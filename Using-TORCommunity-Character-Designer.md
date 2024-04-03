@@ -1,4 +1,4 @@
-## TORCommunity.com's Character Designer's armor gear search works again! (thank you, Hayward 🙂!)
+#### Notice: TORCommunity.com's server is extremely slow at times. If it timeouts while trying to access it or work through its pages and tools, try again after a while 🙁.
 
 **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** works as a combination of SWTOR's Character Designer screen and the Outfit Designer panel. The controls you see there should be pretty much self-explanatory out of familiarity with the game.
 

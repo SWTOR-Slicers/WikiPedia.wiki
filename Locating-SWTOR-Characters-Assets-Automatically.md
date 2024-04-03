@@ -40,7 +40,7 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 
 4. [**Rigging the character for posing and animation**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton):
 
-    As our importer add-on preserves the rigging information embedded in SWTOR's models (vertex groups and weight maps), **our tools are able to import and apply the relevant armatures ("skeletons") automatically** to rig the characters. That said, **applying them manually is extremely easy**, a couple of clicks away, so, it's something worth learning.**
+    As our importer add-on preserves the rigging information embedded in SWTOR's models (vertex groups and weight maps), **our tools are able to import and apply the relevant armatures ("skeletons") automatically** to rig the characters. That said, **applying them manually is extremely easy**, a couple of clicks away, so, it's something worth learning.
 
 5. [**Applying SWTOR animations to the character**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Applying-SWTOR-animations-to-a-skeleton):
 
