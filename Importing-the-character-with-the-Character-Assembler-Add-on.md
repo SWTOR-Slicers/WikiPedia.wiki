@@ -1,7 +1,7 @@
 
-Now that we have the unzipped folder containing the information about the character, we'll use the [**SWTOR Character Assembler Add-on**](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) (or, alternatively, the "All-in-One" **[ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**, which includes the Character Assembler, too) to automatically fill it with the requisite assets and import it.
+Now that we have the unzipped folder containing the information about the character, we'll use the [**SWTOR Character Assembler Add-on**](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) (or, alternatively, the "All-in-One-ish" **[ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**, which includes the Character Assembler, too) to automatically fill it with the requisite assets and import it.
 
-(In the past we used to have to do two steps: use the Locate tool in the [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI) app to fill the character folder with the necessary objects and textures files, and then use the [.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)'s .json importer to actually import and assemble the character. This new Character Assembler Add-on does both steps from within Blender in one go)
+(In the past we used to have to do two steps: use the Locate tool in the [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI) app to fill the character folder with the necessary objects and textures files, and then use the **[.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**'s .json importer to actually import and assemble the character. **The Character Assembler Add-on does both steps from within Blender in one go, although it still requires the .gr2 importer add-on to be installed**, as it uses it under the hood)
 
 ![Alt text](images/swtor_char_assembler_015.png)
 

@@ -30,7 +30,7 @@ We click on its central button and the page will load a 3D model of the characte
 
 ![](images/torc_npc_extract_050.jpg)
 
-This button produces a .zip file export. This .zip file contains exactly the same kind of files and folders structure that the **Character Designer** does, and, once decompressed anywhere we want in our SSD or hard disk, it can be fed to the **Slicers GUI** tool.
+This button produces a .zip file export. This .zip file contains exactly the same kind of files and folders structure that the **Character Designer** does, and, once decompressed anywhere we want in our SSD or hard disk, it can be fed to our Character Assembler tools.
 
 ### When in doubt, rely on the looks, not on the sliders.
 Just as in the case of the **PC Character Designer**, what we get from a export is what the 3D Viewer shows us. We've seen entries in which the database shows some generic NPC instead of the one we were looking for (possibly because the latter is mentioned somewhere in the data without being the main element). Rely on your eyes.
