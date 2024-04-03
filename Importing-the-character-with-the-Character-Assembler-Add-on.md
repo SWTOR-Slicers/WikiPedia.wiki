@@ -34,7 +34,7 @@ In Blender's Outliner, with the default options, things should show up fairly ti
 
 ## Limitations
 
-* **This Add-on no longer requires to have the "resources" folder available to it**, and will attempt to work in its absence, but that shifts the responsibility of having all the assets of a character in its folder to us: **if a single one is missing, the importing will fail. It shouldn't typically happen, though**.
+* **This Add-on no longer demands to have the "resources" folder available to it**, and will attempt to work in its absence, but that shifts the responsibility of having all the assets of a character in its folder to us: **if a single one is missing, the importing will fail. It shouldn't typically happen, though**.
 
 * **Be careful when doing multiple character imports in a same Blender project**. SWTOR recycles lots of objects and materials, which means that the chance of importing new elements that have the same names as previous ones is almost assured, messing things up.
 
