@@ -16,7 +16,7 @@ Then it has our web browser produce a save file dialog window so that we can dro
 
 ![](images/torc_char_designer_90.png)
 
-**We need to unzip this .zip file**, typically by double-clicking on it, which will open a window showing its content, a folder, that we can drag and drop somewhere else such as the Desktop. Inside this folder there is an "assets" subfolder with empty sub-subfolders, and several .json files (a human-readable text file format, comparable to .xml) that describe the assets that should go inside those sub-subfolders. We will use the **Slicers GUI** tool to auto-fill them, as explained in the next page of the guide.
+**We need to unzip this .zip file**, typically by double-clicking on it, which will open a window showing its content, a folder, that we can drag and drop somewhere else such as the Desktop. Inside this folder there is an "assets" subfolder with empty sub-subfolders, and several .json files (a human-readable text file format, comparable to .xml) that describe the assets that should go inside those sub-subfolders. Our Character Assembler tools will auto-locate and fill those folders for us, as we will see in the next pages of this guide.
 
 ![](images/torc_char_designer_95.png)
 
