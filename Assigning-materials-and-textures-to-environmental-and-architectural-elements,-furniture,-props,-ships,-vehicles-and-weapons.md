@@ -1,21 +1,21 @@
 In this guide we'll show you how to find the materials and texturemaps of SWTOR models such as mountains, buildings, ships, vehicles, etc, and their interiors, their furniture and other props, and weapons, too (even if the latter are a bit of a special case deserving its own guide). They are all stored in our game assets extraction's `resources\art\static` folder.
 
-Those models are characterized by their use of the simplest SWTOR material type, named Uber. Uber only needs three types of texturemap files and a few settings, whose data can very easily be found among our assets extraction files and read with any text editor.
+Those models are characterized by their use of the simplest SWTOR material types, typically "Uber" or "Creature" ones. They only need three or four types of texturemap files and a few settings, whose data can very easily be found among our assets extraction files and read with any text editor.
 
-Which makes it the easiest to automate, by the way: **[we have a couple of add-ons that are able to do that at the click of a button](#tools-of-the-trade)**. Still, we'll show you how the process works, because that can help you understand SWTOR's ways, solve any unexpected trouble, and even encourage you to try building your own tools.
+Which makes this the easiest thing to automate, by the way: **[we have a couple of add-ons that are able to do that at the click of a button](#tools-of-the-trade)**. Still, we'll show you how the process works, because that can help you understand SWTOR's ways, solve any unexpected trouble, and even encourage you to try building your own tools.
 
 ### Overview:
 
 The short version of it is:
 
-1. When you import a SWTOR .gr2 object into Blender, it comes with one or several empty materials, as in just groups of polygons in the object that are assigned a material name. Blender fills those materials with a default Principled BSDF Shader, useless to us.
+1. When you import a SWTOR .gr2 object into Blender, it comes with one or more empty materials, as in just groups of polygons in the object that are assigned a material name. Blender fills those materials with a default Principled BSDF Shader, useless to us.
 
 2. Those materials' names happen to match the names of the `.mat` files stored in `resources\art\shaders\materials`. `.mat` files are human-readable `.xml`-type files that we can open with any text editor such as Notepad, where we can find:
-    * The type of shader they use: almost always "Uber" for static objects.
+    * The type of shader they use: usually "Uber" for static objects.
     * Some very basic material attributes such as type of transparency if any, double-sidedness, etc.
     * And, most importantly, which texturemaps to use and their filepaths relative to `resources\art\`.
 
-3. Knowing that data, we can delete Blender's default Principled Shader from those materials, add one of our Uber shaders (produced by either the modern or the legacy version of our **SWTOR .gr2 importer add-on**), apply the texturemaps, done!
+3. Knowing that data, we can delete Blender's default Principled Shader from those materials, add the relevant SWTOR shader (produced by our **SWTOR .gr2 importer add-on**), apply the texturemaps, done!
 
     …Or use any of the automated **Uber material processing add-ons** we have, because manually solving all of a player character spaceship's hundredsome materials is mindnumbing stuff (we have some unsung heroes in the Slicers server regarding that).
 
@@ -45,13 +45,14 @@ Let's open this `cop_arch_building_trims_01.mat` file with, say, Notepad. This i
 
 ### What does it all mean:
 
-* **`Derived`** refers to the type of material it is and, so, which Shader to apply. As expected, it is an Uber material and shader. That said, it's not unusual to find in static objects some other materials, such as "EmissiveOnly" for glass-like bits, `AnimatedUV` for animated screens, etc. We'll see about them later on.
+* **`Derived`** refers to the type of material it is and, so, which Shader to apply. As expected, it is an Uber material and shader. That said, it's not unusual to find in static objects some other materials, such as "EmissiveOnly" for holo signage and glass-like bits, `AnimatedUV` for animated screens, etc. We'll see about them later on.
+  
+  (There are many other possible shaders the objects could require: "water", "ice", etc., although those are more typical in exterior environmental stuff. As we don't have Blender equivalents for those yet, we'll have to improvise based on Blender's shader building blocks and what the object's looks in the game suggests)
 
-* **`AlphaMode`** refers to how the Uber shader should deal with the opacity channel it will find in one of the texturemaps.
+* **`AlphaMode`** refers to how the shader should deal with the opacity channel it will find in one of the texturemaps.
   * `None` means that it must disregard that information completely. 
   * `Test` means that it should do a simplistic check for whether the greyscale values in the opacity channel are above or below a threshold (typically of 0.5 grey) and interpret that value as fully transparent or fully opaque.
   * `Blend`, which behaves like the traditional alpha channel in apps such as Photoshop, allowing for semitransparency.
-  * There are other values, such as `EmissiveOnly`, `Full`… As we don't have Blender shaders for those types, we'll have to improvise based on Blender's shader building blocks and what the object's looks in the game suggests.
 
 * **`AlphaTestValue`** is the threshold used when meeting an `AlphaMode` of type `Test`. Yes, we can see that, despite this material being of type 'None', `AlphaTestValue` shows 0.5. That's just because it's the game's overall default value: in this particular case, we can disregard it.
 
@@ -83,17 +84,19 @@ Now comes the truly vital part:
 
   `resources\art\static\area\cop_copero\arch\texture\cop_arch_building_trims_01_s.dds`
 
+* For other shaders there could be more texture maps.
+
 If you want to know more about these types of texturemaps (they don't behave the way a 3D artist expects but the way a game artist would), there's a rough description here: [A look at SWTOR's 3D materials and their texture files](https://github.com/SWTOR-Slicers/WikiPedia/wiki/swtor-materials-and-texture-files).
 
 As for the rest of the data in the `.mat` file, we largely ignore it, either because our SWTOR shaders for Blender don't use it or because it has to do with game asset-type practices that don't make much sense in a fully fledged 3D content creation app such as Blender.
 
 ### Applying the information to the material:
 
-With his data, we can proceed to turn the material into a SWTOR Uber-type one!
+With his data, we can proceed to turn the material into a SWTOR one!
 
 1. Back to Blender, we start by selecting and deleting the Principled BSDF Shader (we keep the Material Output, though).
 
-2. In this example we are working with the latest version of the .gr2 importer add-on, so, we add an Uber Shader by either pressing shift-a or using the `add` menu, and link it to the Material Output node.
+2. Now we add the relevant SWTOR shader (the .gr2 Importer Add-on provides them just by being installed and enabled in Blender), an Uber one in this case, by either pressing shift-a or using the `add` menu, and link it to the Material Output node.
 
   ![](images/uber_mats_050.png)
 
@@ -123,9 +126,9 @@ So far we have two. They mostly replicate the manual work we just went through, 
 
 * [**ZeroGravitas' SWTOR Tools**](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools): this add-on is meant to group several disparate tools that I find useful to have around. One of them is a Named Materials Processor.
 
-  * Its main feature is that it's meant to work within the confines of a resources folder, and so, it takes advantage of knowing its structure and using the .mat file's filepath information to get any needed asset directly, without the need to traverse folders and subfolders. That makes it very quick.
+  * Its main feature is that it's meant to work within the confines of a resources folder, and so, it takes advantage of knowing its structure and using the .mat file's filepath information to get any needed asset directly, without the need to traverse folders and subfolders. That makes it *very* quick. It also covers the six main SWTOR shaders we usually deal with (for both inanimate and animated models).
 
-  * Other than that, it adds some conveniences, such as a provisional Principled Shader-based glass-like material for the bits of static objects that contain non-Uber materials meant to look like glass; or the ability to collect collision objects so that they are easy to find and delete. It also covers other basic materials like the Creature shader-based ones, which are applied at times where some extra metallic-like looks are needed in an object.
+  * Other than that, it adds some conveniences, such as a provisional Principled Shader-based glass-like material for the bits of static objects that contain non-Uber materials meant to look like glass; or the ability to collect collision objects (invisible in the game, but very much visible when imported) so that they are easy to find and delete.
 
 * [**SWTOR Material Linker**](https://github.com/zedorcic08/swtor_mat_reader_addon): authored by Silver Ranger ([**zedorcic08**](https://github.com/zedorcic08)), this add-on offers a few distinct features:
   * It allows for having the .mat files and texturemaps involved outside the resources folder's organization, and inside our own arbitrary one. What this means is that, once we have collected both the `.mat` file and the texturemaps, we can move them somewhere else and get rid of the resources folder if it is filling just too much storage space. This add-on doesn't rely on filepaths: only on the filenames. By giving it a directory as a starting position in its preferences, it will scan its contents (nested subfolders included) until finding what it needs.
@@ -138,19 +141,9 @@ So far we have two. They mostly replicate the manual work we just went through, 
 
 ## Hints & Tips:
 
-### Non-Uber materials in static objects.
+### Not-yet-implemented materials.
 
-Even if the major materials in static objects are typically Uber (or Creature in a few cases, as it adds reflectivity maps), there are a few ones that we have no Shaders built for, yet:
-
-* **`EmissiveOnly`**: several ships' cockpit windows are made out of them, and are mostly transparent with a bit of tinted opacity in their edges and corners, using just a single Diffuse Map texture file. They are easy to simulate with a few shader nodes.
-
-* **`AnimatedUV`**: those are used for animated screens and holos, using [texture atlases](https://en.wikipedia.org/wiki/Texture_atlas). Solving those would surely involve timeline animation or geometry nodes or code, so, I don't think we'll have a generic solution soon unless someone decides to attack the problem.
-
-* **`NoShadeTextFogged`**: I haven't the faintest idea of what it does, past what the name suggests.
-
-* Etc.
-
-The thing is, there are lots of shaders like these (many of them are known from the time of SWTOR's public beta, as back then the shader code was present as readable text). Probably we won't go beyond the basic ones we have already, save for sharing any recipe that works decently and is easy to do, such as an EmissiveOnly glass.
+Even if the major materials in static objects are typically Uber or Creature (the latter adds reflectivity map features), there are lots of shaders yet to adapt to Blender (many of them are known from the time of SWTOR's public beta, as back then the shader code was present as readable text). Those will take time to add (we are a bit swamped with issues in other areas at the moment). Still, a few are kinda easy to fake with a few basic Blender nodes.
 
 ### Double Sided objects.
 
@@ -166,7 +159,7 @@ Well, this is what we'd see by temporarily activating Backface Culling in their 
 
 ![](images/uber_mats_100.jpg)
 
-You can find the `Backface Culling` switch in the `Properties Editor > Material Properties tab > Settings section`.
+You can find the `Backface Culling` switch in the `Properties Editor > Material Properties tab > Settings section`. Also, the **[ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)** has such a switch in its SWTOR Materials subpanel for acting on whole object selections. 
 
 ![](images/uber_mats_110.png)
 
