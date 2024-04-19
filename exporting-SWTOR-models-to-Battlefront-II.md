@@ -106,5 +106,4 @@ This should be ~30% opacity as well
   * https://www.youtube.com/watch?v=evsM7xK77AQ&t=305s  
 0:00 - 1:03 is useful
 * Export new file and import it into frosty editor. 
-*Make sure the file folder has streaming pools set to null. 
-
+*Make sure the file folder has streaming pools set to null.
