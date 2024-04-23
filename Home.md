@@ -121,6 +121,8 @@ We encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN), w
 ### MODDING (to do)
 * Overview.
 * Tools.
+* Other techniques:
+  * [Modding SWTOR textures with Special K](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Modding-SWTOR-textures-with-Special-K) **(CAUTION)**.
 
 ***
 
