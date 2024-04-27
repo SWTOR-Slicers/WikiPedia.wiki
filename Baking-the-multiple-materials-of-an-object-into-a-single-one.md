@@ -5,10 +5,10 @@ Sometimes, the apps we want to export a SWTOR model to requires that the models 
 …Without a little bit of extra fiddling. Here there are a couple of YouTube videotutorials showing how to set up bakes from multiple materials to create single, encompassing ones.
 
 * This one is maybe the simplest, most direct guide:  
-    [Baking to a single Material from many Materials in Blender](https://youtu.be/VS4rqkqmg7Y)
+    [**Baking to a single Material from many Materials in Blender**, by Average Godot Enjoyer](https://youtu.be/VS4rqkqmg7Y)
 
 * This one is more detailed, and points out a few things to avoid overlaps and quality issues):  
-    [Bake Multiple Materials/Objects to One Texture Map (Blender Tutorial)](https://www.youtube.com/watch?v=eE7FedDW2AI)
+    [**Bake Multiple Materials/Objects to One Texture Map**, by  Ryan King Art ](https://www.youtube.com/watch?v=eE7FedDW2AI)
 
 Basically, the technique consists of:
 
