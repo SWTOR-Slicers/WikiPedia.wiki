@@ -1,11 +1,11 @@
-# WARNING: our tools fail on Blender 3.6.8, 3.6.9 and 4.0
+# WARNING: our tools fail on Blender 3.6.8 and higher
 
 Please **stay on Blender 3.6.7 LTS** or (not much) earlier until we review them and solve the issue 😞 (you can find it in **[this list](https://www.blender.org/download/lts/3-6/)**).
 
-* On 3.6.8 and 3.6.9, our SWTOR Shaders' controls disappear and the models show up as untextured black (even if the nodegroups and the textures are intact). We are investigating the issue.
-* For 4.0 we have a beta that doesn't suffer from that, but it doesn't let us add SWTOR Shaders manually (they don't appear in the Shader Editor's Add menu). 
+* Since Blender 3.6.8 there is a bug that makes our SWTOR Shaders' controls disappear and the models show up as untextured black (even if the nodegroups and the textures are intact). They corrected this in 4.0.x, it resurfaced in 4.1.0, and was corrected again in 4.1.1. We hope that a future 3.6.12 version will correct it, too, as they are aware of the issue.
+* We have a **beta of the .gr2 importer add-on** that ought to work on 4.0.x, **BUT NOT ON 4.1.x, as this version introduces late changes to Blender's API that break the object importing process**.
 
-(All that said, you can install 4.0 alongside 3.6.7: Blender keeps the preferences and add-ons of each version completely separate so that they can coexist without interfering with each other 🙂) 
+(All that said, you can install any 4.x version alongside 3.6.7: Blender keeps the preferences and add-ons of each version completely separate so that they can coexist without interfering with each other 🙂) 
 
 # Welcome to the SWTOR Slicers wiki!
 
@@ -39,13 +39,19 @@ We encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN), w
 ### TOOLS
 **No need to read this section right now: each extracting/assembling guide explains its required tools anyway.**
 
+#### Applications and Blender Add-on tools:
   * [Slicers GUI](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets) (Windows app).
   * [Blender 3D](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Blender) (multiplatform app):  
-    **How to install our Blender Add-ons.**
-  * [SWTOR Objects Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/tree/master).
+    **Which version. How to learn. Installing our Add-ons.**
+  * [SWTOR .gr2 Objects Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/tree/master).  
+  **Required by all the other add-ons**.
   * [SWTOR Character Assembler Add-on.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Character-Assembler-Add-on)
   * [SWTOR Area Assembler Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender).
-  * [ZeroGravitas SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on).
+    * [SWTOR Terrain Extractor Command Line Tool](SWTOR-Terrain-Extractor).
+  * [ZeroGravitas SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on).  
+  **Includes the Character and Area Assemblers plus other diverse tools**.
+
+#### Online Tools:
   * [Jedipedia.net](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia):
     * SWTOR Database.
     * File Reader.
@@ -54,8 +60,10 @@ We encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN), w
     * SWTOR Database.
     * Character Designer.
     * NPC viewer's Exporter.
-  * [EasyMYP](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR-assets-with-EasyMYP) (Windows app, **deprecated**).
-  * Noesis (Windows app, **deprecated**).
+  
+#### Deprecated Tools:
+  * [EasyMYP](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR-assets-with-EasyMYP) (Windows app).
+  * Noesis (Windows app).
 
 ***
 
@@ -121,6 +129,7 @@ We encourage you to join our [**Discord Server**](https://discord.gg/XfHFjSN), w
 ***
 
 ### MODDING (to do)
+**Modding isn't working at the moment due to SWTOR's change to a 64bit codebase. It's going to take a while 🙁.**
 * Overview.
 * Tools.
 * Other techniques:
