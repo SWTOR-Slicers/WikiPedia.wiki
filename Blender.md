@@ -12,7 +12,7 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 ## Which Blender version.
 
-**For the time being, [DOWNLOAD THE 3.6.7 VERSION as your primary one](https://www.blender.org/download/lts/3-6/)** (scroll down the linked page to find the 3.6.7 downloads). **DON'T USE 3.6.8 or 3.6.9!!!** They seem to have introduced a bug or an API change that broke something and we are still trying to know why.
+**For the time being, [DOWNLOAD THE 3.6.12 VERSION as your primary one](https://www.blender.org/download/lts/3-6/)** (scroll down the linked page to find the 3.6.7 downloads). **DON'T USE ANY VERSION FROM 3.6.8 TO 3.6.11!!!** They introduced a bug that broke our SWTOR shaders' custom panels.
 
 
 As for older versions, don't get any older than 3.1 if you can avoid it. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
