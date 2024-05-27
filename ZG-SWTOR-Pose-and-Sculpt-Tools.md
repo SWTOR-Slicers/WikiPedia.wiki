@@ -40,3 +40,7 @@ The motivation behind this was to be able to deform characters' objects (say, *s
 Normally, we might fuse the body parts into a single mesh and don't care about the seams anymore, but we might want, for example, to make a reusable modified torso part whose neck base's edge still fits all head objects' necks.
 
 By selecting the relevant vertices in Edit Mode (even maybe saving them as a vertex group for easy recall), we can quickly protect or unprotect them at the press of a button while in Sculpt Mode.
+
+---
+
+[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

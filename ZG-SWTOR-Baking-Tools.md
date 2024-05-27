@@ -29,3 +29,6 @@ It should be pointed out that this conversion works for any type of SWTOR object
 
 * **There's no need to use the deprecated Legacy .gr2 Add-on anymore**. Its shaders are included inside this Add-on as a .blend project file to automatically copy them from. You can pick that file to give them a look and tinker with them, if you want to.
 
+---
+
+[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

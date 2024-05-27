@@ -62,22 +62,6 @@ When lacking any of the resources, the panel will say so. We can use the **`Add-
 
 ![Alt text](images/zg_swtor_tools_subpanel_status_020.png)
 
+---
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

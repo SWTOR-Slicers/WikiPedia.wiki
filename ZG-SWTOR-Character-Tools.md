@@ -101,3 +101,7 @@ The motivation behind those specific features is to apply them to SWTOR characte
 **Don't forget: for multiple character imports, Collections must be renamed too, or the results of successive imports will end up disorganized.**
 
 (If our renaming needs are more complex than simple prefixing, then it's Blender's own Batch Renaming tool's turn)
+
+---
+
+[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

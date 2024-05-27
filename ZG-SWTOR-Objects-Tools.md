@@ -87,3 +87,7 @@ What this tool allows us is to coarsely select the involved vertices (or edges a
 They add to all selected objects Modifiers like Subdivision or Multires (for hiding SWTOR's models' low poly nature), Displace and Solidify (to facilitate gear-over-full body workflows), Smooth Corrective to reduce distortions by bone deformations, and Shrinkwrap for, say, keeping clothes from intersecting body meshes or sinking into them, all with somewhat sensible settings as an easy starting point. It comes in handy when prettifying whole characters via Blender's unique features. 
 
 There is a Modifiers removal button that only affects those specific Modifier types, preserving any other that has been applied manually through Blender's usual means, including the Armature modifiers that result from parenting to a skeleton. Also, there are buttons for moving such Armature modifiers to the top or the bottom of the Modifier Stack, and for ticking their "Preserve Volume" checkboxes, for both usefulness and experimentation.
+
+---
+
+[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

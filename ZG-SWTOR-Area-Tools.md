@@ -255,3 +255,7 @@ Also: as new Collections are created as visible (technically, enabled in the Vie
 ![Alt text](images/zg_swtor_area_tools_disablecols_010.png)
 
 This is something we can do in the Outliner, but in the case of a whole world import in which we accidentally let all the objects become visible, trying to do it (select all Collections in the Outliner and bring up the contextual menu to disable them) could be excruciatingly slow to achieve. This tool's buttons are far faster to use.
+
+---
+
+[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

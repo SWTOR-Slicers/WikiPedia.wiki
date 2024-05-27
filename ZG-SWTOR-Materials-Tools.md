@@ -389,3 +389,7 @@ It sets all images in the blender project whose names use the .dds extension (as
 In previous versions the tool set them to "Raw", but Blender 4.0 has discarded this option, so, we are moving to this alternative. "Non-color" is functionally identical (it doesn't apply any colorspace processing to the texture map data, and treats the alpha as just another data channel). The meaning isn't quite the same (strictly speaking, it means that no image processing must be applied because the texture map data is *not* image data, such as the case of a normal map or a height map, although it could be argued that, in a sense, it is. Semantics 😐).
 
 A typical trick to add contrast to some texture map images, such as complexion maps, was to set them to sRGB because that makes them appear a little bit darker, something that this tool would revert. Such trick shouldn't be necessary when using the new customizable shaders, as they provide with extra Complexion Gamma settings, and we can add color correction nodes very easily anyway.
+
+---
+
+[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
