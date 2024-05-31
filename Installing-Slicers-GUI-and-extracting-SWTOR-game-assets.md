@@ -67,9 +67,9 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.txt` (the file containing the list of known, identified game assets, that we typically update as the game does), etc.
 
-  **WARNING: the installer won't create a folder where to put its stuff, so we better do it ourselves**. If we pointed it to the Desktop we'd find those files spread among whatever was already there. So, we create one ourselves, naming it "Slicers GUI" or similar, putting it wherever we want: for example, on the aforementioned Desktop.
+  **IMPORTANT: the installer won't create a folder where to put its stuff, so we better do it ourselves**. If we pointed it to the Desktop we'd find those files spread among whatever was already there. So, we create one ourselves, naming it "Slicers GUI" or similar, putting it wherever we want: for example, on the aforementioned Desktop.
 
-  **WARNING: we won't be able to change this folder's location without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.**
+  **IMPORTANT: we won't be able to change this folder's location without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling.**
 
 * **The Assets Folder:**
 
@@ -86,16 +86,24 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   **This setting can be changed afterwards** (for example, to point at the assets of a SWTOR's Public Test Server download).
 
+  **VERY IMPORTANT WHEN USING A STEAM INSTALLATION: if you have been a SWTOR player before March 2023 (Game Update 7.2.1)**, that means that you have gone through SWTOR's transition to become a 64 bit application. That transition implied a complete replacement of the game's asset files (the .tor files in the Assets folder).
+
+  The problem we have noticed is that Steam's launcher didn't always delete all the old .tor files during that transition. If that was so, Slicers GUI might extract from one of those remaining old ones, too, scattering zero size files through the results.
+
+  To prevent that, **check the Assets folder for .tor files older than March 2023 and move them elsewhere, and launch SWTOR to check that all is well (if you moved any that was needed, SWTOR will simply redownload that one)** before deleting them. Afterwards, everything should work without issues.
+
+  (The releases of Slicers GUI only work with either a 32 bit or a 64 bit SWTOR installation. Finding zero size files in the results is typically the symptom of a version mismatch)
+
 * **The Output Folder.**
 
   It asks us where the result of our extracting and converting activities (those big assets extractions, sound and 3D file conversions, etc.) will be placed. As explained, **for assembling Player Characters we'll need almost 39 GBs.**, but if we intend to grow beyond that the worst case scenario (extracting _just everything_) means around 88 GBs., and then we might want to have some extra spare space for additional stuff (for example, for batch-conversions of some of those assets to other formats). Still, we can begin with those 32 GB. and move and expand them around later on.
 
   **This setting can be changed afterwards**, so that the results of the extraction can be moved around if needed.
 
-  **WARNING: don't select the same folder used to hold the app's own files (the Resources Folder)**.
+  **IMPORTANT: don't select the same folder used to hold the app's own files (the Resources Folder)**.
   The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
 
-  **WARNING: Also, don't place it in the root of your boot drive** (say, `C:\my_output_folder`).
+  **IMPORTANT: Also, don't place it in the root of your boot drive** (say, `C:\my_output_folder`).
   For some reason, Slicers GUI's game assets extractions fail if the destination folder is in the root of a C: drive. This problem shouldn't affect the root of other partitions or drives but, just in case, create a folder in there first through Windows' File Explorer, as it seems to be some kind of permissions issue. We are investigating it, and as soon as we solve it we'll announce it, because that location would be a very convenient one otherwise.
 
   **External drives are perfectly valid destinations: adequately sized thumbdrives, external drive enclosures, NAS, remote drives…**
@@ -108,7 +116,9 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
 * **The Install Language.**
 
-  This refers to the language we run SWTOR in: English, French, or German. It happens that SWTOR downloads its language-related game assets (user interface, all text, voiceovers) only in the one we chose in the installer, and won't download any other language versions unless we dig in the game launcher's preferences to choose them. That was causing us problems in the past (greying out the Extraction Presets menu). With this option we can match what the game has and save us trouble.
+  **This refers to the language we run SWTOR in: English, French, or German**. It happens that SWTOR downloads its language-related game assets (user interface, all text, voiceovers) only in the one we chose in the installer, and won't download any other language versions unless we dig in the game launcher's preferences to choose them. That was causing us problems in the past (greying out the Extraction Presets menu). With this option we can match what the game has and save us trouble.
+  
+  **It can be changed later, from the app's Settings** (the sprocket button near the top right corner).
 
 After we have selected the locations and options for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop.
 
@@ -158,7 +168,7 @@ Then we click on the **`Extract`** button, and we'll see the Log panel show a pr
 
 Depending on the preset and the speed of our computers (modern processors, traditional hard disks vs. 2.5" SATA SSD vs. PCIe NVMe SSD), the task can be either fairly zippy (less than five minutes) or rather despairingly slow (half an hour or more, maybe). The reason is that the extracted assets consist of hundreds of thousands of tiny files, which is something that often slows things down far more than sheer size, specially in mechanical drives.
 
-**WARNING: Microsoft's Windows Defender might react to the extraction process**. It seems Microsoft has dialed up its paranoia (and rightly so, considering these times, but still…).
+**IMPORTANT: Microsoft's Windows Defender might react to the extraction process**. It seems Microsoft has dialed up its paranoia (and rightly so, considering these times, but still…).
 
 ![](images/slicers_gui_extracting_030.png)
 

@@ -5,7 +5,7 @@
 **If you need these last specific features, you could keep on using the older versions of the tools on assets from a SWTOR previous to the Game Update, which you can download from [here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)).**
 ___
 ## WARNING: there is a bug that makes Slicers GUI miss extracting a crucial file: "black.dds".
-### After doing a game assets extraction, get the file from **[here](https://github.com/SWTOR-Slicers/WikiPedia/raw/main/files/black.dds)** and put it inside your Output Folder's resources\art\defaultassets subfolder. Without it, locating characters assets will get Slicers GUI stuck 🙁.
+### After doing a game assets extraction, get the file from **[here](https://github.com/SWTOR-Slicers/WikiPedia/raw/main/files/black.dds)** and put it inside your Output Folder's resources\art\defaultassets subfolder. Without it, locating characters assets through Slicers GUI will get it stuck 🙁. Our Character Assembler Add-ons and tools will do it for you when you use them, though.
 ___
 
 In an effort to make our lives easier when dealing with _all things-slicing_, all the disparate tools that used to be imprescindible for datamining, extracting, converting and modding SWTOR are being put under a single app umbrella: the **Slicers GUI**.

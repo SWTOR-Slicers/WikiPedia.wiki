@@ -55,9 +55,9 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   The very first thing it's asking us is a location where to place the app's own files: preferences of several types (in human-readable format, by the way), the all-important `hashes_filename.txt` (the file containing the list of known, identified game assets, that we typically update as the game does), etc.
 
-  **WARNING: the installer won't create a folder where to put its stuff, so we better do it ourselves**. If we pointed it to the Desktop we'd find those files spread among whatever was already there. So, we create one ourselves, naming it, for example, "Slicers GUI Resources", plain "Slicers GUI", whatever, putting it wherever we want: for example, on the aforementioned Desktop.
+  **IMPORTANT: the installer won't create a folder where to put its stuff, so we better do it ourselves**. If we pointed it to the Desktop we'd find those files spread among whatever was already there. So, we create one ourselves, naming it, for example, "Slicers GUI Resources", plain "Slicers GUI", whatever, putting it wherever we want: for example, on the aforementioned Desktop.
 
-  **WARNING: we won't be able to change this folder's location without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling**. The app doesn't have an option to change it after installation.
+  **IMPORTANT: we won't be able to change this folder's location without uninstalling (through Windows' Preferences Panel's apps options) and reinstalling**. The app doesn't have an option to change it after installation.
 
 * **The Assets Folder:**
 
@@ -80,10 +80,10 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
   **This setting can be changed afterwards**, so that the results of the extraction can be moved around if needed.
 
-  **WARNING: don't select the same folder used to hold the app's own files (the Resources Folder)**.
+  **IMPORTANT: don't select the same folder used to hold the app's own files (the Resources Folder)**.
   The reason is that, so far, the only way we have to update the app is by uninstalling an old version and installing a new one, and the process deletes that folder. If we put everything in there, an update would mean losing the extracted assets and we would have to extract them again.
 
-  **WARNING: Also, don't select the root of the boot partition** (say, `C:\my_output_folder`).
+  **IMPORTANT: Also, don't select the root of the boot partition** (say, `C:\my_output_folder`).
   For some reason, Slicers GUI's game assets extractions fail if the destination folder is in the boot partition's root. This problem doesn't affect the root of other partitions or drives. We are investigating the issue, and as soon as we solve it we'll announce it, because that location would be a very convenient one otherwise.
 
   **External drives are perfectly valid destinations: adequately sized thumbdrives, external drive enclosures, NAS, remote drives…**
@@ -96,7 +96,9 @@ So, knowing that, let's see what the installer is asking us for (it shows toolti
 
 * **The Install Language.**
 
-  This refers to the language we run SWTOR in: English, French, or German. It happens that SWTOR downloads its language-related game assets (user interface, all text, voiceovers) only in the one we chose in the installer, and won't download any other language versions unless we dig in the game launcher's preferences to choose them. That was causing us problems in the past (greying out the Extraction Presets menu). With this option we can match what the game has and save us trouble.
+  **This refers to the language we run SWTOR in: English, French, or German**. It happens that SWTOR downloads its language-related game assets (user interface, all text, voiceovers) only in the one we chose in the installer, and won't download any other language versions unless we dig in the game launcher's preferences to choose them. That was causing us problems in the past (greying out the Extraction Presets menu). With this option we can match what the game has and save us trouble.
+  
+  **It can be changed later, from the app's Settings** (the sprocket button near the top right corner).
 
 After we have selected the locations and options for everything, the installer will put what it needs in the app folder we selected, and place an app shortcut on the desktop.
 
