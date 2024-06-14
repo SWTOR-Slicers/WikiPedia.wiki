@@ -1,4 +1,4 @@
-## Where ~~are~~ were the game's animations stored?
+## Where are the game's animations stored?
 
 **SWTOR's transition to 64bit last March 2023 involved a radical change in the way the animation information is stored. The files and their positions are the same, but their data lacks bone labelling, which means that our importer needs to be wholly rethought.**
 
