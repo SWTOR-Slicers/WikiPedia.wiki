@@ -174,7 +174,7 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
   Companion **[SWTOR Terrain Exporter](SWTOR-Terrain-Extractor)** Windows command line tool: converts SWTOR heightmaps to .obj format models, in an usable though quite imperfect manner.
 
 * **[ZeroGravitas (ZG) SWTOR Tools Add-on for Blender](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**:  
-  A miscellanea of tools (almost an All-in-One) that can come in handy when playing with imported SWTOR assets. Among those, there are:
+  A miscellanea of tools (**almost** an All-in-One, as **it still requires the .gr2 Importer Add-on for several of its tools to work**) that can come in handy when playing with imported SWTOR assets. Among those, there are:
 
   * Integrated **SWTOR Area Assembler**.
 
