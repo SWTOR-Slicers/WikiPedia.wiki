@@ -1,9 +1,14 @@
-# WIP
+## Where ~~are~~ were the game's animations stored?
 
-This is a quick and dirty provisional guide before we add screencaps and more details.
+**SWTOR's transition to 64bit last March 2023 involved a radical change in the way the animation information is stored. The files and their positions are the same, but their data lacks bone labelling, which means that our importer needs to be wholly rethought.**
 
-## Where are the game's animations stored?
+**So, for the time being, we need to use the old SWTOR 32bit's animation files. You can grab them from [here](https://drive.google.com/drive/folders/1hItkqGGX2ut9FMslTrxQV5GahbHYqT7F) (select all folders, or at least the `humanoid` one).**
 
+**Don't replace the asset extraction's `resources\anim` folder contents with them, as any new asset extraction (for example, after a Game Update with new locations and characters) would overwrite them, and we don't have any tool automating their use at the moment, anyway, so… Place them somewhere outside the `resources` folder (next to it is OK).**
+
+**We are still showing in this guide where those files are supposed to be. The subfoders structure is identical.**
+
+---
 The animations are stored at `SWTOR Slicers app's Output Folder\resources\anim`. Of the various folders there, it's the one named `\humanoid` where we can find our player characters' animations (and humanoid NPCs'), with subfolders for each body type. The animation files use the `.jba` extensión.
 
 ![](images/blender_swtor_animations_05.gif)

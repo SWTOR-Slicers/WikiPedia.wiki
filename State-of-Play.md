@@ -35,7 +35,5 @@ They are almost but not yet fully compatible with files extracted from SWTOR Gam
 
 * **The .gr2 Importer Addon is almost there: it imports objects and skeletons, and applies materials correctly, but the handling of animations from SWTOR 64 bits is yet to be solved (it's a difficult one).**  
     
-  **It can import older SWTOR 32 bit animation files, though**. If you need these, you can extract them from SWTOR's .tor files previous to the Game Update (which you can download from **[here](https://drive.google.com/drive/folders/1ZkBNz1cK_IXBxBd4OIYL1jRImnnfHXKW?usp=sharing)**. You'll need to use an **[older version of Slicers GUI, 1.11.1](https://github.com/Tormak9970/Slicers-GUI/releases/tag/v1.11.1)**, to do the extraction, though.
-  
-  (Only the .tor files with an "anim" in their names are needed, and they can be processed by placing them in some folder, selecting it as Slicers GUI's "Assets Folder", and using the "All" preset on them).
+  **It can import older SWTOR 32 bit animation files, though**. If you need those, you can grab them from **[here](https://drive.google.com/drive/folders/1hItkqGGX2ut9FMslTrxQV5GahbHYqT7F)**, already extracted and ready to be used (they are an old 32 asset extraction's `resources\anim` folder. Place them somewhere outside your current `resources` folder to avoid accidental overwriting when updating an extraction with new Game Update stuff.
 
