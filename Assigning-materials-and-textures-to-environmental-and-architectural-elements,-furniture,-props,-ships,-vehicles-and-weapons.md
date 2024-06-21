@@ -17,7 +17,7 @@ The short version of it is:
 
 3. Knowing that data, we can delete Blender's default Principled Shader from those materials, add the relevant SWTOR shader (produced by our **SWTOR .gr2 importer add-on**), apply the texturemaps, done!
 
-    …Or use any of the automated **Uber material processing add-ons** we have, because manually solving all of a player character spaceship's hundredsome materials is mindnumbing stuff (we have some unsung heroes in the Slicers server regarding that).
+    …Or use any of the automated **Named Materials processing tools** we have, because manually solving all of a player character spaceship's hundredsome materials is mindnumbing stuff (we have some unsung heroes in the Slicers server regarding that).
 
 Let's try an example.
 
