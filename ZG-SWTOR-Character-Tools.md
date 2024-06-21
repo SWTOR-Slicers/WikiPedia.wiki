@@ -36,6 +36,8 @@ This tool combines the functionality of the **[Slicers GUI Tool](https://github.
 The Character Assembler:
 
 * **Fills a Player Character/NPC's description folder** (exported by TORCommunity.com's Character Designer or the NPC database) **with all the game assets required for assembling them in Blender**.
+
+  **WARNING: It doesn't process Creature-type NPCs (single mesh object ones)**. Those have to be imported manually.
   
   **It gathers the character or NPC's skeleton rig, too**, saving it inside a "skeleton" folder next to "models" and "materials".
 
