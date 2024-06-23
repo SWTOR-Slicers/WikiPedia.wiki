@@ -62,7 +62,7 @@ The Character Assembler:
 
 ## Importing options.
 
-* **Gather Assets Only**: it only locates and copies the asset files to the character folder, without importing them.
+* **Gather Assets Only**: it only locates and copies the asset files to the character folder, without importing them and assembling the character.
   
 * **Don't Overwrite Assets**: if an asset already exists in the folder, it preserves it instead of overwriting it. Useful if the files in the folder have been modified in some manner, such as retouching a texture, without changing the name (you *should* change the name when doing something like that, though, to avoid the risk of an accidental overwrite).
   
