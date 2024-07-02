@@ -226,7 +226,7 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
 * **EasyMYP**.  
   **Not compatible with SWTOR 64 bits.**
   
-  Works with SWTOR 32 bit, though, so, it can be used to examine legacy SWTOR .tor files and extract assets from them (such as 32 bit skeleton objects and animation files that the .gr2 Importer Add-on and Blender can use) in a more selective manner that Slicers GUI. Save for the extracting part, Jedipedia's File Reader can work as a replacement.
+  Works with SWTOR 32 bit, though, so, it can be used to examine legacy SWTOR .tor files and extract assets from them (such as 32 bit animation files that the .gr2 Importer Add-on and Blender can use) in a more selective manner that Slicers GUI. Save for the extracting part, Jedipedia's File Reader can work as a replacement.
 
 * **Noesis**.  
   **Not compatible with SWTOR 64 bits.**
