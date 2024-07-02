@@ -127,7 +127,7 @@ To fill those holes, we have to recourse to reading binary files through our onl
 
 * **Some of those tools depend on those sites' internal databases**, built out of that data: from their **search tools** to look for things by in-game name, to **TORC's Character Designer** and both TORC and Jedipedia's **3D Model Viewers**.
 
-* **Some of them can directly read the game's files without needing to do a lengthy and PC storage space-heavy asset extraction process, and even extract and save individual assets** (a single object, a texture, a sound…), but still we have to use their online webpages to do their processing. The most important one is **Jedipedia's File Reader**.
+* **Some of them can directly read the game's files without needing to do a lengthy and PC storage space-heavy asset extraction process, and even extract and save individual assets** (a single object, a texture, a sound…), but still we have to load the webpages in our webbrowsers (if the processing is wholly local in our PCs). The most important one is **Jedipedia's File Reader**.
 
 * **Jedipedia.net's File names tool is fundamental** for the whole endeavor: as the game's archives don't store the assets by names but by identifiers (file hashes), we depend on this tool to generate a names-to-hashes list: the hash file that our Slicer GUI tool uses to extract and name the game assets (typically, each release of Slicers GUI includes an updated hash file, but Jedipedia.net can generate fully up-to-date ones on the fly).
 
