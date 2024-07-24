@@ -2,10 +2,14 @@ A panel for tools that might help porting SWTOR models to other apps by baking S
 
 At the moment we have not much to offer. A first step to make baking even possible at all is reverting to older SWTOR shaders that are friendlier to Blender's baking ways.
 
+![Alt text](images/zg_swtor_tools_subpanel_baking.png)
+
 ---
 
 - [Convert to Legacy Materials.](#convert-to-legacy-materials)
   - [Requirements.](#requirements)
+- [Correct Twi'lek Head's UVs.](#correct-twilek-heads-uvs)
+- [Export Baked Textures.](#export-baked-textures)
 
 ---
 
@@ -28,6 +32,24 @@ It should be pointed out that this conversion works for any type of SWTOR object
 * Objects with Modern .gr2 Add-on-based SWTOR materials.
 
 * **There's no need to use the deprecated Legacy .gr2 Add-on anymore**. Its shaders are included inside this Add-on as a .blend project file to automatically copy them from. You can pick that file to give them a look and tinker with them, if you want to.
+
+---
+
+# Correct Twi'lek Head's UVs.
+
+![Alt text](images/zg_swtor_baking_tools_correct_twilek_eyes_uv_010.png)
+
+For some reason, **Twi'lek eyes have their UVs outside the UV space's 0,0 to 1,1 coordinates region**, lying between the 0,2 to 1,3 ones instead. This has no noticeable effect during normal use, but **it seems to break the baking of the eye material when prepping the model for exporting to other apps and engines**. This option moves the coordinates back to the 0,0 to 1,1 region.
+
+  ![Alt text](images/zg_swtor_char_tools_charassembler_040.png)
+  
+---
+
+# Export Baked Textures.
+
+![Alt text](images/zg_swtor_baking_tools_export_baked_textures_010.png)
+
+Strictly speaking, it's a simple saver of image files. It can save all images sharing a piece of text in their names to a destination folder. If no common name text is selected, it'll save all images in the Blender project.
 
 ---
 

@@ -2,6 +2,8 @@ This Add-on is installed as any other Blender one. It needs us to set a Preferen
 
 - [Add-on installation and Preferences settings.](#add-on-installation-and-preferences-settings)
 - [Status Information Panel.](#status-information-panel)
+  - [Requisite elements section.](#requisite-elements-section)
+  - [.gr2 Importer Add-on section.](#gr2-importer-add-on-section)
   
 ---
 
@@ -33,7 +35,9 @@ The installation of the ZG SWTOR Tools Add-on in Blender is quite simple:
 		If a external file (or no file at all) is selected, a button lets us easily revert to the internal one.
 
     	![Alt text](images/zg_swtor_tools_prefs_020.png)
-		        
+	
+    * **Use SWTOR objects' mesh scale data: this has to do with the new features of our companion .gr2 importer Add-on**, which is the one doing the actual importing of objects and characters under this Add-on's tools' hood. It's ticked by default and can be left mostly ignored. Its implications are explained further on in this page, and prologue the page about the Object Tools.
+  
 The Add-on's tools will appear in the 3D Viewport's Sidebar ('n' key), in the "ZG SWTOR" tab (plus as a few specific tools in the Shader Editor's Sidebar, too).
 
 ![Alt text](images/zg_swtor_tools_collapsed.png)
@@ -44,23 +48,41 @@ The Add-on's tools will appear in the 3D Viewport's Sidebar ('n' key), in the "Z
 
 ![Alt text](images/zg_swtor_tools_subpanel_status_010.png)
 
-As some of the tools rely on having certain resources at hand (set in either this Add-on's Preferences or in Blender itself), this panel shows if they effectively are set so:
+## Requisite elements section.
 
-* **.gr2 Addon**: meaning Darth Atroxa's **[.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**, which exists in two versions:
-  
-  * The **current Modern version**, which is compatible with both 32 and 64 bit versions of SWTOR and its assets, and whose SWTOR shaders provide with a novice-friendly interface for assigning textures and values.
-  
-  * The **Legacy version** (only compatible with SWTOR 32 bit), **which this Add-on no longer supports directly**: its usefulness was lately reduced to providing baking-friendly SWTOR shaders (that we've preserved: they are now available in the SWTOR Materials Tools subpanel) which were also easier to modify (the Customizable SWTOR Shaders are just as easy and add yet more features).
+As some of the tools rely on having certain elements at hand (set in either this Add-on's Preferences or in Blender itself), this panel shows if they effectively are set so:
 
-* **'resources' Folder**: this refers to the folder containing the game assets extracted from SWTOR via the Slicers GUI app (it typically is inside the folder designated as Output Folder in that app) or the old EasyMYP.
+* **.gr2 Addon**: meaning Darth Atroxa's **[.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**. Only a few tools need it to be enabled: the Area Assembler and the Character Assembler, and the Process named Materials and Convert to Custom Shaders. They'll appear disabled and with red color text to warn us about it. 
+
+* **'resources' Folder**: this refers to the folder containing the game assets extracted from SWTOR via the Slicers GUI app (it's typically inside the folder designated as Output Folder in that app) or the old EasyMYP.
   
   **Notice that we can have several 'resources' folders and switch between them at will**. There are reasons why we would want that: Broadsword is doing some "renovating" in the game, replacing objects and materials, such as the giant statues on Korriban, without keeping the original ones. We could want to preserve them and keep them at hand (once imported into a Blender project, Blender will keep track of what came from where, which lets us keep on switching 'resources' folders at will). 
 
 * **Custom Shaders**: it refers to the .blend file holding the Customizable versions of the current modern SWTOR shaders that is included inside the Add-on (but can also be an external file). Normally, this file will be selected by default, satisfying the requirement.
 
-When lacking any of the resources, the panel will say so. We can use the **`Add-on's Preferences`** button to go directly to this Add-on's preferences to correct the situation. **Not all tools require those resources: any specific tool that needs any of those resources will color itself red when they aren't present**. Hover the cursor over them to produce helping **tooltips** showing what their needs are.
+When lacking any of these elements, the panel will say so. We can use the **`Add-on's Preferences`** button to go directly to this Add-on's Preferences to correct the situation. **Not all tools require those elements: any specific tool that does will color itself red when they aren't present**. Hover the cursor over them to produce helping **tooltips** showing what their needs are.
 
 ![Alt text](images/zg_swtor_tools_subpanel_status_020.png)
+
+
+## .gr2 Importer Add-on section.
+**Given the new .gr2 Importer Add-on's features, we've added a new section to the Status panel giving direct access to some of its Preferences' settings, plus a button that opens its full Preferences panel** (the section appears only when this new version of the Add-on is enabled). The exposed settings are:
+
+* **Scale By**: scales all object/armature imports by a factor at the mesh level, which spares us dealing with scale inheritance issues.
+  
+* **Scale factor**: the scaling factor.
+
+* **'Apply' Axis Conversion**: does a z-is-up x=90º rotation at the mesh level instead of at the object level, which spares us dealing with rotation inheritance issues.
+
+The .gr2 Add-on's values that match those of previous versions of the importer:
+
+
+  * Scale Factor = 1.0 (no matter if Scale By is on or off).
+  * Apply Axis Conversion = unticked ("False") 
+
+These settings affect any tool that imports objects into the scene, such as the Area Assembler or the Character Assembler, and any tool that has to deal with the scale of objects (all the Object Tools). Their sections in this guide explain how they interact with them. There's also a thorough explanation in that **[Add-on's guide](gr2_Importer_Add-on.md)** in this wiki.
+
+* **Use SWTOR Object's Scale Data**: this option, ticked by default, makes the Objects Tool use scale and axis conversion information that was recorded in any imported SWTOR objects by the new importer Add-on, so as to avoid any mismatch between its current settings and the ones the objects were annotated with. Unticking it lets us have the current settings override them.
 
 ---
 

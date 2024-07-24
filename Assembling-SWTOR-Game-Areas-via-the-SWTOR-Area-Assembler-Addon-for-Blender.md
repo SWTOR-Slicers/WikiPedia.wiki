@@ -86,7 +86,7 @@ These are the tool's basic importing options. The default settings are quite alr
 
 * **Apply x10 Scene Scale (default=off)**: automatically scale the entire scene after import by 10x to better match Blender Units.
 
-    SWTOR uses decameters as coordinate units, so, objects are internally sized as their real world size divided by 10. As many advanced operations in Blender (physics simulations, automatic weighting, etc.) depend on objects having real world sizes, this option will resize the imported areas x10 for us if we need it.
+    SWTOR uses decimeters as coordinate units, so, objects are internally sized as their real world size divided by 10. As many advanced operations in Blender (physics simulations, automatic weighting, etc.) depend on objects having real world sizes, this option will resize the imported areas x10 for us if we need it.
 
     Such scalings can be done with the Objects Tools subpanel's Quickscaler tool aftewards, anyway.
 

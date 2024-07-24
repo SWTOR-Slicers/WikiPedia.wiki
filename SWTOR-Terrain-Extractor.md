@@ -22,7 +22,7 @@ Among the files there is a **STEAreaAssemblerVersion.exe**:
 |![alt text](images/terrain_extractor_005.png)|
 -|
 
-We download it and save it anywhere we want in our PCs.
+We download it and save it anywhere we want in our PCs, **BUT!!! Lately, Windows Defender is being *very aggressive* and might quarantine the file the moment it is downloaded**. We might have to tell Defender to mark a folder as excluded from its scanner. As this is a plain executable file and not an installer, that folder would typically be the same where we will execute it from.
 
 ![alt text](images/terrain_extractor_010.png)
 
@@ -65,7 +65,5 @@ The converted heightmaps are stored in a new folder placed at **``resources\worl
 
 ## Limitations.
 At the moment, the converted heightmaps have the following issues:
-* **No UV coordinates** for correctly mapping textures.
-* **They aren't seamlessly contiguous**: one can often see fissures where the terrain objects meet with each other. Luckily, oftentimes they are fairly unnoticeable, but they can get to be very blatant.
-  
-    ![alt text](images/terrain_extractor_080.jpg) ![alt text](images/terrain_extractor_090.jpg)
+* **No UV coordinates** for correctly mapping textures and other details regarding how to apply materials.
+* **The gaps between terrain patches issue that used to plague it has been solved in a recent update** (save for gaps that exist in the game itself).

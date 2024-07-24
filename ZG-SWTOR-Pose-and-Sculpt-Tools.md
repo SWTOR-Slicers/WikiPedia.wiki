@@ -6,8 +6,10 @@ This panel holds minor tools having to do with posing or sculpting. Some of them
 
 - [Armatures In Scene's Pose/Rest Position.](#armatures-in-scenes-poserest-position)
   - [Requirements.](#requirements)
-- [Mask Selected Vertices From Sculpting.](#mask-selected-vertices-from-sculpting)
+- [Clear Bones' Translations.](#clear-bones-translations)
   - [Requirements.](#requirements-1)
+- [Mask Selected Vertices From Sculpting.](#mask-selected-vertices-from-sculpting)
+  - [Requirements.](#requirements-2)
 
 
 ---
@@ -16,9 +18,27 @@ This panel holds minor tools having to do with posing or sculpting. Some of them
 ![Alt text](images/zg_swtor_posesculpt_tools_armatures_010.png)
 
 ## Requirements.
-* the presence of armatures in the scene.
+* **The presence of armatures in the scene.**
 
 It shows the Pose Position and Rest Position buttons of **all** the armatures (skeletons) in the scene **without the need to select them one by one** to make their individual pose/rest settings show up in the Properties panel.
+
+---
+
+# Clear Bones' Translations.
+
+![Alt text](images/zg_swtor_posesculpt_tools_clear_bones_trans_010.png)
+
+## Requirements.
+* **A SWTOR armature ("Skeletons").**
+
+**Clears all translation data from all bones in an armature and, if animated, all the keyframes' translations**, leaving the rotation and scaling data intact. **it's meant to correct imperfections in imported animations that distort characters' bodies** (they might need manual adjustments afterwards, to compensate for what the translations added to the poses).
+
+It doesn't affect the `GrannyRootBone`, `Master`, `Bip01`, `Root` and `RootSpine` bones that contribute to major movements across the stage.
+
+In the following image we can see the results of loading a problematic animation to a Body Type 2 female: the bones have moved so much that the body and limbs are severely elongated. By deleting the translation data, we recover the original proportions of the character, if the pose has been left somewhat altered and will need readjusting:
+
+![Alt text](images/zg_swtor_posesculpt_tools_clear_bones_trans_020.png)
+
 
 ---
 
@@ -27,7 +47,7 @@ It shows the Pose Position and Rest Position buttons of **all** the armatures (s
 ![Alt text](images/zg_swtor_posesculpt_tools_vertmasker_010.png)
 
 ## Requirements.
-* An active selection of vertices set while in Edit Mode. **The button is meant to be clicked while in Sculpt Mode, though**.
+* **An active selection of vertices set while in Edit Mode. The button is meant to be clicked while in Sculpt Mode, though**.
 
 This is a tool that maybe doesn't need to exist, as Blender might offer a better way to do it already. Still… The way it works is based on the fact that **if you do a selection of vertices while in Edit Mode, that selection persists after switching to Sculpt Mode (and others)**.
 

@@ -1,6 +1,6 @@
 # Table of Contents
 * [Home.](https://github.com/SWTOR-Slicers/WikiPedia/wiki)
-* **[State of Play May 2024](https://github.com/SWTOR-Slicers/WikiPedia/wiki/state-of-play)**
+* **[State of Play July 2024](https://github.com/SWTOR-Slicers/WikiPedia/wiki/state-of-play)**
 * Getting Help:
   * [Link to the SWTOR Slicers Discord Server.](https://discord.gg/XfHFjSN)
   * [TORCommunity and its online tools.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)
@@ -28,7 +28,14 @@
   * [SWTOR Area Assembler Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender).
     * [SWTOR Terrain Extractor Command Line Tool](SWTOR-Terrain-Extractor).
   * [ZeroGravitas SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on).  
-  **Includes the Character and Area Assemblers plus other diverse tools**.
+    **Includes the Character and Area Assemblers plus other diverse tools**.
+    * [Installation and Status Panel](ZG-SWTOR-Tools-Installation-and-Status-Panel)
+    *  [Area Assembler Tools](ZG-SWTOR-Area-Tools)
+    *  [Character Assembler Tools](ZG-SWTOR-Character-Tools)
+    *  [Materials Tools](ZG-SWTOR-Materials-Tools)
+    *  [Objects Tools](ZG-SWTOR-Objects-Tools)
+    *  [Pose And Sculpt Tools](ZG-SWTOR-Pose-and-Sculpt-Tools)
+    *  [Baking Tools](ZG-SWTOR-Baking-Tools)
 
 #### Online Tools:
   * [Jedipedia.net](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia):
