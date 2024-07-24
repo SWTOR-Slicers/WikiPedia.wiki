@@ -2,8 +2,6 @@
 
 Blender 4.1 introduced some important changes in its API we are still dealing with. In the meantime, projects started in 3.6 or 4.0 can be opened in 4.1 and 4.2 (which brings changes of its own).
 
-Remember that **you can have as many versions of Blender as you want at once** without any clashing: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate 🙂.
-
 # Welcome to the SWTOR Slicers wiki!
 
 We are a group of swtor fans who enjoy messing with the game and pulling out models, textures, etc. This GitHub repository contains tools and guides to help you do so yourself, as well as some other things.
