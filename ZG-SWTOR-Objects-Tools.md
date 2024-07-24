@@ -48,7 +48,7 @@ The new version of the .gr2 Importer Add-on, objects-wise, comes with these new 
 
   But the moment we want to do advanced or complicated things (constraining extra armatures to SWTOR ones' bones, mixing assets from outside the game world…), **we *might* want to do some "Apply Transformations" (with special settings available in Blender's Undo Box) to get all those issues permanently sorted out (at the object's mesh level instead of at merely the object level) so that the models work as if they had been created in Blender**.
 
-  **It's something that we might never need**, or we might be needing all the time, hence the .gr2 Importer Add-on's new settings. you can find an explanation of them in **[its Github repository](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x**)'s README** and **[in its page in this Wiki](gr2_Importer_Add-on.md)**.
+  **It's something that we might never need**, or we might be needing all the time, hence the .gr2 Importer Add-on's new settings. you can find an explanation of them in **[its Github repository](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)'s README** and **[in its page in this Wiki](https://github.com/SWTOR-Slicers/WikiPedia/wiki/gr2-Importer-Add-on)**.
   
 * **It stores a record of such mesh level transformations as objects' Custom Properties**: so that tools like this Add-on's and others can be aware of them. So far, they are:
   * **gr2_axis_conversion**: The default is False ("no").
