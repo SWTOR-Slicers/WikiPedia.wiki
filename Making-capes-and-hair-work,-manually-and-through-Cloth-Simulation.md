@@ -2,7 +2,7 @@
 
 
 - [The problem of missing Physics bones](#the-problem-of-missing-physics-bones)
-- [Some solutions](#some-solutions)
+[Some solutions](#available-solutions)
   - [Weight-painting capes and hair](#weight-painting-capes-and-hair)
     - [Hair](#hair)
     - [Capes (Manual Posing)](#capes-manual-posing)
