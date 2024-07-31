@@ -147,7 +147,7 @@ One way or another, specially in the latter approaches, it would be nice to be a
 
 That's what this tool does: **for each object in the project or in a selection, it reads all the polygons in those VGs and assigns them, too, to a new VG named "physics"**. Knowing which of an object's VGs are physics-related is a bit tricky, so, we have the following options:
 
-* **Best-Guess Their Names**: BioWare has been following the convention of numbering physics Vertex Group names with a hyphen and two-digit numbers ("_02", "_12"), while the rest are either no digit, single digit, or two-digit but lacking the hyphen.
+* **Best-Guess Their Names**: BioWare has been following the convention of numbering physics Vertex Group names with an underline and two-digit numbers ("_02", "_12"), while the rest are either no digit, single digit, or two-digit but lacking the underline.
 * **Match**: use as a matching criteria some common text in their names (one can check the VGs' names in the Object Data Properties editor and quickly notice whole bunches of VGs with a common root name, such as, say, Twi'lek's "newtonparticle_lekku_06").
 
   ![alt text](images/zg_swtor_char_tools_merge_phys_vgs_020.png)
