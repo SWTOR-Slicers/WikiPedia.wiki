@@ -92,7 +92,7 @@ This bone is located below the Pelvis bone, and will have one bone connected to 
 
 Blender's Cloth Simulation feature is a complex beast. Pay attention to details such as object's scale and realism-enhancing cheats.
 
-(There are other approaches such as adding bones with colliders and physics sims, although they are very tedious to setup. In general, simulations-wise, it's good to search for Add-ons that might automate part of the work: there are many free ones around (we list a few in the next section)
+(There are other approaches such as adding bones with colliders and physics sims, although they are very tedious to setup. In general, simulations-wise, it's good to search for Add-ons that might automate part of the work: there are many free ones around, and we list a few in the next section)
 
 #### Capes
 
