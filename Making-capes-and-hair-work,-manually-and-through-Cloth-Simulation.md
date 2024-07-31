@@ -3,12 +3,13 @@
 
 - [The problem of missing Physics bones](#the-problem-of-missing-physics-bones)
 - [Available solutions](#available-solutions)
-  - [Weight-painting capes and hair](#weight-painting-capes-and-hair)
+  - [Use bones present the skeleton instead](#use-bones-present-the-skeleton-instead)
     - [Hair](#hair)
     - [Capes (for manual posing)](#capes-for-manual-posing)
     - [Capes (for importing SWTOR Animations)](#capes-for-importing-swtor-animations)
-  - [Applying Blender Cloth Simulations](#applying-blender-cloth-simulations)
+  - [Apply Blender Cloth Simulations](#apply-blender-cloth-simulations)
     - [Capes](#capes)
+  - [Other approaches](#other-approaches)
 - [Some tools and free Add-ons](#some-tools-and-free-add-ons)
   - [ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool](#zg-swtor-tools-merge-physics-bones-vertex-groups-tool)
   - [Free third party Add-ons](#free-third-party-add-ons)
@@ -38,7 +39,7 @@ In Blender, **SWTOR objects meant to be animated by the bones of a skeleton (arm
 
 ## Available solutions
 
-### Weight-painting capes and hair
+### Use bones present the skeleton instead
 
 Weight painting in this case is used in order to move hair and capes of characters with the skeleton. Not all hair types require it to work, but for some it is needed to avoid the hair deforming whenever the head is moved in Pose mode.
 
@@ -89,11 +90,10 @@ This bone is located below the Pelvis bone, and will have one bone connected to 
 
 5. You’re done! If you now load a SWTOR-animation to this skeleton, the cape will be moved with the rest of the character correctly.
  
-### Applying Blender Cloth Simulations
+### Apply Blender Cloth Simulations
 
-Blender's Cloth Simulation feature is a complex beast. Pay attention to details such as object's scale and realism-enhancing cheats.
+Blender's Cloth Simulation feature is a complex beast. Pay attention to details such as object's scale and realism-enhancing cheats. There are lots of guides and videotutorials around, but still can be frustrating to work out the best settings. There are free Add-ons that try to apply sensible ones, and we list a few at the end of this guide.
 
-(There are other approaches such as adding bones with colliders and physics sims, although they are very tedious to setup. In general, simulations-wise, it's good to search for Add-ons that might automate part of the work: there are many free ones around, and we list a few in the next section)
 
 #### Capes
 
@@ -140,6 +140,16 @@ In relation to object scale, SWTOR’s assets import at a very small scale. This
 If you are applying a Subdivision modifier to the mesh, it may be best to have it below the Cloth modifier in the modifier stack. This helps to keep the simulation quick if you are wanting to view it in realtime whilst still producing a nice looking result. However, if you aren’t concerned with speed then placing it before can produce more accurate results. 
 
 
+### Other approaches
+
+* Adding to the skeleton new bones with the same names as those "orphan" Vertex Groups, placed where their vertices are (by eyeballing it). It works well for some cases such as Twi'lek lekku, where the placement is fairly obvious.
+
+* Adding to the skeleton new bones with original names, and using Blender's Assign Automatic From Bones weighting tool to auto-create the necessary Vertex Groups and weight maps (maybe retouching the latter if not quite perfect, afterwards). It works decently (Twi'lek lekku is again a good case) and it's far faster to do than the previous method.
+
+Those two solve the skeleton part for posing and maybe some animating, but for actual physics simulation
+we would need to do something with the bones, such as adding colliders and applying the simulations to them, or other tricks. Those are usually very tedious to setup, but there are free Add-ons that expedite it.
+
+In general, simulations-wise, it's good to search for Add-ons that might automate part of the work: there are many free ones around, and we list a few in the next section.
 
 
 ## Some tools and free Add-ons
