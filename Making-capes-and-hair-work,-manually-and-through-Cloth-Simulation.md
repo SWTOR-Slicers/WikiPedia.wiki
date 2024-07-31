@@ -3,7 +3,7 @@
 
 - [The problem of missing Physics bones](#the-problem-of-missing-physics-bones)
 - [Available solutions](#available-solutions)
-  - [Use bones present the skeleton instead](#use-bones-present-the-skeleton-instead)
+  - [Use the bones present in the skeleton instead](#use-the-bones-present-in-the-skeleton-instead)
     - [Hair](#hair)
     - [Capes (for manual posing)](#capes-for-manual-posing)
     - [Capes (for importing SWTOR Animations)](#capes-for-importing-swtor-animations)
@@ -18,6 +18,9 @@
     - [Wiggle 2 Add-on](#wiggle-2-add-on)
     - [Bystedt's Cloth Builder add-on](#bystedts-cloth-builder-add-on)
     - [ClothMaster Add-on by Nixo 3D](#clothmaster-add-on-by-nixo-3d)
+
+
+
 
 
 ## The problem of missing Physics bones 
@@ -37,15 +40,20 @@ In Blender, **SWTOR objects meant to be animated by the bones of a skeleton (arm
 **Without those bones, the vertices in those VGs won't follow the rest** when the skeletons are manipulated in Pose Mode or animated by an imported .jba file. So, **we need to either assign them to some existing bones' VGs and weight them so that they follow their movements, or try more advanced stuff**.
 
 
+
+
+
 ## Available solutions
 
-### Use bones present the skeleton instead
+### Use the bones present in the skeleton instead
 
 Weight painting in this case is used in order to move hair and capes of characters with the skeleton. Not all hair types require it to work, but for some it is needed to avoid the hair deforming whenever the head is moved in Pose mode.
 
 It is recommended to do this prior to any posing or loading of SWTOR-animations.
 
 Note that there are separate methods for capes with manual posing and capes with SWTOR-animations.
+
+
 
 #### Hair
 
@@ -62,6 +70,8 @@ Note that there are separate methods for capes with manual posing and capes with
 6. Note: Resetting animation/poses may be required via the Reset Position function on the Skeleton. Refer to Wiki for best practice here.
 (Credit to: Crunch#0298)
 
+
+
 #### Capes (for manual posing)
 
 1. Shift-select the skeleton, then the cape (or whichever object the cape is a part of) while keeping the skeleton selected.
@@ -77,7 +87,10 @@ This bone is located below the Pelvis bone, and will have one bone connected to 
 
 5. You’re done! In pose mode, you can now use the Skirt1 bone to move the skirt around. Note that the cape won’t be deformed by physics in any way, so wind etc. will not have any effect.
 
+
+
 #### Capes (for importing SWTOR Animations)
+
 1. Shift-select the skeleton, then the cape (or whichever object the cape is a part of) while keeping the skeleton selected.
 
 2. Switch to Weight Paint mode in the top left corner.
@@ -89,10 +102,13 @@ This bone is located below the Pelvis bone, and will have one bone connected to 
 4. With the brush that is automatically selected upon entering Weight Paint Mode, paint the entire cape red. Make sure you paint it completely from both sides, and that you do not paint any part of the object that is not a part of the cape, because otherwise it will be moved with the cape, and we don’t want that.
 
 5. You’re done! If you now load a SWTOR-animation to this skeleton, the cape will be moved with the rest of the character correctly.
- 
+
+
+
 ### Apply Blender Cloth Simulations
 
 Blender's Cloth Simulation feature is a complex beast. Pay attention to details such as object's scale and realism-enhancing cheats. There are lots of guides and videotutorials around, but still can be frustrating to work out the best settings. There are free Add-ons that try to apply sensible ones, and we list a few at the end of this guide.
+
 
 
 #### Capes
@@ -140,24 +156,31 @@ In relation to object scale, SWTOR’s assets import at a very small scale. This
 If you are applying a Subdivision modifier to the mesh, it may be best to have it below the Cloth modifier in the modifier stack. This helps to keep the simulation quick if you are wanting to view it in realtime whilst still producing a nice looking result. However, if you aren’t concerned with speed then placing it before can produce more accurate results. 
 
 
+
+
 ### Other approaches
 
-* Adding to the skeleton new bones with the same names as those "orphan" Vertex Groups, placed where their vertices are (by eyeballing it). It works well for some cases such as Twi'lek lekku, where the placement is fairly obvious.
+* **Adding to the skeleton new bones with the same names as those "orphan" Vertex Groups**, placed where their vertices are (by eyeballing it). It works well for some cases such as Twi'lek lekku, where the placement is fairly obvious.
 
-* Adding to the skeleton new bones with original names, and using Blender's Assign Automatic From Bones weighting tool to auto-create the necessary Vertex Groups and weight maps (maybe retouching the latter if not quite perfect, afterwards). It works decently (Twi'lek lekku is again a good case) and it's far faster to do than the previous method.
+* **Adding to the skeleton new bones with original names, and using Blender's Assign Automatic From Bones weighting tool** to auto-create the necessary Vertex Groups and weight maps (maybe retouching the latter if not quite perfect, afterwards). It works decently (Twi'lek lekku is again a good case) and it's far faster to do than the previous method.
 
-Those two solve the skeleton part for posing and maybe some animating, but for actual physics simulation
-we would need to do something with the bones, such as adding colliders and applying the simulations to them, or other tricks. Those are usually very tedious to setup, but there are free Add-ons that expedite it.
+**Those two solve the skeleton part for posing and maybe some animating, but for actual physics simulation
+we would need to do something with the bones**, such as adding colliders and applying the simulations to them, or other tricks. Those are usually very tedious to setup, but there are free Add-ons that expedite it.
 
-In general, simulations-wise, it's good to search for Add-ons that might automate part of the work: there are many free ones around, and we list a few in the next section.
+**In general, simulations-wise, it's good to search for Add-ons that might automate part of the work: there are many free ones around**, and we list a few in the next section.
+
+
+
 
 
 ## Some tools and free Add-ons
 
 ### ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool
+
 We have added to the ZG SWTOR Tools Add-on a new tool, **[Merge Physics Bones' Vertex Groups](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Character-Tools#merge-physics-bones-vertex-groups)** that detects all Physics-related Vertex Groups in an object (or a selection of objects, processed individually) and copies their vertices to a new Vertex Group named "physics" (can be renamed to anything else afterwards).
 
 ![Alt text](images/zg_swtor_char_tools_merge_phys_vgs_010.png)
+
 
 
 ### Free third party Add-ons
