@@ -133,7 +133,7 @@ The motivation behind those specific features is to apply them to SWTOR characte
 
 ## Requirements.
 
-* **Objects with Vertex Groups**.
+* **Objects with Cloth Physics-related Vertex Groups**.
 
 ## Features.
 
