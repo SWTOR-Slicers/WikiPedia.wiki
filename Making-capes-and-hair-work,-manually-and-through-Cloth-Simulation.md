@@ -1,4 +1,4 @@
-### (WIP, by _RandomUser_, _Crunch_,  and _Captain Kodatto the Dashing Hero_).
+### (WIP, by *RandomUser, Crunch,  Captain Kodatto the Dashing Hero,* and *ZeroGravitas*).
 
 
 - [The problem of missing Physics bones](#the-problem-of-missing-physics-bones)
@@ -6,10 +6,10 @@
   - [Weight-painting capes and hair](#weight-painting-capes-and-hair)
     - [Hair](#hair)
     - [Capes (Manual Posing)](#capes-manual-posing)
-    - [Capes (SWTOR-Animations)](#capes-swtor-animations)
+    - [Capes (for SWTOR Animations)](#capes-for-swtor-animations)
   - [Applying Blender Cloth Simulations](#applying-blender-cloth-simulations)
     - [Capes](#capes)
-- [UPDATE: Tools and free Add-ons](#update-tools-and-free-add-ons)
+- [Some tools and free Add-ons](#some-tools-and-free-add-ons)
   - [ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool.](#zg-swtor-tools-merge-physics-bones-vertex-groups-tool)
   - [Gravity Collider Bone Physics Plugin by AZmaybe9](#gravity-collider-bone-physics-plugin-by-azmaybe9)
   - [Wiggle Bones \& Spring Bones add-ons](#wiggle-bones--spring-bones-add-ons)
@@ -20,7 +20,7 @@
 
 ## The problem of missing Physics bones 
 
-In Blender, **SWTOR objects meant to be animated by the bones of a skeleton (armature) have their vertices grouped into Vertex Groups (VGs) named after those bones**. Vertices can belong to several VGs/bones at once (their influence is determined by the combined weights the VGs store for the vertices).
+In Blender, **SWTOR objects meant to be animated by the bones of a skeleton (armature) have their vertices grouped into Vertex Groups (VGs) named after those bones**. Vertices can belong to several VGs/bones at once (their influence is determined by the combination of weights stored in the VGs for the vertices).
 
 ![](images/capes_and_hair_002.png)
 
@@ -34,9 +34,8 @@ In Blender, **SWTOR objects meant to be animated by the bones of a skeleton (arm
 
 **Without those bones, the vertices in those VGs won't follow the rest** when the skeletons are manipulated in Pose Mode or animated by an imported .jba file. So, **we need to either assign them to some existing bones' VGs and weight them so that they follow their movements, or try more advanced stuff**.
 
-Let's cover the most typical cases and solutions.
 
-## Some solutions
+## Available solutions
 
 ### Weight-painting capes and hair
 
