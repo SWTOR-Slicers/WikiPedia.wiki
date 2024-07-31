@@ -10,12 +10,13 @@
   - [Applying Blender Cloth Simulations](#applying-blender-cloth-simulations)
     - [Capes](#capes)
 - [Some tools and free Add-ons](#some-tools-and-free-add-ons)
-[ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool](#zg-swtor-tools-merge-physics-bones-vertex-groups-tool)
-  - [Gravity Collider Bone Physics Plugin by AZmaybe9](#gravity-collider-bone-physics-plugin-by-azmaybe9)
-  - [Wiggle Bones \& Spring Bones add-ons](#wiggle-bones--spring-bones-add-ons)
-  - [Wiggle 2 Add-on](#wiggle-2-add-on)
-  - [Bystedt's Cloth Builder add-on](#bystedts-cloth-builder-add-on)
-  - [ClothMaster Add-on by Nixo 3D](#clothmaster-add-on-by-nixo-3d)
+  - [ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool](#zg-swtor-tools-merge-physics-bones-vertex-groups-tool)
+  - [Free third party Add-ons](#free-third-party-add-ons)
+    - [Gravity Collider Bone Physics Plugin by AZmaybe9](#gravity-collider-bone-physics-plugin-by-azmaybe9)
+    - [Wiggle Bones \& Spring Bones add-ons](#wiggle-bones--spring-bones-add-ons)
+    - [Wiggle 2 Add-on](#wiggle-2-add-on)
+    - [Bystedt's Cloth Builder add-on](#bystedts-cloth-builder-add-on)
+    - [ClothMaster Add-on by Nixo 3D](#clothmaster-add-on-by-nixo-3d)
 
 
 ## The problem of missing Physics bones 
@@ -148,13 +149,16 @@ We have added to the ZG SWTOR Tools Add-on a new tool, **[Merge Physics Bones' V
 
 ![Alt text](images/zg_swtor_char_tools_merge_phys_vgs_010.png)
 
+
+### Free third party Add-ons
+
 Also, we keep in our Discord [a list of free Add-ons](https://discord.com/channels/751218867258392696/1120300806793605140) that we've found around (in blenderartists.com, Github, etc.) that facilitate applying cloth simulation or bones dynamics in different ways, from simple wiggling to automating the application of collider objects to bones.
 
 These are the ones we had as of August 2024:
 
 ---
 
-### Gravity Collider Bone Physics Plugin by AZmaybe9
+#### Gravity Collider Bone Physics Plugin by AZmaybe9
 
 A free Blender add-on that automates adding physics-driven collider objects to bones. Available both on the author's Github and the usual Blender resources shops:
 
@@ -170,7 +174,7 @@ Quick and silly demo: https://www.youtube.com/watch?v=DY9i0HolVmI
 
 ---
 
-### Wiggle Bones & Spring Bones add-ons
+#### Wiggle Bones & Spring Bones add-ons
 
 Very similar jiggling bone dynamics add-ons, each with their own strenghts and weaknesses. They can coexist to solve issues with different degrees of difficulty or control requirements in a same model.
 
@@ -208,7 +212,7 @@ https://www.youtube.com/watch?v=gTdRGZA4TXA
 
 ---
 
-### Wiggle 2 Add-on
+#### Wiggle 2 Add-on
 
 A rewrite of the free **Wiggle Bones Add-on** from a few posts above, that includes some physics and collisions detection options that seem ideal for lekku, hair, and capes. The controls in the add-on's panel feel simpler and more predictable than Blender's exhaustive simulation parameters
 
@@ -224,7 +228,7 @@ https://youtu.be/S-itfgj37GE
 
 ---
 
-### Bystedt's Cloth Builder add-on
+#### Bystedt's Cloth Builder add-on
 
 It's a free cloth simulation add-on that automates parts of Blender's cloth sim workflow and comes with a set of readymade assets, including 3D clothing and male and female characters for use as collision objects:
 
@@ -250,7 +254,7 @@ https://www.youtube.com/watch?v=EAraCGAaLoU
 
 ---
 
-### ClothMaster Add-on by Nixo 3D
+#### ClothMaster Add-on by Nixo 3D
 
 An Add-on providing some automations for turning objects into cloth simulations with collisions, plus a convert-to-pillow tool. It's fairly simple to use.
 
