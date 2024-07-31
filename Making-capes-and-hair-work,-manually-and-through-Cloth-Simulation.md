@@ -2,15 +2,15 @@
 
 
 - [The problem of missing Physics bones](#the-problem-of-missing-physics-bones)
-[Some solutions](#available-solutions)
+- [Available solutions](#available-solutions)
   - [Weight-painting capes and hair](#weight-painting-capes-and-hair)
     - [Hair](#hair)
-    - [Capes (Manual Posing)](#capes-manual-posing)
-    - [Capes (for SWTOR Animations)](#capes-for-swtor-animations)
+    - [Capes (for manual posing)](#capes-for-manual-posing)
+    - [Capes (for importing SWTOR Animations)](#capes-for-importing-swtor-animations)
   - [Applying Blender Cloth Simulations](#applying-blender-cloth-simulations)
     - [Capes](#capes)
 - [Some tools and free Add-ons](#some-tools-and-free-add-ons)
-  - [ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool.](#zg-swtor-tools-merge-physics-bones-vertex-groups-tool)
+[ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool](#zg-swtor-tools-merge-physics-bones-vertex-groups-tool)
   - [Gravity Collider Bone Physics Plugin by AZmaybe9](#gravity-collider-bone-physics-plugin-by-azmaybe9)
   - [Wiggle Bones \& Spring Bones add-ons](#wiggle-bones--spring-bones-add-ons)
   - [Wiggle 2 Add-on](#wiggle-2-add-on)
@@ -60,7 +60,7 @@ Note that there are separate methods for capes with manual posing and capes with
 6. Note: Resetting animation/poses may be required via the Reset Position function on the Skeleton. Refer to Wiki for best practice here.
 (Credit to: Crunch#0298)
 
-#### Capes (Manual Posing)
+#### Capes (for manual posing)
 
 1. Shift-select the skeleton, then the cape (or whichever object the cape is a part of) while keeping the skeleton selected.
 
@@ -75,7 +75,7 @@ This bone is located below the Pelvis bone, and will have one bone connected to 
 
 5. You’re done! In pose mode, you can now use the Skirt1 bone to move the skirt around. Note that the cape won’t be deformed by physics in any way, so wind etc. will not have any effect.
 
-#### Capes (for SWTOR Animations)
+#### Capes (for importing SWTOR Animations)
 1. Shift-select the skeleton, then the cape (or whichever object the cape is a part of) while keeping the skeleton selected.
 
 2. Switch to Weight Paint mode in the top left corner.
@@ -143,7 +143,7 @@ If you are applying a Subdivision modifier to the mesh, it may be best to have i
 
 ## Some tools and free Add-ons
 
-### ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool.
+### ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool
 We have added to the ZG SWTOR Tools Add-on a new tool, **[Merge Physics Bones' Vertex Groups](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Character-Tools#merge-physics-bones-vertex-groups)** that detects all Physics-related Vertex Groups in an object (or a selection of objects, porcessed individually) and copies their vertices to a new Vertex Group named "physics" (can be renamed to anything else afterwards).
 
 ![Alt text](images/zg_swtor_char_tools_merge_phys_vgs_010.png)
