@@ -145,7 +145,7 @@ If you are applying a Subdivision modifier to the mesh, it may be best to have i
 ## Some tools and free Add-ons
 
 ### ZG SWTOR Tools' Merge Physics Bones' Vertex Groups tool
-We have added to the ZG SWTOR Tools Add-on a new tool, **[Merge Physics Bones' Vertex Groups](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Character-Tools#merge-physics-bones-vertex-groups)** that detects all Physics-related Vertex Groups in an object (or a selection of objects, porcessed individually) and copies their vertices to a new Vertex Group named "physics" (can be renamed to anything else afterwards).
+We have added to the ZG SWTOR Tools Add-on a new tool, **[Merge Physics Bones' Vertex Groups](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Character-Tools#merge-physics-bones-vertex-groups)** that detects all Physics-related Vertex Groups in an object (or a selection of objects, processed individually) and copies their vertices to a new Vertex Group named "physics" (can be renamed to anything else afterwards).
 
 ![Alt text](images/zg_swtor_char_tools_merge_phys_vgs_010.png)
 
