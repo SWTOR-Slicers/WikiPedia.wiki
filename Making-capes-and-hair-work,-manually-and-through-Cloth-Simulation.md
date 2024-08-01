@@ -22,7 +22,6 @@
 
 
 
-
 ## The problem of missing Physics bones 
 
 In Blender, **SWTOR objects meant to be animated by the bones of a skeleton (armature) have their vertices grouped into Vertex Groups (VGs) named after those bones**. Vertices can belong to several VGs/bones at once (their influence is determined by the combination of weights stored in the VGs for the vertices).
