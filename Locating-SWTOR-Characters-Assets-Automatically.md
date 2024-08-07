@@ -49,7 +49,7 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 
     Also, there are other ways to get similar results, such as free online rigging and animating services like Mixamo, or those available for Blender itself.
 
-    **IMPORTANT: at this moment, our importer addons aren't yet compatible with the animation files of SWTOR 64 bit (Game Update 7.2.1 and above)**. That said, **the ones from previous versions of the game do work, though**. We keep them stashed in **[this GDrive](https://drive.google.com/drive/folders/1hItkqGGX2ut9FMslTrxQV5GahbHYqT7F)** from which to extract them.
+    **IMPORTANT: at this moment, our importer addons aren't yet compatible with the animation files of SWTOR 64 bit (Game Update 7.2.1 and above)**. That said, **the ones from previous versions of the game do work, though**. We keep them stashed in **[this GDrive](https://drive.google.com/drive/folders/1hItkqGGX2ut9FMslTrxQV5GahbHYqT7F)**.
 
 6. **Other sections follow**: adding bones to clothes and lekku, even physics, auto-hooking weapons to hands, etc.
 
