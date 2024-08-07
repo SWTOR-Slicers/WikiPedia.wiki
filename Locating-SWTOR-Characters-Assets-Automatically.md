@@ -6,9 +6,9 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 
 * Our **Slicers GUI** tool. As its download and installation requires to make some decisions regarding available hard disk or SSD space, we dedicate the guide's first step to that alongside the download links.
 
-* The free, open source [**Blender 3d app**](https://www.blender.org/). **We advise to use the 3.6 to 4.0 versions**. There are incompatibilities in 4.1 that we are yet to solve.
+* The free, open source [**Blender 3d app**](https://www.blender.org/). **We advise to use the latest 3.6 LTS and 4.0 versions**. There are incompatibilities in 4.1 that we are yet to solve.
   
-   (Blender keeps completely independent preferences and add-ons for each version, so, you can actually run others if you need them without affecting 3.6.7)
+   (Blender keeps completely independent preferences and add-ons for each version, so, you can actually run several versions without affecting each other)
 
 * Our [**SWTOR .gr2 Importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender. It's a .zip file. **Don't decompress it**: it's used as such .zip).
 * Our [**SWTOR Character Assembler add-on**](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) or, alternatively, our "all-in-one-ish" **[ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)** one. Same about the .zip file thing 🙂.
