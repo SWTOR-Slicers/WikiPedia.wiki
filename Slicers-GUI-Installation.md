@@ -104,8 +104,16 @@ After we have selected the locations and options for everything, the installer w
 
 ![](images/slicers_gui_install_100.png)
 
-And that's it! On finishing, the installer will launch the app for us.
+On finishing, the installer will launch the app for us.
 
 As we can see, it's an all-in-one kind of affair, with a few features already working and others pending implementation. It shows the setup directories that we are allowed to change, as aforementioned, plus another that is meant to point to game character folders exported by **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** or by its database's 3D viewer.
 
 ![](images/slicers_gui_install_110.png)
+
+### Updating the hash file.
+
+When we selected a `Resources Folder` to work as a preferences folder for this app, the installer created inside it a `hash` folder, in which it placed a `hashes_filename.txt` file. This file has a list of known game assets' IDs and the names to save them as files with. As the last version of Slicers GUI is a few years old, the included one is quite out of date.
+
+To get the very latest one, go to **[Jedipedia's File Names page](https://swtor.jedipedia.net/en/file-names)**: it keeps track of the latest additions to the list of known game assets. There are links to download the ones combining the most recently released Game Update of SWTOR with those of the Public Test Servers ("**[Live](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)**"). There's also the ones from the game's betas before its original release ("**[Beta](https://swtor.jedipedia.net/ajax/getFileNames.php?env=beta&format=easymyp)**"), and all combined ("**[All](https://swtor.jedipedia.net/ajax/getFileNames.php?env=all&format=easymyp)**").
+
+Just choose the "All" one, drop the file inside the `hash` subfolder, and let it overwrite the existing file there.

@@ -132,9 +132,17 @@ As we can see, it's an all-in-one kind of affair, with a few features already wo
 
 ***
 
-## Extracting SWTOR's assets.
+### Updating the hash file.
 
-(**NOTE: if you extracted the game assets with the old EasyMYP tool, don't discard its results!!!** You can use them just by placing the resulting "resources" folder, and the rest of the folders containing uncatalogued assets too, if you want to, inside the Output Folder we just mentioned, and skip this assets extraction step altogether. That said, Slicers GUI usually comes with **[the latest hash file available](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)**. Both EasyMYP and Slicers GUI respect the resources folder's subfolders structure and can overwrite it to update it without making a mess)
+When we selected a `Resources Folder` to work as a preferences folder for this app, the installer created inside it a `hash` folder, in which it placed a `hashes_filename.txt` file. This file has a list of known game assets' IDs and the names to save them as files with. As the last version of Slicers GUI is a few years old, the included one is quite out of date.
+
+To get the very latest one, go to **[Jedipedia's File Names page](https://swtor.jedipedia.net/en/file-names)**:
+it keeps track of the latest additions to the list of known game assets. There are links to download the ones combining the most recently released Game Update of SWTOR with those of the Public Test Servers ("**[Live](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)**"). There's also the one from the game's betas before its original release ("**[Beta](https://swtor.jedipedia.net/ajax/getFileNames.php?env=beta&format=easymyp)**"), and both combined ("**[All](https://swtor.jedipedia.net/ajax/getFileNames.php?env=all&format=easymyp)**").
+  
+Just choose the "All" one, drop the file inside the `hash` subfolder, and let it overwrite the existing file there.
+
+
+## Extracting SWTOR's assets.
 
 [**Slicers GUI**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Slicers-GUI-Installation) provides with a very simple, two-clicks way to extract and store SWTOR's assets.
 
