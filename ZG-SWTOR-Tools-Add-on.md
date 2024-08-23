@@ -138,17 +138,17 @@ Check the **[changelog at the bottom of this page](#Changelog:)** for bug correc
 * The Add-on interacts with the .gr2 Importer Add-on's new features, exposing some of them in the Status Panel. Several Objects Tools use them (see Object Tools page's prologue).
 * Area Assembler:
   * Corrects a bug in its instancer code (responsible for duplicating already imported objects to speed up assembling): now **more objects ought to land in their correct places** instead of ending up floating around at random.
-  * **Terrains no longer show fissures thanks to an improved SWTOR Terrain Extractor. please download it and regenerate your terrains with it**.
+  * **Terrains no longer show fissures thanks to an improved SWTOR Terrain Extractor. Please download it and regenerate your terrains with it**.
   * **NEW: It assembles 64-bit SpeedTrees** now, filling a Tython or a Dromund Kaas with trees.
   * **Makes sure whole imported areas are consistently placed relative to the scene's origin**. In theory, merging partial Area Assemblies into a final scene wwith everything fitting correctly ought to be possible.
 * Group Areas in Subcollections: works far better and easier now.
 * Character Assembler (in combination with improvements in the .gr2 Importer Add-on):
   * Solves an issue with NPCs' skin areas showing armor material instead of skin.
-  * **NEW: it pplies DirectionMaps to hair and fur**.
+  * **NEW: it applies DirectionMaps to hair and fur**.
   * Corrects an issue with Twi'lek eyes' UVs that kept them from baking correctly.
   * **NEW: it can separate the eyes into a different object**, which some third party rigging systems prefer.
-  * **NEW: it can make each eye a separate object**, adjusting their origins so that we can control them with both bones and conventional rotations at once.
+  * **NEW: it can make each eye a separate object**, adjusting their origins so that we can control them with both bones and conventional rotations at the same time.
 * **NEW: Merge Physics Bones' Vertex Groups**: helps with Cloth Physics applications.
-* **NEW: Set Objects' Properties Manually**: for management of .gr2 object properties (nothing to see here, move along).
+* **NEW: Set Objects' Properties Manually**: for management of .gr2 object properties (expected to be seldom used).
 * **NEW: Clear bone Translations**: to solve imported animations and poses' distorted limbs.
 * **NEW: Correct Twi'lek eyes' UVs.**: same as in the Character Assembler, but applicable to already imported models.
