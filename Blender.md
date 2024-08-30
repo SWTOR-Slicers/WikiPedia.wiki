@@ -5,6 +5,7 @@ You can check its extensive features in the official site at **[blender.org](htt
 ---
 
 - [Which Blender version.](#which-blender-version)
+- [Set Blender's user interface to English for the time being.](#set-blenders-user-interface-to-english-for-the-time-being)
 - [How much do you need to know to work with Blender.](#how-much-do-you-need-to-know-to-work-with-blender)
 - [How to install an Add-on.](#how-to-install-an-add-on)
 
@@ -24,6 +25,12 @@ As for older versions, don't get any older than 3.1 if you can avoid it. Still, 
 **You can have several versions of Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other. For example, if you want to take advantage of 4.0's features right now, you could try importing and preparing your SWTOR elements in a 3.6 project and then open it on 4.0)
 
 **Our Blender tools work on Mac and Linux, too**: I've personally used Blender and my stash of extracted SWTOR assets on my Mac for years. All our SWTOR-related Blender add-ons work on those Operating Systems.
+
+
+## Set Blender's user interface to English for the time being.
+
+We've noticed that Blender translates to other languages elements that other apps typically wouldn't, such as shader nodes' names, which breaks some of our Add-ons. There are ways to solve that, but we have yet to implement and test them.
+
 
 ## How much do you need to know to work with Blender.
 If you don't know Blender, it's easy to be overwhelmed by its user interface, but you can get some basic results, as in importing your SWTOR player character or game location, with very little knowledge. You just need to know how to install our Blender add-ons (the equivalent to "extensions" or "plugins" in other apps) and some basic camera movement (rotation, pan, zoom) to enjoy looking at them from any angle and in real time, textured and lighted, no need to wait for lengthy renders.

@@ -24,6 +24,7 @@ Check the **[changelog at the bottom of this page](#Changelog:)** for bug correc
 - [Status Information Panel.](ZG-SWTOR-Tools-Installation-and-Status-Panel#status-information-panel)
   - [Requisite elements section.](ZG-SWTOR-Tools-Installation-and-Status-Panel#requisite-elements-section)
   - [.gr2 Importer Add-on section.](ZG-SWTOR-Tools-Installation-and-Status-Panel#gr2-importer-add-on-section)
+  - [If Blender is set to a language different to English, set it to English for now.](ZG-SWTOR-Tools-Installation-and-Status-Panel#if-blender-is-set-to-a-language-different-to-english-set-it-to-english-for-now)
 
 ---
 

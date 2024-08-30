@@ -4,12 +4,13 @@ This Add-on is installed as any other Blender one. It needs us to set a Preferen
 - [Status Information Panel.](#status-information-panel)
   - [Requisite elements section.](#requisite-elements-section)
   - [.gr2 Importer Add-on section.](#gr2-importer-add-on-section)
+  - [If Blender is set to a language different to English, set it to English for now.](#if-blender-is-set-to-a-language-different-to-english-set-it-to-english-for-now)
   
 ---
 
 # Add-on installation and Preferences settings.
 
-**This Add-on assumes a Blender 3.1 version or higher, preferably the latest version of 3.6 LTS (4.0 will work, with a caveat)**. Several of its tools ought to work in older versions of Blender, but compatibility might be spotty. **Remember that we can have several versions of Blender installed at once without any trouble**, as Blender keeps each version's preferences and add-ons isolated from each other.
+**This Add-on assumes a Blender 3.1 version or higher, preferably the latest version of 3.6 LTS (4.0 will work, with a caveat. 4.1 onwards won't just yet)**. Several of its tools ought to work in older versions of Blender, but compatibility might be spotty. **Remember that we can have several versions of Blender installed at once without any trouble**, as Blender keeps each version's preferences and add-ons isolated from each other.
 
 The installation of the ZG SWTOR Tools Add-on in Blender is quite simple:
 
@@ -83,6 +84,11 @@ The .gr2 Add-on's values that match those of previous versions of the importer:
 These settings affect any tool that imports objects into the scene, such as the Area Assembler or the Character Assembler, and any tool that has to deal with the scale of objects (all the Object Tools). Their sections in this guide explain how they interact with them. There's also a thorough explanation in that **[Add-on's guide](gr2_Importer_Add-on.md)** in this wiki.
 
 * **Use SWTOR Object's Scale Data**: this option, ticked by default, makes the Objects Tool use scale and axis conversion information that was recorded in any imported SWTOR objects by the new importer Add-on, so as to avoid any mismatch between its current settings and the ones the objects were annotated with. Unticking it lets us have the current settings override them.
+
+
+## If Blender is set to a language different to English, set it to English for now.
+
+We've noticed that Blender translates to other languages elements that other apps typically wouldn't, such as shader nodes' names, which breaks some of our Add-ons. There are ways to solve that, but we have yet to implement and test them.
 
 ---
 
