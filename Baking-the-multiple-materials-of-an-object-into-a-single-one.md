@@ -1,6 +1,6 @@
 SWTOR's models typically use multiple materials: one or two per character object (a head with skin and eye materials, a piece of armor revealing skin…), or even dozens of those in environmental stuff such as spaceship interiors.
 
-Sometimes, the apps we want to export a SWTOR model to requires that the models have a single mesh, single UV map, and single material with one texturemap per channel (one diffuse, one glossy, one normal map, etc.). Just joining the objects into a single mesh (`ctrl-j`) doesn't merge the materials into a single one, so, baking won't solve that…
+Sometimes, the apps we want to export a SWTOR model to require that the models have a single mesh, single UV map, and single material with one texturemap per channel (one diffuse, one glossy, one normal map, etc.). Just joining the objects into a single mesh (`ctrl-j`) doesn't merge the materials into a single one, so, baking won't solve that…
 
 …Without a little bit of extra fiddling. Here there are a couple of YouTube videotutorials showing how to set up bakes from multiple materials to create single, encompassing ones.
 
