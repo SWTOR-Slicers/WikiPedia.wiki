@@ -1,4 +1,4 @@
-### WARNING: not yet compatible with Blender 4.1.x and higher. We are working on that.
+### WE ARE BLENDER 4.1/4.2-COMPATIBLE NOW!!! 🙂
 
 #### IMPORTANT NOTICE: [the latest version of this importer add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/releases/latest) can import objects, characters, and skeletons from both the old 32-bit version of the game and the current 64-bit one (Game Update 7.2.1 and newer).<br><br>Updating its animation import to support 64-bit files is going to be *quite difficult*. You can use the animation files from a 32 bit game assets extraction instead (you can grab them from [here](https://drive.google.com/drive/folders/1hItkqGGX2ut9FMslTrxQV5GahbHYqT7F)).
 
@@ -28,14 +28,12 @@
   - [Using other Add-ons that depend on this one.](#using-other-add-ons-that-depend-on-this-one)
   - [About the older, "Legacy Materials" version of this add-on.](#about-the-older-legacy-materials-version-of-this-add-on)
   - [Using this Add-on from your own scripts and Add-ons](#using-this-add-on-from-your-own-scripts-and-add-ons)
-[Available Operators.](#available-operators)
+    - [Available Operators.](#available-operators)
     - [Custom Scene Property with feedback about the calls' results.](#custom-scene-property-with-feedback-about-the-calls-results)
-[Current state of the project.](#current-state-of-the-project)
-  - [The Blender 4.1 showstopper.](#the-blender-41-showstopper)
-[Other than that.](#other-than-that)
+- [Current state of the project.](#current-state-of-the-project)
 
 ### New version with new features:
-* **Blender 4.0.x compatibility (NOT 4.1.x yet**).
+* **WE ARE BLENDER 4.1/4.2-COMPATIBLE NOW!!!** 🙂
 * Preferences with presets for preferred settings.
 * Optional scale and axis order conversion at the mesh level.
 * Optional SWTOR Animations importing without 180º turn.
@@ -465,38 +463,13 @@ If files_objs_names is filled (by setting `job_results_rich` to True):
 - If the files belong to an assets extraction's 'resources' folder, their paths are made relative to it by starting at its 'art' subdirectory (without an initial forward slash).
 
 
-
-
-
-
-
 # Current state of the project.
 
-## The Blender 4.1 showstopper.
-* **Several deprecations in bmesh break the `io_scene_gr2\ops\import_gr2.py` object importer module** (See [4.1's list of API changes](https://developer.blender.org/docs/release_notes/4.1/python_api/)). **They are marked with a "DEPRECATED" comment in the code** so that they can be quickly located via text search. These are the three lines and what seems to be relevant to them in Blender's 4.1 changelog.
+* .jba Animation Import (**32 bit-only**) works correctly, mostly. It's issues are:
+  * **`ad_`-prefixed additive animations don't work**.
+  * **There seems to be a long standing bug** (since the importer's creation, maybe) **that makes turns bigger than 360º glitch**: it can be seen in some of the Twi'lek dances.
+  * **Some animations' bone translation data comes up exaggerated, leading to too elongated limbs**. There is a ZG SWTOR Tools that eliminates it and leaves only the rotations, although that might require some touching up to avoid self-intersections (which is a small cost for simple poses).
 
-  * **`bmesh.create_normals_split()`**  
-  
-    "**create_normals_split**, calc_normals_split, and free_normals_split **are removed, and are replaced by the simpler Mesh.corner_normals collection property**. Since it gives access to the normals cache, it is automatically updated when relevant data changes."
-    
-    ---
-
-  * **`bmesh.loops[loop_index].normal = [v.normals.x, v.normals.y, v.normals.z]`**
-  
-    "**MeshLoop.normal is now a read-only property. Custom normals should be created by normals_split_custom_set or normals_split_custom_set_from_vertices**."
-    
-    ---
-
-  * **`bmesh.use_auto_smooth = True`**
-  
-    "use_auto_smooth is removed. **Face corner normals are now used automatically if there are mixed smooth vs. not smooth tags. Meshes now always use custom normals if they exist**.  
-
-    **auto_smooth_angle is removed. Replaced by a modifier (or operator) controlling the "sharp_edge" attribute**. This means the mesh itself (without an object) doesn't know anything about automatically smoothing by angle anymore."
-
-  (Commenting these lines out lets objects import without normals and smoothing, with no more exceptions, so nothing else breaks, seemingly)
-
-## Other than that.
-* .jba Animation Import (**32 bit-only**) works correctly, **BUT: there seems to be a long standing bug** (since the importer's creation, maybe) **that makes turns bigger than 360º glitch**: it can be seen in some of the Twi'lek dances.
 * .clo Physics Import (**32 bit-only**) doesn't work as intended, but the seeds of a simpler physics-driven bones importer is there if we work on it.
 
 

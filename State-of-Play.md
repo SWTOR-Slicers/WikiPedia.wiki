@@ -1,12 +1,10 @@
-# State of Play July 2024
+# State of Play September 2024
 
 ---
 
-## We are now compatible with [Blender 4.0.2](https://download.blender.org/release/Blender4.0/).
+## We are finally compatible with [Blender 4.2](https://download.blender.org/release/Blender4.0/)!!!
 
-* Blender 4.1 introduced some important changes in its API that we are still dealing with (they are documented in the .gr2 Importer Add-on's README and Wiki entry). In the meantime, projects started in 3.6 or 4.0 can be opened in 4.1 and 4.2 (which brings changes of its own).
-
-  Remember that **you can install as many versions of Blender you want at once**: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. You can prep SWTOR projects on 3.6.7 and open them in 4.0 or 4.1. **What you can't do is have, say, a 3.6.11 and a 3.6.12 side by side: installing a higher third number version will fully replace a lower one**.
+Remember that **you can install as many versions of Blender you want at once**: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. If you use other add-ons that require you to stay on an older version such as 3.6, You can prep SWTOR projects on 3.6 and open them in 4.0 or higher. **What you can't do is have, say, a 4.0.1 and a 4.0.2 side by side: installing a higher third number version will fully replace a lower one**.
 
 
 ## New versions of the .gr2 Importer and ZG SWTOR Tools' Add-ons.

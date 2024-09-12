@@ -6,7 +6,7 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 
 * Our **Slicers GUI** tool. As its download and installation requires to make some decisions regarding available hard disk or SSD space, we dedicate the guide's first step to that alongside the download links.
 
-* The free, open source [**Blender 3d app**](https://www.blender.org/). **We advise to use the latest 3.6 LTS and 4.0 versions**. There are incompatibilities in 4.1 that we are yet to solve.
+* The free, open source [**Blender 3d app**](https://www.blender.org/). **We are finally compatible with Blender 4.2!!!**
   
    (Blender keeps completely independent preferences and add-ons for each version, so, you can actually run several versions without affecting each other)
 

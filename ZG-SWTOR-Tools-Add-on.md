@@ -1,4 +1,4 @@
-### WARNING: for Blender 4.0 compatibility, this Add-on depends on installing the latest, 4.0-compatible version of the .gr2 Importer Add-on. We aren't compatible with Blender 4.1 or higher yet (although we can open 3.6 and 4.0 projects on 4.1).
+### WARNING: for Blender 4 compatibility, this Add-on depends on installing the latest, 4-compatible version of the .gr2 Importer Add-on.
 
 ---
 

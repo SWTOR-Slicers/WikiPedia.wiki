@@ -10,13 +10,14 @@ This Add-on is installed as any other Blender one. It needs us to set a Preferen
 
 # Add-on installation and Preferences settings.
 
-**This Add-on assumes a Blender 3.1 version or higher, preferably the latest version of 3.6 LTS (4.0 will work, with a caveat. 4.1 onwards won't just yet)**. Several of its tools ought to work in older versions of Blender, but compatibility might be spotty. **Remember that we can have several versions of Blender installed at once without any trouble**, as Blender keeps each version's preferences and add-ons isolated from each other.
+**This Add-on assumes a Blender 3.6 version as the very minimum, up to 4.2 depending on the companion [.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)'s own level of compatibility**. Several of its tools ought to work on older versions of Blender, though.
+
+**Remember that we can have several versions of Blender installed at once without any trouble**, as Blender keeps each version's preferences and add-ons isolated from each other.
+
 
 The installation of the ZG SWTOR Tools Add-on in Blender is quite simple:
 
 1. [**Download the Add-on's "zg_swtors_tool.zip" file from this link**](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest). Don't unZip it: it's used as such .zip.
-   
-   (**Downloading the ["custom_swtor_shaders.blend.zip" file](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/raw/main/custom_swtor_shaders.blend.zip) is no longer necessary**. The Add-on has one inside already. Still, you can download it to tinker with it and select it in Preferences instead of using the internal one) 
 2. In Blender, go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
 3. Select the Add-on in the file dialog box and click on the `Install Add-on button`.
 4. The Add-on will appear in the Add-ons list with its checkbox un-ticked. Tick it to enable the Add-on.

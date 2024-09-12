@@ -2,7 +2,7 @@ Tools useful when modifying SWTOR objects for "prettification" or for porting to
 
 **NOTICE: some of these tools interact with the new features of the .gr2 Importer Add-on, which are explained below.**
 
-**WARNING: we haven't tested the effects of Blender 4.1 replacing Auto Smooth with a new Smooth By Angle Geometry Node-based Modifier, so, be cautious if using these tools beyond Blender 4.0.x.**
+**WARNING: Blender 4.1 introduced some new ways to handle mesh auto-smoothing with sharp edges. We still have to test the Merge Doubles tools against it and higher versions more thoroughly.**
 
 
 ![Alt text](images/zg_swtor_tools_subpanel_objects.png)
