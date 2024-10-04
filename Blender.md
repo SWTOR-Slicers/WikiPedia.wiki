@@ -45,7 +45,7 @@ To learn those basics, we encourage you to check the Blender Foundation's own **
 
 Add-ons are typically distributed as .zip files containing human-readable Python code that extends Blender's functionality.
 
-This is an example of how one of ours is installed (**NOTICE: on Blender 4.2 this has changed slightly. We'll update the screenshots and text to reflect that**). The ample majority of Blender add-ons' installs follows this method. It's quite simple, really:
+This is an example of how one of ours is installed (**NOTICE: on Blender 4.2 this has changed slightly. We'll update the screenshots and text to reflect that**). The ample majority of Blender add-ons' installs follow this method. It's quite simple, really:
 
 1. Download the Add-on. If it is in the form of a .zip file, **don't unZip it**: Blender will deal with that.
 2. In Blender, go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
