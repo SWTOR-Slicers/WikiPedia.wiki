@@ -50,7 +50,7 @@ This is an example of how one of ours is installed (**NOTICE: on Blender 4.2 thi
 1. Download the Add-on. If it is in the form of a .zip file, **don't unZip it**: Blender will deal with that.
 2. In Blender, go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
 3. Then select the Add-on in the resulting file browser window and click on the `Install Add-on button`.
-4. After a few seconds, the Add-on will appear in the Add-ons list with its checkbox un-ticked. **Tick it to enable the Add-on**.
+4. After a few seconds, the Add-on will appear in the Add-ons list with its checkbox un-ticked. **Tick it to enable the Add-on** (there's no need to quit and re-launch Blender).
 5. **Just in case, twirl the arrow preceding the check-box to reveal any additional information and, most importantly, any Add-on's Preference settings**. Filling those is crucial for some of our tools to work correctly.
 
 	![Alt text](images/zg_swtor_tools_prefs_010.png)
