@@ -4,7 +4,7 @@
 
 ## We are finally compatible with [Blender 4.2](https://download.blender.org/release/Blender4.0/)!!!
 
-Remember that **you can install as many versions of Blender you want at once**: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. If you use other add-ons that require you to stay on an older version such as 3.6, You can prep SWTOR projects on 3.6 and open them in 4.0 or higher. **What you can't do is have, say, a 4.0.1 and a 4.0.2 side by side: installing a higher third number version will fully replace a lower one**.
+Remember that **you can install as many versions of Blender you want at once**: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. If you use other add-ons that require you to stay on an older version such as 3.6, you can prep SWTOR projects on 3.6 and open them in 4.0 or higher. **What you can't do is have, say, a 4.0.1 and a 4.0.2 side by side: installing a higher third number version will fully replace a lower one**.
 
 
 ## New versions of the .gr2 Importer and ZG SWTOR Tools' Add-ons.
@@ -20,7 +20,7 @@ Remember that **you can install as many versions of Blender you want at once**: 
 
 ## Modding tools don't work yet with SWTOR 64 bits.
 
-We posted a **[Modding Status Report](https://discord.com/channels/751218867258392696/751219834104315966/1172001159586795602)** in the #modding channel. This is going to take quite long, so, please be patient. If you feel you are competent enough to colaborate on coding (serious callers only :slight_smile:) please signal us so and we'll unlock the channel.
+We posted a **[Modding Status Report](https://discord.com/channels/751218867258392696/751219834104315966/1172001159586795602)** in the #modding channel. This is going to take quite long, so, please be patient. If you feel you are competent enough to colaborate on coding (serious callers only 🙂) please signal us so and we'll unlock the channel.
 
 
 
