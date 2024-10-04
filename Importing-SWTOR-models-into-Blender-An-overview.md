@@ -127,15 +127,15 @@ To fill those holes, we have to recourse to reading binary files through our onl
 
 * **Some of those tools depend on those sites' internal databases**, built out of that data: from their **search tools** to look for things by in-game name, to **TORC's Character Designer** and both TORC and Jedipedia's **3D Model Viewers**.
 
-* **Some of them can directly read the game's files without needing to do a lengthy and PC storage space-heavy asset extraction process, and even extract and save individual assets** (a single object, a texture, a sound…), but still we have to load the webpages in our webbrowsers (if the processing is wholly local in our PCs). The most important one is **Jedipedia's File Reader**.
+* **Some of them can directly read the game's files without needing to do a lengthy and PC storage space-heavy asset extraction process, and even extract and save individual assets** (a single object, a texture, a sound…), but still we have to load the webpages in our webbrowsers (although the actual processing is wholly local, in our PCs). The most important one is **Jedipedia's File Reader**.
 
-* **Jedipedia.net's File names tool is fundamental** for the whole endeavor: as the game's archives don't store the assets by names but by identifiers (file hashes), we depend on this tool to generate a names-to-hashes list: the hash file that our Slicer GUI tool uses to extract and name the game assets (typically, each release of Slicers GUI includes an updated hash file, but Jedipedia.net can generate fully up-to-date ones on the fly).
+* **Jedipedia.net's File Names page is fundamental for up-to-date asset extractions**: as the game's .tor files don't store the assets by name but by numerical identifier (file hashes), we depend on this page to generate and download a current names-to-hashes list that Slicers GUI can use (the tool includes one such, but it is several years old, so, we better replace it with one from that page after installing it).
 
 ## A middle ground, in progress.
 
-**One of our tools lets us export part of that binary data in human-readable formats (.json and/or .xml files)** to keep around and maybe automate its processing. The results are rather bulky, though, which makes distribution hard (in some cases, Blender add-ons would balloon in size to the hundreds of MBs.). Also, they would require constant regeneration to keep pace with the game's updates.
+**One of our tools used to let us export part of that binary data in human-readable formats (.json and/or .xml files)** to keep around and maybe automate its processing. The results were rather bulky, though, which makes distribution hard (in some cases, Blender add-ons would balloon in size to the hundreds of MBs.). Also, they would require constant regeneration to keep pace with the game's updates.
 
-**The new 64 bit version of SWTOR made everything even more difficult, as it broke that exporter tool, so, we are restricted to stuff previous to Game Update 7.2.1 for certain things.**
+**The 64 bit version of SWTOR made everything even more difficult, as it broke that exporter tool, so, we are restricted to stuff previous to Game Update 7.2.1 for certain things.** (There are ways to export that data out of Jedipedia's File Reader, but it requires dealing with a webbrowser's Javascript console and knowing one's way through File Reader's available functions, so, definitely not user-friendly 😐)
 
 Still, we are using a little of that in some tools such as the SWTOR Area Assembler Add-on, and we are looking at other possible uses.
 
@@ -154,7 +154,7 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
 
   One of its virtues is that it is automatable through the use of the Python programming language. Blender scripts and Add-ons (equivalent to "plug-ins", "extensions" and similar in other apps) are relatively easy to write. We have a few that automate some of the drudgery of dealing with SWTOR assets.
 
-  (Before downloading the app, check **[this post](Blender)** for some considerations on which app versions to use and how to get up to speed with it without investing too much time)  
+  (Before downloading the app, check **[this post](Blender)** for some considerations on which app versions to use and how to get up to speed with it without investing too much time. No, no Donut tutorial required 😛)  
 
 * **[SWTOR's .gr2 Importer Add-on for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**:  
   (AKA "Granny2-Plug-In-Blender-2.8x"). This is the importer/exporter of SWTOR's custom variant of the .gr2 ("granny") 3D model file format. It is also able to process game characters' information exported by TORCommunity.com's tools for automatic reconstruction, SWTOR's rigging skeleton objects, animation files, and has an experimental attempt at importing the game's cloth physics.  
@@ -166,9 +166,13 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
   **This add-on's importing features are used by other add-ons**, which build upon them more advanced features or more user-friendly processes, such as importing locations or applying in-game name conventions to imported characters' armor gear. It's typical to require its presence for other add-ons to work.
 
 * **[SWTOR Character Assembler Add-on for Blender](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler)**:  
+  **(Not up-to-date yet: use the ZG SWTOR Tools version for the time being)**.
+
   Processes Player Character and NPC information exported by TORCommunity.com's Character Designer Tool and the NPC database. It enhances the aforementioned .gr2 importer add-on's features (and obviates the need to use the Slicers GUI app's character assets Locate tool first). It's the preferred automatic character importing, assembling, and texturing tool.
 
 * **[SWTOR Area Assembler Add-on for Blender](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler)**:  
+  **(Not up-to-date yet: use the ZG SWTOR Tools version for the time being)**.
+
   Processes SWTOR's locations information exported by jedipedia.net's tools to import, assemble, and texture their objects save for a few exceptions.
 
   Companion **[SWTOR Terrain Exporter](SWTOR-Terrain-Extractor)** Windows command line tool: converts SWTOR heightmaps to .obj format models, in an usable though quite imperfect manner.
@@ -211,14 +215,14 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
 * **[Character Designer](https://torcommunity.com/tools/character-designer):  
    This is a fundamental tool for Player Character exporting and assembling! It imitates both SWTOR's Character Creator and Outfit Designer, letting us recreate our characters and export a definition file that our tools can use to auto-import and assemble the character in one click!**
 
+  **It's limited to data previous to SWTOR's Game Update 7.0, though**, as its database hasn't been updated since. There are ways to manually modify its output to include more recent armor parts.
+
 * **[SWTOR Database](https://torcommunity.com/database)**:  
   It lets us search for any in-game term (characters' names, armor gear, locations, etc.), returning a list of entries covering all the ways the item is mentioned in the database: 3D object references, codex entries, abilities, etc. Delving in them, we can get identifiers and paths for finding those in SWTOR's internal data structure and in our game asset extraction files, helping us automate processes to some extent such as autotexturing objects in Blender.
 
-  **It's limited to data previous to SWTOR's Game Update 7.0, though.**
-
-  Compared to Jedipedia.net's own database, it offers more detailed information upfront (through its Detailed Data tab) in .json and .php format, amenable to parsing, and at times sparing us a trip to Jedipedia's File Reader just by giving it a read or by using the web browser's text search. 
-
   **By searching for NPCs, we can get not only data but a 3D visor with a button that exports a definition file which lets us auto-import and assemble them in the same way we do our Player Characters**.
+
+  **Again, it's limited to data previous to SWTOR's Game Update 7.0.**
 
 
 ## Deprecated tools.
