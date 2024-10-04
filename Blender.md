@@ -42,9 +42,10 @@ To learn those basics, we encourage you to check the Blender Foundation's own **
 
 
 ## How to install an Add-on.
+
 Add-ons are typically distributed as .zip files containing human-readable Python code that extends Blender's functionality.
 
-This is an example of how one of ours is installed. The ample majority of Blender add-ons' installs follows this method. It's quite simple, really:
+This is an example of how one of ours is installed (**NOTICE: on Blender 4.2 this has changed slightly. We'll update the screenshots and text to reflect that**). The ample majority of Blender add-ons' installs follows this method. It's quite simple, really:
 
 1. Download the Add-on. If it is in the form of a .zip file, **don't unZip it**: Blender will deal with that.
 2. In Blender, go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
@@ -53,4 +54,6 @@ This is an example of how one of ours is installed. The ample majority of Blende
 5. **Just in case, twirl the arrow preceding the check-box to reveal any additional information and, most importantly, any Add-on's Preference settings**. Filling those is crucial for some of our tools to work correctly.
 
 	![Alt text](images/zg_swtor_tools_prefs_010.png)
+
+**(Blender 4.2 introduced a new way to package Blender add-ons as "Extensions", that would allow for conveniences such as auto-updating. We are exploring its possibilities. It also added the ability to drag'n'drop add-on and extension files from File Explorer, macOS' Finder, and their Linux equivalents, to Blender's window, instead of having to use Blender's file browser, which is just nifty 🙂)**
 
