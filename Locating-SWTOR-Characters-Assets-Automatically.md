@@ -34,7 +34,7 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 
 3. [**Using our Blender add-ons to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on):
 
-    Finally, we have **Blender** _automagically_ find and assemble the assets through the use of our **SWTOR Character Assembler add-on**! By importing that .json file, the add-on will read the data, fill the subfolders with the required assets, and auto-assemble and texture the character all by itself.
+    Finally, we have **Blender** _automagically_ find and assemble the assets through the use of our **Character Assemblers** (either the standalone Character Assembler Add-on or the one included in the ZG SWTOR Tools Add-on)! By importing that .json file, the add-on will read the data, fill the subfolders with the required assets, and auto-assemble and texture the character all by itself.
 
 
 ## Further possibilities
