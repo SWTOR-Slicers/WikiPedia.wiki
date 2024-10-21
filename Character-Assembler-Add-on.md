@@ -1,4 +1,4 @@
-### Notice: the most recent version of this tool is available in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools), with new features and some under-the-hood improvements. We'll update the standalone Character Assembler Add-on as soon as possible.
+### Notice: the most recent version of this tool is available in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools) (please check its guide [here](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)), with new features and some under-the-hood improvements. We'll update the standalone Character Assembler Add-on as soon as possible.
 
 ---
 
