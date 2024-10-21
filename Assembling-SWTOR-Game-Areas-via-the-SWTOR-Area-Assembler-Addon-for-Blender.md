@@ -1,4 +1,4 @@
-### Notice: this Add-on's tools are also available in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools).
+### Notice: the most recent version of this tool is available in the [ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools). We'll update the standalone Areea Assembler Add-on as soon as possible.
 
 ***
 
