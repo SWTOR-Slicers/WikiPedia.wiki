@@ -68,7 +68,7 @@ These are the tool's basic importing options. The default settings are quite alr
 
 * **Import Terrain Only (default=off)**: import only terrain objects (exported by UltimaKaosXIII: **[SWTOR Terrain Extractor](SWTOR-Terrain-Extractor)**). Again, **more of a diagnostic tool than anything else**. Can be fun to play with 😛. 
 
-* **Create Scene Lights (default=off)**: automatically create very basic scene lighting based on in-game lighting nodes' positions and angles (if their numbers exceed 100, they will be set as excluded from view for Blender responsiveness reasons). As we don't have more lighting specifics (point, spotlight, intensity, ect.) in the area data, it's mostly a starting point.
+* **Create Scene Lights (default=off)**: automatically create very basic scene lighting based on in-game lighting nodes' positions and angles (if their numbers exceed 100, they will be set as excluded from view for Blender responsiveness reasons). As we don't have more lighting specifics (point, spotlight, intensity, etc.) in the area data, it's mostly a starting point.
 
 * **Collect Objects by Type (default=off)**: if checked, the areas' objects are further arranged in Area sub-Collections. For each area (.json file), we get this Collection hierarchy:
 
