@@ -17,6 +17,8 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 **We are currently compatible with the latest version of Blender: 4.2**. The transition from the last 3.x series version to the current 4.x series has been bumpy (some major features and breaking changes have been eyedropped from 4.0 through 4.2, and the upcoming 4.3 seems to follow the trend).
 
+**EDIT: Blender 4.3 breaks our SWTOR materials**. We know why and how to solve it, but it's going to be laborious.
+
 **If you are a Blender user already, and depend on the 3.x series to work with old features, or with tools that haven't been upgraded yet or will never be, staying on the last 3.6 version is fine**. If having to use something even older, try not to go farther than 3.1 if you can avoid it. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
 
 **You can have several versions of Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other. You could, say, import and prepare your SWTOR elements in a 3.6 project and then open it on 4.0.

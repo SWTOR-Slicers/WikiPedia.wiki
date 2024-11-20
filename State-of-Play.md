@@ -1,20 +1,16 @@
-# State of Play September 2024
+# State of Play November 2024
 
 ---
-
-## We are finally compatible with [Blender 4.2](https://download.blender.org/release/Blender4.0/)!!!
-
-Remember that **you can install as many versions of Blender you want at once**: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate, so, they don't interfere with each other. If you use other add-ons that require you to stay on an older version such as 3.6, you can prep SWTOR projects on 3.6 and open them in 4.0 or higher. **What you can't do is have, say, a 4.0.1 and a 4.0.2 side by side: installing a higher third number version will fully replace a lower one**.
+ ## Blender 4.3 breaks our SWTOR materials! Stay on 4.2 or older.
+**4.3 fully deprecates SWTOR-style clip opacity, so, we have to implement it via nodes, which will take a liitle while.** 
 
 
-## New versions of the .gr2 Importer and ZG SWTOR Tools' Add-ons.
-* **Both of them sport new features** (maybe too many, in the former's case 🤔).
-* **We are in the process of updating the Area and Character Assembler Add-ons. Until we finish them, please use their versions inside the ZG SWTOR Tools, instead**.
+Remember that **you can install as many versions of Blender you want at once**: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate, so, they don't interfere with each other.
 
 
-## New version of the SWTOR Terrain Extractor command line executable.
+## Use the ZG SWTOR Tools versions of the Area and Character Assembler instead of their stand-alone add-ons.
+We still have to backport the more up-to-date ZG code to the stand-alones, but work is piling up 😑.
 
-* Solves the gaps between terrain patches issue.
 
 ---
 

@@ -1,4 +1,5 @@
-## We are Blender 4.1/4.2-compatible now!!! 🙂
+ ## Blender 4.3 breaks our SWTOR materials! Stay on 4.2 or older.
+**4.3 fully deprecates SWTOR-style clip opacity, so, we have to implement it via nodes, which will take a liitle while.** 
 
 # Welcome to the SWTOR Slicers wiki!
 
