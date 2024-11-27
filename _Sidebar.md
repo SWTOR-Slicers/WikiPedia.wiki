@@ -24,10 +24,13 @@
     **Which version. How to learn. Installing our Add-ons.**
   * [SWTOR .gr2 Objects Importer Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/gr2-Importer-Add‐on).  
   **Required by all the other add-ons**.
-  * [SWTOR Character Assembler Add-on.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Character-Assembler-Add-on)
-  * [SWTOR Area Assembler Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender).
+  * [SWTOR Character Assembler Add-on.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Character-Assembler-Add-on)  
+  **(In maintenance. Use the ZG SWTOR Tools' version for now**)
+
+  * [SWTOR Area Assembler Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender).  
+  (**In maintenance. Use the ZG SWTOR Tools' version for now**)
     * [SWTOR Terrain Extractor Command Line Tool](SWTOR-Terrain-Extractor).
-  * [ZeroGravitas SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on).  
+  * [ZeroGravitas' ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on).  
     **Includes the Character and Area Assemblers plus other diverse tools**.
     * [Installation and Status Panel](ZG-SWTOR-Tools-Installation-and-Status-Panel)
     *  [Area Assembler Tools](ZG-SWTOR-Area-Tools)
@@ -130,7 +133,7 @@
 ***
 
 ### SWTOR TECHNICAL INFORMATION:
-* File Formats
+* File Formats (**32-bit. Needs updating to 64-bit**):
   * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/File-Formats)
   * [gr2 Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GR2-File-Structure)
   * [jba Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JBA-File-Structure)
