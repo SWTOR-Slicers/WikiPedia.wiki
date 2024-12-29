@@ -18,3 +18,7 @@
 * [SWTOR.COM News (2011): Studio Insider: Cinematic Animation.](https://www.swtor.com/info/news/news-article/20110318)
 * [SWTOR.COM News (2011): Working on the User Interface.](https://www.swtor.com/info/news/blog/20110429)
 * [SWTOR.COM News (2011): Studio Insider: Combat Audio.](https://www.swtor.com/info/news/news-article/20110520)
+
+## YouTube videos:
+* [IGN - Star Wars: The Old Republic - Blur Interview (2011)](https://www.youtube.com/watch?v=8Gi8Vj2ZIW8).
+* [SWTOR Development Playlist](https://www.youtube.com/playlist?list=PLvaiBcNerW88a00PMXTcUpvkAT2pidqnb)

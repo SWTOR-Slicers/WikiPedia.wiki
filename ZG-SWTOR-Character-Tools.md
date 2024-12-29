@@ -1,3 +1,8 @@
+## Game Update 7.6 breaks our Character Assembler.
+   It's meant to use the old skin textures, and the update only preserves a few of them. **DON'T OVERWRITE OR DELETE YOUR OLDER ASSETS EXTRACTION** (if you want to extract the update's new assets, do it to a separate folder). We are looking for a solution that allows to use both.
+
+---
+
 This panel holds the SWTOR Character Assembler and some other related tools.
 
 ![Alt text](images/zg_swtor_tools_subpanel_character.png)
