@@ -15,9 +15,11 @@ The **SWTOR Terrain Extractor** is a Windows **command line executable** tool th
 
 ## Installation.
 
-We go to the tool's Github repository's **[Releases page](https://github.com/UltimaKaosXIII/STE2/releases)** and check its first, most recent post (STE2 Beta 2.2 as of this moment). **WE CAN DISREGARD THE RELEASE'S INSTRUCTIONS** (they aren't relevant to our use case) and go directly to the bottom of the post: there is an **Assets** section listing the downloadable files available (if it isn't showing its contents, click on the "Assets" line).
+We go to the tool's Github repository's **[Releases page](https://github.com/UltimaKaosXIII/STE2/releases)** and check its first, most recent post (STE2 Beta 2.4.1 as of this moment).
 
-Among the files there is a **STEAreaAssemblerVersion.exe**:
+As its description says, **first we need to download and install a Windows component: [.net 8 Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.11-windows-x64-installer)**. We only need to do it once: the components it installs will persist indefinitely.
+
+Then, at the bottom of the post there is an **Assets** section listing the downloadable files available (if it isn't showing its contents, click on the "Assets" line). Among those there is a **STEAreaAssemblerVersion.exe** one:
 
 |![alt text](images/terrain_extractor_005.png)|
 -|
@@ -27,6 +29,8 @@ We download it and save it anywhere we want in our PCs, **BUT!!! Lately, Windows
 ![alt text](images/terrain_extractor_010.png)
 
 ## How to use it.
+
+After having run the .net8 Runtime Installer, we run the tool as such:
 
 1. We can just double-click the downloaded executable file. If Windows throws a warning about not knowing where this executable comes from and blocks its launch, clicking on the More Information link will let us bypass the block and launch it anyway.
    
