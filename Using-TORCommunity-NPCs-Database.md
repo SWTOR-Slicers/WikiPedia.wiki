@@ -35,4 +35,4 @@ This button produces a .zip file export. This .zip file contains exactly the sam
 ### When in doubt, rely on the looks, not on the sliders.
 Just as in the case of the **PC Character Designer**, what we get from a export is what the 3D Viewer shows us. We've seen entries in which the database shows some generic NPC instead of the one we were looking for (possibly because the latter is mentioned somewhere in the data without being the main element). Rely on your eyes.
 
-## Next: [Using our Blender add-ons to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on)
+## Next: [Using our Blender add-ons to auto-assemble the model.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Tool)

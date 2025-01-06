@@ -28,7 +28,7 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
     **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the **Character Designer**. **It only works with non-Creature-type NPCs (NPCs whose body parts can be replaced with armor)**: for Creature-type ones (typically single mesh), assembling has to be done manually for now, although it's fairly easy, and the file downloaded from TORC helps.
 
 
-3. [**Using our ZG SWTOR Tools' Character Assembler to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on):
+3. [**Using our ZG SWTOR Tools' Character Assembler to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Tool):
 
     Finally, we have **Blender** _automagically_ find and assemble the assets through the use of our **Character Assembler**! By importing that .json file, the assembler will read the data, fill the subfolders with the required assets, and import and texture them all by itself.
 
