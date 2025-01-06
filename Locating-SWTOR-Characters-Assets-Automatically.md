@@ -7,7 +7,7 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 * The **[ExtracTOR Windows app](https://github.com/UltimaKaosXIII/extracTOR)**, which extracts all the assets from the game files.
 * The free, open source [**Blender 3d app**](https://www.blender.org/).
 * Our [**SWTOR .gr2 Importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender. It's a .zip file. **Don't decompress it**: it's used as such .zip).
-* Our [**SWTOR Character Assembler add-on**](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) or, alternatively, our "all-in-one-ish" **[ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)** one. Also a .zip file.
+* Our **[ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)** for Blender, also a .zip file.
 
 ## Steps:
 
@@ -28,9 +28,9 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
     **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the **Character Designer**. **It only works with non-Creature-type NPCs (NPCs whose body parts can be replaced with armor)**: for Creature-type ones (typically single mesh), assembling has to be done manually for now, although it's fairly easy, and the file downloaded from TORC helps.
 
 
-3. [**Using our Blender add-ons to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on):
+3. [**Using our ZG SWTOR Tools' Character Assembler to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on):
 
-    Finally, we have **Blender** _automagically_ find and assemble the assets through the use of our **Character Assemblers** (either the standalone Character Assembler Add-on or the one included in the ZG SWTOR Tools Add-on)! By importing that .json file, the assembler will read the data, fill the subfolders with the required assets, and auto-assemble and texture the character all by itself.
+    Finally, we have **Blender** _automagically_ find and assemble the assets through the use of our **Character Assembler**! By importing that .json file, the assembler will read the data, fill the subfolders with the required assets, and import and texture them all by itself.
 
 
 ## Further possibilities
