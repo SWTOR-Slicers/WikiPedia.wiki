@@ -9,7 +9,7 @@ To import our character, we just click on the **`Select 'paths.json' File` butto
 
 ![Alt text](images/blender_autoassembling_20.png)
 
-Processing the character is a matter of a couple of seconds.
+Processing the character is a matter of a few seconds.
 
 Something to take into account: with the .gr2 Importer Add-on (which works for the Character Assembler, under the hood) at its default settings, SWTOR objects are all scaled down to a 10% of their real world counterparts. If you happen not to have deleted Blender's default cube, your character might have ended up inside it.
 

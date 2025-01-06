@@ -5,11 +5,8 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 ## Tools to download and install:
 
 * The **[ExtracTOR Windows app](https://github.com/UltimaKaosXIII/extracTOR)**, which extracts all the assets from the game files.
-
 * The free, open source [**Blender 3d app**](https://www.blender.org/).
-
 * Our [**SWTOR .gr2 Importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender. It's a .zip file. **Don't decompress it**: it's used as such .zip).
-* 
 * Our [**SWTOR Character Assembler add-on**](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) or, alternatively, our "all-in-one-ish" **[ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)** one. Also a .zip file.
 
 ## Steps:
