@@ -1,4 +1,3 @@
-# Table of Contents
 * [Home.](https://github.com/SWTOR-Slicers/WikiPedia/wiki)
 * **[State of Play December 2024](https://github.com/SWTOR-Slicers/WikiPedia/wiki/state-of-play)**
 * Getting Help:
@@ -16,43 +15,43 @@
 ***
 
 ### TOOLS
-**No need to read this section right now: each extracting/assembling guide explains its required tools anyway.**
 
-#### Applications and Blender Add-on tools:
-  * [Slicers GUI](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets) (Windows app).
-  * [Blender 3D](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Blender) (multiplatform app):  
-    **Which version. How to learn. Installing our Add-ons.**
-  * [SWTOR .gr2 Objects Importer Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/gr2-Importer-Add‐on).  
-  **Required by all the other add-ons**.
-  * [SWTOR Character Assembler Add-on.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Character-Assembler-Add-on)  
-  **(In maintenance. Use the ZG SWTOR Tools' version for now**)
+#### Downloadable Tools **[(All Links Page)](https://github.com/SWTOR-Slicers/Essential-Tools-Downloads-and-Guides/)**:
 
-  * [SWTOR Area Assembler Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender).  
-  (**In maintenance. Use the ZG SWTOR Tools' version for now**)
-    * [SWTOR Terrain Extractor Command Line Tool](SWTOR-Terrain-Extractor).
-  * [ZeroGravitas' ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on).  
-    **Includes the Character and Area Assemblers plus other diverse tools**.
-    * [Installation and Status Panel](ZG-SWTOR-Tools-Installation-and-Status-Panel)
-    *  [Area Assembler Tools](ZG-SWTOR-Area-Tools)
-    *  [Character Assembler Tools](ZG-SWTOR-Character-Tools)
-    *  [Materials Tools](ZG-SWTOR-Materials-Tools)
-    *  [Objects Tools](ZG-SWTOR-Objects-Tools)
-    *  [Pose And Sculpt Tools](ZG-SWTOR-Pose-and-Sculpt-Tools)
-    *  [Baking Tools](ZG-SWTOR-Baking-Tools)
+  * **(NEW)** **[ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)** Windows app.  
+    (Replaces the old Slicers GUI app)
+
+  * **[Blender 3D](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Blender)** Windows/Mac/Linux app.  
+
+  * **[SWTOR .gr2 Objects Importer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/gr2-Importer-Add‐on)** Blender Add-on.  
+  **Required by other add-ons**.
+
+  * **[ZG SWTOR Tools](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender)** Blender Add-on:
+    * [Installation and Status Panel](ZG-SWTOR-Tools-Installation-and-Status-Panel).
+    *  **[Area Assembler Tools](ZG-SWTOR-Area-Tools)**.
+    *  **[Character Assembler Tools](ZG-SWTOR-Character-Tools)**.
+    *  [Materials Tools](ZG-SWTOR-Materials-Tools).
+    *  [Objects Tools](ZG-SWTOR-Objects-Tools).
+    *  [Pose And Sculpt Tools](ZG-SWTOR-Pose-and-Sculpt-Tools).
+    *  [Baking Tools](ZG-SWTOR-Baking-Tools).
+
+  * **[SWTOR Terrain Extractor](SWTOR-Terrain-Extractor)** Windows Command Line Tool.
+
 
 #### Online Tools:
-  * [Jedipedia.net](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia):
-    * SWTOR Database.
-    * File Reader.
-    * World Viewer.
-  * [TORCommunity.com](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity):
-    * SWTOR Database.
-    * Character Designer.
-    * NPC viewer's Exporter.
+  * **[Jedipedia.net](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)**:
+    * [SWTOR Database](https://swtor.jedipedia.net/en).
+    * [File Reader](https://swtor.jedipedia.net/reader).
+    * [World Viewer](https://swtor.jedipedia.net/viewer).
   
-#### Deprecated Tools:
-  * [EasyMYP](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR-assets-with-EasyMYP) (Windows app).
-  * Noesis (Windows app).
+  * **[TORCommunity.com](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)**:  
+  (runs VERY slow)
+    * [SWTOR Database](https://torcommunity.com/database/search/all) (with NPC Exporters).
+    * [Character Designer](https://torcommunity.com/tools/character-designer).
+  
+#### No longer working:
+  * **[EasyMYP](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Extracting-SWTOR-assets-with-EasyMYP)** Windows app.
+  * **Noesis** Windows app.
 
 ***
 
@@ -60,7 +59,7 @@
 
 **[READ THE BROAD STROKES FIRST: YOU'LL SEE IT'S EASIER THAN YOU THINK!](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)**
   * The steps:
-    * [Installing Slicers GUI and extracting SWTOR's game assets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)
+    * [Extracting SWTOR's game assets with ExtracTOR (WIP).](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)
     * [Using TORCommunity's Character Designer to export Player Characters.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-Character-Designer)
       * **IF ARMOR SELECTION SEARCH IS DOWN:** [workaround to manually specify Armor Sets.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORC-Character-Designer-and-Manually-Creating-Armor-Sets)
     * [Using TORCommunity's NPCs Database to export Non Playable Characters.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-NPCs-Database)
@@ -89,7 +88,7 @@
 
 ### ASSEMBLING GAME LOCATIONS AUTOMATICALLY:
 
-* [Assembling SWTOR Game Areas with Jedipedia.net data and the SWTOR Area Assembler Addon](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assembling-SWTOR-Game-Areas-via-the-SWTOR-Area-Assembler-Addon-for-Blender).
+* [Assembling SWTOR Game Areas with Jedipedia.net data and ZG SWTOR Tools Add-on's Area Assembler](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Area-Tools).
 
 ***
 
@@ -117,23 +116,22 @@
 
 ***
 
-### MODDING (to do)
-**Modding isn't working at the moment due to SWTOR's change to a 64bit codebase. It's going to take a while 🙁.**
-* Overview.
-* Tools.
-* Other techniques:
-  * [Modding SWTOR textures with Special K](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Modding-SWTOR-textures-with-Special-K) **(CAUTION)**.
+### MODDING
+**Modding isn't working since SWTOR moved to 64-bit codebase. Unless a new coder takes charge, it'll stay so indefinitely.**
+* Alternative techniques:
+  * [Modding SWTOR textures with Special K](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Modding-SWTOR-textures-with-Special-K) **(USE CAUTION)**.
 
 ***
 
-### DATAMINING (to do)
-* Overview.
-* Tools.
+### DATAMINING
+Basically, use **[Jedipedia.net](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JediPedia)**'s tools and check our **[Discord](https://discord.gg/XfHFjSN)**. We'll see about adding new material, but this is very involved stuff.
+
 
 ***
 
 ### SWTOR TECHNICAL INFORMATION:
-* File Formats (**32-bit. Needs updating to 64-bit**):
+* File Formats:  
+  (**32-bit. Needs updating to 64-bit**):
   * [Overview.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/File-Formats)
   * [gr2 Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GR2-File-Structure)
   * [jba Structure.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/JBA-File-Structure)
@@ -144,4 +142,4 @@
 
 ### OTHER RESOURCES:
 * [Articles, lectures and talks about SWTOR's development.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Articles,-lectures-and-talks)
-* [**Playing SWTOR on macOS and Linux.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems)
+* [**Playing SWTOR on old Macs (x86) and Linux.**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/playing-swtor-on-other-operating-systems)

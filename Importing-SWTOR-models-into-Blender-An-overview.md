@@ -19,32 +19,6 @@ This is just an overview of the current state of SWTOR "slicing" 😛 as it rega
 
 
 
-<!-- Block to copypaste back into the ToC, as regenerating it
-will delete the bulleted non-anchor items -->
-
-<!--
-[Available Tools. (WIP)](#available-tools)
-  - [Apps and Blender add-ons.](#apps-and-blender-add-ons)
-    - Slicers GUI.
-    - SWTOR's .gr2 Importer Add-on for Blender.
-    - SWTOR Character Assembler Add-on for Blender.
-    - SWTOR Area Assembler Add-on for Blender.
-    - ZeroGravitas SWTOR Tools Add-on for Blender.
-  - [Online tools.](#online-tools)
-    - [At **Jedipedia.net**.](#at-jedipedianet)
-      - SWTOR Database.
-      - File Reader.
-      - World Viewer.
-    - [At **TORCommunity.com**.](#at-torcommunitycom)
-      - Character Designer.
-      - SWTOR Database.
-  - [Deprecated tools.](#deprecated-tools)
-      - EasyMYP.
-      - Noesis.
--->
-
-
-
 # Extracting the game's assets first.
 
 To be able to do anything at all, **we have to extract all the assets we might need from SWTOR** beforehand: **either the whole game** (almost 100 GB), or **all the character-related assets** (around 40-50 GB), or **all the environmental ones** (ditto), etc. (there's some overlapping between those last two). These big extractions could be redone every time there is a new release of the game with new characters and locations.
@@ -129,7 +103,7 @@ To fill those holes, we have to recourse to reading binary files through our onl
 
 * **Some of them can directly read the game's files without needing to do a lengthy and PC storage space-heavy asset extraction process, and even extract and save individual assets** (a single object, a texture, a sound…), but still we have to load the webpages in our webbrowsers (although the actual processing is wholly local, in our PCs). The most important one is **Jedipedia's File Reader**.
 
-* **Jedipedia.net's File Names page is fundamental for up-to-date asset extractions**: as the game's .tor files don't store the assets by name but by numerical identifier (file hashes), we depend on this page to generate and download a current names-to-hashes list that Slicers GUI can use (the tool includes one such, but it is several years old, so, we better replace it with one from that page after installing it).
+* **Jedipedia.net's File Names page is fundamental for up-to-date asset extractions**: as the game's .tor files don't store the assets by name but by numerical identifier (file hashes), we depend on this page to generate and download a current names-to-hashes list (ExtracTOR has a button to auto-download such file).
 
 ## A middle ground, in progress.
 
@@ -143,12 +117,10 @@ Still, we are using a little of that in some tools such as the SWTOR Area Assemb
 
 ## Apps and Blender add-ons.
 
-* **[Slicers GUI Windows app](https://github.com/SWTOR-Slicers/Slicers-GUI)**:  
-  Stand-alone app providing several disparate tools. The most fundamental of them is the **game assets extraction** one, and the **character asset locating** one (nowadays superseded by a new Blender add-on).  
+* **[ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets) (New)**:  
+  Windows app that extracts all game assets from SWTOR's .tor files (**replaces the old Slicers GUI app**. It's far easier to use). 
 
-  (The rest of the tools were in a diverse state of completion but SWTOR's migration to a 64 bit app broke them)
-
-* **[Blender](https://www.blender.org/):**  
+* **[Blender 3D](https://www.blender.org/):**  
 Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), fully featured, complete 3D production environment. It does not only 3D (including modeling, rigging, animation, simulation, 3D-painting, sculpting, etc.) but video editing and compositing, too. You can check its extensive features in the official site at **[blender.org](https://www.blender.org/)**.
 
 
@@ -165,24 +137,14 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
     
   **This add-on's importing features are used by other add-ons**, which build upon them more advanced features or more user-friendly processes, such as importing locations or applying in-game name conventions to imported characters' armor gear. It's typical to require its presence for other add-ons to work.
 
-* **[SWTOR Character Assembler Add-on for Blender](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler)**:  
-  **(Not up-to-date yet: use the ZG SWTOR Tools version for the time being)**.
-
-  Processes Player Character and NPC information exported by TORCommunity.com's Character Designer Tool and the NPC database. It enhances the aforementioned .gr2 importer add-on's features (and obviates the need to use the Slicers GUI app's character assets Locate tool first). It's the preferred automatic character importing, assembling, and texturing tool.
-
-* **[SWTOR Area Assembler Add-on for Blender](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler)**:  
-  **(Not up-to-date yet: use the ZG SWTOR Tools version for the time being)**.
-
-  Processes SWTOR's locations information exported by jedipedia.net's tools to import, assemble, and texture their objects save for a few exceptions.
-
-  Companion **[SWTOR Terrain Exporter](SWTOR-Terrain-Extractor)** Windows command line tool: converts SWTOR heightmaps to .obj format models, in an usable though quite imperfect manner.
-
 * **[ZeroGravitas (ZG) SWTOR Tools Add-on for Blender](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)**:  
-  A miscellanea of tools (**almost** an All-in-One, as **it still requires the .gr2 Importer Add-on for several of its tools to work**) that can come in handy when playing with imported SWTOR assets. Among those, there are:
+  A miscellanea of tools (**almost** an All-in-One: **it still requires the .gr2 Importer Add-on for several of its tools to work**) that can come in handy when playing with imported SWTOR assets. Among those, there are:
 
-  * Integrated **SWTOR Area Assembler**.
+  * **SWTOR Area Assembler**. Processes SWTOR's locations information exported by jedipedia.net's tools to import, assemble, and texture their objects save for a few exceptions.
 
-  * Integrated **SWTOR Character Assembler**.
+    (A companion **[SWTOR Terrain Exporter](SWTOR-Terrain-Extractor)** Windows command line tool: converts SWTOR heightmaps to .obj format models, in an usable although not quite complete manner)
+
+  * **SWTOR Character Assembler**. Processes Player Character and NPC information exported by TORCommunity.com's Character Designer Tool and the NPC database. It enhances the aforementioned .gr2 importer add-on's features. It's the preferred automatic character importing, assembling, and texturing tool.
 
   * **Process Named Materials**: it is **able to auto-texture objects based on the name of their materials**, either embedded in the imported game objects or copypasted. Applying it usually suffices to autotexture creatures, weapons, locations, etc.  
 
@@ -200,10 +162,8 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
   it replaces the functionality on many really old apps such as EasyMYP (to inspect the contents of SWTOR's .tor files), NodeViewer (to explore the data in SWTOR's node tree) or PugTools (to view and export game assets). By feeding it the .tor files (all of them at once, typically), it lets us explore just *everything* and how it is interconnected. What's more, it lets us visualize and export objects, textures, music, area data, etc.).
 
 * **[File Names](https://swtor.jedipedia.net/en/file-names)**:
-  This page keeps track of the latest additions to the list of known game assets and their internal identifiers, which our Slicers GUI tool uses to extract and name them in an usable manner. There are links to download the list (a simple text file: **`hash_file.txt`**) combining the most recently released Game Update of SWTOR with those of the Public Test Servers ("**[Live](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)**"). There's also the one from the game's betas before its original release ("**[Beta](https://swtor.jedipedia.net/ajax/getFileNames.php?env=beta&format=easymyp)**"), and both combined ("**[All](https://swtor.jedipedia.net/ajax/getFileNames.php?env=all&format=easymyp)**").
+  This page keeps track of the latest additions to the list of known game assets and their internal identifiers, which some of our tools use to extract and name them in an usable manner. There are links to download the list (a simple text file: **`hash_file.txt`**) combining the most recently released Game Update of SWTOR with those of the Public Test Servers ("**[Live](https://swtor.jedipedia.net/ajax/getFileNames.php?env=live&format=easymyp)**"). There's also the one from the game's betas before its original release ("**[Beta](https://swtor.jedipedia.net/ajax/getFileNames.php?env=beta&format=easymyp)**"), and both combined ("**[All](https://swtor.jedipedia.net/ajax/getFileNames.php?env=all&format=easymyp)**").
   
-  (Slicers GUI has an extraction preset that let us export unnamed assets, too, appearing as long numbers-named files. If we recognize them, we can contribute to the list through this page)
-
 **We rely on those tools to manually identify and locate everything that we can't automate**.
 
 * **[World Viewer](https://swtor.jedipedia.net/viewer)**:  
@@ -228,13 +188,13 @@ Blender is a free, gratis, open source, multiplatform (Windows, Mac, Linux), ful
 ## Deprecated tools.
 
 * **EasyMYP**.  
-  **Not compatible with SWTOR 64 bits.**
+  **Not compatible with SWTOR 64-bit.**
   
-  Works with SWTOR 32 bit, though, so, it can be used to examine legacy SWTOR .tor files and extract assets from them (such as 32 bit animation files that the .gr2 Importer Add-on and Blender can use) in a more selective manner that Slicers GUI. Save for the extracting part, Jedipedia's File Reader can work as a replacement.
+  Works with old SWTOR 32-bit .tor files, so, it can be used to examine legacy files and extract assets from them. Generally, Jedipedia's File Reader and ExtracTOR can work as a replacement.
 
 * **Noesis**.  
-  **Not compatible with SWTOR 64 bits.**
+  **Not compatible with SWTOR 64-bit.**
 
-  In general, Noesis has always been suboptimal for converting SWTOR objects: it mangles their normals and doesn't support the cases where they carry multiple UV maps. Where it was most useful as of late was as a 3D object viewer (able to show textures for non-recolorable objects) and as a single object exporter (not so much for the mesh conversion but for converting SWTOR's multichannel "packed" texturemaps to more conventional ones alongside the mesh, too). Jedipedia's File Reader, if not as agile, can work as an even better object viewer.
+  Noesis has always been suboptimal for converting SWTOR objects: it mangles their normals and doesn't support the cases where they carry multiple UV maps. Where it was most useful as of late was as a 3D object viewer (able to show textures for non-recolorable objects) and as a single object exporter (not so much for the mesh conversion but for converting SWTOR's multichannel "packed" texturemaps to more conventional ones alongside the mesh, too). Jedipedia's File Reader, if not as agile, can work as an even better object viewer.
 
 

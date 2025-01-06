@@ -1,4 +1,6 @@
-Our latest Character Assembler tools can automate the importing of skeletons ("armatures") and the binding of player characters and NPCs' parts to it, but it happens to be a **VERY EASY** thing to do manually (which we still need to know in order to rig, pose and animate Creature-type NPCs).
+### Our latest Character Assembler tools automate the importing of skeletons ("armatures") and the binding of player characters and NPCs' parts to it.
+
+It happens to be a **VERY EASY** thing to do manually (**which we still need to know in order to rig, pose and animate Creature-type NPCs**).
 
 It's the simplest thing, a ten seconds or less-long operation! And it goes like this:
 
@@ -11,7 +13,7 @@ One of the virtues of the [**.gr2 import/export add-on**](https://github.com/SWT
 
 ## Skeletons in the `spec` closet.
 
-All the game's skeletons are stored in `our SWTOR Slicers app's Output Folder` `\resources\art\dynamic\spec` as `.gr2` object files (the following screencapture is from a full assets extraction. Yours might lack some of those subfolders, which is perfectly OK):
+All the game's skeletons are stored in our asset extraction's `\resources\art\dynamic\spec` folder as `.gr2` object files (the following is an old screencapture: yours might be somewhat different):
 
 ![](images/blender_binding_003.png)
 
@@ -35,11 +37,11 @@ If we rely on [**TORCommunity.com**](https://torcommunity.com/)'s tools (its pla
 
 ![](images/blender_binding_001.png)
 
-**DON'T IMPORT THAT FILE INTO BLENDER**: that will result in an error message. Open it with a text editor such as Notepad, instead: you'll find inside it the path to the file you need to use, relative to the "resources" subfolder within your Slicers GUI output folder.
+**DON'T IMPORT THAT FILE INTO BLENDER**: that will result in an error message. Open it with a text editor such as Notepad, instead: you'll find inside it the path to the file you need to use, relative to your assets extraction's "resources" folder.
 
 ![](images/blender_binding_002.png)
 
-We can follow the path, which would be: `our SWTOR Slicers app's Output Folder` `\resources\art\dynamic\spec\bmnnew_skeleton.gr2`(yes, SWTOR is a little inconsistent in its use of pathname directory separators, Windows backslashes vs. Unix slashes. Always use or convert to backslashes while in Windows).
+We can follow the path, which would be `\resources\art\dynamic\spec\bmnnew_skeleton.gr2` (SWTOR is a little inconsistent in its use of pathname directory separators, Windows backslashes vs. Unix slashes. Always use or convert to backslashes while in Windows).
 
 Or instead we can do a File Explorer search for `bmnnew_skeleton.gr2` and spare us all the drilling through so many subfolders.
 

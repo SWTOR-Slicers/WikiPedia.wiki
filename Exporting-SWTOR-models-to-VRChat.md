@@ -15,11 +15,13 @@ ManningSquared
 ### Required previous reading
 First, before any of this starts, you will need to follow the tutorials below, in order. This is the tutorial on how to rip out the character models from SWTOR and place them in a basic state for posing in blender.
 
-1. [Installing Slicers GUI and extracting SWTOR's game assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR's-game-assets)
-2. [Using TORCommunity's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer)
-3. [Gathering the character's assets with the Slicer GUI tool](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Gathering-the-character's-assets-with-the-Slicer-GUI-tool)
-4. [Using Blender and the SWTOR importer add on to auto assemble the model](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-Blender-and-the-SWTOR-importer-add-on-to-auto-assemble-the-model)
-5. [Binding a character to a posing skeleton](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton)
+1. [Installing ExtracTOR and extracting SWTOR's game assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets).
+2. [Using TORCommunity's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity's-Character-Designer).
+3. [Assembling and auto-rigging the character with the ZG SWTOR Tools Add-on's Character Assembler](https://github.com/SWTOR-Slicers/WikiPedia/blob/main/ZG-SWTOR-Character-Tools)  
+
+And in the case of processing a manually assembled Creature-type NPC:
+
+4. [Binding a character to a posing skeleton](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Binding-a-character-to-a-posing-skeleton).
 
 A few tips before we start as well:
 * Attempt to keep your files organized, folders and subfolders are there for a reason. Take time to update them as you deepen your understanding.

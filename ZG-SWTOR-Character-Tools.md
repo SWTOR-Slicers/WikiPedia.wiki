@@ -29,18 +29,14 @@ This panel holds the SWTOR Character Assembler and some other related tools.
 
 This tool processes data exported by **[TORCommunity.com's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-Character-Designer)** (which replicates SWTOR's Character Creator and Outfit Designer in a single tool) and **[TORC's NPC database](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-NPCs-Database)**'s 3D Viewers to auto-assemble and auto-texture our Player Characters and NPCs (see our full guide: **[Locating SWTOR Characters Assets Automatically](https://github.com/SWTOR-Slicers/WikiPedia/wiki/locating-swtor-characters-assets-automatically)**).
 
-It combines the functionality of the **[Slicers GUI Tool](https://github.com/SWTOR-Slicers/Slicers-GUI)**'s Locate feature and the **[.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**'s Character Importer as an one-button process (in fact, it relies on the latter, under the hood).
-
-(It also exists as a stand-alone Add-on: the **[SWTOR Character Assembler](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler)**)
+(It uses the **[.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**'s Character Importer under the hood).
 
 
 ## Requirements.
 
-* **A SWTOR assets extraction** performed via **Slicers GUI** (with either the "Dynamic" or "All" presets) or **EasyMYP** (no longer working with SWTOR 64-bit). This Add-on can work with assets from both the deprecated 32-bit version of SWTOR or the current 64-bit one.
+* **A SWTOR assets extraction** performed via **ExtracTOR**, or with the now deprecated **Slicers GUI** (with either the "Dynamic" or "All" presets), or even by **EasyMYP** (no longer working with SWTOR 64-bit). This Add-on can work with assets from both the deprecated 32-bit version of SWTOR or the current 64-bit one.
 
 * **TORCommunity.com's Character Designer-exported description folders, or non-Creature-type NPCs ones exported from its NPC database**.
-  
-* **THERE'S NO LONGER THE NEED TO PROCESS THE FOLDERS WITH SLICERS GUI'S LOCATE FEATURE**. It's the major point of this tool 🙂.
 
 
 ## Features.
@@ -55,7 +51,7 @@ The Character Assembler:
 
   It solves some long lingering issues with Slicers, such as placing the typically **missing "black.dds" texture map** in our SWTOR asset extractions if detected as missing.  
 
-  It also gathers some maps that weren't being covered by Slicers GUI:
+  It also gathers some maps that weren't being covered by older tools:
   * **DirectionMaps**, that can be used by the Creature, SkinB, and HairC Shaders to produce anisotropic-like speculars.
   
   * **WrinklesMaps**, meant to be used in heads' SkinB Shaders to animate facial wrinkles. Our version of SWTOR's skin shader for Blender doesn't support them yet, but some experiments are being carried in order to implement their use).

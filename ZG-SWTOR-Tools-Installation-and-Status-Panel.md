@@ -56,7 +56,7 @@ As some of the tools rely on having certain elements at hand (set in either this
 
 * **.gr2 Addon**: meaning Darth Atroxa's **[.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**. Only a few tools need it to be enabled: the Area Assembler and the Character Assembler, and the Process named Materials and Convert to Custom Shaders. They'll appear disabled and with red color text to warn us about it. 
 
-* **'resources' Folder**: this refers to the folder containing the game assets extracted from SWTOR via the Slicers GUI app (it's typically inside the folder designated as Output Folder in that app) or the old EasyMYP.
+* **'resources' Folder**: this refers to the folder containing the game assets extracted from SWTOR via the ExtracTOR app (it's typically inside the folder designated as Output Folder in that app) or the old EasyMYP.
   
   **Notice that we can have several 'resources' folders and switch between them at will**. There are reasons why we would want that: Broadsword is doing some "renovating" in the game, replacing objects and materials, such as the giant statues on Korriban, without keeping the original ones. We could want to preserve them and keep them at hand (once imported into a Blender project, Blender will keep track of what came from where, which lets us keep on switching 'resources' folders at will). 
 

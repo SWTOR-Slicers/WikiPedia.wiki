@@ -129,6 +129,6 @@ At this point you know all you need to know to start manually building a custom 
 
 Once you've finished converting your character to wear the correct armor, save it again using the `File > Save` feature of the Character Designer. The exported ZIP File will contain a perfect `IMPORT_THIS.json` file, with all the paths correctly exported, not just the lazily modified `ipp` paths we've used to trick the Character Designer into loading what we want. Make sure to keep this safe, because you always modify and update the `IMPORT_THIS.json` file the same way we did the default provided template from this guide, rather than starting the whole process over again.
 
-From here on, importing into Blender requires the same steps. Locating the assets via Slicers GUI, using the GR2 Importer to import the .json file, etc.
+From here on, importing into Blender is business as usual with the ZG SWTOR Tools' Character Assembler.
 
 Congratulations, we're done here. Happy Slicing!

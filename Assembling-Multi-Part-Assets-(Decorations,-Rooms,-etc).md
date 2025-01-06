@@ -2,6 +2,8 @@
 <br>
 Incomplete sections are marked with an exlimation mark (!) before their importance level.
 
+### The guide mentions the Slicers GUI app's Node Viewer tool. Use [Jedipedia.net's File Reader](https://swtor.jedipedia.net/reader) instead.
+
 ***
 
 
@@ -16,8 +18,8 @@ The first part of this guide is more informational than practical, if you want t
 ***
 
 ### Tools Required:
-* [Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI)
-* GR2/SWTOR Importer Plugin ([Current](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) or [Legacy](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/releases/tag/v.3.0))
+* [ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)
+* [SWTOR .gr2 Importer Add-on for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)
 * [Blender](https://www.blender.org/) Software
 * Access to [TORCommunity](https://torcommunity.com/)
 

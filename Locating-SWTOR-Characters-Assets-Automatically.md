@@ -4,20 +4,19 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 
 ## Tools to download and install:
 
-* Our **Slicers GUI** tool. As its download and installation requires to make some decisions regarding available hard disk or SSD space, we dedicate the guide's first step to that alongside the download links.
+* The **[ExtracTOR Windows app](https://github.com/UltimaKaosXIII/extracTOR)**, which extracts all the assets from the game files.
 
-* The free, open source [**Blender 3d app**](https://www.blender.org/). **We are finally compatible with Blender 4.2!!!**
-  
-   (Blender keeps completely independent preferences and add-ons for each version, so, you can actually run several versions without affecting each other)
+* The free, open source [**Blender 3d app**](https://www.blender.org/).
 
 * Our [**SWTOR .gr2 Importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender. It's a .zip file. **Don't decompress it**: it's used as such .zip).
-* Our [**SWTOR Character Assembler add-on**](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) or, alternatively, our "all-in-one-ish" **[ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)** one. Same about the .zip file thing 🙂.
+* 
+* Our [**SWTOR Character Assembler add-on**](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler) or, alternatively, our "all-in-one-ish" **[ZG SWTOR Tools](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)** one. Also a .zip file.
 
 ## Steps:
 
-1. [**Installing the Slicers GUI app and extracting SWTOR's game assets**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets):
+1. [**Installing the ExtracTOR app and extracting SWTOR's game assets**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-ExtracTOR-and-extracting-the-game-assets):
 
-    Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in hand (it's a task we might repeat every time there is a big SWTOR game update). For that, we'll use our **Slicers GUI** app. The results of the extraction will fill about 40 GigaBytes of storage (they can be extracted to secondary drives or external ones, if needed, or moved to other devices at any moment afterwards). Our guide provides with some advice on how to handle that.
+    Before being able to work on a character, we need to have extracted the assets of the game and stored them somewhere in hand (it's a task we might repeat every time there is a big SWTOR game update). For that, we'll use our **ExtracTOR** app. The results of the extraction will fill about 90 GigaBytes of storage (they can be trimmed down to an extent afterwards).
 
 2. [**Using TORCommunity's Character Designer to reproduce our character and their gear**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-Character-Designer):
 
@@ -29,7 +28,7 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
     
     [**…Or finding Non Playable Characters to auto-assemble, too!**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-NPCs-Database)
 
-    **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the **Character Designer**.
+    **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the **Character Designer**. **It only works with non-Creature-type NPCs (NPCs whose body parts can be replaced with armor)**: for Creature-type ones (typically single mesh), assembling has to be done manually for now, although it's fairly easy, and the file downloaded from TORC helps.
 
 
 3. [**Using our Blender add-ons to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Add-on):
@@ -49,7 +48,7 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 
     Also, there are other ways to get similar results, such as free online rigging and animating services like Mixamo, or those available for Blender itself.
 
-    **IMPORTANT: at this moment, our importer addons aren't yet compatible with the animation files of SWTOR 64 bit (Game Update 7.2.1 and above)**. That said, **the ones from previous versions of the game do work, though**. We keep them stashed in **[this GDrive](https://drive.google.com/drive/folders/1hItkqGGX2ut9FMslTrxQV5GahbHYqT7F)**.
+    **IMPORTANT: at this moment, our animations importer addon isn't yet compatible with the animation files of SWTOR 64 bit (Game Update 7.2.1 and above)**. That said, **the ones from previous versions of the game do work, though**. We keep them stashed in **[this GDrive](https://drive.google.com/drive/folders/1hItkqGGX2ut9FMslTrxQV5GahbHYqT7F)**.
 
 6. **Other sections follow**: adding bones to clothes and lekku, even physics, auto-hooking weapons to hands, etc.
 
@@ -59,4 +58,4 @@ That's as far as player and non-player characters and armor gear is concerned. F
 
 **So, let's go through the steps in detail:**
 
-## NEXT PAGE: [Installing Slicers GUI and extracting SWTOR's game assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)
+## NEXT PAGE: [Installing ExtracTOR and extracting SWTOR's game assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-ExtracTOR-and-extracting-the-game-assets.md)

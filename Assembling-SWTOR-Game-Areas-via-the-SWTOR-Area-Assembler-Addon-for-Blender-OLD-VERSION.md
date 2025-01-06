@@ -26,7 +26,7 @@ In this guide we will show you how to use Jedipedia's tools to find and download
 ***
 
 # Required Tools.
-* A full assets extraction produced with **[Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI)**'s 'Full' preset (a 'Static' preset-based one might work, too, but that hasn't been thoroughly verified yet).
+* A game assets extraction produced with **[ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)**.
 * The free **[Blender](https://www.blender.org/)** 3D Software, version 3.1 or above.
 * The latest **[.gr2 Importer addon for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)**.
 * The **[SWTOR Area Assembler addon for Blender](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler/releases)**.

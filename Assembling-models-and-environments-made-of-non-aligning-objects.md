@@ -28,9 +28,7 @@ We have several ways to find SWTOR models "by hand", based on searching for thei
 
 Tipically those only work for single object models, and that data isn't always available in those websites.
 
-* And more indirectly yet, by **using FQNs (Fully Qualified Names)** and their associated data. They give us the most precise and detailed information about the models, but we'll have to use the Slicers GUI app's Node Viewer tool. It's not difficult at all: just a little more laborious.
-
-FQNs **always** work, but they require to run the Slicers GUI app, use its Node Browser tool, and have something to copypaste information into. For what we want to do and the kind of data we need, they are our only option.
+* And more indirectly yet, by **using FQNs (Fully Qualified Names)** and their associated data. They give us the most precise and detailed information about the models, but we'll have to use Jedipedia.net's File Reader tool. It's not difficult at all: just a little more laborious. FQNs **always** work.
 
 ## Extracting a single object model
 
