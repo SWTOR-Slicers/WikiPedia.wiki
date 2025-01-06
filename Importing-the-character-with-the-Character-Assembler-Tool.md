@@ -1,5 +1,7 @@
 
-Now that we have the unzipped folder containing the information about the character, we'll use the **[ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)'s Character Assembler** to automatically fill it with the requisite assets and import it. Check its **[installation's instructions](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Installation-and-Status-Panel)** and don't forget to set your assets extraction's 'resources' folder in its Preferences.
+Now that we have the unzipped folder containing the information about the character, we'll use the **[ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)'s Character Assembler** to automatically fill it with the requisite assets and import it.
+
+Check its **[installation's instructions](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Installation-and-Status-Panel)**. **The most important part is setting in its preferences the path to the 'resources' folder** that was the result of using ExtracTOR on SWTOR's game assets. The rest of the options you can explore later on.
 
 
 ![Alt text](images/zg_swtor_tools_subpanel_character.png)
