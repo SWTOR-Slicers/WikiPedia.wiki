@@ -1,3 +1,12 @@
+### Game Update 7.6 broke our Character Assembler. [We have a solution in Beta](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/tag/2.0.5-beta).
+
+  Depending on which resources folder is selected in the add-on's Preferences (extracted before or after Game Update 7.6), the tool gets the correct classic or modernized results. Check the release's description for details.
+
+---
+
+# THE COMPLETE GUIDE TO AUTO-EXTRACTING AND ASSEMBLING PLAYER CHARACTERS AND NPCs
+
+
 We encourage you to **read this guide's instructions without skipping any of them**. They aren't difficult: It's just that outrunning them might lead to unnecessary stumbles.
 
 As usual, if you meet any unsurmountable difficulties, you can join our [**Discord Server**](https://discord.gg/XfHFjSN) where we'll be best able to help you.

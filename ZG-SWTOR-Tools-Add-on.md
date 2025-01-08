@@ -1,4 +1,8 @@
-### WARNING: for Blender 4 compatibility, this Add-on depends on installing the latest, 4-compatible version of the .gr2 Importer Add-on.
+### WARNING: for Blender 4.x compatibility, this Add-on depends on installing the latest, 4-compatible version of the .gr2 Importer Add-on.
+
+### Game Update 7.6 broke its Character Assembler. [We have a solution in Beta](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/tag/2.0.5-beta).
+
+  Depending on which resources folder is selected in the add-on's Preferences (extracted before or after Game Update 7.6), the tool gets the correct classic or modernized results. Check the release's description for details.
 
 ---
 
