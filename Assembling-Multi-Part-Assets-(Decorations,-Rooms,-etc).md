@@ -2,8 +2,6 @@
 <br>
 Incomplete sections are marked with an exlimation mark (!) before their importance level.
 
-### The guide mentions the Slicers GUI app's Node Viewer tool. Use [Jedipedia.net's File Reader](https://swtor.jedipedia.net/reader) instead.
-
 ***
 
 
@@ -21,13 +19,14 @@ The first part of this guide is more informational than practical, if you want t
 * [ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)
 * [SWTOR .gr2 Importer Add-on for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)
 * [Blender](https://www.blender.org/) Software
-* Access to [TORCommunity](https://torcommunity.com/)
+* Access to [Jedipedia](https://swtor.jedipedia.net/en)
 
 ### Assumptions:
-* You have a Full and up-to-date Extract of SWTOR from the GUI Slicer tool.
+* You have a Full and up-to-date Extract of SWTOR from ExtracTOR.
 * You're already familiar with importing GR2 files and Blender's coordinate system.
 * You're familiar with the basics of parenting objects to skeletons/other objects.
 * [You're capable of applying Shaders and Textures to objects in Blender.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-arquitectural-elements,-furniture,-props,-ships,-vehicles-and-weapons)
+* You know how to use Jedipedia and Jedipedia's File Reader.
 
 ***
 # Objects, Assemblies, and You (Informational)
@@ -111,30 +110,36 @@ The only downside to this method, is SWTOR and Blender use different coordinate 
 
 So, what is a Node? Put simply, a node is a all the data required for an aspect of the game. Whether it be a decoration, ability, NPC, or something else. The GUI Slicer tool grants us the ability to inspect these nodes, which allows us to find every piece of information required to assemble an asset. This guide will only focus on Node Viewer from a decoration perspective, and will be used in conjunction with TORCommunity so we can quickly and easily drill down into the various Node Trees that make up the game's structure to find the exact node we want.
 
-This section will focus on the Egg Incubator decoration. The very first thing we need to do is head over to [TORCommunity](https://torcommunity.com/) and do a search for `Egg Incubator`. You should be greeted with the following search results.
+This section will focus on the Egg Incubator decoration. The very first thing we need to do is head over to [Jedipedia](https://swtor.jedipedia.net/en) and do a search for `Egg Incubator`. You should be greeted with the following search results.
 
-<p align="center"><img src="images/assembling_decos_011.png"><br></p>
+<p align="center"><img src="images/assembling_decos_011_new.png"><br></p>
 
-It's important to make sure you have the Decoration tab selected (highlighted in green), and not any other tab. Once you've double checked you have, click on the link to the Egg Incubator's database entry and swap to the 'Detailed Data' tab. A large majority of this code is useless when it comes to this guide, but there's a very specific thing we're looking for; the node tree. You can find this under the `DecorationFqn` heading.
+From here we're going to get the ITM FQN, and use it to find the DYN FQN. Whilst not exact, items and decorations typically have similar FQNs and using the final part of the string is usually enough to locate it in Jedipedia's Reader. In this case, we're after `itm.stronghold.technological.machines.neutral.egg_incubator`, more specifically, the final `egg_incubator` part of the FQN. Copy just this to your clipboard, or write it down so you can refer to it later.
 
-<p align="center"><img src="images/assembling_decos_012.png"><br></p>
+<p align="center"><img src="images/assembling_decos_012_new.png"><br></p>
 
-Now we know were to find the Node you should copy the path to the clipboard and then open up Slicers GUI and load the Node Viewer. Simply start up the program like you would when doing an extraction, and click the 'Node Viewer' button.
+Now we have a lead on finding the DYN Node, head over to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader), load your .tor files, switch to the `Nodes` Tab and give it a minute or two to load.
 
-<p align="center"><img src="images/assembling_decos_013.png"><br></p>
+Please be aware that SWTOR has a _lot_ of nodes to process, so it could take a couple seconds for all of them to fully load. You'll know it's done loading when the number next to the 'Node Tree' heading stops racing towards zero, and vanishes fully (if it starts going negative, don't worry, just wait until it stops).
 
-Please be aware that SWTOR has a _lot_ of nodes to process, so it could take a couple seconds for all of them to fully load. You'll know it's done loading when the number next to the 'Node Tree' heading stops racing towards zero, and vanishes fully. You can now begin to navigate down to the decoration's node, which you found the path for earlier (you did find it yourself, right? Just reading from the screenshot won't help you long term!). If you did find it yourself, and copied it to the clipboard as recommended, you can also jump straight to the node by pasting it into the 'Node-Loader' box at the top of the node tree, and then pressing enter. The node should load up straight away, and you'll now see the following screen. Take a few moments to read through the first dozen or so rows of the table, see what sticks out to you, and then continue on.
+You can now use the search function to find the decoration's node, which you found part of the path for earlier (you did find it yourself, right? Just reading from the screenshot won't help you long term!). If you did find it yourself, and copied it to the clipboard as recommended, pop it into the search box at the top of the node list and marvel at the C-3POs genius. 
 
-<br><p align="center"><img src="images/assembling_decos_014.png"><br></p>
+You should be presented with a few options, but the only node tree we care about is the `DYN` one, so click on that to expand it, then click on the decoration name itself and you should be presented with a 3D Preview. Have a quick skim of the table below the `Raw Node Data` heading as well.
 
-This Node can be exported to be opened with your favorite text editor, but for the sake of this guide we're going to use the Node Viewer directly. During your read through you may have noticed four fields of interest.
+<p align="center"><img src="images/assembling_decos_013_new.png"><br></p>
 
-1. `dynVisualFqn`, which is a GR2 file - Green Underline.
-2. `dynPosition`, `dynRotation` and `dynScale` which are all X,Y,Z values - Blue Underline.
+We're going to read and gather the data directly from this page, so don't close it or navigate away! During your read through you may have noticed four fields of interest.
+
+1. `dynVisualFqn`, which is typically a GR2 file - Green Underline.
+2. `dynPosition`, `dynRotation` and `dynScale` which are all X,Y,Z values - Orange Underline.
+
+<p align="center"><img src="images/assembling_decos_014_new.png"><br></p>
 
 All the `dynPosition`, `dynRotation` and `dynScale` (dynValues) have data for a coordinates system in them, and will always be a series of three numbers when present which look something like `0.11,0.11,0.11`. This are X, Y and Z values respectively for SWTORs Left Handed, Y Up system. Whenever you read these values, always read them as `0.11(X),0.11(Y),0.11(Z)`
 
 You'll also notice that this node is huge, and there are dozens of `dynVisualFqn` rows. To assemble this asset, we'll need to import every single one of them into Blender, and we'll need to transform them per the `dynPosition`, `dynRotation` and `dynScale` values. As mentioned earlier, however, SWTOR and Blender utilize different coordinate systems, so you can't directly copy and paste the values and call it good. We need to manually translate them to line everything up.
+
+Kind of...
 
 ***
 # Coordinate System Differences (Informational)
@@ -218,6 +223,8 @@ The below table contains the rules you need to know when translating SWTOR's Nod
   </tr>
 </tbody>
 </table>
+
+An alternative to all this is to change Blender's coordinate system for each object from `XYZ Euler` to `ZXY Euler` under the `Mode` Option in the `Object Properties > Transform` Tab and using the raw values found in the Node. If this doesn't mean anything to you, google is your friend! Please note doing this may cause weirdness when following the rest of the guide, consider this an 'Power User' option and don't @me (Crunch) if this doesn't work because I am literally adding this as an after thought.
 
 ***
 # Assembling Your First Asset (Tutorial)
