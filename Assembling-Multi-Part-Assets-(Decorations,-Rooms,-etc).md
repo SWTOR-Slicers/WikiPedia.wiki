@@ -2,8 +2,6 @@
 <br>
 Incomplete sections are marked with an exlimation mark (!) before their importance level.
 
-### The guide mentions the Slicers GUI app's Node Viewer tool. Use [Jedipedia.net's File Reader](https://swtor.jedipedia.net/reader) instead.
-
 ***
 
 
@@ -111,15 +109,15 @@ The only downside to this method, is SWTOR and Blender use different coordinate 
 
 So, what is a Node? Put simply, a node is a all the data required for an aspect of the game. Whether it be a decoration, ability, NPC, or something else. The GUI Slicer tool grants us the ability to inspect these nodes, which allows us to find every piece of information required to assemble an asset. This guide will only focus on Node Viewer from a decoration perspective, and will be used in conjunction with TORCommunity so we can quickly and easily drill down into the various Node Trees that make up the game's structure to find the exact node we want.
 
-This section will focus on the Egg Incubator decoration. The very first thing we need to do is head over to [TORCommunity](https://torcommunity.com/) and do a search for `Egg Incubator`. You should be greeted with the following search results.
+This section will focus on the Egg Incubator decoration. The very first thing we need to do is head over to [Jedipedia](https://swtor.jedipedia.net/en) and do a search for `Egg Incubator`. You should be greeted with the following search results.
 
-<p align="center"><img src="images/assembling_decos_011.png"><br></p>
+<p align="center"><img src="images/assembling_decos_011_new.png"><br></p>
 
-It's important to make sure you have the Decoration tab selected (highlighted in green), and not any other tab. Once you've double checked you have, click on the link to the Egg Incubator's database entry and swap to the 'Detailed Data' tab. A large majority of this code is useless when it comes to this guide, but there's a very specific thing we're looking for; the node tree. You can find this under the `DecorationFqn` heading.
+From here we're going to get the ITM FQN, and use it to find the DYN FQN. Whilst not exact, items and decorations typically have similar FQNs and using the final part of the string is usually enough to locate it in Jedipedia's Reader. In this case, we're after `itm.stronghold.technological.machines.neutral.egg_incubator`, more specifically, the final `egg_incubator` part of the FQN.
 
-<p align="center"><img src="images/assembling_decos_012.png"><br></p>
+<p align="center"><img src="images/assembling_decos_012_new.png"><br></p>
 
-Now we know were to find the Node you should copy the path to the clipboard and then open up Slicers GUI and load the Node Viewer. Simply start up the program like you would when doing an extraction, and click the 'Node Viewer' button.
+Now we have a lead on finding the DYN Node, head over to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader), load your .tor files, switch to the `Nodes` Tab and give it a minute or two to load. 
 
 <p align="center"><img src="images/assembling_decos_013.png"><br></p>
 
