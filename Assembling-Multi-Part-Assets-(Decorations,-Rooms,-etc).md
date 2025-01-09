@@ -113,17 +113,19 @@ This section will focus on the Egg Incubator decoration. The very first thing we
 
 <p align="center"><img src="images/assembling_decos_011_new.png"><br></p>
 
-From here we're going to get the ITM FQN, and use it to find the DYN FQN. Whilst not exact, items and decorations typically have similar FQNs and using the final part of the string is usually enough to locate it in Jedipedia's Reader. In this case, we're after `itm.stronghold.technological.machines.neutral.egg_incubator`, more specifically, the final `egg_incubator` part of the FQN.
+From here we're going to get the ITM FQN, and use it to find the DYN FQN. Whilst not exact, items and decorations typically have similar FQNs and using the final part of the string is usually enough to locate it in Jedipedia's Reader. In this case, we're after `itm.stronghold.technological.machines.neutral.egg_incubator`, more specifically, the final `egg_incubator` part of the FQN. Copy just this to your clipboard, or write it down so you can refer to it later.
 
 <p align="center"><img src="images/assembling_decos_012_new.png"><br></p>
 
-Now we have a lead on finding the DYN Node, head over to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader), load your .tor files, switch to the `Nodes` Tab and give it a minute or two to load. 
+Now we have a lead on finding the DYN Node, head over to [Jedipedia's File Reader](https://swtor.jedipedia.net/reader), load your .tor files, switch to the `Nodes` Tab and give it a minute or two to load.
 
-<p align="center"><img src="images/assembling_decos_013.png"><br></p>
+Please be aware that SWTOR has a _lot_ of nodes to process, so it could take a couple seconds for all of them to fully load. You'll know it's done loading when the number next to the 'Node Tree' heading stops racing towards zero, and vanishes fully (if it starts going negative, don't worry, just wait until it stops).
 
-Please be aware that SWTOR has a _lot_ of nodes to process, so it could take a couple seconds for all of them to fully load. You'll know it's done loading when the number next to the 'Node Tree' heading stops racing towards zero, and vanishes fully. You can now begin to navigate down to the decoration's node, which you found the path for earlier (you did find it yourself, right? Just reading from the screenshot won't help you long term!). If you did find it yourself, and copied it to the clipboard as recommended, you can also jump straight to the node by pasting it into the 'Node-Loader' box at the top of the node tree, and then pressing enter. The node should load up straight away, and you'll now see the following screen. Take a few moments to read through the first dozen or so rows of the table, see what sticks out to you, and then continue on.
+You can now use the search function to find the decoration's node, which you found part of the path for earlier (you did find it yourself, right? Just reading from the screenshot won't help you long term!). If you did find it yourself, and copied it to the clipboard as recommended, pop it into the search box at the top of the node list and marvel at the C-3POs genius. 
 
-<br><p align="center"><img src="images/assembling_decos_014.png"><br></p>
+You should be presented with a few options, but the only node tree we care about is the `DYN` one, so click on that to expand it, then click on the decoration name itself and you should be presented with a 3D Preview.
+
+<p align="center"><img src="images/assembling_decos_013_new.png"><br></p>
 
 This Node can be exported to be opened with your favorite text editor, but for the sake of this guide we're going to use the Node Viewer directly. During your read through you may have noticed four fields of interest.
 
