@@ -123,18 +123,22 @@ Please be aware that SWTOR has a _lot_ of nodes to process, so it could take a c
 
 You can now use the search function to find the decoration's node, which you found part of the path for earlier (you did find it yourself, right? Just reading from the screenshot won't help you long term!). If you did find it yourself, and copied it to the clipboard as recommended, pop it into the search box at the top of the node list and marvel at the C-3POs genius. 
 
-You should be presented with a few options, but the only node tree we care about is the `DYN` one, so click on that to expand it, then click on the decoration name itself and you should be presented with a 3D Preview.
+You should be presented with a few options, but the only node tree we care about is the `DYN` one, so click on that to expand it, then click on the decoration name itself and you should be presented with a 3D Preview. Have a quick skim of the table below the `Raw Node Data` heading as well.
 
 <p align="center"><img src="images/assembling_decos_013_new.png"><br></p>
 
-This Node can be exported to be opened with your favorite text editor, but for the sake of this guide we're going to use the Node Viewer directly. During your read through you may have noticed four fields of interest.
+We're going to read and gather the data directly from this page, so don't close it or navigate away! During your read through you may have noticed four fields of interest.
 
-1. `dynVisualFqn`, which is a GR2 file - Green Underline.
-2. `dynPosition`, `dynRotation` and `dynScale` which are all X,Y,Z values - Blue Underline.
+1. `dynVisualFqn`, which is typically a GR2 file - Green Underline.
+2. `dynPosition`, `dynRotation` and `dynScale` which are all X,Y,Z values - Orange Underline.
+
+<p align="center"><img src="images/assembling_decos_014_new.png"><br></p>
 
 All the `dynPosition`, `dynRotation` and `dynScale` (dynValues) have data for a coordinates system in them, and will always be a series of three numbers when present which look something like `0.11,0.11,0.11`. This are X, Y and Z values respectively for SWTORs Left Handed, Y Up system. Whenever you read these values, always read them as `0.11(X),0.11(Y),0.11(Z)`
 
 You'll also notice that this node is huge, and there are dozens of `dynVisualFqn` rows. To assemble this asset, we'll need to import every single one of them into Blender, and we'll need to transform them per the `dynPosition`, `dynRotation` and `dynScale` values. As mentioned earlier, however, SWTOR and Blender utilize different coordinate systems, so you can't directly copy and paste the values and call it good. We need to manually translate them to line everything up.
+
+Kind of...
 
 ***
 # Coordinate System Differences (Informational)
@@ -218,6 +222,8 @@ The below table contains the rules you need to know when translating SWTOR's Nod
   </tr>
 </tbody>
 </table>
+
+An alternative to all this is to change Blender's coordinate system for each object from `XYZ Euler` to `ZXY Euler` under the `Mode` Option in the `Object Properties > Transform` Tab and using the raw values found in the Node. If this doesn't mean anything to you, google is your friend! Please note doing this may cause weirdness when following the rest of the guide, consider this an 'Power User' option and don't @me (Crunch) if this doesn't work because I am literally adding this as an after thought.
 
 ***
 # Assembling Your First Asset (Tutorial)
