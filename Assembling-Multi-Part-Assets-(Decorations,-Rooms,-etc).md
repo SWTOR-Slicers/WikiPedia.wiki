@@ -19,13 +19,14 @@ The first part of this guide is more informational than practical, if you want t
 * [ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)
 * [SWTOR .gr2 Importer Add-on for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)
 * [Blender](https://www.blender.org/) Software
-* Access to [TORCommunity](https://torcommunity.com/)
+* Access to [Jedipedia](https://swtor.jedipedia.net/en)
 
 ### Assumptions:
-* You have a Full and up-to-date Extract of SWTOR from the GUI Slicer tool.
+* You have a Full and up-to-date Extract of SWTOR from ExtracTOR.
 * You're already familiar with importing GR2 files and Blender's coordinate system.
 * You're familiar with the basics of parenting objects to skeletons/other objects.
 * [You're capable of applying Shaders and Textures to objects in Blender.](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-arquitectural-elements,-furniture,-props,-ships,-vehicles-and-weapons)
+* You know how to use Jedipedia and Jedipedia's File Reader.
 
 ***
 # Objects, Assemblies, and You (Informational)
