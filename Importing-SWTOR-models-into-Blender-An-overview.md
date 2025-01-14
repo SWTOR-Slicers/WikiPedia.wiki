@@ -34,7 +34,7 @@ Once with them at hand, we can automate the gathering of assets for a given mode
 
 We just use **TORCommunity.com's Character Designer** (which imitates both SWTOR's Character Creator and Outfitter) to visually build our characters' looks and armor gear, export that as a .zipped data folder, and process it with the relevant Blender add-on. **Single click auto-assembling and texturing!**
 
-**Limitations: TORC's database is frozen in Game Update 7.0 time. Also, it's despairingly slow** (the server suffered some crashes it never fully recovered from, and the owner lacks the time and resources to service it properly), easily timing out from time to time. We are looking at building alternatives.
+**Limitations: TORC's database is frozen in Game Update 7.0 time. Also, it's despairingly slow** (the server suffered some crashes it never fully recovered from, and the owner lacks time and resources to service it properly), easily becoming unresponsive from time to time. We are looking at building alternatives.
 
 ### Rigging and animating: super-easy, too… but there are issues.
 
