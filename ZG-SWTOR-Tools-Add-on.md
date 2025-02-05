@@ -1,8 +1,9 @@
-### WARNING: for Blender 4.x compatibility, this Add-on depends on installing the latest, 4-compatible version of the .gr2 Importer Add-on.
+* ### Not compatible with Blender 4.3 yet (it breaks SWTOR material creation)!
+* ### NPC import including Creature-type ones works far better now!
+* ### Compatible with Game Update 7.6 and higher's Modernized PC/NPC skin textures (requires downloading the [latest .gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/releases/latest)).
 
-### Game Update 7.6 broke its Character Assembler. [We have a solution in Beta](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/tag/2.0.5-beta).
 
-  Depending on which resources folder is selected in the add-on's Preferences (extracted before or after Game Update 7.6), the tool gets the correct classic or modernized results. Check the release's description for details.
+  Depending on which resources folder is selected in the add-on's Preferences (extracted before or after Game Update 7.6), the tool gets the correct classic or modernized results. Check the Character Assembler tool's guide for details.
 
 ---
 
