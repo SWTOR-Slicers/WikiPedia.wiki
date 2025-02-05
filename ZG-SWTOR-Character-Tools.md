@@ -1,6 +1,15 @@
-## Game Update 7.6 broke this Character Assembler. [We have a solution in Beta](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/tag/2.0.5-beta).
+## SWTOR Game Update 7.6' Modernized skin materials for Player Characters and NPCs temporarily broke this Character Assembler (and the way it interacted with the .gr2 Importer Add-on). This is the current temporary solution.
 
-  Depending on which resources folder is selected in the add-on's Preferences (extracted before or after Game Update 7.6), the tool gets the correct classic or modernized results. Check the release's description for details.
+### Depending on which resources folder is selected in the add-on's Preferences (extracted before or after Game Update 7.6), the tool gets the correct classic or modernized results.
+
+(As the data in the **``paths.json``** file produced by TORCommunity.com was meant for the older skin materials, it is often wrong for the new ones. So, now the Character Assembler, reads it, corrects it, and rewrites it as a **``paths_corrected.json``** file, saved alongside the original one. It also solves some long-lingering problems, such as mistaken textures in Cathar PCs)
+
+**WARNING: if by mistake we re-assemble an old PC/NPC folder while using a 7.6 asset extraction or higher, the modernized assets will partially overwritte the existing ones. Or viceversa**. To avoid that, use a duplicate or a newly unzipped PC/NPC folder.
+
+### We want the old skin textures back.
+
+**We are working on a solution that will let us use and preserve both modernized and "classic" skin texture assets (by compiling them as a trimmed down, downloadable "classic resources folder") and adding ways to select between them** by setting both in the add-on's Preferences. Also, the idea is to keep each set of gathered ones separate inside the PC/NPC folders.
+
 
 ---
 
@@ -96,6 +105,12 @@ The Character Assembler:
 * **Correct Twi'lek Eyes' UVs**: for some reason, **Twi'lek eyes have their UVs beyond the UV space's 0,0 to 1,1 coordinates region**, lying between the 0,2 to 1,3 ones instead. This has no noticeable effect during normal use, but **it seems to break the baking of the eye material when prepping the model for exporting to other apps and engines**. This option moves the coordinates back to the 0,0 to 1,1 region.
 
   ![Alt text](images/zg_swtor_char_tools_charassembler_040.png)
+
+* **NPC Gear Can Show Skin**: when importing non-Creature NPCs that use the same kind of interchangeable armor or clothing parts that Player Characters do, a bug in TORC happens to omit data on whether those armor parts use skin materials (typically in the second Material Slot if there is any. E.g.: cantina dancer NPCs). This checkbox, when ticked, forces the use of a skin material there (which is usually correct). If unticked, a garment material is used instead. If a NPC happened to be a mixed case, the issue is easy to correct manually: skin materials are ALWAYS generated, no matter if applied or not.
+
+  This option doesn't affect Player Characters, or Creature-type NPCs (single or double mesh objects).
+
+
 
 This is the typical result of a character import with the default settings:
 
