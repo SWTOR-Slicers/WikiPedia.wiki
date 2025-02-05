@@ -1,24 +1,17 @@
-# State of Play January 2025
+# State of Play February 2025
 
 ## New:
 
-* ## Game Update 7.6 broke our Character Assembler. [We have a solution in Beta](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/tag/2.0.5-beta).
+* ## We have a working solution for using SWTOR Game Update 7.6's modernized character skin textures with our Character Assembler.
 
   Depending on which resources folder is selected in the add-on's Preferences (extracted before or after Game Update 7.6), the tool gets the correct classic or modernized results. Check the release's description for details.
 
+* ## We seem to have fully solved NPC assembling, including non-Creature-type ones.
+  
+  …And solved some nagging issues such as Cathar PC assembling breaking or assigning bad textures. 
 
 * ## Blender 4.3 breaks our SWTOR materials-processing tools! Stay on 4.2 or older.
   **4.3 fully deprecates SWTOR-style clip opacity, so, we have to implement it via nodes, which will take a liitle while**. That said, **you can open 4.2 projects in 4.3** and the existing SWTOR materials will work.
-
-
-  Remember that **you can install as many versions of Blender you want at once**: each major/minor version of Blender (3.5, 3.6, 4.0, etc.) keeps its own preferences and add-ons completely separate, so, they don't interfere with each other.
-
-
-
-
-
-* ## New tool: [ExtracTOR](https://github.com/UltimaKaosXIII/extracTOR).
-  **Meant to replace Slicers GUI**, it's a pure game assets extractor app by fellow slicer **[UltimaKaosXIII](https://github.com/UltimaKaosXIII)** that spares us the complications of the former tool. **You can take advantage of it already while we update these guides**.
 
 
 
