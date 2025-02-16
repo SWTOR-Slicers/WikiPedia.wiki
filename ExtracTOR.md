@@ -63,7 +63,7 @@ If you have a "hashes_filename.txt" hash list from an install of Slicers GUI or 
 ![image](https://github.com/user-attachments/assets/b114acd1-061e-4700-8d3d-25b4734a3c54)
 
 ### Assets Folder:
-This is where SWTOR stores the Asset Archives. The .tor files.
+This is where SWTOR stores the game's assets, as a series of .tor files.
 - If you're using the SWTOR Launcher from the SWTOR website, that's usually something like "C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets"
 - If you're using the Steam version of SWTOR, that's usually something like "C:\Program Files (x86)\Steam\steamapps\common\Star Wars - The Old Republic\Assets"
 		
