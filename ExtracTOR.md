@@ -12,16 +12,14 @@
 Because Slicers GUI has, for a long while, been unstable.
 
 There have been multiple instances of people needing help to install and configure Slicers GUI. This ExtracTOR aims to simplify that.
-I, and some others, have also had problems getting the most recent PTS (7.6 #4) files extracted with Slicers GUI so out of frustration and desperation to update my [Terrain ExtracTOR](https://github.com/UltimaKaosXIII/STE2), I made this.
+We have also had problems getting the most recent PTS (7.6 #4) files extracted with Slicers GUI, so out of frustration and desperation to update his [Terrain ExtracTOR](https://github.com/UltimaKaosXIII/STE2), UltimaKaosXIII made this.
 
-This tool is ***VERY*** early in development and I haven't had a chance to test ***EVERYTHING*** yet.
-There may be Bugs, System crashes, Out of Memory Exceptions, Blue Screen of Death crashes, Flying pigs or it may cause you to spontaneously catch fire.
-I don't know, I make no promises and I will not be held liable for any damage to you, your house, your pc, your personal files, your refrigerator or your cat/dog/other beloved pet.
+ExtracTOR is somewhat early in development, and testing isn't that exhaustive yet, but so far everything seems to be working. As usual in these cases, exercise some caution.
 
-This tool **DOES** connect to the internet to get the latest hash list information from jedipedia and **ONLY** to get the latest hash list information from Jedipedia.
+**NOTICE**: This tool **DOES** connect to the internet to get the latest hash list information from jedipedia and **ONLY** to get the latest hash list information from Jedipedia.
 
 
-**ExtracTOR's pros are:**
+**So, ExtracTOR's pros are:**
 
  * **No install/uninstall process required**: it's a self-contained executable, and launching it is all there is to it (although it'll place some three auxiliary files in the same folder the app is in). Updating ExtracTOR is as simple as downloading the most recent version and overwriting the previous one.  
 * **Very simple to use**: you just tell it where the game files are and where you want it to place the results of the extraction. No need to think about things such as SWTOR's language settings or extraction presets.
