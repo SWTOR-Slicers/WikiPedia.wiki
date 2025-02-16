@@ -51,7 +51,7 @@ If you have a "hashes_filename.txt" hash list from an install of Slicers GUI or 
 ## Runnnig ExtracTOR:
 - If you have no internet connection:
    - If you have no internet connection **AND** you have no hash list, ExtracTOR will not let you extract, check hash lists **OR** download a hash list.
-     - There ***should not*** be any catastrophic crashes in this case, but I can't catch everything on my own, so let me know.
+     - There ***should not*** be any catastrophic crashes in this case, but in case there are, let us know.
 
 - If you have no internet connection ***AND*** you have no "hashes.bin" file **but** you ***DO*** have a "hashes_filename.txt":
    - Put the "hashes_filename.txt" in the ExtracTOR folder and it will be converted to "hashes.bin" when you extract.
@@ -64,10 +64,10 @@ If you have a "hashes_filename.txt" hash list from an install of Slicers GUI or 
 
 ### Assets Folder:
 This is where SWTOR stores the Asset Archives. The .tor files.
-- If you're using the SWTOR Launcher from the SWTOR website, that's usually something like "X:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets"
-- If you're using the Steam version of SWTOR, that's usually something like "X:\Program Files (x86)\Steam\steamapps\common\Star Wars - The Old Republic\Assets"
+- If you're using the SWTOR Launcher from the SWTOR website, that's usually something like "C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets"
+- If you're using the Steam version of SWTOR, that's usually something like "C:\Program Files (x86)\Steam\steamapps\common\Star Wars - The Old Republic\Assets"
 		
-X: is a variable, depending on which drive you installed SWTOR to. Your install locations may be different.
+If you installed SWTOR in a different drive, change the "C" to the right drive letter..
 	
 ### Output Folder:
 - This is where you want the extracted files to go. Just like with Slicers GUI.
