@@ -13,8 +13,8 @@
 ---
 
 - [If you were a Slicers GUI user: why this new extraction tool?](#if-you-were-a-slicers-gui-user-why-this-new-extraction-tool)
-[The first time you run ExtracTOR.](#the-first-time-you-run-extractor)
-[Using ExtracTOR.](#using-extractor)
+- [The first time you run ExtracTOR.](#the-first-time-you-run-extractor)
+- [Using ExtracTOR.](#using-extractor)
   - [1. Choose the Assets Folder.](#1-choose-the-assets-folder)
   - [2. Choose the Output Folder.](#2-choose-the-output-folder)
   - [3. Choose a Radio Button option.](#3-choose-a-radio-button-option)
