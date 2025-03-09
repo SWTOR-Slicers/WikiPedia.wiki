@@ -142,4 +142,3 @@ It works like this:
    For example, my Beta extraction is placed in "C:\" and all the games Beta files are placed in the "resources" folder inside the "beta" folder.
 
     ![image](https://github.com/user-attachments/assets/b5a43a74-7b78-4514-bdf4-cf01673f4cf3)
-
