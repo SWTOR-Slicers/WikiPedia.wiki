@@ -12,15 +12,16 @@
 
 ---
 
-   - [If you were a Slicers GUI user: why this new extraction tool?](#if-you-were-a-slicers-gui-user-why-this-new-extraction-tool)
+  - [The latest release can be found HERE(requires installing Microsoft's .net 8 first)](#the-latest-release-can-be-found-hererequires-installing-microsofts-net-8-first)
+  - [If you were a Slicers GUI user: why this new extraction tool?](#if-you-were-a-slicers-gui-user-why-this-new-extraction-tool)
 - [The first time you run ExtracTOR:](#the-first-time-you-run-extractor)
 - [Using ExtracTOR:](#using-extractor)
-   - [1. Choose the Assets Folder:](#1-choose-the-assets-folder)
-   - [2. Choose the Output Folder:](#2-choose-the-output-folder)
-   - [3. Choose a Radio Button option:](#3-choose-a-radio-button-option)
-   - [4. Press the Check Hash List button:](#4-press-the-check-hash-list-button)
-   - [5. …Or just press the Download Hash List button anyway:](#5-or-just-press-the-download-hash-list-button-anyway)
-   - [6. Press the Extract button:](#6-press-the-extract-button)
+  - [1. Choose the Assets Folder:](#1-choose-the-assets-folder)
+  - [2. Choose the Output Folder:](#2-choose-the-output-folder)
+  - [3. Choose a Radio Button option:](#3-choose-a-radio-button-option)
+  - [4. Press the Check Hash List button:](#4-press-the-check-hash-list-button)
+  - [5. …Or just press the Download Hash List button anyway:](#5-or-just-press-the-download-hash-list-button-anyway)
+  - [6. Press the Extract button:](#6-press-the-extract-button)
 
 
 ---
