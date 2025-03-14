@@ -1,6 +1,6 @@
 <h4 align="center">This Guide is still under development but is considered to be in a useable state.
 <br>
-Incomplete sections are marked with an exlimation mark (!) before their importance level.
+Incomplete sections are marked with an exclamation mark (!) before their importance level. Some images are yet to be added.
 
 ***
 
