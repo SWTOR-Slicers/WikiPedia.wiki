@@ -4,7 +4,7 @@
 
 ![image](https://github.com/user-attachments/assets/77b55f63-5d02-4bf4-9851-b46cdf364be9)
 
-### The latest release can be found [HERE](https://github.com/UltimaKaosXIII/ExtracTOR/releases)<br>(requires installing Microsoft's [.net 8](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.11-windows-x64-installer) first)
+### The latest release can be found [HERE](https://github.com/UltimaKaosXIII/ExtracTOR/releases/latest)<br>(requires installing Microsoft's [.net 8](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.11-windows-x64-installer) first)
 
 ---
 
