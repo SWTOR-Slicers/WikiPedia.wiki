@@ -64,4 +64,4 @@ That's as far as player and non-player characters and armor gear is concerned. F
 
 **So, let's go through the steps in detail:**
 
-## NEXT PAGE: [Installing ExtracTOR and extracting SWTOR's game assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-ExtracTOR-and-extracting-the-game-assets.md)
+## NEXT PAGE: [Installing ExtracTOR and extracting SWTOR's game assets](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-ExtracTOR-and-extracting-the-game-assets)
