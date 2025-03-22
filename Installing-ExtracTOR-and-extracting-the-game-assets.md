@@ -90,30 +90,7 @@ Performs the game assets' files extraction (that is, it extracts the files from 
 
 The game's assets are held in a folder named **``resources``**. Depending on the radio button that was pressed (Live, PTS, or Beta), this **``resources``** folder will appear directly inside the selected **Output Folder** or deeper inside a ``pts`` or a ``beta`` one.
 
-(As this way of organizing things keeps each extraction type's results separate from each other, you can do them all inside the same Output Folder)
-
-It works like this:
-
- - Using **Live (the normal game, the most typical option)**:
-
-   The extracted files will be placed into the folder you've selected in the "Output Folder" text box.
-   For example, my Live extraction is placed in: "E:\swtor\extract\" and all the game's Live files are placed in the "resources" folder inside  
-
-    ![image](https://github.com/user-attachments/assets/613b7874-7cb2-4652-a2c2-45e31eb619e5)
-
- - Using **PTS** (the Public Test Server game):
-
-   The extracted files will be placed in a "pts" folder INSIDE the folder you've selected in the "Output Folder" text box.
-   For example, my PTS extraction is placed in: "E:\swtor\extract\" and all the games PTS files are placed in the "resources" folder inside the "pts" folder.
-
-    ![image](https://github.com/user-attachments/assets/b9520001-9814-49ec-abe0-abce1430da63)
-
- - Using **Beta** (old betas of the game):
-
-   The extracted files will be placed into a "beta" folder INSIDE the folder you've selected in the "Output Folder" text box.
-   For example, my Beta extraction is placed in "C:\" and all the games Beta files are placed in the "resources" folder inside the "beta" folder.
-
-    ![image](https://github.com/user-attachments/assets/b5a43a74-7b78-4514-bdf4-cf01673f4cf3)
+(As this way of organizing things keeps each extraction type's results separate from each other, you can have them all inside the same Output Folder without them getting mixed up)
 
 
 ## NEXT PAGE: [Using TORCommunity's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-Character-Designer)
