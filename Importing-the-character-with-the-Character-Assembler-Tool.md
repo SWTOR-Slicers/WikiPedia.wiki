@@ -76,7 +76,7 @@ Blender, when combining assets with matching names (via appending, linking, or i
 
 This tool adds a prefix to any item selected in the 3D View or in the Outliner (**where we can select and prefix Collections, too**). What's more, **it's smart enough to prefix any selected object's materials and skeletons' inner data-blocks without needing to explicitly select them**.
 
-**Don't forget that Collections must be renamed too.**
+**Don't forget that Collections must have unique names, too.**
 
 (If our renaming needs are more complex than simple prefixing, then it's Blender's own Batch Renaming tool's turn)
 
