@@ -34,7 +34,7 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
     
     [**…Or finding Non Playable Characters to auto-assemble, too!**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-NPCs-Database)
 
-    **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the **Character Designer**. **It only works with non-Creature-type NPCs (NPCs whose body parts can be replaced with armor)**: for Creature-type ones (typically single mesh), assembling has to be done manually for now, although it's fairly easy, and the file downloaded from TORC helps.
+    **TORCommunity.com's database of NPCs** leads to pages incorporating a little 3D Viewer. Once activated, it shows the 3D model of the NPC with a little diskette icon button that exports the same type of .zip file as the **Character Designer**.
 
 
 3. [**Using our ZG SWTOR Tools' Character Assembler to auto-assemble the model**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Importing-the-character-with-the-Character-Assembler-Tool):
