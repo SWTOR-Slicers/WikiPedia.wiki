@@ -64,6 +64,8 @@ This is where SWTOR stores the game's assets, as a series of **``.tor``** files.
 ### 2. Choose the Output Folder.
 This is where you want the extracted files to go (they'll be placed in a subfolder named **``resources``** inside this one).
 
+You can select any location: your PC's internal drives, an external USB drive, a share in your network… Also, you can move the results somewhere else more convenient at any time.
+
 ![image](https://github.com/user-attachments/assets/d564f7df-7a34-47a8-ab91-c36e90f9aa3d)
 
 ### 3. Choose a Radio Button option.
@@ -83,6 +85,8 @@ Skips the date check and downloads the most recent Jedipedia hash list.
       
 ### 6. Press the Extract button.
 Performs the game assets' files extraction (that is, it extracts the files from the .tor archives if they exist in the hash list).
+
+(It works as fast as your PC can, taking advantage of modern multicore processors)
 
 **When a extraction finishes, a message box will pop up letting you know that the extraction is complete and where you can find your extracted files.**
 
