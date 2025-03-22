@@ -56,7 +56,7 @@ In Blender's Outliner, with the default options, things should show up fairly ti
   
 * **Separate Eyes From Head**: it separates both eyes from the head as a single object that still works with SWTOR's skeletons. This feature is meant to make them easier to use with other rigging systems, such as the popular **Auto-Rig Pro**, that require the eyes to be a separate object to be able to pick them.
 
-* **As Two Eye Objects**: it also separates each eye into its own object, again keeping them usable with SWTOR skeletons, and with other rigging systems that might like them this way. **The main advantage is that we can rorate them manually beyond what the rig's eye bones dictate**. As the way SWTOR does it induces too much distortion in both the eyes and their orbits, we can do a bit via the bones and the rest via rotations and get a more natural look.
+* **As Two Eye Objects**: it also separates each eye into its own object, again keeping them usable with SWTOR skeletons, and with other rigging systems that might like them this way. **The main advantage is that we can rotate them manually beyond what the rig's eye bones dictate**. As the way SWTOR does it induces too much distortion in both the eyes and their orbits, we can do a bit via the bones and the rest via rotations and get a more natural look.
   
   This option translates the separate eye objects' origins to the correct pivoting position (SWTOR's eyes aren't full spheres but truncated ones, possibly for polygon economy reasons).
 
