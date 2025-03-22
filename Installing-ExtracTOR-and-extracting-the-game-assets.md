@@ -62,7 +62,7 @@ This is where SWTOR stores the game's assets, as a series of **``.tor``** files.
 (If you installed SWTOR in a different drive, change the "C" to the right drive letter)
    
 ### 2. Choose the Output Folder.
-This is where you want the extracted files to go (they'll be placed in a subfolder inside this one).
+This is where you want the extracted files to go (they'll be placed in a subfolder named **``resources``** inside this one).
 
 ![image](https://github.com/user-attachments/assets/d564f7df-7a34-47a8-ab91-c36e90f9aa3d)
 
