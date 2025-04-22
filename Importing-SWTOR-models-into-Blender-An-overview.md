@@ -21,7 +21,7 @@ This is just an overview of the current state of SWTOR "slicing" 😛 as it rega
 
 # Extracting the game's assets first.
 
-To be able to do anything at all, **we have to extract all the assets we might need from SWTOR** beforehand, filling almost 100 GB. These big extractions could be redone every time there is a new release of the game with new characters and locations. there are ways to discard stuff, both before and after the extraction process, but ending up with about 50-60 GB. of stuff is almost unavoidable.
+To be able to do anything at all, **we have to extract all the assets we might need from SWTOR** beforehand, filling almost 100 GB. These big extractions could be redone every time there is a new release of the game with new characters and locations. There are ways to discard stuff, both before and after the extraction process, but ending up with about 50-60 GB. of stuff is almost unavoidable.
 
 Once with them at hand, we can automate the gathering of assets for a given model, or quickly search and preview them manually through our computers' desktop search.
 
