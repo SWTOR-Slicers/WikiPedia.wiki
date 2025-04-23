@@ -16,8 +16,7 @@
 
 ### DOWNLOADABLE TOOLS:
 
-* **ExtracTOR (Windows app)**:  
-  Extracts the game assets from SWTOR's files.  
+* **ExtracTOR (Windows app)**: extracts the game assets from SWTOR's files.  
   **[Download](https://github.com/UltimaKaosXIII/extracTOR/releases/latest)** - **[User Guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ExtracTOR)**.
   
 * **Blender (Windows/macOS/Linux app)**: popular free, open source 3D app.  
