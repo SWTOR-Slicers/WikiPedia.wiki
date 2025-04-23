@@ -14,9 +14,7 @@
 
 ***
 
-### TOOLS
-
-#### Downloadable Tools:
+### DOWNLOADABLE TOOLS:
 
 * **ExtracTOR (Windows app)**:  
   Extracts the game assets from SWTOR's files.  
@@ -37,7 +35,7 @@
 
 (Older tools like Slicers GUI, Noesis, or EasyMYP, are no longer needed, supported, or compatible at all)
 
-#### Online Tools:
+### ONLINE TOOLS:
 
   * **[TORCommunity.com](https://github.com/SWTOR-Slicers/WikiPedia/wiki/TORCommunity)**:  
   (warning: it runs VERY slowly)
