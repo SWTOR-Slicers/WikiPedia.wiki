@@ -4,7 +4,7 @@
 
 ![](images/ExtracTOR_010.png)
 
-### The latest release can be found [HERE](https://github.com/UltimaKaosXIII/ExtracTOR/releases/latest)<br>(requires installing Microsoft's [.net 8](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.11-windows-x64-installer) first)
+### The latest release can be found [HERE](https://github.com/UltimaKaosXIII/ExtracTOR/releases/latest)<br>(requires installing Microsoft's [.NET 8](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.11-windows-x64-installer) first)
 
 ---
 
@@ -12,7 +12,6 @@
 
 ---
 
-- [If you were a Slicers GUI user: why this new extraction tool?](#if-you-were-a-slicers-gui-user-why-this-new-extraction-tool)
 - [The first time you run ExtracTOR.](#the-first-time-you-run-extractor)
 - [Using ExtracTOR.](#using-extractor)
   - [1. Choose the Assets Folder.](#1-choose-the-assets-folder)
@@ -25,36 +24,7 @@
 
 ---
 
-### If you were a Slicers GUI user: why this new extraction tool?
-Because Slicers GUI has, for a long while, been unstable.
-
-There have been multiple instances of people needing help to install and configure Slicers GUI. This ExtracTOR aims to simplify that.
-We have also had problems getting the most recent PTS (7.6 #4) files extracted with Slicers GUI, so out of frustration and desperation to update his [Terrain ExtracTOR](https://github.com/UltimaKaosXIII/STE2), UltimaKaosXIII built this one.
-
-ExtracTOR is somewhat early in development, and testing isn't that exhaustive yet, but so far everything seems to be working. As usual in these cases, exercise some caution.
-
-**NOTICE**: This tool **DOES connect to the internet** to get the latest hash list information from jedipedia and **ONLY to get the latest hash list information from Jedipedia**.
-
-
-**So, ExtracTOR's pros are:**
-
- * **No install/uninstall process required**: it's a self-contained executable, and launching it is all there is to it (although it'll place some three auxiliary files in the same folder the app is in, so, we recommend putting it inside a folder to keep things tidy). Updating ExtracTOR is as simple as downloading the most recent version and overwriting the previous one.  
-* **Very simple to use**: you just tell it where the game files are and where you want it to place the results of the extraction. No need to think about things such as SWTOR's language settings or extraction presets.
-* **It can download the latest hash file (list of known SWTOR resources) by itself**: it can also use any that is manually placed in the same directory.
-  
-  (You can also download them manually from **[Jedipedia's File names page](https://swtor.jedipedia.net/en/file-names)**: get the one in the "All" row)
- * **Less error-prone**: by virtue of its simplicity (we used to have tons of mystery issues with Slicers GUI, in addition to the known bugs).
- * **It takes advantage of multiple processor cores**: on an Intel i7 13700 (with NVMMe drives) it can do a full extraction in less than two minutes. Slicers GUI had similar or somewhat inferior performance.
- * **It handles both current SWTOR 64-bit game files and old 32-bit ones in a single app**: the latter is less likely to be needed, as we have their useful bits stashed away, but still is something of use for exploring resources previous to Broadsword's graphic renovations of the game.
-
-**On the other hand:**
-* **It always does a full extraction (90-100 GB)**: that's the price of its simplicity. That said, **there are ways to reduce that size**, by temporarily setting aside some of the game's files to avoid extracting from them, and/or by deleting extracted assets that aren't useful to our goals afterwards (audio, GUI graphics, areas' files if you only want characters or viceversa, etc.).
-
-
----
-
 ## The first time you run ExtracTOR.
-ExtracTOR was programmed using **Microsoft's .net 8**, which we need to download and install. **[This is its download link](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.11-windows-x64-installer)**.
 
 **ExtracTOR is an app that doesn't need an installer and runs directly by double-clicking it.**
 
