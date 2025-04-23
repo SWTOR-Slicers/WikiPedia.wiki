@@ -22,21 +22,17 @@
   Extracts the game assets from SWTOR's files.  
   **[Download](https://github.com/UltimaKaosXIII/extracTOR/releases/latest)** - **[User Guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ExtracTOR)**.
   
-* **Blender** 3D app (Windows/macOS/Linux app):  
-  Popular free, open source 3D app.  
+* **Blender** 3D app (Windows/macOS/Linux app): popular free, open source 3D app.  
   **[Download](https://www.blender.org/download/lts/)** - **[User Guide](https://www.blender.org/support/)** - **[Short videotutorials](https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6)**
 
 
-* **.gr2 Import/Export Add-on for Blender**:  
-  Imports 3D models in SWTOR's .gr2 format.  
+* **.gr2 Import/Export Add-on for Blender**: imports 3D models in SWTOR's .gr2 format.  
   **[Download](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/releases/latest)** - **[User Guide](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x#swtor-granny2-gr2-importexport-add-on-for-blender-28-to-42)**.
 
-* **ZG SWTOR Tools Add-on for Blender**:  
-  Includes Character and Area Assemblers.  
+* **ZG SWTOR Tools Add-on for Blender**: includes Character and Area Assemblers.  
   **[Download](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest)** - **[User Guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)**.
 
-* **SWTOR Terrain Extractor** (Windows command line executable):  
-  Makes SWTOR terrain patches usable in Blender and other apps.  
+* **SWTOR Terrain Extractor** (Windows command line executable): makes SWTOR terrain patches usable in Blender and other apps.  
   **[Download](https://github.com/UltimaKaosXIII/STE2/releases/latest)** - **[User Guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/SWTOR-Terrain-Extractor)**.
 
 (Older tools like Slicers GUI, Noesis, or EasyMYP, are no longer needed, supported, or compatible at all)
