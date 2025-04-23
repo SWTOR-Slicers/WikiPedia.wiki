@@ -53,7 +53,7 @@ We encourage you to join our [**SWTOR Slicers Discord Server**](https://discord.
   **[Download](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest)** - **[User Guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)**.
 
 * **SWTOR Terrain Extractor (Windows command line executable)**:  
-  makes SWTOR terrain patches usable for 3D apps.  
+  makes SWTOR terrain patches usable in 3D apps.  
   **[Download](https://github.com/UltimaKaosXIII/STE2/releases/latest)** - **[User Guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/SWTOR-Terrain-Extractor)**.
 
 (Older tools like Slicers GUI, Noesis, or EasyMYP, are no longer needed, supported, or compatible)
