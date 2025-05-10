@@ -78,6 +78,7 @@ Check the **[changelog at the bottom of this page](#Changelog:)** for bug correc
   - [Introduction.](ZG-SWTOR-Materials-Tools#introduction)
   - [Limitations.](ZG-SWTOR-Materials-Tools#limitations)
   - [Options.](ZG-SWTOR-Materials-Tools#options)
+  - [Shader Editor version.](ZG-SWTOR-Materials-Tools#shader-editor-version)
 - [Customizable SWTOR Shaders tools.](ZG-SWTOR-Materials-Tools#customizable-swtor-shaders-tools)
   - [Introduction.](ZG-SWTOR-Materials-Tools#introduction-1)
   - [Convert to Custom Shaders.](ZG-SWTOR-Materials-Tools#convert-to-custom-shaders)

@@ -1,6 +1,8 @@
 This section groups all tools related to SWTOR materials stuff. Some of them have equivalents in the Shader Editor.
 
-![Alt text](images/zg_swtor_tools_subpanel_materials.png)
+|**3D Viewer version**|**Shader Editor version**|
+|:--:|:--:|
+|![Alt text](images/zg_swtor_tools_subpanel_materials.png)|![Alt text](images/zg_swtor_tools_subpanel_materials_shader_editor.png)|
 
 ---
  
@@ -11,6 +13,7 @@ This section groups all tools related to SWTOR materials stuff. Some of them hav
   - [Introduction.](#introduction)
   - [Limitations.](#limitations)
   - [Options.](#options)
+  - [Shader Editor version.](#shader-editor-version)
 - [Customizable SWTOR Shaders tools.](#customizable-swtor-shaders-tools)
   - [Introduction.](#introduction-1)
   - [Convert to Custom Shaders.](#convert-to-custom-shaders)
@@ -57,9 +60,6 @@ When assembling multi-object locations, it's typical that some materials are sha
 
 ![Alt text](images/zg_swtor_materials_tools_proc_named_mats_010.png)
 
-(Formerly "Process Uber Materials", its functionality has been extended now to all the six basic SWTOR shaders for Blender, plus the few odd additional ones)
-
-
 ## Requirements.
 
 * Selecting a "resources" folder in this Add-on's preferences settings.
@@ -69,7 +69,9 @@ When assembling multi-object locations, it's typical that some materials are sha
 
 This tool processes all the materials detected in a selection of objects or in all objects in a scene (that is, it reads their materials' names, looks for `.mat` material definition files with matching names inside an extracted SWTOR assets stash, and parses them), locating their texture maps and linking them to the relevant SWTOR shaders. It's quite speedy, as all the material definition files are centralized in a single folder at `resources\art\shaders\materials`.
 
-It processes the basic SWTOR shaders (Uber, Creature, Garment, SkinB, HairC and Eyes) plus a few extra ones typical in environmental objects such as EmissiveOnly (glass, holograms), AnimatedUV (animated computer screens, holograms, and others), etc. The list is growing, given that the recently created Area Assembler Add-on produces lots of objects with special shader needs
+If used from the Shader Editor, it acts on the material being edited at that moment.
+
+It processes the basic SWTOR shaders (Uber, Creature, Garment, SkinB, HairC and Eyes) plus a few extra ones typical in environmental objects such as EmissiveOnly (glass, holograms), AnimatedUV (animated computer screens, holograms, and others), etc. The list is growing, given that the recently created Area Assembler Add-on produces lots of objects with special shader needs.
 
 (You can see the way it works internaly by reading **[this guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Assigning-materials-and-textures-to-environmental-and-architectural-elements,-furniture,-props,-ships,-vehicles-and-weapons)**)
 
@@ -89,6 +91,12 @@ Still, sometimes having the textures at hand and fiddling with the shader's pale
 * **Overwrite Materials** (off by default): overwrites already present objects's materials, which allows for regenerating materials that might have lost texture maps, or to apply better versions if they happen to have been advanced in new releases of our tools.
 
 * **Collect Collider Objects** (on by default): adds all objects with an "Util_collision_hidden" material type or texture map to a Collection named "Collider Objects". Those are normally invisible objects used by the game engine as barriers, typically a nuisance we rather isolate and delete.
+
+## Shader Editor version.
+
+![Alt text](images/zg_swtor_materials_tools_proc_named_mats_012.png)
+
+There is a Shader Editor's Sidebar version that processes the material present in the editor in the same manner. It assumes one wants to overwrite the material if it was a SWTOR one already. It won't collect it as a collider if it is such.
 
 ---
 

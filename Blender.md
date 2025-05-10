@@ -15,6 +15,8 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 ## Which Blender version.
 
+
+
 **We are currently compatible with Blender 4.2**. The transition from the last 3.x series version to the current 4.x series has been bumpy (some major features and breaking changes have been eyedropped from 4.0 through 4.2, and the upcoming 4.3 seems to follow the trend).
 
 (NARRATOR: "it followed the trend" 😂😭)
