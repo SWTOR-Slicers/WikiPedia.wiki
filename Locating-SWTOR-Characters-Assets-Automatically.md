@@ -10,7 +10,8 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 * The **[ExtracTOR Windows app](https://github.com/UltimaKaosXIII/extracTOR)**, which extracts all the assets from the game files.
 * The free, open source [**Blender 3d app**](https://www.blender.org/).
 * Our [**SWTOR .gr2 Importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) for Blender. It's a .zip file. **Don't decompress it**: it's used as such .zip).
-* Our **[ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)** for Blender, also a .zip file.
+* Our **[ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)** for Blender, also a .zip file.  
+  (typically **we include the .gr2 importer add-on in the ZG Tools download page, too**, because it is a way to make sure we download matching versions, as they talk to each other)
 
 ## Steps:
 
