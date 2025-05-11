@@ -37,7 +37,7 @@ You'll probably get the typical message about Protecting your PC. It's fine. Cli
 
 Expect to see a message saying it can't find a hash list.
 
-![image](https://github.com/user-attachments/assets/c61b08e7-827b-4b98-8250-491e0a8b5463)
+![](images/ExtracTOR_020.png)
 
 This is also fine: simply click OK, and then, in the app's main panel, click either the "Check Hash List" button or the "Download Hash List" button. That will make the app download the latest **``hashes_filename.txt``** file hosted by **Jedipedia.net** in its **[File names page](https://swtor.jedipedia.net/en/file-names)**.
 
@@ -51,7 +51,7 @@ This is also fine: simply click OK, and then, in the app's main panel, click eit
 
 ## Using ExtracTOR.
 
-![image](https://github.com/user-attachments/assets/b114acd1-061e-4700-8d3d-25b4734a3c54)
+![](images/ExtracTOR_010.png)
 
 ### 1. Choose the Assets Folder.
 This is where SWTOR stores the game's assets, as a series of **``.tor``** files.
@@ -68,7 +68,7 @@ This is where SWTOR stores the game's assets, as a series of **``.tor``** files.
 ### 2. Choose the Output Folder.
 This is where you want the extracted files to go (they'll be placed in a subfolder named **``resources``** inside this one).
 
-![image](https://github.com/user-attachments/assets/d564f7df-7a34-47a8-ab91-c36e90f9aa3d)
+![](images/ExtracTOR_030.png)
 
 You can select any location: your PC's internal drives, an external USB drive, a share in your network… Also, you can move the results somewhere else more convenient at any time.
 
@@ -92,13 +92,12 @@ Performs the game assets' files extraction (that is, it extracts the files from 
 
 **When a extraction finishes, a message box will pop up letting you know that the extraction is complete and where you can find your extracted files.**
 
-![image](https://github.com/user-attachments/assets/febd2d97-5a72-452b-b724-77c832697f82)
+![](images/ExtracTOR_040.png)
 
 The game's assets are held in a folder named **``resources``**. Depending on the radio button that was pressed (Live, PTS, or Beta), this **``resources``** folder will appear directly inside the selected **Output Folder** or deeper inside a ``pts`` or a ``beta`` one.
 
 (As this way of organizing things keeps each extraction type's results separate from each other, you can have them all inside the same Output Folder without them getting mixed up)
 
-    ![image](https://github.com/user-attachments/assets/613b7874-7cb2-4652-a2c2-45e31eb619e5)
-
+![](images/ExtracTOR_050.png)
 
 ## NEXT PAGE: [Using TORCommunity's Character Designer](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-Character-Designer)

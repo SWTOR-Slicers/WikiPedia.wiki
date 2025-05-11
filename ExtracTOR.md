@@ -97,4 +97,4 @@ The game's assets are held in a folder named **``resources``**. Depending on the
 
 (As this way of organizing things keeps each extraction type's results separate from each other, you can have them all inside the same Output Folder without them getting mixed up)
 
-    ![](images/ExtracTOR_050.png)
+![](images/ExtracTOR_050.png)
