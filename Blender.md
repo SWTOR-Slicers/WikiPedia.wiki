@@ -6,7 +6,7 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 - [Which Blender version.](#which-blender-version)
 	- [Download links.](#download-links)
-	- [Mac compatibility.](#mac-compatibility)
+[Mac compatibility.](#mac-and-linux-compatibility)
 - [Set Blender's user interface to English for the time being.](#set-blenders-user-interface-to-english-for-the-time-being)
 - [How much do you need to know to work with Blender.](#how-much-do-you-need-to-know-to-work-with-blender)
 - [How to install an Add-on.](#how-to-install-an-add-on)
@@ -17,24 +17,27 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 
 
-**We are currently compatible with Blender 4.2**. The transition from the last 3.x series version to the current 4.x series has been bumpy (some major features and breaking changes have been eyedropped from 4.0 through 4.2, and the upcoming 4.3 seems to follow the trend).
+**We are now compatible with Blender 4.3 and 4.4**.
 
-(NARRATOR: "it followed the trend" 😂😭)
+4.0 introduced some issues with our SWTOR materials' opacity controls, but they won't matter for most, if not all, the game objects we typically import.
 
-**EDIT: Blender 4.3 breaks our SWTOR materials**. We know why and how to solve it, but it's going to be laborious.
+**If you are a Blender user that depends on the 3.x series to work with old features, or with tools that haven't been upgraded yet or will never be, staying on the last 3.6 version is fine**. If having to use something even older, try not to go farther than 3.1 if you can avoid it. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
 
-**If you are a Blender user already, and depend on the 3.x series to work with old features, or with tools that haven't been upgraded yet or will never be, staying on the last 3.6 version is fine**. If having to use something even older, try not to go farther than 3.1 if you can avoid it. Still, some of the tools, like the basic SWTOR Model importer and texturer, should work with the 2.8.x series, too.
-
-**You can have several versions of Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other. You could, say, import and prepare your SWTOR elements in a 3.6 project and then open it on 4.0.
+**You can have several versions of Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other. You could, say, import and prepare your SWTOR elements in a 3.6 project and then open it on 4.2.
 
 ### Download links.
 
+* [Latest Blender version](https://www.blender.org/download/).
 * [Blender 4.2 LTS (Long Term Support)](https://www.blender.org/download/lts/4-2/).
 * [Blender 3.6 LTS (Long Term Support)](https://www.blender.org/download/lts/3-6/).
 * Other Blender versions can be found [here](https://www.blender.org/download/releases/). 
 
-### Mac compatibility.
-**Our Blender tools work on Mac and Linux, too**: I've personally used Blender and my stash of extracted SWTOR assets on my Mac for years. All our SWTOR-related Blender add-ons work on those Operating Systems. That said, the game assets extraction tool is Windows-only at the moment, so, it has to be run on a PC and its results be made accessible to the Mac or Linux machine (by copying them to their drive, placing them in an external drive, or accessing them via networking). 
+### Mac and Linux compatibility.
+**Our Blender tools work on Mac and Linux, too**: I've personally used Blender and my stash of SWTOR assets on my Mac for years. All our SWTOR-related Blender add-ons work on those Operating Systems.
+
+That said, ExtracTOR (our game assets extraction app) is Windows-only at the moment, so, it has to be run on a PC and its results be made accessible to the Mac or Linux machine by copying them to their drive, placing them in an external drive, or accessing them via networking.
+
+(We have heard of success stories using ExtracTOR on Mac via **[Wine](https://en.wikipedia.org/wiki/Wine_(software))**. There are several Wine apps, free or paid, that wrap Wine with an user-friendly macOS GUI).
 
 
 ## Set Blender's user interface to English for the time being.
@@ -45,9 +48,9 @@ We've noticed that Blender translates to other languages elements that other 3D 
 ## How much do you need to know to work with Blender.
 If you don't know Blender, it's easy to be overwhelmed by its user interface, but you can get some basic results, as in importing your SWTOR player character or game location, with very little knowledge. You just need to know how to install our Blender add-ons (the equivalent to "extensions" or "plugins" in other apps) and some basic camera movement (rotation, pan, zoom) to enjoy looking at them from any angle and in real time, textured and lighted, no need to wait for lengthy renders.
 
-To learn those basics, we encourage you to check the Blender Foundation's own **[Blender Fundamentals YouTube playlist](https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6), the first three or five clips at the very least**: we are talking fifteen to thirty minutes of very concise and to the point information.
+To learn those basics, we encourage you to check the Blender Foundation's own **[Blender Fundamentals YouTube playlist](https://www.youtube.com/playlist?list=PLa1F2ddGya_-UvuAqHAksYnB0qL9yWDO6), the first three or five clips at the very least**: those take fifteen to thirty minutes total of very concise and to the point information. They are a bit old, but the areas they cover are mostly unchanged.
 
- (You might be tempted to try the infamous **[Donut Tutorial by Andrew "Blender Guru" Price](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD)**, which is perfectly fine if not for being a deep, hours-long, kinda meandering dive that might tax your patience if all you want is to import and watch SWTOR models. We suggest getting those initial Blender Fundamentals clips under your belt first, and then try Price or any other YouTuber's material. There's excellent stuff out there a search away. Just make sure that it isn't very old and that, at the very least, it covers the version series you are using or the immediately previous one).
+ (You might be tempted to try the infamous **[Donut Tutorial by Andrew "Blender Guru" Price](https://www.youtube.com/playlist?list=PLjEaoINr3zgFX8ZsChQVQsuDSjEqdWMAD)**, which is perfectly fine if not for being a deep, hours-long, kinda meandering dive that might tax your patience if all you want is to import and watch SWTOR models. We suggest getting those initial Blender Fundamentals clips under your belt first, and then try Price or any other YouTuber's material. There's excellent stuff out there a search away. Just make sure that it isn't very old and that, at the very least, it covers the version series (3.x or 4.x) you are using).
 
 
 
