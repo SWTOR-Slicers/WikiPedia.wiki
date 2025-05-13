@@ -1,44 +1,34 @@
-# State of Play February 2025
+# State of Play May 2025
 
 ## New:
 
-* ## We have a working solution for using SWTOR Game Update 7.6's modernized character skin textures with our Character Assembler.
+* ## We are now compatible with Blender 4.2 and higher.
 
-  Depending on which resources folder is selected in the add-on's Preferences (extracted before or after Game Update 7.6), the tool gets the correct classic or modernized results. Check the release's description for details.
+  It's not a complete solution, as our SWTOR shaders' opacity type menus won't work, but that doesn't affect the ample majority of materials.
 
-* ## We seem to have fully solved NPC assembling, including non-Creature-type ones.
+  The **[ZG SWTOR Tools Add-on's download page](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest)** includes both the updated add-on and the matching .gr2 Importer one it depends on, to simplify installation.
+
+* ### TORCommunity.com's Character Designer won't support SWTOR new skin colors 🙁.
   
-  …And solved some nagging issues such as Cathar PC assembling breaking or assigning bad textures. 
+  The tool's data is frozen in the SWTOR's 7.0 era, and we don't have any maintainer that can help it keep up. We are trying to make new tools (there are some very promising ones, such as fellow slicer @jecand1mixer's **[JC SWTOR Tools](https://github.com/jecandone/JC-SWTOR-Tools)**). The main hurdle is having them hold up-to-date game data not available inside the assets extractions, to avoid pestering sites such as TORC or Jedipedia with under-the-hood calls for information.
 
-* ## Blender 4.3 breaks our SWTOR materials-processing tools! Stay on 4.2 or older.
-  **4.3 fully deprecates SWTOR-style clip opacity, so, we have to implement it via nodes, which will take a liitle while**. That said, **you can open 4.2 projects in 4.3** and the existing SWTOR materials will work.
+  Meanwhile, we can manually set any skin color with our SWTOR Shaders' palette control (even beyond those provided by Broadsword).
 
-
-
-
-
-* ## To make things easier for everybody, we are deprecating a few tools and grouping all download links together [here](https://github.com/SWTOR-Slicers/Essential-Tools-Downloads-and-Guides).
-
-  The deprecations are:
-  * **Slicers GUI** is being replaced by @ultimakaosxiii's **ExtracTOR**. it's far, *far* easier to use.
-
-  * The standalone **Character Assembler** and **Area Assembler** add-ons are being discontinued in favor of their versions inside the **ZG SWTOR Tools add-on**, which always were the most up-to-date ones.
-
-  (We are rewriting the guides to reflect all that)
 
 
 ---
 
 ## General:
 
-* ## Modding tools don't work yet with SWTOR 64-bit.
+* ## Modding tools don't work.
 
-  Not only the byte data changed: the compression scheme, did, too. Unless new coders take charge of tool development, things will stay that way indefinitely. The File Changer is posted in this Github, for anyone who wants to give it a try. You can discuss the coding issues with us in our Discord, too.
+   With SWTOR 64-bit, Not only the byte data changed: the compression scheme, did, too. Unless new coders take charge of tool development, things will stay that way indefinitely. The File Changer is posted in our Github, for anyone who wants to give it a try. You can discuss the coding issues with us in our Discord, too.
 
 
+* ## Compatibility with SWTOR animation files (.jba).
 
-* ## SWTOR 64-bit (Game Update 7.2.1 onwards) and our Blender Add-ons
+  **We are compatible with old SWTOR 32-bit animations from before Game Update 7.2.1** (it doesn't matter whether they are applied to skeletons from a 32-bit or 64-bit asset extraction). **You can grab them [here](https://drive.google.com/drive/folders/1hItkqGGX2ut9FMslTrxQV5GahbHYqT7F)**, already extracted and ready to be used.
+  
+  (They are an old 32 asset extraction's `resources\anim` folder. Place them somewhere outside your current 'resources' folder to avoid accidental overwriting when updating your usual extracted assets stash with new Game Update stuff)
 
-  The .gr2 Importer Add-on imports objects and skeletons, and applies materials correctly, but **animations from SWTOR 64 bits are yet to be solved** (it's a tough one).  **It can import older SWTOR 32 bit animation files, though**. If you need those, **you can grab them from [here](https://drive.google.com/drive/folders/1hItkqGGX2ut9FMslTrxQV5GahbHYqT7F)**, already extracted and ready to be used (they are an old 32 asset extraction's `resources\anim` folder. Place them somewhere outside your current 'resources' folder to avoid accidental overwriting when updating an extraction with new Game Update stuff).
-
-  As for physics simulation-related bones for capes, hair and similar objects, there was an attempt at a partial solution for SWTOR 32-bit we might try to further develop. We have none for SWTOR 64-bit.
+   **SWTOR 64 bits animations are yet to be solved** (if ever: it's a tough one).
