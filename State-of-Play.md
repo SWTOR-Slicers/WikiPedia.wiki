@@ -20,9 +20,9 @@
 
 ## General:
 
-* ## Modding tools don't work.
+* ## Modding tools are almost fully back!!!.
 
-   With SWTOR 64-bit, Not only the byte data changed: the compression scheme, did, too. Unless new coders take charge of tool development, things will stay that way indefinitely. The File Changer is posted in our Github, for anyone who wants to give it a try. You can discuss the coding issues with us in our Discord, too.
+   Fellow slicer @hackbackwards single-handedly ported the File Changer to 64-bit! We have now many people testing things and seeing about solving any remaining issues, so, things look very promising.
 
 
 * ## Compatibility with SWTOR animation files (.jba).
