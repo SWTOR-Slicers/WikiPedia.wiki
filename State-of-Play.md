@@ -8,7 +8,9 @@
 
   The **[ZG SWTOR Tools Add-on's download page](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest)** includes both the updated add-on and the matching .gr2 Importer one it depends on, to simplify installation.
 
-* ### TORCommunity.com's Character Designer won't support SWTOR new skin colors 🙁.
+* ### TORCommunity.com's Character Designer won't directly support SWTOR new skin colors 🙁.
+  
+  **(The colors can be recreated with our materials' Hue-Saturation-Brightness-Contrast controls, though)**
   
   The tool's data is frozen in the SWTOR's 7.0 era, and we don't have any maintainer that can help it keep up. We are trying to make new tools (there are some very promising ones, such as fellow slicer @jecand1mixer's **[JC SWTOR Tools](https://github.com/jecandone/JC-SWTOR-Tools)**). The main hurdle is having them hold up-to-date game data not available inside the assets extractions, to avoid pestering sites such as TORC or Jedipedia with under-the-hood calls for information.
 

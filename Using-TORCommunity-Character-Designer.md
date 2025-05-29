@@ -1,5 +1,8 @@
 #### Notice: TORCommunity.com's server is extremely slow at times. If it timeouts while trying to access it or work through its pages and tools, try again after a while 🙁.
 
+#### Also: currently we don't support selecting the new skin colors available with Game Update 7.7 or higher. That said, the colors can be recreated with our materials' Hue-Saturation-Brightness-Contrast controls, after the character has been assembled.
+
+
 **[TORCommunity.com's Character Designer](https://torcommunity.com/tools/character-designer)** works as a combination of SWTOR's Character Designer screen and the Outfit Designer panel. The controls you see there should be pretty much self-explanatory out of familiarity with the game.
 
 ![](images/torc_char_designer_05.jpg)
