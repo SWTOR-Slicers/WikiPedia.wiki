@@ -1,4 +1,10 @@
-This Add-on is installed as any other Blender one. It needs us to set a Preference to make it aware of our SWTOR assets stash' location in our computer.
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+
+---
+
+This Add-on is installed as any other Blender one. It needs us to set a Preferences option to make it aware of our SWTOR assets stash' location in our computer.
+
+---
 
 - [Add-on installation and Preferences settings.](#add-on-installation-and-preferences-settings)
 - [Status Information Panel.](#status-information-panel)
@@ -10,27 +16,28 @@ This Add-on is installed as any other Blender one. It needs us to set a Preferen
 
 # Add-on installation and Preferences settings.
 
-**This Add-on assumes a Blender 3.6 version as the very minimum, up to 4.2 depending on the companion [.gr2 Importer Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)'s own level of compatibility**. Several of its tools ought to work on older versions of Blender, though.
-
-**Remember that we can have several versions of Blender installed at once without any trouble**, as Blender keeps each version's preferences and add-ons isolated from each other.
+**This Add-on assumes a Blender 3.6 version as the very minimum**. Several of its tools ought to work on older versions of Blender, though. **Remember that we can have several versions of Blender installed at once without any trouble**, as Blender keeps each version's preferences and add-ons isolated from each other.
 
 
 The installation of the ZG SWTOR Tools Add-on in Blender is quite simple:
 
-1. [**Download the Add-on's "zg_swtors_tool.zip" file from this link**](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest). Don't unZip it: it's used as such .zip.
-2. In Blender, go to `Edit menu > Preferences option > Add-ons tab > Install… button`.
-3. Select the Add-on in the file dialog box and click on the `Install Add-on button`.
-4. The Add-on will appear in the Add-ons list with its checkbox un-ticked. Tick it to enable the Add-on.
-5. Twirl the arrow preceding the check-box to reveal some information and, most importantly, **the Add-on's Preference settings**. Filling those is crucial for some of the tools to work correctly. They are:
+1. **Download the Add-on's "zg_swtors_tool.zip" file from [this link](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest)**. **Don't unZip it**: it's used as such .zip.
+
+2. Install it in Blender:
+   * **In Blender 3.6**, go to `Edit menu > Preferences option > Add-ons tab > Install… button`. Select the Add-on in the file browser window and click on the `Install Add-on button`.
+   * **In Blender 4.0 or higher**: drag and drop the .zip file onto any part of Blender's window, doesn't matter where. There might be a little pause before Blender shows a window acknowledging this action.
+
+3. The Add-on will appear in the Add-ons list with its checkbox un-ticked. Tick it to enable the Add-on.
+4. Twirl the arrow preceding the check-box to reveal some information and, most importantly, **the Add-on's Preference settings**. Filling those is crucial for some of the tools to work correctly. They are:
 
     ![Alt text](images/zg_swtor_tools_prefs_010.png)
 
 	![](images/zg_swtor_tools_010.png)
-	* **Path of a "resources" folder**: some of the Add-on's features depend on looking for information and game assets inside a SWTOR assets extraction (typically produced by apps such as SWTOR Slicers or EasyMYP). In the case of a SWTOR Slicers extraction, the "resources" folder is inside the folder set as that app's Output Folder.
+	* **Path of a "resources" folder (IMPORTANT)**: some of the Add-on's features depend on looking for information and game assets inside a SWTOR assets extraction (typically produced by apps such as SWTOR Slicers or EasyMYP). In the case of a SWTOR Slicers extraction, the "resources" folder is inside the folder set as that app's Output Folder.
 	
 		Click on the folder icon to produce a file browser window where to locate the "resources" folder, or type or copy its path inside the folderpath field.
 		
-	* **Path to a Custom Shaders .blend file (if any)**: only required by a couple of tools that allow us to replace the current .gr2 Add-on's modern SWTOR shaders with customizable ones held in one Blender file, meant for us to experiment with and improve upon. 
+	* **Path to a Custom Shaders .blend file (DEFAULT SETTING IS FINE)**: only required by a couple of tools that allow us to replace the current .gr2 Add-on's modern SWTOR shaders with customizable ones held in one Blender file, meant for us to experiment with and improve upon. 
 
         **By default, a .blend file contained inside the Add-on will be used**, but we can select an external file, too, by clicking on the file icon to produce a file browser window, or by typing or pasting its path inside the filepath field.
 
@@ -38,7 +45,7 @@ The installation of the ZG SWTOR Tools Add-on in Blender is quite simple:
 
     	![Alt text](images/zg_swtor_tools_prefs_020.png)
 	
-    * **Use SWTOR objects' mesh scale data: this has to do with the new features of our companion .gr2 importer Add-on**, which is the one doing the actual importing of objects and characters under this Add-on's tools' hood. It's ticked by default and can be left mostly ignored. Its implications are explained further on in this page, and prologue the page about the Object Tools.
+    * **Use SWTOR objects' mesh scale data: this has to do with the new features of our companion .gr2 importer Add-on (DEFAULT SETTING IS FINE)**, which is the one doing the actual importing of objects and characters under this Add-on's tools' hood. It's ticked by default and can be left mostly ignored. Its implications are explained further on in this page, and prologue the page about the Object Tools.
   
 The Add-on's tools will appear in the 3D Viewport's Sidebar ('n' key), in the "ZG SWTOR" tab (plus as a few specific tools in the Shader Editor's Sidebar, too).
 

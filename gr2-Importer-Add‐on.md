@@ -1,10 +1,9 @@
-# SWTOR Granny2 (.gr2) Import/Export Add-on for Blender 2.8 to 4.2
+# SWTOR Granny2 (.gr2) Import/Export Add-on for Blender 2.8 to 4.x
 
 **A Blender Add-on that lets us import Star Wars: The Old Republic (SWTOR) 3D models, armatures, and even "one-click" auto-assemble/texture/rig whole Player Characters and NPCs. It requires the use of other tools to extract the assets from the game in the first place, and to obtain PC and NPC description files for auto-assembling them.**
 
 * ### NPC import including Creature-type ones works far better now!
 * ### Compatible with Game Update 7.6 and higher's Modernized PC/NPC skin textures (requires downloading the [latest ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest)).
-* ### Not compatible with Blender 4.3 yet (it breaks SWTOR material creation)!
 
 **For more information on this Add-on's usage in combination with the rest of our tools, please consult our [**WikiPedia**](https://github.com/SWTOR-Slicers/WikiPedia/wiki).**
 
@@ -35,7 +34,7 @@
 ---
 
 ### New version with new features:
-* **Up to Blender 4.2 compatibility**.
+* **Blender 4.x compatibility**.
 * **Compatible with SWTOR Game Update 7.6 (requires the [latest ZG SWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest))**.
 * **New Preferences system with presets for preferred settings**.
 * **Solves most Character Importer issues with NPCs, including Creature-type ones**.

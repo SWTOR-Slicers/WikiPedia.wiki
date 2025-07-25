@@ -1,3 +1,7 @@
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+
+---
+
 This panel holds minor tools having to do with posing or sculpting. Some of them SWTOR-specific, some simply a few already existing Blender tools that are a little too buried inside their panels or require several steps that would be nice to have more at hand. We'll see what else we can come up with.
 
 ![Alt text](images/zg_swtor_tools_subpanel_pose_sculpt.png)
@@ -10,7 +14,6 @@ This panel holds minor tools having to do with posing or sculpting. Some of them
   - [Requirements.](#requirements-1)
 - [Mask Selected Vertices From Sculpting.](#mask-selected-vertices-from-sculpting)
   - [Requirements.](#requirements-2)
-
 
 ---
 # Armatures In Scene's Pose/Rest Position.

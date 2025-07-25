@@ -1,15 +1,4 @@
-### SWTOR Game Update 7.6' Modernized skin materials for Player Characters and NPCs were temporarily incompatible with the Character Assembler and the .gr2 Importer Add-on). We have this provisional solution.
-
-### Depending on which resources folder is selected in the add-on's Preferences (extracted before or after Game Update 7.6), the tool gets the correct classic or modernized results.
-
-(As the data in the **``paths.json``** file produced by TORCommunity.com was meant for the older skin materials, it is often wrong for the new ones. So, now the Character Assembler, reads it, corrects it, and rewrites it as a **``paths_corrected.json``** file, saved alongside the original one. It also solves some long-lingering problems, such as mistaken textures in Cathar PCs)
-
-**WARNING: if by mistake we re-assemble an old PC/NPC folder while using a 7.6 asset extraction or higher, the modernized assets will partially overwritte the existing ones. Or viceversa**. To avoid that, use a duplicate or a newly unzipped PC/NPC folder.
-
-### We want the old skin textures back, though.
-
-**We are working on a solution that will let us use and preserve both modernized and "classic" skin texture assets (by compiling them as a trimmed down, downloadable "classic resources folder") and adding ways to select between them** by setting both in the add-on's Preferences. Also, the idea is to keep each set of gathered ones separate inside the PC/NPC folders.
-
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
 
 ---
 
@@ -175,4 +164,4 @@ Remember that, when doing your weight mapping or physics simulation experiments,
 
 ---
 
-[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

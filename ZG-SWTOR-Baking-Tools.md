@@ -1,3 +1,7 @@
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+
+---
+
 A panel for tools that might help porting SWTOR models to other apps by baking SWTOR's complex materials to simpler, Principled BSDF shader-based ones (those are becoming a material interchange format, going from "of sorts" to an actual standard through industry initiatives).
 
 At the moment we have not much to offer. A first step to make baking even possible at all is reverting to older SWTOR shaders that are friendlier to Blender's baking ways.
@@ -5,6 +9,8 @@ At the moment we have not much to offer. A first step to make baking even possib
 ![Alt text](images/zg_swtor_tools_subpanel_baking.png)
 
 ---
+
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
 
 - [Convert to Legacy Materials.](#convert-to-legacy-materials)
   - [Requirements.](#requirements)
@@ -53,4 +59,4 @@ Strictly speaking, it's a simple saver of image files. It can save all images sh
 
 ---
 
-[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

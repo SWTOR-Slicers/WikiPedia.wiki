@@ -1,4 +1,8 @@
-The SWTOR Area Tools comprise an Area Assembler tool (identical to the one in the stand-alone [SWTOR Area Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Area-Assembler)), plus a couple of Blender Collections tools that ought to help deal with the results of importing massive area sets (whole SWTOR worlds, usually).
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+
+---
+
+The SWTOR Area Tools comprise an Area Assembler tool, plus a couple of Blender Collections tools that ought to help deal with the results of importing massive area sets (whole SWTOR worlds, usually).
 
 ![](images/zg_swtor_tools_subpanel_area.png)
 
@@ -288,4 +292,4 @@ The grouping Collections are prefixed with a hyphen: as Blender's Collections ha
 
 ---
 
-[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

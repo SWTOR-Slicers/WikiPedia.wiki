@@ -1,3 +1,7 @@
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+
+---
+
 This section groups all tools related to SWTOR materials stuff. Some of them have equivalents in the Shader Editor.
 
 |**3D Viewer version**|**Shader Editor version**|
@@ -35,6 +39,7 @@ This section groups all tools related to SWTOR materials stuff. Some of them hav
   - [Requirements.](#requirements-4)
 
 ---
+
 # Set Backface Culling On/Off.
 
 ![Alt text](images/zg_swtor_materials_tools_backface_010.png)
@@ -400,4 +405,4 @@ A typical trick to add contrast to some texture map images, such as complexion m
 
 ---
 
-[Back to ZG SWTOR Tools Add-on's **index**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)

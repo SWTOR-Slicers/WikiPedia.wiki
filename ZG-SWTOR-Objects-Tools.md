@@ -1,3 +1,7 @@
+[**(Back to ZG SWTOR Tools Add-on's index)**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ZG-SWTOR-Tools-Add-on)
+
+---
+
 Tools useful when modifying SWTOR objects for "prettification" or for porting to other apps and engines (such as turning them into single mesh bodies, smoothing them with Subdivision modifiers, auto-weighting additions to their armatures, etc.). You can see some of their uses in the [Tips and Tricks section of the wiki](Blender-and-SWTOR-Tips-and-Tricks) (which needs some tender loving care 😓).
 
 **NOTICE: some of these tools interact with the new features of the .gr2 Importer Add-on, which are explained below.**
