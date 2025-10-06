@@ -1,17 +1,18 @@
 ## Game Developer Conference sessions:
 
 * [GDC 2008: Licensed Software - Cost Benefit Analysis.](https://www.gdcvault.com/play/64/Licensed-Software-Cost-Benefit)
-* [GDC 2010: Automated Emotion: Facial Animation in Star Wars: The Old Republic.](https://www.gdcvault.com/play/1012256/Automated-Emotion-Facial-Animation-in)
+* [GDC 2010: Automated Emotion: Facial Animation in 'Star Wars: The Old Republic'.](https://www.gdcvault.com/play/1012256/Automated-Emotion-Facial-Animation-in)
 * [GDC 2010: The Old Republic's Object Model Pipeline.](https://www.gdcvault.com/play/1012713/The-Old-Republic-s-Object)
 * [GDC 2010: Localizing Large RPGs.](https://www.gdcvault.com/play/1012672/Localizing-Large)
 * [GDC 2011: Cinematic Character Lighting in SWTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/GDC-2011-Cinematic-Character-Lighting-in-SWTOR) **(of special interest for the users of our tools and wiki)**.
-* [GDC 2011: Rapid MMO Content Iteration and Validation with Spatial Analysis in Star Wars: The Old Republic.](https://www.gdcvault.com/play/1015049/Rapid-MMO-Content-Iteration-and)
+* [GDC 2011: Rapid MMO Content Iteration and Validation with Spatial Analysis in 'Star Wars: The Old Republic'.](https://www.gdcvault.com/play/1015049/Rapid-MMO-Content-Iteration-and)
 * [GDC 2012: Building the Scalable Platform for SWTOR.](https://www.gdcvault.com/play/1016620/Building-the-Scalable-Platform-for)
 * [GDC 2012: Behind the Curtain: Using MMO Game Systems to Tell Bioware Stories](https://www.gdcvault.com/play/1016553/Behind-the-Curtain-Using-MMO) (PDF version [here](http://www.zenofdesign.com/wp-content/uploads/2014/12/GDCO-Bioware-Story_LECEditsV3.pdf)).
 * [GDC 2012: Creating A True Competitor in the AAA MMO Space.](https://www.gdcvault.com/play/1016226/There-is-Another-Darth-Vader)
 * [GDC 2012: Embracing the Paradigm Shift: Converting a Premium Team to an (Enthusiastic!) Freemium Team](https://www.gdcvault.com/play/1021954/Embracing-the-Paradigm-Shift-Converting) (PDF version [here](www.zenofdesign.com/wp-content/uploads/2014/12/GDC15-Embracing-the-Paradigm-Shift.pdf)).
-* [GDC 2013: Designing a Live MMORPG: The First Year of Star Wars: The Old Republic.](https://www.gdcvault.com/play/1017805/Designing-a-Live-MMORPG-The)
-* [GDC 2025: Labor of Love: The Story of "Date Night" in 'Star Wars: The Old Republic.'](https://gdcvault.com/play/1035592/Game-Narrative-Summit-Labor-of)
+* [GDC 2013: Designing a Live MMORPG: The First Year of 'Star Wars: The Old Republic'.](https://www.gdcvault.com/play/1017805/Designing-a-Live-MMORPG-The)
+* [GDC 2023: Lessons Learned in the Trenches: Turnaround Stories Running 'Star Wars: The Old Republic', 'Star Wars Galaxies', and 'Ultima Online'.](https://gdcvault.com/play/1029211/Lessons-Learned-in-the-Trenches)
+* [GDC 2025: Labor of Love: The Story of "Date Night" in 'Star Wars: The Old Republic'.](https://gdcvault.com/play/1035592/Game-Narrative-Summit-Labor-of)
 
 
 ## SWTOR.COM articles:
