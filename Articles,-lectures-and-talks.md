@@ -23,5 +23,5 @@
 
 
 ## YouTube videos:
-* [IGN - Star Wars: The Old Republic - Blur Interview (2011)](https://www.youtube.com/watch?v=8Gi8Vj2ZIW8).
-* [SWTOR Development Playlist](https://www.youtube.com/playlist?list=PLvaiBcNerW88a00PMXTcUpvkAT2pidqnb)
+* [IGN - Star Wars: The Old Republic - Blur Interview (2011).](https://www.youtube.com/watch?v=8Gi8Vj2ZIW8)
+* [SWTOR Development Playlist.](https://www.youtube.com/playlist?list=PLvaiBcNerW88a00PMXTcUpvkAT2pidqnb)
