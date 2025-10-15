@@ -123,8 +123,7 @@
 ***
 
 ### MODDING
-**We have resumed modding tool development. Stay tuned for tools and tutorials.  
-Meanwhile, visit [our Discord](https://discord.gg/XfHFjSN)'s Modding channel**
+**We have resumed modding tool development. Stay tuned for tools and tutorials. Meanwhile, visit [our Discord](https://discord.gg/XfHFjSN)'s Modding channel**
 * Alternative techniques:
   * [Modding SWTOR textures with Special K](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Modding-SWTOR-textures-with-Special-K) **(USE CAUTION)**.
 
