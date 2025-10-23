@@ -43,7 +43,7 @@ Its page is divided into a **Navigation Menu** and an **Item Information Area**.
   * **F1, F2, F3**: Switch between Archives, Files and Nodes.
   * **Ctrl+O**: Open a file (by name) or node (by FQN or ID).
 
-* **Item Information Area**: where a new tab appears every time we select something for inspection, letting us go back and forth between them. Depending on the data to be shown, File Reader will use different table arrangements and asset previewers. Wherever possible, cross-references to other nodes or assets will come with a link.
+* **Item Information Area**: where a new tab appears every time we select something for inspection, letting us go back and forth between them. Depending on the data to be shown, File Reader will use different tables arrangements and asset previewers. Wherever possible, cross-references to other nodes or files will come with a link.
 
   ![alt text](images/file_reader_gral_030.png)
 
@@ -53,18 +53,22 @@ Its page is divided into a **Navigation Menu** and an **Item Information Area**.
   * **Tab, Shift+Tab**: Switch between open tabs.
   * **Shift+W**: Close current tab, **Alt+W**: Close all tabs.
 
+Many elements in both sections show tooltips when hovering the cursor over them. For example, hovering over a FQN will show the matching ID.
+
+![alt text](images/file_reader_gral_050.png)
+
 
 ## File Reader usage.
 
 ### Loading the game files:
 
-**.tor files are loaded via the Archives tab's `Add .tor files` button. We can add one, several, or all .tor files in one go or in successive steps.**
+**.tor files are loaded via the Archives tab's `Add .tor files` button. We can add one, several, or all .tor files in one go or in successive steps.** The menu besides the button is used to filter
 
-**The simplest approach is to just select and load ALL the .tor files**. As the nodes' data refers to the files for the actual content (models, images, sounds, texts, etc.), and knowing what is in which .tor file can be somewhat difficult, that solves any issue.
+* **The simplest approach is to just select and load ALL the .tor files**. Knowing what is where beforehand is rather difficult, and also the nodes' info refer to the .tor files' contents for showing models, images, sounds, texts, etc., anyway.
 
-**Loading all the .tor files can take some 10-20 seconds, but we can start navigating and searching right away without waiting for the loading to complete**. Either the result appears instantly or we have to wait until the relevant file loads and it shows up.
+  **Loading all the .tor files can take some 10-20 seconds, but we can start navigating and searching right away without waiting for the loading to complete**. Either the result appears instantly or we have to wait until the relevant file loads and it shows up.
 
-**Loading a single or a few .tor files can be useful to find in which .tor file some assets are**. There are ways to use the ExtracTOR app to extract from only those .tor files instead of the whole game.
+* **Loading a single or a few .tor files can be useful to find in which .tor file some assets are**. There are ways to use the ExtracTOR app to extract from only those .tor files instead of the whole game.
 
 If we keep old sets of .tor files (for example, from before the characters modernization, or from the 32-bits era), we can load those and explore them.
 
