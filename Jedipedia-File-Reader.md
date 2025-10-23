@@ -15,7 +15,7 @@
 
 ## The importance of nodes:
 
-**File Reader lets us see the game's data as both files and as a tree of nodes: each node describes a game element such as a character, a dialogue, a weapon's stats… and how it relates to other nodes: an armor set's default dyes, an attack ability's animation…**
+**File Reader lets us see the game's data as both files and as a tree of nodes: each node describes a game element such as a character, a dialogue, a weapon's stats… and how it relates to other nodes and files: an armor set's default dyes, an attack ability's animation…**
 
 (The actual Node tree data is stored in the **global.tor** file, which isn't human-readable, and is very complex anyway, hence this tool)
 
@@ -62,7 +62,7 @@ Many elements in both sections show tooltips when hovering the cursor over them.
 
 ### Loading the game files:
 
-**.tor files are loaded via the Archives tab's `Add .tor files` button. We can add one, several, or all .tor files in one go or in successive steps** (the menu besides the button is only necessary if our SWTOR launcher isn't Steam's, to differentiate live server game files from PTS ones).
+**.tor files are loaded via the Archives tab's `Add .tor files` button. We can add one, several, or all .tor files in one go or in successive steps** (the menu besides the button is only necessary if our SWTOR launcher isn't Steam's, to differentiate live server game files from PTS ones if we happen to be trying the latter).
 
 * **The simplest approach is to just select and load ALL the .tor files**. Knowing what is where beforehand is rather difficult, and also the nodes' info refer to the .tor files' contents for showing models, images, sounds, texts, etc., anyway.
 
