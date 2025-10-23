@@ -47,8 +47,6 @@ Its page is divided into a **Navigation Menu** and an **Item Information Area**.
 
   ![alt text](images/file_reader_gral_030.png)
 
-    (When we first load the File Reader page, the Item Information Area shows a tab with a little usage guide: where the .tor files are in our PCs, the keyboard shortcuts, and a list of known game file types)
-
   **Keyboard shortcuts**: learning these is imprescindible, as there are no other GUI means to manage this area, and it is easy to end up accumulating dozens of open tabs.
   * **Tab, Shift+Tab**: Switch between open tabs.
   * **Shift+W**: Close current tab, **Alt+W**: Close all tabs.
