@@ -19,7 +19,7 @@
 
 (The actual Node tree data is stored in the **global.tor** file, which isn't human-readable, and is very complex anyway, hence this tool)
 
-**Each node has a Global ID (an unique identifier), and a FQN (or Fully Qualified Name) which is the path in the node tree where it is located**.
+**Each node has a Global ID (an unique identifier), and a FQN (or Fully Qualified Name) which is the path in the node tree to where it is located**.
 
 **In Jedipedia's searchable database, each result typically shows both the ID and the FQN of the found element, which makes finding its node in File Reader very easy** (we can just copypaste any of them to the appropriate File Reader search field).
 
