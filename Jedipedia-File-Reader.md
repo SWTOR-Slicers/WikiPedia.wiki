@@ -8,7 +8,7 @@
 
 **It is the primary tool for SWTOR datamining**, as it shows information that goes far beyond just the audiovisual aspects of the game.
 
-**Some data crucial for 3D work is ONLY available through File Reader**: Character Creator's sliders-related data, garmenthue IDs, area data… In this section of the wiki we will show a few recipes for solving such stuff.
+**Some data crucial for 3D work is ONLY available through File Reader**: Character Creator's sliders-related data, garmenthue IDs used by characters and armor, area data… In this section of the wiki we will show a few recipes for solving such stuff.
 
 **Using File Reader doesn't alter the game's files in any manner**: it's safe to use without fear of breaking something. **It works locally in our computers**: once the tool's page has been loaded, everything it does happens in our PCs or Macs without eating Internet quota.
 
