@@ -62,7 +62,7 @@ Many elements in both sections show tooltips when hovering the cursor over them.
 
 ### Loading the game files:
 
-**.tor files are loaded via the Archives tab's `Add .tor files` button. We can add one, several, or all .tor files in one go or in successive steps.** The menu besides the button is used to filter
+**.tor files are loaded via the Archives tab's `Add .tor files` button. We can add one, several, or all .tor files in one go or in successive steps** (the menu besides the button is only necessary if our SWTOR launcher isn't Steam's, to differentiate live server game files from PTS ones).
 
 * **The simplest approach is to just select and load ALL the .tor files**. Knowing what is where beforehand is rather difficult, and also the nodes' info refer to the .tor files' contents for showing models, images, sounds, texts, etc., anyway.
 
