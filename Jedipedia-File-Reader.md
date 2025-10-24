@@ -4,39 +4,43 @@
 
 ## Introduction
 
-**File Reader is a powerful tool that lets us inspect SWTOR's game data without doing a game assets extraction first. It can preview objects, textures, animations, sounds, etc. and it can export some of those data types (a file at a time, though).**
+**File Reader is a powerful tool that lets us inspect SWTOR's game data without doing a game assets extraction first. It can preview objects, textures, animations, sounds, etc. and it can export some of those, if a file at a time.**
 
 **It is the primary tool for SWTOR datamining**, as it shows information that goes far beyond just the audiovisual aspects of the game.
 
-**Some data crucial for 3D work is ONLY available through File Reader**: Character Creator's sliders-related data, garmenthue IDs used by characters and armor, area data… In this section of the wiki we will show a few recipes for solving such stuff.
+**SOME DATA CRUCIAL FOR 3D WORK IS ONLY AVAILABLE THROUGH FILE READER**: Character Creator's sliders-related data, garmenthue IDs used by characters and armor, location data… We will show a few recipes for solving such stuff.
 
-**Using File Reader doesn't alter the game's files in any manner**: it's safe to use without fear of breaking something. **It works locally in our computers**: once the tool's page has been loaded, everything it does happens in our PCs or Macs without eating Internet quota.
+(**Using File Reader doesn't alter the game's files in any manner**: it's safe to use without fear of breaking something. **It works locally in our computers**: once the tool's page has been loaded, everything it does happens in our PCs or Macs without eating Internet quota)
 
 
 ## The importance of nodes:
 
-**File Reader lets us see the game's data as both files and as a tree of nodes: each node describes a game element such as a character, a dialogue, a weapon's stats… and how it relates to other nodes and files: an armor set's default dyes, an attack ability's animation…**
+**File Reader lets us see the game's data as both a hierarchy of files and as a "tree of nodes".**
 
-(The actual Node tree data is stored in the **global.tor** file, which isn't human-readable, and is very complex anyway, hence this tool)
+**Nodes hold information on how each game element relates to the rest, and which files (if any) it uses and how**.
 
-**Each node has a Global ID (an unique identifier), and a FQN (or Fully Qualified Name) which is the path in the node tree to where it is located**.
+Nodes can describe such things as a weapon's stats, a player character's class, a piece of dialogue… and how it relates to other nodes and files: a dialogue's lipsync animation, an armor set's default dyes' IDs, an attack ability's animation sequence file…
 
-**In Jedipedia's searchable database, each result typically shows both the ID and the FQN of the found element, which makes finding its node in File Reader very easy** (we can just copypaste any of them to the appropriate File Reader search field).
+**Each node has a Global ID (an unique identifier), and a FQN (or Fully Qualified Name) which is the path to where it is located in the node tree.**
+
+**In Jedipedia's searchable database, each result typically shows both the ID and the FQN of the element**, which makes finding its node in File Reader very easy (we can just copypaste any of them to the appropriate File Reader search field).
 
 ![alt text](images/file_reader_gral_040.png)
 
-## File Reader's user interface:
+(The actual node tree data is stored in the **global.tor** file, which isn't human-readable, and even if it were it is very complex anyway)
 
+
+## File Reader's user interface:
 
 Its page is divided into a **Navigation Menu** and an **Item Information Area**.
 
-* **Navigation Menu**: where we load .tor game files, to view and select them or their contents as:
+* **Navigation Menu**: where we load .tor game files, to view and select them or their contents in the following tabs:
   
     ![alt text](images/file_reader_gral_020.png)
 
 
-  * **Archives**: the .tor files we have loaded. Clicking on them lets us see what files they contain as a flat list. 
-  * **Files**: shows the accumulated content of the .tor files we have loaded in the Archives tab, organized in a hierarchy of directories just as if we would have extracted them with tools like ExtracTOR.
+  * **Archives**: it shows the .tor files we have loaded. Clicking on them lets us see what files they contain as a flat list. 
+  * **Files**: shows the accumulated content of the .tor files we have loaded in the Archives tab, organized in a hierarchy of folders just as if we would have extracted them with tools like ExtracTOR. Depending on how many .tor files we loaded, this structure of folders will be more or less filled.
   * **Nodes**: lists the game's node tree structure (if we have loaded the global.tor file at the very least).
   
   **Keyboard shortcuts**: 
