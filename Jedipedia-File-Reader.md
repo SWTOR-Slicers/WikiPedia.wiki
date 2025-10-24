@@ -63,9 +63,9 @@ Its page is divided into a **Navigation Menu** (left panel) and an **Item Inform
     ![alt text](images/file_reader_gral_020.png)
 
 
-  * **Archives**: it lets us load the game's .tor files (a compressed format similar to .zip) and lists the ones already loaded. Clicking on them lets us see their content as a flat list of files in the Item Information Area. 
-  * **Files**: merges the content of the .tor files into a common hierarchy of folders (the same one we see when we extract them with **[ExtracTOR](ExtracTOR.md)**). Depending on how many .tor files we have loaded, this structure of folders will be more or less filled.
-  * **Nodes**: shows the game's node tree (only if the **swtor_main_global_1.tor** file has been loaded in the Archives tab).
+  * **Archives tab**: it lets us load the game's .tor files (a compressed format similar to .zip) and lists the ones already loaded. Clicking on them lets us see their content as a flat list of files in the Item Information Area. 
+  * **Files tab**: merges the content of the .tor files into a common hierarchy of folders (the same one we see when we extract them with **[ExtracTOR](ExtracTOR.md)**). Depending on how many .tor files we have loaded, this structure of folders will be more or less filled.
+  * **Nodes tab**: shows the game's node tree (only if the **swtor_main_global_1.tor** file has been loaded in the Archives tab).
   
   **Keyboard shortcuts**: 
   * **F1, F2, F3**: Switch between Archives, Files and Nodes.
@@ -73,7 +73,7 @@ Its page is divided into a **Navigation Menu** (left panel) and an **Item Inform
 
 
 
-* **Item Information Area**: where a new tab appears every time we select something for inspection, letting us go back and forth between them. **Depending on the data to be shown, File Reader will use different tables arrangements and asset previewers**. Wherever possible, cross-references to other nodes or files will come with a yellow link symbol.
+* **Item Information Area**: where a new tab appears every time we select something for inspection, letting us go back and forth between them. **Depending on the data to be shown, File Reader will use different tables arrangements and asset previewers**.
 
   ![alt text](images/file_reader_gral_030.png)
 
