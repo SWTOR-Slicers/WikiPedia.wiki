@@ -19,7 +19,7 @@
 
 **Nodes hold information on how each game element relates to the rest, and which files (if any) it uses and how**.
 
-Nodes can describe such things as a weapon's stats, a player character's class, a piece of dialogue… and how it relates to other nodes and files: a dialogue's lipsync animation, an armor set's default dyes' IDs, an attack ability's animation sequence file…
+Nodes can describe such things as a weapon's stats, a player character's hair color, a piece of dialogue… and how it relates to other nodes and files: a dialogue's lipsync animation file, the hair color's garmenthue file's ID, an attack ability's animation sequence file…
 
 **Each node has a Global ID (an unique identifier), and a FQN (or Fully Qualified Name) which is the path to where it is located in the node tree.**
 
