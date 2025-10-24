@@ -1,5 +1,3 @@
-# Jedipedia.net's File Reader
-
 ## Introduction.
 
 **[Jedipedia's File Reader](https://swtor.jedipedia.net/reader) is a powerful tool that lets us inspect SWTOR's game data without needing to do an assets extraction. It can preview objects, textures, animations, sounds, etc. and it can export some of those, if a file at a time.**
@@ -23,15 +21,27 @@
 
 **Nodes hold information on how each logical game element relates to the rest, and which files (if any) it uses and how**.
 
-Nodes can describe such "intangible" things as a weapon's stats, a player character's hair color reference, a piece of dialogue… and how it relates to other nodes and files: a dialogue's lipsync animation file, the hair color's garmenthue file, an attack ability's animation sequence file…
+Nodes can describe such things as a weapon's stats, a player character's hair color reference, a dialogue's tree… and how it relates to other nodes and files: a dialogue's lipsync animation file, the hair color's garmenthue file, an attack ability's animation sequence file…
 
-**Each node has a Global ID (an unique identifier), and a FQN (or "Fully Qualified Name") which is the path to where it is located in the node tree.**
+Each node has:
+* A **Global ID** (**GUID**, "Globally Unique Identifier").
+* And a **FQN** ("Fully Qualified Name") which is the path to where it is located in the node tree.**
 
-**In Jedipedia's database, each search result typically shows both the ID and the FQN of the element**, which makes finding its node in File Reader very easy (we can just copypaste any of them to the appropriate File Reader search field).
+**In Jedipedia's database, each search result typically shows both the GUID and the FQN of the element**, which makes finding its node in File Reader very easy (we can just copypaste any of them to the appropriate File Reader search field).
 
 ![alt text](images/file_reader_gral_040.png)
 
 (The actual node tree data is stored in the **swtor_main_global_1.tor** file, which isn't human-readable, and even if it were it is very complex)
+
+
+## How to approach this tool.
+
+Oftentimes we'll start by looking for something in Jedipedia's Database Search by its in-game name (say, "Casual Vandal Jacket"). If the results don't give us directly what we need, we'll copy the FQN ("itm.mtx.armor.season4.sexy_v08.chest") or GUID ("16141170170017167441") and move on to File Reader, loading the game files and pasting the FQN or the GUID to the Nodes tab's search fields.
+
+In other cases, when we know the name of a file we need, we'll just type or copypaste it in the Files tab's search field. We might need to fill a Body Type or Gender wildcard (or just omit them and let show all the variants in the search results).
+
+File Reader will show so much data that the results can feel overwhelming: too many strange labels and cross-links, specially when dealing with nodes. But we don't need to know everything, and typically we'll be doing the same things over and over and they'll quickly become second nature. Using the web browser's in-page text search helps highlight the labels we need to check.
+
 
 
 
@@ -46,13 +56,15 @@ We can access File Reader from **[Jedipedia.net](https://swtor.jedipedia.net/en)
 
 Its page is divided into a **Navigation Menu** (left panel) and an **Item Information Area** (right panel).
 
+![alt text](images/file_reader_gral_015.png)
+
 * **Navigation Menu**: where we load .tor game files and view their content by selecting it in the following tabs:
   
     ![alt text](images/file_reader_gral_020.png)
 
 
-  * **Archives**: it lets us load the game's .tor files (a compressed format similar to .zip) and lists the ones already loaded. Clicking on them lets us see their content as a flat list of files. 
-  * **Files**: merges the content of those .tor files into a common hierarchy of folders (the same one we see when we extract them with **[ExtracTOR](ExtracTOR.md)**). Depending on how many .tor files we have loaded, this structure of folders will be more or less filled.
+  * **Archives**: it lets us load the game's .tor files (a compressed format similar to .zip) and lists the ones already loaded. Clicking on them lets us see their content as a flat list of files in the Item Information Area. 
+  * **Files**: merges the content of the .tor files into a common hierarchy of folders (the same one we see when we extract them with **[ExtracTOR](ExtracTOR.md)**). Depending on how many .tor files we have loaded, this structure of folders will be more or less filled.
   * **Nodes**: shows the game's node tree (only if the **swtor_main_global_1.tor** file has been loaded in the Archives tab).
   
   **Keyboard shortcuts**: 
@@ -65,7 +77,7 @@ Its page is divided into a **Navigation Menu** (left panel) and an **Item Inform
 
   ![alt text](images/file_reader_gral_030.png)
 
-  **Keyboard shortcuts (learning the Close Tab ones is imprescindible**, as there are no other means to do it, and it is easy to end up accumulating dozens of open tabs).
+  **Keyboard shortcuts (learning the Close Tab ones at the very least is imprescindible**, as there are no other means to do it, and it is easy to end up accumulating dozens of open tabs).
   * **Tab, Shift+Tab**: Switch between open tabs.
   * **Shift+W**: Close current tab, **Alt+W**: Close all tabs.
 
@@ -107,19 +119,15 @@ They are typically stored in one of those positions:
 
 
 
+## Navigating the Item Information Area.
 
+* In this area, many references to other elements come with a little yellow Link icon. Clicking it will open the referenced element, typically in a new tab.
 
-## Navigating through the data.
+    ![alt text](images/file_reader_gral_080.png)
 
-File Reader shows so much data that the results can feel overwhelming: too many strange labels and cross-links, specially when dealing with nodes. But we don't need to know everything, and typically we'll be doing the same things over and over and they'll quickly become second nature.
+* File Reader, whenever possible, will show previews of images, models, animations, sounds, conversations, etc.
 
-In the Item Information Area, many references to other elements come with a little yellow Link icon. Clicking it will open the referenced element, typically in a new tab.
-
-![alt text](images/file_reader_gral_080.png)
-
-File Reader, whenever possible, will show previews of images, models, animations, sounds, conversations, etc.
-
-![alt text](images/file_reader_gral_070.png)
+    ![alt text](images/file_reader_gral_070.png)
 
 ### Saving files.
 
@@ -132,7 +140,6 @@ File Reader, whenever possible, will show previews of images, models, animations
 * If we are inspecting a node, the result of exporting it won't typically be human-readable.
 
 * **Also, if the file or node lists sub-elements that File Reader can preview, it might give us options to save them directly**. For example, sounds that it can save in formats such as .ogg (Windows and many audio players understand it) or .wem (a popular game audio format).
-
 
 
 
