@@ -1,8 +1,21 @@
+
+---
+
+- [Introduction.](#introduction)
+- [Nodes as the most complete source of information.](#nodes-as-the-most-complete-source-of-information)
+- [File Reader's user interface.](#file-readers-user-interface)
+- [Loading the game's .tor files:](#loading-the-games-tor-files)
+- [Navigating the Item Information Area.](#navigating-the-item-information-area)
+  - [Saving files.](#saving-files)
+- [Ways to approach this tool.](#ways-to-approach-this-tool)
+
+---
+
 ## Introduction.
 
 **[Jedipedia's File Reader](https://swtor.jedipedia.net/reader) is a powerful tool that lets us inspect SWTOR's game data without needing to do an assets extraction. It can preview objects, textures, animations, sounds, etc. and it can export some of those, if a file at a time.**
 
-**It is the primary tool for SWTOR datamining**, as it shows information that goes far beyond just the audiovisual aspects of the game.
+**It is the primary tool for SWTOR datamining, as it shows information that goes far beyond just the audiovisual aspects of the game**.
 
 **SOME DATA CRUCIAL FOR 3D WORK IS ONLY AVAILABLE THROUGH FILE READER**: Character Creator's sliders-related data, garmenthue IDs used by characters and armor, location data… We will show a few recipes for solving such stuff.
 
@@ -25,24 +38,13 @@ Nodes can describe such things as a weapon's stats, a player character's hair co
 
 Each node has:
 * A **Global ID** (**GUID**, "Globally Unique Identifier").
-* And a **FQN** ("Fully Qualified Name") which is the path to where it is located in the node tree.**
+* And a **FQN** ("Fully Qualified Name") which is the path to where it is located in the node tree.
 
-**In Jedipedia's database, each search result typically shows both the GUID and the FQN of the element**, which makes finding its node in File Reader very easy (we can just copypaste any of them to the appropriate File Reader search field).
+**In Jedipedia's database, many search results show both the GUID and the FQN of the elements**, which makes finding their nodes in File Reader very easy (we can just copypaste any of them to the appropriate File Reader search field).
 
 ![alt text](images/file_reader_gral_040.png)
 
 (The actual node tree data is stored in the **swtor_main_global_1.tor** file, which isn't human-readable, and even if it were it is very complex)
-
-
-## Ways to approach this tool.
-
-Oftentimes we'll start by looking for something in Jedipedia's Database Search using its in-game name (say, "Casual Vandal Jacket"). If the results don't give us directly what we need, we'll copy the FQN ("itm.mtx.armor.season4.sexy_v08.chest") or GUID ("16141170170017167441") and move on to File Reader, loading the game files and then pasting the FQN or the GUID to the appropriate search field.
-
-In other cases, when we know the name of a file we need, we'll just type or copypaste it in one of File Reader's search fields. We might need to fill a Body Type or Gender wildcard (or just omit them and let show all the variants in the search results).
-
-File Reader will show so much data that the results can feel overwhelming: too many strange labels and cross-links, specially when dealing with nodes. But we don't need to know everything, and typically we'll be doing the same things over and over and they'll quickly become second nature. Using the web browser's in-page text search helps highlight the labels we need to check.
-
-We'll show a few use cases and list a few of the most useful node tree branches and labels later on.
 
 
 
@@ -143,3 +145,12 @@ They are typically stored in one of those positions:
 
 
 
+## Ways to use this tool.
+
+Oftentimes we'll start by looking for something in Jedipedia's Database Search using its in-game name (say, "Casual Vandal Jacket"). If the results don't give us directly what we need, we'll copy the FQN ("itm.mtx.armor.season4.sexy_v08.chest") or GUID ("16141170170017167441") and move on to File Reader, loading the game files and then pasting the FQN or the GUID to the appropriate search field.
+
+In other cases, when we know the name of a file we need, we'll just type or copypaste it in one of File Reader's search fields. We might need to fill a Body Type or Gender wildcard (or just omit them and let show all the variants in the search results).
+
+File Reader will show so much data that the results can feel overwhelming: too many strange labels and cross-links, specially when dealing with nodes. But we don't need to know everything, and typically we'll be doing the same things over and over and they'll quickly become second nature. Using the web browser's in-page text search helps highlight the labels we need to check.
+
+We'll show a few use cases and list a few of the most useful node tree branches and labels in the pages following this guide.
