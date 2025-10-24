@@ -27,7 +27,7 @@ Nodes can describe such things as a weapon's stats, a player character's hair co
 
 ![alt text](images/file_reader_gral_040.png)
 
-(The actual node tree data is stored in the **global.tor** file, which isn't human-readable, and even if it were it is very complex anyway)
+(The actual node tree data is stored in the **swtor_main_global_1.tor** file, which isn't human-readable, and even if it were it is very complex anyway)
 
 
 ## File Reader's user interface:
@@ -39,9 +39,9 @@ Its page is divided into a **Navigation Menu** and an **Item Information Area**.
     ![alt text](images/file_reader_gral_020.png)
 
 
-  * **Archives**: it shows the .tor files we have loaded. Clicking on them lets us see what files they contain as a flat list. 
-  * **Files**: shows the accumulated content of the .tor files we have loaded in the Archives tab, organized in a hierarchy of folders just as if we would have extracted them with tools like ExtracTOR. Depending on how many .tor files we loaded, this structure of folders will be more or less filled.
-  * **Nodes**: lists the game's node tree structure (if we have loaded the global.tor file at the very least).
+  * **Archives**: it lets us load the game's .tor files (a compressed format similar to .zip) and lists the ones already loaded. Clicking on them lets us see what files they contain, as a flat list. 
+  * **Files**: shows the content of those .tor files, merged into a hierarchy of folders (the same one we see when we extract them with ExtracTOR). Depending on how many .tor files we loaded, this structure of folders will be more or less filled.
+  * **Nodes**: lists the game's node tree structure (if we have loaded the **swtor_main_global_1.tor** file).
   
   **Keyboard shortcuts**: 
   * **F1, F2, F3**: Switch between Archives, Files and Nodes.
