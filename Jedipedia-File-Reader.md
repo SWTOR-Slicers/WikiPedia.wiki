@@ -84,7 +84,7 @@ Its page is divided into a **Navigation Menu** (left panel) and an **Item Inform
   * **Tab, Shift+Tab**: Switch between open tabs.
   * **Shift+W**: Close current tab, **Alt+W**: Close all tabs.
 
-Many elements in both sections show tooltips when hovering the cursor over them. For example, hovering over a FQN will show the matching ID.
+Many elements in both sections show tooltips when hovering the cursor over them. For example, hovering over a FQN will show the matching GUID.
 
 ![alt text](images/file_reader_gral_050.png)
 
@@ -104,7 +104,7 @@ They are typically stored in one of those positions:
 - If you're using the SWTOR Launcher from the SWTOR website:  
   **``C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets``**
   
-- **You can load any .tor files from anywhere else**: from the Public Test Server (PTS), from a backup before the recent character modernization, from a backup of the old 32-bits versions… It doesn't even have to be a whole set.
+- **You can load any .tor files from anywhere else**: from the Public Test Server (PTS), from a backup before the recent character modernization, from an old copy of the 32-bits versions… It doesn't even have to be a whole set.
 
 **To load them, we use the Archives tab's `Add .tor files` button**. It lets us add one, several, or all .tor files, in one go or in successive ones.
 
@@ -112,7 +112,7 @@ They are typically stored in one of those positions:
 
 * **The simplest approach is to just LOAD ALL OF THEM AT ONCE**, as knowing which file has what can be rather difficult.
 
-  **That could take from 4 to 20 seconds depending on our computer's speed, but we don't need to wait: we can start navigating and searching right away**. Either the result appears instantly or it takes it a bit to show up.
+  **That could take from 4 to 20 seconds depending on our computer's speed, but we don't need to wait until it finishes: we can start navigating and searching right away**. Either the result appears instantly or it takes it a bit to show up.
 
 * **Loading a single or a few .tor files can be useful to find which .tor files hold certain assets** (and there are ways to use the ExtracTOR app on only those .tor files).
 
@@ -138,7 +138,7 @@ They are typically stored in one of those positions:
 
 ![alt text](images/file_reader_gral_090.png)
 
-* If the element is an actual game file (an image, a 3D object, etc.), the result is the same kind of file we get when we do an assets extraction with ExtracTOR. which can save us from having to do one when we only need a few specific files.
+* If the element is an actual game file (an image, a 3D object, an index.xml file, etc.), the result is the same kind of file we would get if we had done an assets extraction with the ExtracTOR app.
 
 * If we are inspecting a node, the result of exporting it won't typically be human-readable.
 
@@ -154,4 +154,4 @@ In other cases, when we know the name of a file we need, we'll just type or copy
 
 File Reader will show so much data that the results can feel overwhelming: too many strange labels and cross-links, specially when dealing with nodes. But we don't need to know everything, and typically we'll be doing the same things over and over and they'll quickly become second nature. Using the web browser's in-page text search helps highlight the labels we need to check.
 
-We'll show a few use cases and list a few of the most useful node tree branches and labels in the pages following this guide.
+We'll show some use cases and list a few of the most useful node tree branches and labels in the pages following this guide.
