@@ -34,15 +34,15 @@ Each node has:
 (The actual node tree data is stored in the **swtor_main_global_1.tor** file, which isn't human-readable, and even if it were it is very complex)
 
 
-## How to approach this tool.
+## Ways to approach this tool.
 
-Oftentimes we'll start by looking for something in Jedipedia's Database Search by its in-game name (say, "Casual Vandal Jacket"). If the results don't give us directly what we need, we'll copy the FQN ("itm.mtx.armor.season4.sexy_v08.chest") or GUID ("16141170170017167441") and move on to File Reader, loading the game files and pasting the FQN or the GUID to the Nodes tab's search fields.
+Oftentimes we'll start by looking for something in Jedipedia's Database Search using its in-game name (say, "Casual Vandal Jacket"). If the results don't give us directly what we need, we'll copy the FQN ("itm.mtx.armor.season4.sexy_v08.chest") or GUID ("16141170170017167441") and move on to File Reader, loading the game files and then pasting the FQN or the GUID to the appropriate search field.
 
-In other cases, when we know the name of a file we need, we'll just type or copypaste it in the Files tab's search field. We might need to fill a Body Type or Gender wildcard (or just omit them and let show all the variants in the search results).
+In other cases, when we know the name of a file we need, we'll just type or copypaste it in one of File Reader's search fields. We might need to fill a Body Type or Gender wildcard (or just omit them and let show all the variants in the search results).
 
 File Reader will show so much data that the results can feel overwhelming: too many strange labels and cross-links, specially when dealing with nodes. But we don't need to know everything, and typically we'll be doing the same things over and over and they'll quickly become second nature. Using the web browser's in-page text search helps highlight the labels we need to check.
 
-
+We'll show a few use cases and list a few of the most useful node tree branches and labels later on.
 
 
 
@@ -121,7 +121,7 @@ They are typically stored in one of those positions:
 
 ## Navigating the Item Information Area.
 
-* In this area, many references to other elements come with a little yellow Link icon. Clicking it will open the referenced element, typically in a new tab.
+* In this area, many references to other elements come with a little yellow link icon. Clicking it will open the referenced element, typically in a new tab.
 
     ![alt text](images/file_reader_gral_080.png)
 
