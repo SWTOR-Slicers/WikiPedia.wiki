@@ -1,10 +1,11 @@
-# Jedipedia.net's File Reader
+# [Jedipedia.net](https://swtor.jedipedia.net/en)'s File Reader
+![alt text](images/file_reader_gral_005.png)
 
 ![alt text](images/file_reader_gral_010.png)
 
 ## Introduction
 
-**File Reader is a powerful tool that lets us inspect SWTOR's game data without doing a game assets extraction first. It can preview objects, textures, animations, sounds, etc. and it can export some of those, if a file at a time.**
+**[Jedipedia's File Reader](https://swtor.jedipedia.net/reader) is a powerful tool that lets us inspect SWTOR's game data without doing a game assets extraction first. It can preview objects, textures, animations, sounds, etc. and it can export some of those, if a file at a time.**
 
 **It is the primary tool for SWTOR datamining**, as it shows information that goes far beyond just the audiovisual aspects of the game.
 
@@ -62,9 +63,20 @@ Many elements in both sections show tooltips when hovering the cursor over them.
 
 ## File Reader usage.
 
-### Loading the game files:
+### Loading the game's .tor files:
 
-**.tor files are loaded via the Archives tab's `Add .tor files` button. We can add one, several, or all .tor files in one go or in successive steps** (the menu besides the button is only necessary if our SWTOR launcher isn't Steam's, to differentiate live server game files from PTS ones if we happen to be trying the latter).
+They are typically stored in one of those positions:
+
+- If you're using the Steam version of SWTOR:  
+  **``C:\Program Files (x86)\Steam\steamapps\common\Star Wars - The Old Republic\Assets``**.
+
+- If you're using the SWTOR Launcher from the SWTOR website:  
+  **``C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets``**
+  
+- You can load any .tor files from anywhere else. Say, the Public Test Server (PTS) ones, a backup from before the recent character modernization, files from the 32-bits era…
+
+  
+**.tor files are loaded via the Archives tab's **`Add .tor files`** button. We can add one, several, or all .tor files in one go or in successive steps** (the menu besides the button is only necessary if our SWTOR launcher isn't Steam's, to differentiate live server game files from PTS ones if we happen to be trying the latter).
 
 * **The simplest approach is to just select and load ALL the .tor files**. Knowing what is where beforehand is rather difficult, and also the nodes' info refer to the .tor files' contents for showing models, images, sounds, texts, etc., anyway.
 
@@ -72,7 +84,6 @@ Many elements in both sections show tooltips when hovering the cursor over them.
 
 * **Loading a single or a few .tor files can be useful to find in which .tor file some assets are**. There are ways to use the ExtracTOR app to extract from only those .tor files instead of the whole game.
 
-If we keep old sets of .tor files (for example, from before the characters modernization, or from the 32-bits era), we can load those and explore them.
 
 ### Navigating through the data:
 
