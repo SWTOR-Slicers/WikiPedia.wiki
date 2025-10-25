@@ -45,7 +45,7 @@ For example, the information about our player character looks' options, that the
 * A **Global ID** (**GUID**, "Globally Unique Identifier") which is just a long number (e.g: 16141092652040033155).
 * And a **FQN** ("Fully Qualified Name") **which is the path to where the node is located in the node tree** (e.g.: **`pcs.bounty_hunter.female.chiss`**).
 
-**In Jedipedia's database, many search results show both the GUID and the FQN in their pages**, which makes finding their nodes in File Reader very easy (we can just copypaste any of them to the appropriate File Reader search field).
+**In Jedipedia's database, many search results show both the GUID and the FQN in their pages**, which makes finding their nodes in File Reader very easy (we can just copypaste any of them to the appropriate File Reader search field). See this armor chest piece's example:
 
 ![alt text](images/file_reader_gral_040.png)
 
