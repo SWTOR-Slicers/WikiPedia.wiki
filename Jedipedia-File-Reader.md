@@ -65,7 +65,7 @@ Its page is divided into a **Navigation Menu** (left panel) and an **Item Inform
 
 ![alt text](images/file_reader_gral_015.png)
 
-* **Navigation Menu**: where we load .tor game files and view their content by selecting it in the following tabs:
+* **Navigation Menu**: where we load .tor game files, and view their content by selecting it in the following tabs:
   
     ![alt text](images/file_reader_gral_020.png)
 
