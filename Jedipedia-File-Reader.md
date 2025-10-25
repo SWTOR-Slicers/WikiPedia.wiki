@@ -37,15 +37,19 @@
 
 Nodes can describe such things as a weapon's stats, a player character's hair color reference, a dialogue's tree… and how it relates to other nodes and files: a dialogue's lipsync animation file, the hair color's garmenthue file, an attack ability's animation sequence file…
 
-Each node has:
-* A **Global ID** (**GUID**, "Globally Unique Identifier").
-* And a **FQN** ("Fully Qualified Name") which is the path to where it is located in the node tree.
+**The node tree organizes game information in a way that makes sense to the developers and the game's engine**.
 
-**In Jedipedia's database, many search results show both the GUID and the FQN of the elements**, which makes finding their nodes in File Reader very easy (we can just copypaste any of them to the appropriate File Reader search field).
+For example, the information about our player character looks' options, that the Character Creator exposes in the game, is stored in the node tree's **`pcs`** branch, which forks into classes, each of which forks into genders, each of which holds the nodes for all the available species (e.g.: pcs -> bounty_hunter -> female -> chiss node).
+
+**Each node has**:
+* A **Global ID** (**GUID**, "Globally Unique Identifier") which is just a long number (e.g: 16141092652040033155).
+* And a **FQN** ("Fully Qualified Name") **which is the path to where the node is located in the node tree** (e.g.: **`pcs.bounty_hunter.female.chiss`**).
+
+**In Jedipedia's database, many search results show both the GUID and the FQN in their pages**, which makes finding their nodes in File Reader very easy (we can just copypaste any of them to the appropriate File Reader search field).
 
 ![alt text](images/file_reader_gral_040.png)
 
-(The actual node tree data is stored in the **swtor_main_global_1.tor** file, which isn't human-readable, and even if it were it is very complex)
+(The actual node tree data is stored in the **swtor_main_global_1.tor** file, which isn't human-readable, and even if it were it is very complex. that's why File Reader)
 
 
 
