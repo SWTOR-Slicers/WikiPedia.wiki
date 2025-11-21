@@ -1,30 +1,20 @@
-# State of Play May 2025
+# State of Play November 2025
 
 ## New:
 
-* ## We are now compatible with Blender 4.2 and higher.
-
-  It's not a complete solution, as our SWTOR shaders' opacity type menus won't work, but that doesn't affect the ample majority of materials.
-
-  The **[ZG SWTOR Tools Add-on's download page](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest)** includes both the updated add-on and the matching .gr2 Importer one it depends on, to simplify installation.
-
-* ### TORCommunity.com's Character Designer won't directly support SWTOR new skin colors 🙁.
+* ## Blender 5.0 breaks our materials. Stay on 4.5 or earlier.
   
-  **(The colors can be recreated with our materials' Hue-Saturation-Brightness-Contrast controls, though)**
-  
-  The tool's data is frozen in the SWTOR's 7.0 era, and we don't have any maintainer that can help it keep up. We are trying to make new tools (there are some very promising ones, such as fellow slicer @jecand1mixer's **[JC SWTOR Tools](https://github.com/jecandone/JC-SWTOR-Tools)**). The main hurdle is having them hold up-to-date game data not available inside the assets extractions, to avoid pestering sites such as TORC or Jedipedia with under-the-hood calls for information.
+  Also, we have seen cases in which our materials' lack of control on the type of transparency on Blender 4.x conflicts with Broadsword's characters modernization: the female PCs use opacity masks in the skin material to detail their eyelashes, which sometimes leads to their heads becoming transparent. It can be solved by bypassing the transparency nodes in the SkinB shader, but that is a nuisance.
 
-  Meanwhile, we can manually set any skin color with our SWTOR Shaders' palette control (even beyond those provided by Broadsword).
-
-
+  It works in Blender 3.6, though. We are looking at redoing the transparency calculations so that it fully works in 4.2 and 4.5.
 
 ---
 
 ## General:
 
-* ## Modding tools are almost fully back!!!.
+* ## Modding is mostly back!!!.
 
-   Fellow slicer @hackbackwards single-handedly ported the File Changer to 64-bit! We have now many people testing things and seeing about solving any remaining issues, so, things look very promising.
+   Fellow slicer @hackbackwards single-handedly ported the File Changer to 64-bit. We don't have all previous possibilities (we can't modify objects's meshes) but what there is is quite usable.
 
 
 * ## Compatibility with SWTOR animation files (.jba).
