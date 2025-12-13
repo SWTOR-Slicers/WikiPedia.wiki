@@ -78,10 +78,11 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
     `replace /resources/art/shaders/materials/dino_huttisotope5_a02_v01.mat dino_huttisotope5_a03_v02.mat`
 
-    **Replace /path to OEM file to be replaced file name of replacing file**.
+    **The scheme is:  
+      `replace /[path to OEM file to be replaced] [file name of replacing file]`**
 
-    * **gr2 is the model**. Model files' locations depend on several factors.  
-    * **mat is the material**. mat files are **always** stored at `resources/art/shaders/materials/`
+    **gr2 is the model**. Model files' locations depend on several factors.  
+    **mat is the material**. mat files are **always** stored at `resources/art/shaders/materials/`.
 
     **ONLY FORWARD SLASHES "/" ARE USEABLE**.
 
