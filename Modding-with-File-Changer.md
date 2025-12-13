@@ -32,7 +32,7 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 ## Tools
 
 * **ExtracTOR**: extracts the game assets from SWTOR's files.  
-  **[Download](https://github.com/UltimaKaosXIII/extracTOR/releases/latest)** - **[User Guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ExtracTOR)**
+  **[Download](https://github.com/UltimaKaosXIII/extracTOR/releases/latest)** - **[User guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ExtracTOR)**
 
 
 * **SWTOR File Changer**: the actual modding tool.  
