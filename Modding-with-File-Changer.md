@@ -11,8 +11,8 @@
 - [For former users of the SWTOR 32-bit era's File Changer.](#for-former-users-of-the-swtor-32-bit-eras-file-changer)
 - [Steps](#steps)
 - [Practical modding example.](#practical-modding-example)
-- [Common Issues:](#common-issues)
-- [Player Character / NPC Body Type and Gender codes:](#player-character--npc-body-type-and-gender-codes)
+[Common Issues.](#common-issues)
+- [Player Character / NPC Body Type and Gender codes.](#player-character--npc-body-type-and-gender-codes)
 - [How to undo SWTOR's characters materials modernization.](#how-to-undo-swtors-characters-materials-modernization)
 
 ---
@@ -115,7 +115,7 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 
 
-## Common Issues:
+## Common Issues.
 
 * **SWTOR's Launcher needs to check all 43gb of assets**: Unavoidable. It is what it is. Its not downloading anything new, just checks the files since they were last modified and sets them back to default. Run File Replacer after this is finished and the PLAY button is clickable.
 
@@ -141,7 +141,7 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 
 
-## Player Character / NPC Body Type and Gender codes:
+## Player Character / NPC Body Type and Gender codes.
 
 At times the object and material references in the game use the **[bt]** and **[gen]** wildcards to cover multiple body type and gender possibilities. The related codes are: 
 
