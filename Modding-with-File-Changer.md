@@ -75,7 +75,6 @@ Altering the assets themselves (editing textures and meshes) is more complicated
     `replace /resources/art/shaders/materials/dino_huttisotope5_a02_v01.mat dino_huttisotope5_a03_v02.mat`
 
     **The scheme is:**
-
         `replace  /[path to OEM file to be replaced]  [file name of replacing file]`
 
       **(Use forward slashes "/" in filepaths instead of Windows backslashes)**.
