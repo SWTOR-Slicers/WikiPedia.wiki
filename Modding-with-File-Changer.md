@@ -36,13 +36,13 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 
 * **SWTOR File Changer**: the actual modding tool.  
-  **[Download from our Discord](https://cdn.discordapp.com/attachments/751219834104315966/1381740932881317889/SWTOR-File-Changer-64bit.zip?ex=693e7dc5&is=693d2c45&hm=35d54c5e277a8421c8dc6560f060ce4f9a5b1e54a08a38078a398f56099d4ce6&)**
+  **[Download](https://cdn.discordapp.com/attachments/751219834104315966/1381740932881317889/SWTOR-File-Changer-64bit.zip?ex=693e7dc5&is=693d2c45&hm=35d54c5e277a8421c8dc6560f060ce4f9a5b1e54a08a38078a398f56099d4ce6&)**
 
 
 * **Jedipedia.net's [SWTOR Database](https://swtor.jedipedia.net/en)**: helps identify assets to mod.
 
 * Also available: **Alien Heads Redone**.  
-  **[Download from our Discord](https://cdn.discordapp.com/attachments/751219834104315966/1396312009418739762/ALIEN-HEADS_REDONE_SWTORV7.7c_x64.rar?ex=693e1b65&is=693cc9e5&hm=21d84ed1d5bba85aece96ec2af0f4e59aa94148da44e78fc842a95d3d1eefd50&)**
+  **[Download](https://cdn.discordapp.com/attachments/751219834104315966/1396312009418739762/ALIEN-HEADS_REDONE_SWTORV7.7c_x64.rar?ex=693e1b65&is=693cc9e5&hm=21d84ed1d5bba85aece96ec2af0f4e59aa94148da44e78fc842a95d3d1eefd50&)**
 
   
 
