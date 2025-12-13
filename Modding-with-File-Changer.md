@@ -7,9 +7,9 @@
 ---
 
 - [Introduction.](#introduction)
-- [Tools](#tools)
+[Tools.](#tools)
 - [For former users of the SWTOR 32-bit era's File Changer.](#for-former-users-of-the-swtor-32-bit-eras-file-changer)
-- [Steps](#steps)
+[Steps.](#steps)
 - [Practical modding example.](#practical-modding-example)
 - [Common Issues.](#common-issues)
 - [Player Character / NPC Body Type and Gender codes.](#player-character--npc-body-type-and-gender-codes)
@@ -29,7 +29,7 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 * Sadly, we lack a way to export externally edited meshes back into the game, something that was possible in the past.
 
 
-## Tools
+## Tools.
 
 * **ExtracTOR**: extracts the game assets from SWTOR's files.  
   **[Download](https://github.com/UltimaKaosXIII/extracTOR/releases/latest)** - **[User guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ExtracTOR)**
@@ -52,7 +52,7 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 
 
-## Steps
+## Steps.
 
 1. **Use ExtracTOR to extract all the game's assets stored in its TOR files**: this will fill about 110 GB of storage space (it can be pared down to a fraction of that afterwards, depending on your modding aims).
 
