@@ -11,7 +11,7 @@
 - [For former users of the SWTOR 32-bit era's File Changer.](#for-former-users-of-the-swtor-32-bit-eras-file-changer)
 - [Steps](#steps)
 - [Practical modding example.](#practical-modding-example)
-[Common Issues.](#common-issues)
+- [Common Issues.](#common-issues)
 - [Player Character / NPC Body Type and Gender codes.](#player-character--npc-body-type-and-gender-codes)
 - [How to undo SWTOR's characters materials modernization.](#how-to-undo-swtors-characters-materials-modernization)
 
