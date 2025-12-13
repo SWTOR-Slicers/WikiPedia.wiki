@@ -11,7 +11,7 @@
 - [For former users of the SWTOR 32-bit era's File Changer.](#for-former-users-of-the-swtor-32-bit-eras-file-changer)
 - [Steps](#steps)
 - [Common Issues:](#common-issues)
-- [PC/NPC Body Types and codes:](#pcnpc-body-types-and-codes)
+[PC/NPC Body Types and codes:](#player-character-npc-body-type-and-gender-codes)
 - [Practical modding example.](#practical-modding-example)
 - [How to undo SWTOR's characters materials modernization.](#how-to-undo-swtors-characters-materials-modernization)
 
@@ -64,13 +64,15 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 3. **Find the file name you want to replace it with** (using Jedipedia's Database).
 
-4. **Copy the file location path of the original existing model (OEM) file. Then copy the new replacing file to the 'files' folder**.  
+4. **Copy the file location path of the original existing model (OEM) file**.  
    
-   You can find those in the pages of the models' Details sections. Hovering the cursor over the model's line will show a tooltip with the filepath relative to the resources folder that ExtracTOR produced.
+   You can find the file location path in the Details section of the model's Jedipedia page. Hovering the cursor over the line without the "Material:" label will show a tooltip with the filepath relative to the resources folder that ExtracTOR produced.
 
    ![alt text](images/file_changer_modding_010.png)
 
-5. **Edit the settings.txt**. The entries will look like this:
+5. **Then copy the new replacing file to the 'files' folder**.
+
+6. **Edit the settings.txt**. The entries will look like this:
 
     `replace /resources/art/dynamic/creature/model/dino_huttisotope5_a02.gr2 dino_huttisotope5_a03.gr2`
 
@@ -83,11 +85,33 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
     **ONLY FORWARD SLASHES "/" ARE USEABLE**.
 
-6. **Save the TXT file, then open the SWTOR launcher and log in and allow it to download any Updates**. 
+7. **Save the TXT file, then open the SWTOR launcher and log in and allow it to download any Updates**. 
 
-7. **Before you hit PLAY, run this app as ADMINISTRATOR, then click "START CHANGING FILES"**. Once it's done, close the app, then hit PLAY. 
+8. **Before you hit PLAY, run this app as ADMINISTRATOR, then click "START CHANGING FILES"**. Once it's done, close the app, then hit PLAY. 
 
 **RECOMMENDED: Keep a separate txt file of the mods you are doing with their entries and a description, should you ever need to figure out which is which**.
+
+
+
+## Practical modding example.
+
+**ISO-5R (OEM, to be replaced)**
+
+  **[Info found from Jedipedia](https://swtor.jedipedia.net/en/npc/iso-5r-2)**:
+  * dino_huttisotope5_a02 (copy the **file's PATH**)  
+  * Material: dino_huttisotope5_a02_v01 (copy the **file's PATH**)  
+
+
+**GOLDEN FURY (replacing files)**
+
+**[Info found from Jedipedia](https://swtor.jedipedia.net/en/npc/golden-fury-4)**:
+  * dino_huttisotope5_a03 (copy the **file**)  
+  * Material: dino_huttisotope5_a03_v02 (copy the **file**)  
+
+
+`replace /resources/art/dynamic/creature/model/dino_huttisotope5_a02.gr2 dino_huttisotope5_a03.gr2`
+
+`replace /resources/art/shaders/materials/dino_huttisotope5_a02_v01.mat dino_huttisotope5_a03_v02.mat`
 
 
 
@@ -117,40 +141,41 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 
 
-## PC/NPC Body Types and codes:
+## Player Character / NPC Body Type and Gender codes:
 
-**Female BT1: bfa**: body female agile/athletic.,  
-**Female BT2: bfn**: body female normal.,  
-**Female BT3: bfs**: body female strong.,  
-**Female BT4: bfb**: body female big.,  
+At times the object and material references in the game use the **[bt]** and **[gen]** wildcards to cover multiple body type and gender possibilities. The related codes are: 
 
-**Male BT1: bma**: body male agile/athletic.,  
-**Male BT2: bmn**: body male normal.,  
-**Male BT3: bms**: body male strong.,  
-**Male BT4: bmf**: body male fat (**remember, it is male bmf vs. female bfb**).
+* **Body Types**:
 
+  **Female BT1: bfa**: body female agile/athletic.  
+  **Female BT2: bfn**: body female normal.  
+  **Female BT3: bfs**: body female strong.  
+  **Female BT4: bfb**: body female big.  
 
-
-## Practical modding example.
-
-**ISO-5R (OEM, to be replaced)**
-
-  **[Info found from Jedipedia](https://swtor.jedipedia.net/en/npc/iso-5r-2)**:
-  * dino_huttisotope5_a02 (copy the **file's PATH**)  
-  * Material: dino_huttisotope5_a02_v01 (copy the **file's PATH**)  
+  **Male BT1: bma**: body male agile/athletic.  
+  **Male BT2: bmn**: body male normal.  
+  **Male BT3: bms**: body male strong.  
+  **Male BT4: bmf**: body male fat (**remember, it is male bmf vs. female bfb**).
 
 
-**GOLDEN FURY (replacing files)**
+* **Genders**:
+  
+  **Female: f**.  
+  **Male: m**.  
+  **Unisex: u** (if the case happens to exist).
 
-**[Info found from Jedipedia](https://swtor.jedipedia.net/en/npc/golden-fury-4)**:
-  * dino_huttisotope5_a03 (copy the **file**)  
-  * Material: dino_huttisotope5_a03_v02 (copy the **file**)  
 
+Examples of applying them:
 
-`replace /resources/art/dynamic/creature/model/dino_huttisotope5_a02.gr2 dino_huttisotope5_a03.gr2`
+* This jacket model,  
+`chest_jacket_[bt]_archetype.gr2`  
+   for a male with a body type 2 would be  
+`chest_jacket_bmn_archetype.gr2`
 
-`replace /resources/art/shaders/materials/dino_huttisotope5_a02_v01.mat dino_huttisotope5_a03_v02.mat`
-
+* This jacket material,  
+`chest_jacket_med_sm_tier_a02c01_[gen].mat`  
+   for a female body would be  
+`chest_jacket_med_sm_tier_a02c01_f.mat`
 
 ---
 
@@ -220,7 +245,7 @@ Examples:
 
   `/resources/art/shaders/materials/head_human_bmn_caucasian_a02c01.mat`
 
-Happy un-modernization day
+Happy un-modernization day.
 
 
 
