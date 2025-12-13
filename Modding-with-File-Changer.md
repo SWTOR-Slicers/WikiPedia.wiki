@@ -83,7 +83,7 @@ Altering the assets themselves (editing textures and meshes) is more complicated
       **mat is the material**. mat files are **always** stored at `resources/art/shaders/materials/`.
 
 
-7. **Save the TXT file, then open the SWTOR launcher and log in and allow it to download any Updates**. 
+7. **Save the .txt file, then open the SWTOR launcher and log in and allow it to download any Updates**. 
 
 8. **Before you hit PLAY, run this app as ADMINISTRATOR, then click "START CHANGING FILES"**. Once it's done, close the app, then hit PLAY. 
 
