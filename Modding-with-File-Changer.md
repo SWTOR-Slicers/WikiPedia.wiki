@@ -40,10 +40,6 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 
 * **Jedipedia.net's [SWTOR Database](https://swtor.jedipedia.net/en)**: helps identify assets to mod.
-
-* Also available: **Alien Heads Redone**.  
-  **[Download](https://cdn.discordapp.com/attachments/751219834104315966/1396312009418739762/ALIEN-HEADS_REDONE_SWTORV7.7c_x64.rar?ex=693e1b65&is=693cc9e5&hm=21d84ed1d5bba85aece96ec2af0f4e59aa94148da44e78fc842a95d3d1eefd50&)**
-
   
 
 
