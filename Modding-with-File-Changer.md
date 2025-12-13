@@ -2,7 +2,7 @@
 
 **A compilation of guides and techniques by hackbackwards, Phil McKrakin, Cracklord, Sultana, and other fellow Slicers.**
 
-(Thanks to **hackbackwards**' efforts, the old SWTOR File Changer tool has been updated to be compatible with current SWTOR 64-bit)
+(Thanks to **hackbackwards**' efforts, the old SWTOR File Changer tool is now compatible with current SWTOR 64-bit)
 
 ---
 
