@@ -78,13 +78,15 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
     `replace /resources/art/shaders/materials/dino_huttisotope5_a02_v01.mat dino_huttisotope5_a03_v02.mat`
 
-    **The scheme is:  
-      `replace /[path to OEM file to be replaced] [file name of replacing file]`**
+    **The scheme is:**
 
-    **gr2 is the model**. Model files' locations depend on several factors.  
-    **mat is the material**. mat files are **always** stored at `resources/art/shaders/materials/`.
+        **`replace  /[path to OEM file to be replaced]  [file name of replacing file]`**
 
-    **ONLY FORWARD SLASHES "/" ARE USEABLE**.
+      **(Use forward slashes "/" in filepaths instead of Windows backslashes)**.
+
+      **gr2 is the model**. Model files' locations depend on several factors.  
+      **mat is the material**. mat files are **always** stored at `resources/art/shaders/materials/`.
+
 
 7. **Save the TXT file, then open the SWTOR launcher and log in and allow it to download any Updates**. 
 
