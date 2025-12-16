@@ -13,7 +13,7 @@
 - [Practical modding example.](#practical-modding-example)
 - [Common Issues.](#common-issues)
 - [Player Character / NPC Body Type and Gender codes.](#player-character--npc-body-type-and-gender-codes)
-[How to try undoing SWTOR's characters materials modernization.](#how-to-try-undoing-swtors-characters-materials-modernization)
+- [How to try undoing SWTOR's characters materials' modernization.](#how-to-try-undoing-swtors-characters-materials-modernization)
 
 ---
 
@@ -177,7 +177,7 @@ Examples of applying them:
 
 ---
 
-## How to try undoing SWTOR's characters materials modernization.
+## How to try undoing SWTOR's characters materials' modernization.
 
 **This method's success depends on having the character's former head object still exist in the current version of the game assets**, as the modernization not only involved texture map updates but the removal of some of the head models, too.
 
