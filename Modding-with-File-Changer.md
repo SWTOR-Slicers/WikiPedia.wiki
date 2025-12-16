@@ -13,7 +13,7 @@
 - [Practical modding example.](#practical-modding-example)
 - [Common Issues.](#common-issues)
 - [Player Character / NPC Body Type and Gender codes.](#player-character--npc-body-type-and-gender-codes)
-- [How to undo SWTOR's characters materials modernization.](#how-to-undo-swtors-characters-materials-modernization)
+- [How to try undoing SWTOR's characters materials modernization.](#how-to-undo-swtors-characters-materials-modernization)
 
 ---
 
@@ -177,9 +177,11 @@ Examples of applying them:
 
 ---
 
-## How to undo SWTOR's characters materials modernization.
+## How to try undoing SWTOR's characters materials modernization.
 
-You must replace the current patch's head .mat file with the texture paths for _d, _n, _s, and _h from a version of the .mat file from the pre-modernization patch. This can be done in any text editor, such as NotePad or NotePad++.
+**This method's success depends on having the character's former head object still exist in the current version of the game assets**, as the modernization not only involved texture map updates but the removal of some of the head models, too.
+
+It consists of replacing the current patch's head .mat file with the texture paths for _d, _n, _s, and _h from a version of the .mat file from the pre-modernization patch. This can be done in any text editor, such as NotePad or NotePad++.
 
 Examples:
 
@@ -242,8 +244,5 @@ Examples:
   File path for replacing would be:
 
   `/resources/art/shaders/materials/head_human_bmn_caucasian_a02c01.mat`
-
-Happy un-modernization day.
-
 
 
