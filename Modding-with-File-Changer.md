@@ -13,7 +13,7 @@
 - [Practical modding example.](#practical-modding-example)
 - [Common Issues.](#common-issues)
 - [Player Character / NPC Body Type and Gender codes.](#player-character--npc-body-type-and-gender-codes)
-[How to try undoing SWTOR's characters materials' modernization.](#how-to-try-undoing-swtors-characters-materials-modernization)
+- [How to try undoing SWTOR's characters materials' modernization.](#how-to-try-undoing-swtors-characters-materials-modernization)
 
 ---
 
