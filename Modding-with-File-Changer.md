@@ -103,8 +103,8 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 **GOLDEN FURY (replacing files)**
 
 **[Info found from Jedipedia](https://swtor.jedipedia.net/en/npc/golden-fury-4)**:
-  * dino_huttisotope5_a03 (copy the **file**)  
-  * Material: dino_huttisotope5_a03_v02 (copy the **file**)  
+  * dino_huttisotope5_a03 (copy the **file's name**)  
+  * Material: dino_huttisotope5_a03_v02 (copy the **file's name**)  
 
 
 `replace /resources/art/dynamic/creature/model/dino_huttisotope5_a02.gr2 dino_huttisotope5_a03.gr2`
