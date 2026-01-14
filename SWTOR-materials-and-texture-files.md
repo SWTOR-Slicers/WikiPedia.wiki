@@ -187,7 +187,7 @@ Fixed color materials:
 * **Creature**: typically used in single mesh, animatable assets such as most non player characters. It uses the DiffuseMap, RotationMap and GlossMap, plus the PaletteMaskMap's MetallicMask data.
 
 
-  **Our .gr2 importer add-on for Blender, when importing objects that use Uber and Creature materials, names  their default Blender materials with the name of their related .mat files!** That means that locating those .mat files and reading their texture file references is just a copy-paste into Windows Explorer's instant search field away.
+  **Our .gr2 importer add-on for Blender, when importing objects that use Uber and Creature materials, names  their default Blender materials with the name of their related .mat files!** That means that locating those .mat files and reading their texture file references is just a copy-paste into File Explorer's instant search field away.
 
 Re-colorable materials:
 
