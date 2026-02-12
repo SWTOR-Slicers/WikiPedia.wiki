@@ -31,16 +31,17 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 ## Tools.
 
-* **ExtracTOR**: extracts the game assets from SWTOR's files.  
+* **SWTOR File Changer: this is the modding tool app**.  
+  **[Download](https://cdn.discordapp.com/attachments/751219834104315966/1381740932881317889/SWTOR-File-Changer-64bit.zip?ex=69641085&is=6962bf05&hm=ae3a9d25eb1d882e53f78f0a1433b3de668ecd68e6c7b19e40834b0b3301a4eb&)**
+
+* **Jedipedia.net's [SWTOR Database](https://swtor.jedipedia.net/en): helps identify assets to mod**.
+
+* **Jedipedia.net's [File Reader](https://swtor.jedipedia.net/reader)**: **lets you extract game asset files one by one**. It also shows exhaustive information about the game's files and data.
+
+* **ExtracTOR (optional)**: **extracts ALL the game asset files** in one go.  
   **[Download](https://github.com/UltimaKaosXIII/extracTOR/releases/latest)** - **[User guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ExtracTOR)**
 
 
-* **SWTOR File Changer**: the actual modding tool.  
-  **[Download](https://cdn.discordapp.com/attachments/751219834104315966/1381740932881317889/SWTOR-File-Changer-64bit.zip?ex=69641085&is=6962bf05&hm=ae3a9d25eb1d882e53f78f0a1433b3de668ecd68e6c7b19e40834b0b3301a4eb&)**
-
-
-* **Jedipedia.net's [SWTOR Database](https://swtor.jedipedia.net/en)**: helps identify assets to mod.
-  
 
 
 ## For former users of the SWTOR 32-bit era's File Changer.
@@ -54,38 +55,39 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 ## Steps.
 
-1. **Use ExtracTOR to extract all the game's assets stored in its TOR files**: this will fill about 110 GB of storage space (it can be pared down to a fraction of that afterwards, depending on your modding aims).
+1. **Find the filename of the original existing model ("OEM") file you want to replace** (by using Jedipedia's **[Database](https://swtor.jedipedia.net/en)**) **and write down its location path, including its extension**.
+      
+   **We don't need to extract this file.**  
 
-2. **Find the file name you want to replace** (using Jedipedia's Database).
-
-3. **Find the file name you want to replace it with** (using Jedipedia's Database).
-
-4. **Copy the file location path of the original existing model (OEM) file**.  
-   
-   You can find the file location path in the Details section of the model's Jedipedia page. Hovering the cursor over the line without the "Material:" label will show a tooltip with the filepath relative to the resources folder that ExtracTOR produced.
+   (You can find the location path in the Details section of the model's Jedipedia page: hovering the cursor over the line without the "Material:" label will show a tooltip with the path)
 
    ![alt text](images/file_changer_modding_010.png)
 
-5. **Then copy the new replacing file to the 'files' folder**.
+2. **Find the filename of the file you want to replace it with** (using Jedipedia's **[Database](https://swtor.jedipedia.net/en)**).
 
-6. **Edit the settings.txt**. The entries will look like this:
+   **We NEED to extract this file, using its location path** in Jedipedia's **[File Reader](https://swtor.jedipedia.net/reader)** (or locating it in an assets extraction produced by ExtracTOR).
 
-    `replace /resources/art/dynamic/creature/model/dino_huttisotope5_a02.gr2 dino_huttisotope5_a03.gr2`
+    **Move this file inside the 'files' folder, and write down its filename, including its extension**.
 
-    `replace /resources/art/shaders/materials/dino_huttisotope5_a02_v01.mat dino_huttisotope5_a03_v02.mat`
+3. **Edit the settings.txt**. The entries will look like this:
 
-    **The scheme is:**
-        `replace  /[path to OEM file to be replaced]  [file name of replacing file]`
+    **`replace /resources/art/dynamic/creature/model/dino_huttisotope5_a02.gr2 dino_huttisotope5_a03.gr2`**
+
+    **`replace /resources/art/shaders/materials/dino_huttisotope5_a02_v01.mat dino_huttisotope5_a03_v02.mat`**
+
+    **The scheme is:**  
+  
+        **`replace  /[Path to OEM file to be replaced]  [Name of replacing file]`**
 
       **(Use forward slashes "/" in filepaths instead of Windows backslashes)**.
 
-      **gr2 is the model**. Model files' locations depend on several factors.  
-      **mat is the material**. mat files are **always** stored at `resources/art/shaders/materials/`.
+      **.gr2 is the model**. Model files' locations depend on several factors.  
+      **.mat is the material**. Material files are **always** located at `resources/art/shaders/materials/`.
 
 
 7. **Save the .txt file, then open the SWTOR launcher and log in and allow it to download any Updates**. 
 
-8. **Before you hit PLAY, run this app as ADMINISTRATOR, then click "START CHANGING FILES"**. Once it's done, close the app, then hit PLAY. 
+8. **Before you hit PLAY, run the File Changer app as ADMINISTRATOR, then click "START CHANGING FILES"**. Once it's done, close the app, then hit PLAY. 
 
 **RECOMMENDED: Keep a separate txt file of the mods you are doing with their entries and a description, should you ever need to figure out which is which**.
 
