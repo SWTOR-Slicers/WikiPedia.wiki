@@ -67,7 +67,7 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
    **We NEED to extract this file, using its location path** in Jedipedia's **[File Reader](https://swtor.jedipedia.net/reader)** (or locating it in an assets extraction produced by ExtracTOR).
 
-    **Move this file inside the 'files' folder, and write down its filename, including its extension**.
+    **Move this file inside the 'files' folder, and write down just its filename, including its extension**.
 
 3. **Edit the settings.txt**. The entries will look like this:
 
