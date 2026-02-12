@@ -71,13 +71,13 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
 3. **Edit the settings.txt**. The entries will look like this:
 
-    **`replace /resources/art/dynamic/creature/model/dino_huttisotope5_a02.gr2 dino_huttisotope5_a03.gr2`**
+    `replace /resources/art/dynamic/creature/model/dino_huttisotope5_a02.gr2 dino_huttisotope5_a03.gr2`
 
-    **`replace /resources/art/shaders/materials/dino_huttisotope5_a02_v01.mat dino_huttisotope5_a03_v02.mat`**
+    `replace /resources/art/shaders/materials/dino_huttisotope5_a02_v01.mat dino_huttisotope5_a03_v02.mat`
 
     **The scheme is:**  
   
-        **`replace  /[Path to OEM file to be replaced]  [Name of replacing file]`**
+        `replace  /[Path to OEM file to be replaced]  [Name of replacing file]`
 
       **(Use forward slashes "/" in filepaths instead of Windows backslashes)**.
 
