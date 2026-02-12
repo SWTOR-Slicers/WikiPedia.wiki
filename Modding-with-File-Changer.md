@@ -32,7 +32,7 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 ## Tools.
 
 * **SWTOR File Changer: this is the modding tool app**.  
-  **[Download](https://cdn.discordapp.com/attachments/751219834104315966/1381740932881317889/SWTOR-File-Changer-64bit.zip?ex=69641085&is=6962bf05&hm=ae3a9d25eb1d882e53f78f0a1433b3de668ecd68e6c7b19e40834b0b3301a4eb&)**
+  **[Download](https://cdn.discordapp.com/attachments/751219834104315966/1381740932881317889/SWTOR-File-Changer-64bit.zip?ex=698ee945&is=698d97c5&hm=e7d13ac689fb3dbfe2c70d1e61ae3675a21bdedc73dace67d206da0d738a3e41&)**
 
 * **Jedipedia.net's [SWTOR Database](https://swtor.jedipedia.net/en): helps identify assets to mod**.
 
