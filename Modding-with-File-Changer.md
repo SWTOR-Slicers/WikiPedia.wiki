@@ -77,7 +77,7 @@ Altering the assets themselves (editing textures and meshes) is more complicated
 
     **The scheme is:**  
   
-        `replace  /[Path to OEM file to be replaced]  [Name of replacing file]`
+    `replace  /[Path to OEM file to be replaced]  [Name of replacing file]`
 
       **(Use forward slashes "/" in filepaths instead of Windows backslashes)**.
 
