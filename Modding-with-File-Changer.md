@@ -82,12 +82,12 @@ Altering the assets themselves (editing textures and meshes) is more complicated
       **(Use forward slashes "/" in filepaths instead of Windows backslashes)**.
 
       **.gr2 is the model**. Model files' locations depend on several factors.  
-      **.mat is the material**. Material files are **always** located at `resources/art/shaders/materials/`.
+      **.mat is the material** (contains human-editable .xml data describing the texture maps and shader settings for a material). Material files are **always** located at `resources/art/shaders/materials/`.
 
 
-7. **Save the .txt file, then open the SWTOR launcher and log in and allow it to download any Updates**. 
+4. **Save the .txt file, then open the SWTOR launcher and log in and allow it to download any Updates**. 
 
-8. **Before you hit PLAY, run the File Changer app as ADMINISTRATOR, then click "START CHANGING FILES"**. Once it's done, close the app, then hit PLAY. 
+5. **Before you hit PLAY, run the File Changer app as ADMINISTRATOR, then click "START CHANGING FILES"**. Once it's done, close the app, then hit PLAY. 
 
 **RECOMMENDED: Keep a separate txt file of the mods you are doing with their entries and a description, should you ever need to figure out which is which**.
 
