@@ -1,11 +1,35 @@
 # A look at SWTOR's 3D materials and their texture files (WIP)
 
-1. [SWTOR's texture map types](#swtors-texture-map-types)
+- [SWTOR's texture map types](#swtors-texture-map-types)
+    - [_d ("DiffuseMap").](#_d-diffusemap-objects-diffuse-color-as-rgb)
+    - [_h ("PaletteMap").](#_h-palettemap-objects-diffuse-color-as-huesaturationlightness--ambient-occlusion)
+    - [_m ("PaletteMaskMap").](#_m-palettemaskmap-primary-and-secondary-hueing-masks-plus-metallic-reflectivity-mask)
+    - [_n ("RotationMap").](#_n-rotationmap-objects-normal-map-plus-emissiveness-and-opacity-maps)
+    - [_s ("GlossMap").](#_s-glossmap-objects-glossiness)
+    - [facepaint / pattern / tattoo / makeup ("FacepaintMap").](#facepaint_--pattern_--tattoo_--makeup_-facepaintmap-tattoos-and-make-ups-twilek-lekku-and-cathar-fur-patterns-npcs-skin-aging-and-markings)
+    - [complexion.](#complexion_-complexionmap)
+    - [age/scar ("AgeMap").](#age_-agemap-scars-and-agings-normal-maps-see-rotationmap)
+    - [facehair.](#facehair_-facehair)
+    - [wrinkles.](#wrinkles_-maps-for-facial-wrinkle-animations)
+    - [Other maps that need determining their functioning:](#other-maps-that-need-determining-their-functioning)
+    - [Miscellanea:](#miscellanea)
+- [SWTOR's material types and how they use the texture maps (wip)](#swtors-material-types-and-how-they-use-the-texture-maps-wip)
+  - [Types of materials](#types-of-materials)
+    - [Fixed color materials:](#fixed-color-materials)
+      - [**Uber**:](#uber)
+      - [**Creature**:](#creature)
+    - [Re-colorable materials:](#re-colorable-materials)
+      - [**Garment**:](#garment)
+      - [**SkinB**:](#skinb)
+      - [**Eye**:](#eye)
+      - [**HairC**:](#hairc)
+    - [How does the re-coloring work?](#how-does-the-re-coloring-work)
+- [SWTOR's material description files](#swtors-material-description-files)
 
-2. [SWTOR's material types and how they use the texture maps (WIP)](#swtors-material-types-and-how-they-use-the-texture-maps)
 
 
-## SWTOR'S TEXTURE MAP TYPES
+
+# SWTOR's texture map types
 
 These are the main types of texture maps SWTOR uses. As per BioWare's naming conventions for SWTOR, typically there is a suffix before the extension (quite useful when doing searches) such as `_d.dds`, `_n.dds`, etc. In other cases there is a prefix that usually is more self-explanatory than technically rigorous: for example, although there are files prefixed with `pattern_`, `facepaint_`, `makeup_` and `tattoo_` they all are used in the same way and in the same material input.
 
@@ -167,10 +191,9 @@ Blender doesn't understand the typical "cross"-style cubic sky maps formats, so 
 
 ---
 
-## SWTOR'S MATERIAL TYPES AND HOW THEY USE THE TEXTURE MAPS
-## (WIP)
+# SWTOR's material types and how they use the texture maps (wip)
 
-### Types of materials
+## Types of materials
 
 Grosso modo, SWTOR has two types of materials: those that have a fixed color and those that are re-colorable.
 
@@ -180,24 +203,31 @@ Grosso modo, SWTOR has two types of materials: those that have a fixed color and
 
 Once again, we are following BioWare's terminology for them, as that helps when determining which model uses what material type. SWTOR's basic materials (basic shaders, actually, although it's more useful to think about them at the materials level when implementing and using them in a 3D app such as Blender) are:
 
-Fixed color materials:
+### Fixed color materials:
 
-* **Uber**: tipically used in single mesh, non-animated assets such as building parts, landscape parts, weapons, vehicles, etc. It uses the DiffuseMap, RotationMap, and GlossMap.
+#### **Uber**:
+tipically used in single mesh, non-animated assets such as building parts, landscape parts, weapons, vehicles, etc. It uses the DiffuseMap, RotationMap, and GlossMap.
 
-* **Creature**: typically used in single mesh, animatable assets such as most non player characters. It uses the DiffuseMap, RotationMap and GlossMap, plus the PaletteMaskMap's MetallicMask data.
+#### **Creature**:
+Typically used in single mesh, animatable assets such as most non player characters. It uses the DiffuseMap, RotationMap and GlossMap, plus the PaletteMaskMap's MetallicMask data.
 
 
-  **Our .gr2 importer add-on for Blender, when importing objects that use Uber and Creature materials, names  their default Blender materials with the name of their related .mat files!** That means that locating those .mat files and reading their texture file references is just a copy-paste into File Explorer's instant search field away.
+**Our .gr2 importer add-on for Blender, when importing objects that use Uber and Creature materials, names  their default Blender materials with the name of their related .mat files!** That means that locating those .mat files and reading their texture file references is just a copy-paste into File Explorer's instant search field away.
 
-Re-colorable materials:
 
-* **Garment**: typically used in armor gear parts. In addition to the DiffuseMap, RotationMap, and GlossMap, for the recoloring process it uses the PaletteMask and the PaletteMaskMap. 
+### Re-colorable materials:
 
-* **SkinB**: used for characters with re-colorable skin. It uses the same texture map types as the Garment shader, but when dealing with head bodyparts it may add to those a ComplexionMap, a FacePaintMap, an AgeMap, and a WrinkleMap pair (for the rest of the body, default "neutral" maps are applied for those).
+#### **Garment**:
+Typically used in armor gear parts. In addition to the DiffuseMap, RotationMap, and GlossMap, for the recoloring process it uses the PaletteMask and the PaletteMaskMap. 
 
-* **Eye**: used for characters' eyes. It uses the same texture map types as the Garment shader. It happens to use, too, an specific cubic sky map, "eyecubemap.dds", for the eyes' catchlights, which it mixes with the scene's general cubic sky map.
+#### **SkinB**:
+Used for characters with re-colorable skin. It uses the same texture map types as the Garment shader, but when dealing with head bodyparts it may add to those a ComplexionMap, a FacePaintMap, an AgeMap, and a WrinkleMap pair (for the rest of the body, default "neutral" maps are applied for those).
 
-* **HairC**: used for characters' hairs: it uses the same texture map types as the Garment shader, plus a DirectionMap look-up table to produce anisotropic-like hair glossiness. Currently TORCcommunity.com's Character Creator doesn't export the reference to the DirectionMap, so, it doesn't get automatically added when importing a character into Blender, but the importer add-on's materials support it and it can be assigned manually.
+#### **Eye**:
+Used for characters' eyes. It uses the same texture map types as the Garment shader. It happens to use, too, an specific cubic sky map, "eyecubemap.dds", for the eyes' catchlights, which it mixes with the scene's general cubic sky map.
+
+#### **HairC**:
+Used for characters' hairs: it uses the same texture map types as the Garment shader, plus a DirectionMap look-up table to produce anisotropic-like hair glossiness. Currently TORCcommunity.com's Character Creator doesn't export the reference to the DirectionMap, so, it doesn't get automatically added when importing a character into Blender, but the importer add-on's materials support it and it can be assigned manually.
 
 ### How does the re-coloring work?
 
@@ -216,3 +246,14 @@ Skipping the precise details for now, it goes like this:
 
 
 (By the way: alongside the color modification information for each PaletteMaskMap area there is also glossiness's specular and metallic strength values)
+
+---
+
+# SWTOR's material description files
+
+The game stores at `resources\art\shaders\materials` material description files with the `.mat` extension. These are actually .xml files. They contain information about:
+* The shader to apply and the most basic material attributes, such as single or doublesidedness, type of opacity evaluation, etc.
+* The filepaths of the **default texture maps** involved.
+* The shader's **default settings for the material**.
+
+Why "default"? Because, in the case of recolorable materials and player characters and NPCs, the final textures (complexions, scars, etc.) and colors (skin color, armor color, etc.) will be determined by other data that, sadly, isn't fully accessible in a game asset extraction and requires the use of Jedipedia's database and File Changer tools.
