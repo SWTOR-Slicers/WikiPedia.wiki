@@ -256,4 +256,4 @@ The game stores at `resources\art\shaders\materials` material description files 
 * The filepaths of the **default texture maps** involved.
 * The shader's **default settings for the material**.
 
-Why "default"? Because, in the case of recolorable materials and player characters and NPCs, the final textures (complexions, scars, etc.) and colors (skin color, armor color, etc.) will be determined by other data that, sadly, isn't fully accessible in a game asset extraction and requires the use of Jedipedia's database and File Changer tools.
+Why "default"? Because, in the case of recolorable materials and player characters and NPCs, the final textures (complexions, scars, etc.) and colors (skin color, armor color, etc.) will be determined by other data that, sadly, isn't fully accessible in a game asset extraction and requires the use of Jedipedia's database and File Reader tools.
