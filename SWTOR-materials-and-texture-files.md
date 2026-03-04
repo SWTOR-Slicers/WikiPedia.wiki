@@ -25,7 +25,7 @@
        - [**SkinB**.](#skinb)
        - [**Eye**.](#eye)
        - [**HairC**.](#hairc)
-     - [How does the re-coloring work?](#how-does-the-re-coloring-work)
+     - [How does the re-coloring work?](#how-does-the-recoloring-work)
   
 [SWTOR's material description files.](#swtors-material-description-files)
 
@@ -232,7 +232,7 @@ Used for characters' eyes. It uses the same texture map types as the Garment sha
 #### **HairC**:
 Used for characters' hairs: it uses the same texture map types as the Garment shader, plus a DirectionMap look-up table to produce anisotropic-like hair glossiness. Currently TORCcommunity.com's Character Creator doesn't export the reference to the DirectionMap, so, it doesn't get automatically added when importing a character into Blender, but the importer add-on's materials support it and it can be assigned manually.
 
-### How does the re-coloring work?
+### How does the recoloring work?
 
 Skipping the precise details for now, it goes like this:
 
