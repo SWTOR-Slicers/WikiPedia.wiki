@@ -24,11 +24,11 @@ The installation of the ZG SWTOR Tools Add-on in Blender is quite simple:
 1. **Download the Add-on's "zg_swtors_tool.zip" file from [this link](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest)**. **Don't unZip it**: it's used as such .zip.
 
 2. Install it in Blender:
-   * **In Blender 3.6**, go to `Edit menu > Preferences option > Add-ons tab > Install… button`. Select the Add-on in the file browser window and click on the `Install Add-on button`.
+   * **In Blender 3.6**, go to `Edit menu > Preferences option > Add-ons tab > Install… button`. Select the Add-on in the file browser window and click on the `Install Add-on button`. The Add-on will appear in the Add-ons list with its checkbox un-ticked. Tick it to enable the Add-on.
    * **In Blender 4.0 or higher**: drag and drop the .zip file onto any part of Blender's window, doesn't matter where. There might be a little pause before Blender shows a window acknowledging this action.
 
-3. The Add-on will appear in the Add-ons list with its checkbox un-ticked. Tick it to enable the Add-on.
-4. Twirl the arrow preceding the check-box to reveal some information and, most importantly, **the Add-on's Preference settings**. Filling those is crucial for some of the tools to work correctly. They are:
+
+3. Twirl the arrow preceding the check-box to reveal some information and, most importantly, **the Add-on's Preference settings**. Filling those is crucial for some of the tools to work correctly. They are:
 
     ![Alt text](images/zg_swtor_tools_prefs_010.png)
 
@@ -45,7 +45,7 @@ The installation of the ZG SWTOR Tools Add-on in Blender is quite simple:
 
     	![Alt text](images/zg_swtor_tools_prefs_020.png)
 	
-    * **Use SWTOR objects' mesh scale data: this has to do with the new features of our companion .gr2 importer Add-on (DEFAULT SETTING IS FINE)**, which is the one doing the actual importing of objects and characters under this Add-on's tools' hood. It's ticked by default and can be left mostly ignored. Its implications are explained further on in this page, and prologue the page about the Object Tools.
+    * **Use SWTOR objects' mesh scale data: this has to do with the new features of our companion .gr2 importer Add-on (THE DEFAULT SETTING IS FINE)**, which is the one doing the actual importing of objects and characters under this Add-on's tools' hood. It's ticked by default and can be left mostly ignored. Its implications are explained further on in this page, and prologue the page about the Object Tools.
   
 The Add-on's tools will appear in the 3D Viewport's Sidebar ('n' key), in the "ZG SWTOR" tab (plus as a few specific tools in the Shader Editor's Sidebar, too).
 
