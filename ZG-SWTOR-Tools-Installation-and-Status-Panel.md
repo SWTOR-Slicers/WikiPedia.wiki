@@ -33,11 +33,11 @@ The installation of the ZG SWTOR Tools Add-on in Blender is quite simple:
     ![Alt text](images/zg_swtor_tools_prefs_010.png)
 
 	![](images/zg_swtor_tools_010.png)
-	* **Path of a "resources" folder (IMPORTANT)**: some of the Add-on's features depend on looking for information and game assets inside a SWTOR assets extraction (typically produced by apps such as SWTOR Slicers or EasyMYP). In the case of a SWTOR Slicers extraction, the "resources" folder is inside the folder set as that app's Output Folder.
+	* **Path of a "resources" folder (IMPORTANT)**: some of the Add-on's features depend on looking for information and game assets inside a SWTOR assets extraction (typically produced by apps such as ExtracTOR or the nowadays deprecated SWTOR Slicers and EasyMYP). In the case of a SWTOR Slicers extraction, the "resources" folder is inside the folder set as that app's Output Folder.
 	
 		Click on the folder icon to produce a file browser window where to locate the "resources" folder, or type or copy its path inside the folderpath field.
 		
-	* **Path to a Custom Shaders .blend file (DEFAULT SETTING IS FINE)**: only required by a couple of tools that allow us to replace the current .gr2 Add-on's modern SWTOR shaders with customizable ones held in one Blender file, meant for us to experiment with and improve upon. 
+	* **Path to a Custom Shaders .blend file (THE DEFAULT SETTING IS FINE)**: only required by a couple of tools that allow us to replace the current .gr2 Add-on's modern SWTOR shaders with customizable ones held in one Blender file, meant for us to experiment with and improve upon. 
 
         **By default, a .blend file contained inside the Add-on will be used**, but we can select an external file, too, by clicking on the file icon to produce a file browser window, or by typing or pasting its path inside the filepath field.
 
