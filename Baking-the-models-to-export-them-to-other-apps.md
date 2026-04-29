@@ -1,10 +1,8 @@
 This guide needs redoing, but it explains the basics of how baking works in Blender and the issues that our SWTOR materials lead to.
 
-As it points out, baking works better with the Legacy version of our shaders instead of the current ones. This used to require us to install the "Legacy" version of the .gr2 Importer Add-on. Not anymore 🙂: we've added a Modern-to-Legacy materials converter to the **[SWTOR Character Assembler Add-on](https://github.com/SWTOR-Slicers/SWTOR-Character-Assembler)** which also adds a baking target to each material. It's just a single click operation, as explained in its guide.
+As it points out, baking works better with the Legacy version of our shaders instead of the current ones. This used to require us to install the "Legacy" version of the .gr2 Importer Add-on. Not anymore 🙂: we've added a **[Convert-to-Legacy materials tool](ZG-SWTOR-Baking-Tools#convert-to-legacy-materials)** to the **[ZGSWTOR Tools Add-on](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/)** which also adds a baking target to each material. It's just a single click operation, as explained in its guide.
 
-![](images/swtor_char_assembler_010.png)
-
-We are seeing about developing that into a fully featured, FBX-ready, baked texturemaps and Principled shader materials converter (that also allows to simply save the textures to some directory if needed). It'll take time, though. 
+![](images/zg_swtor_tools_subpanel_baking.png)
 
 
 ## Baking models with the Legacy shaders:
@@ -33,7 +31,7 @@ We are seeing about developing that into a fully featured, FBX-ready, baked text
 
 ## Baking models with the modern shaders:
 
-The process is exactly the same, but there is a problem and a workaround:
+The process is exactly the same, but there is a problem and a manual workaround (which might be practical or not depending on how many materials need to be processed):
 
 While the Legacy shaders calculate the diffuse color and the glossiness in a manner that lets Blender separate them in passes and isolate whichever we choose (they flow into a Principled BSDF shader inside), the new ones, being a more faithful replica of SWTOR's original shaders, add the specular to the diffuse entirely by themselves and Blender has no way to separate them.
 
