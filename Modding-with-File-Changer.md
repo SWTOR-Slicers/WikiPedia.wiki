@@ -25,8 +25,10 @@
 At their simplest they are about altering the asset references information in the game so that it shows different existing models, textures, animations, etc. in place of the predetermined ones.
 
 Altering the assets themselves (editing textures and meshes) is more complicated:
-* Editing textures and putting them back in the game works to a certain extent.
-* Sadly, we lack a way to export externally edited meshes back into the game, something that was possible in the past.
+* Editing textures and putting them back in the game: works to a certain extent.
+* Modifying the game's meshes and putting them in the game: only very recently we have managed to have our Blender add-ons' 64-bit .gr2 exporter emit files that work when replacing the originals in SWTOR (which was a solved problem in its 32-bit era, before Game Update 7.2.1). As that is being experimented upon right now, you'll have to check the #modding channel for advice about it.
+
+There seems to be a hit-and-miss aspect to these. We are refining the process to see about guaranteeing success, and we'll add what we learn to this guide.
 
 
 ## Tools.
