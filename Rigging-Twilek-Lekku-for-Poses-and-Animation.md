@@ -1,3 +1,5 @@
+**By Crunch**
+***
 <h4 align="center">This Guide is still under development but is considered to be in a useable state.
 <br>
 
@@ -10,7 +12,7 @@ This guide will focus on various methods of rigging Twi'lek Lekku in Blender. Th
 
 ### Tools Required:
 * [ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)
-* GR2/SWTOR Importer Plugin ([Current](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) or [Legacy](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/releases/tag/v.3.0))
+* [GR2/SWTOR Importer Plugin](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x).
 * [Blender](https://www.blender.org/) Software
 * Access to [TORCommunity](https://torcommunity.com/)
 
