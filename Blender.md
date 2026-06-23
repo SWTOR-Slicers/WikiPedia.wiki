@@ -23,7 +23,7 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 **If you are a Blender user that depends on the 3.x series to work with old features, or with third party tools that haven't been upgraded yet or will never be, staying on the last 3.6 version is fine**.
 
-All that said, **we are now compatible with the latest Blender version: 5.0**.
+All that said, **we seem to be compatible with the latest Blender version: 5.1**. 5.2 is meant to be LTS: hopefully it doesn't break anything.
 
 
 **You can have several versions of Blender at once without problems**: Blender keeps completely separate preferences and add-ons folders for each so that they don't interfere with each other. You could, say, import and prepare your SWTOR elements in a 3.6 project and then open it on 4.2.
