@@ -40,10 +40,11 @@ There seems to be a hit-and-miss aspect to these. We are refining the process to
 
 * **Jedipedia.net's [File Reader](https://swtor.jedipedia.net/reader)**: **lets you extract game asset files one by one**. It also shows exhaustive information about the game's files and data.
 
-* **ExtracTOR (optional)**: **extracts ALL the game asset files** in one go.  
+* **ExtracTOR (optional)**: **extracts ALL the game asset files in one go**.  
   **[Download](https://github.com/UltimaKaosXIII/extracTOR/releases/latest)** - **[User guide](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ExtracTOR)**
 
-
+* **.gr2 Import/Export Add-on for Blender**: **lets you import, modify, and export back SWTOR 3D models**.  
+  **[Download .gr2 Add-on](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x/releases/latest)** - **[Guides](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x#swtor-granny2-gr2-importexport-add-on-for-blender-28-to-42)**.
 
 
 ## For former users of the SWTOR 32-bit era's File Changer.
