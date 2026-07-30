@@ -7,8 +7,10 @@
 - [File Reader's user interface.](#file-readers-user-interface)
 - [Loading the game's .tor files:](#loading-the-games-tor-files)
 - [Navigating the Item Information Area.](#navigating-the-item-information-area)
-  - [Saving files.](#saving-files)
-- [Ways to approach this tool.](#ways-to-approach-this-tool)
+- [Exporting files.](#exporting-files)
+  - [Saving nodes and assets as their original files.](#saving-nodes-and-assets-as-their-original-files)
+  - [Saving node information as JSON files.](#saving-node-information-as-json-files)
+- [Ways to use this tool.](#ways-to-use-this-tool)
 
 ---
 
@@ -136,18 +138,48 @@ They are typically stored in one of those positions:
 
     ![alt text](images/file_reader_gral_070.png)
 
-### Saving files.
 
-**We can save the inspected element's data as a file, using the top right corner `Extract` link**.
+## Exporting files.
+
+File Reader lets us save individual asset files (models, textures, sounds, etc.), which might be more practical than doing a full asset extraction with ExtracTOR for small jobs that just require one or a few more files.
+
+It also lets us export node data as JSON files, individual ones or whole node tree branches and sub-branches.
+
+### Saving nodes and assets as their original files.
+
+We can save the inspected element's data as a file, using the top right corner **`Extract`** link.
 
 ![alt text](images/file_reader_gral_090.png)
 
-* If the element is an actual game file (an image, a 3D object, an index.xml file, etc.), the result is the same kind of file we would get if we had done an assets extraction with the ExtracTOR app.
+* If the element is an actual game asset file (an image, a 3D object, an index.xml file, etc.), the result is the same kind of file we would get if we had done an assets extraction with the ExtracTOR app.
 
 * If we are inspecting a node, the result of exporting it won't typically be human-readable.
 
 * **Also, if the file or node lists sub-elements that File Reader can preview, it might give us options to save them directly**. For example, sounds that it can save in formats such as .ogg (Windows and many audio players understand it) or .wem (a popular game audio format).
 
+### Saving node information as JSON files.
+
+File reader lets us export a node's information as a JSON file, to facilitate further analysis and to process them with our own tools. There are two means:
+
+* **Single nodes**: while inspecting a selected node in Item Information Area, by using the **`Download: JSON`** link at top right corner.
+  
+  ![alt text](images/file_reader_gral_092.png)
+
+* **Whole node tree branches**: in the Navigation Menu's Nodes Tab, by right-clicking on any branch or sub-branch of the node tree and selecting **`Download JSON as ZIP`** in the emerging contextual menu.  
+  
+  ![alt text](images/file_reader_gral_093.png)
+
+  Depending on how many nodes the branch or sub-branch has, File Reader will take its time gathering the nodes, converting them to JSON files, and compressing them as a single .zip. As there is no visible feedback, we have to wait until a standard file dialog window appears letting us select where to download it.
+
+Something to take into account about these JSON files is that their data will show objects' names as their numerical IDs instead of their developer-friendly ones ("4611686029591500087" instead of "spnMaxLivePerGroupSize"). A quick and dirty way to identify what's what is, while in the Item information Area, by twirling the **Toggle Field ID Column** widget to show a **Field ID column**, making them easy to copy-paste.
+  
+  ![alt text](images/file_reader_gral_100.png)
+  
+  ![alt text](images/file_reader_gral_110.png)
+
+The same numerical IDs issue applies to the objects' values, too (enumerated data types, labels, text string references, etc.).
+
+A main source of information for these relationships is the **`client.gom`** file, which can be found in the **Files Tab** at **`systemgenerated/client.gom`** (it's faster to just type "client.gom" in its search field). Things get more convoluted from there on 😅😓.
 
 
 ## Ways to use this tool.
