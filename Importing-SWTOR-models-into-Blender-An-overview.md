@@ -119,7 +119,7 @@ Still, we are using a little of that in some tools such as the SWTOR Area Assemb
 
 ## Apps and Blender add-ons.
 
-* **[ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets) (New)**:  
+* **[ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/ExtracTOR)**:  
   Windows app that extracts all game assets from SWTOR's .tor files (**replaces the old Slicers GUI app**. It's far easier to use). 
 
 * **[Blender 3D](https://www.blender.org/):**  

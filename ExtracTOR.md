@@ -1,4 +1,4 @@
-# ExtracTOR (WIP)
+# ExtracTOR
 
 ## ExtracTOR, by [UltimaKaosXIII](https://github.com/UltimaKaosXIII), is a new Windows app that extracts SWTOR's resources (2D, 3D, audio, etc.) from its game files.
 
