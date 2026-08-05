@@ -40,7 +40,7 @@ In this guide we will show you:
 ## Requirements.
 In order to work, this tool needs:
 
-* To have selected in this Add-on's Preferences a 'resources' folder from an assets extraction produced with **[ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)** (or with the now deprecated **[Slicers GUI](https://github.com/SWTOR-Slicers/Slicers-GUI)**'s 'Full' preset. A smaller, 'Static' preset-based one ought to work, too, but that hasn't been thoroughly verified yet). The Status panel will indicate if such a folder is selected. If not set, both the indicator and the tool will appear in red.
+* To have selected in this Add-on's Preferences a 'resources' folder from an assets extraction produced with **[ExtracTOR](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Installing-Slicers-GUI-and-extracting-SWTOR-game-assets)** (or with the nowadays deprecated **Slicers GUI**). The Status panel will indicate if such a folder is selected. If not set, both the indicator and the tool will appear in red.
 * The latest **[.gr2 Importer Add-on for Blender](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x)** (it does the actual importing of objects).
 
 And to obtain SWTOR areas' data, we'll have to:
