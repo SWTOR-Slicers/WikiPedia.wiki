@@ -19,6 +19,8 @@ You can check its extensive features in the official site at **[blender.org](htt
 
 **We strongly advise using Blender's [Long Term Support (LTS) editions](https://www.blender.org/download/lts/)**, which are the ones that Blender commits to support during a couple of years. As of december 2025, **that means versions 3.6, 4.2, and 4.5**.
 
+**(5.2 seems to work well, too, but it is too recent, so, consider it not quite fully supported just yet)**
+
 **Downloading those Blender versions through Steam, Microsoft Store or Snapcraft automates their minor updates**. Blender's download pages have links to those. For example, the last 3.6 version was 3.6.23. **Being aware of those can be important**: for example, there was a recurring Blender bug in 3.6 and 4.1 that killed our SWTOR materials and drove us crazy trying to understand what was wrong.
 
 **If you are a Blender user that depends on the 3.x series to work with old features, or with third party tools that haven't been upgraded yet or will never be, staying on the last 3.6 version is fine**.
@@ -30,7 +32,7 @@ All that said, **we seem to be compatible with the latest Blender version: 5.1**
 
 ### Download links.
 
-* [Latest Blender version](https://www.blender.org/download/).
+* [Latest Blender version (5.2 LTS at the moment)](https://www.blender.org/download/).
 * [Blender 4.5 LTS (Long Term Support)](https://www.blender.org/download/lts/4-5/).
 * [Blender 4.2 LTS (Long Term Support)](https://www.blender.org/download/lts/4-2/).
 * [Blender 3.6 LTS (Long Term Support)](https://www.blender.org/download/lts/3-6/).
