@@ -1,4 +1,4 @@
-#### By Crunch.
+### By Crunch.
 
 <h4 align="center">This Guide is still under development but is considered to be in a useable state.
 <br>
