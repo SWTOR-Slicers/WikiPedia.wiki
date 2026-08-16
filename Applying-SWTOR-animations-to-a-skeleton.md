@@ -6,7 +6,7 @@
 
 **Don't replace the asset extraction's `resources\anim` folder contents with them, as any new asset extraction (for example, after a Game Update with new locations and characters) would overwrite them, and we don't have any tool automating their use at the moment, anyway, so… Place them somewhere outside the `resources` folder (next to it is OK).**
 
-**We are still showing in this guide where those files are supposed to be. The subfoders structure is identical.**
+**We are still showing in this guide where those files are supposed to be. The subfolders structure is identical.**
 
 ---
 The animations are stored at `SWTOR Slicers app's Output Folder\resources\anim`. Of the various folders there, it's the one named `\humanoid` where we can find our player characters' animations (and humanoid NPCs'), with subfolders for each body type. The animation files use the `.jba` extensión.
