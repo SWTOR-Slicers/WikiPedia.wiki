@@ -45,8 +45,9 @@ This is also fine: simply click OK, and then, in the app's main panel, click eit
 
 **As long as you have a ``hashes_filename.txt`` or a ``hashes.bin`` file in the same folder as ExtracTOR, the app will be able to work even with no internet connection**.
 
+<!--
 (If for some reason these buttons don't work, you can manually download it by going to that Jedipedia page and clicking the download link in its table's **"All"** row, then placing the downloaded file next to the app).
-
+-->
 
 
 ## Using ExtracTOR.
