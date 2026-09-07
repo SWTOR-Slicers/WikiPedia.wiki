@@ -110,7 +110,7 @@ They are typically stored in one of those positions:
 - If you're using the SWTOR Launcher from the SWTOR website:  
   **``C:\Program Files (x86)\Electronic Arts\BioWare\Star Wars - The Old Republic\Assets``**
   
-- **You can load any .tor files from anywhere else**: from the Public Test Server (PTS), from a backup before the recent character modernization, from an old copy of the 32-bits versions… It doesn't even have to be a whole set.
+- **You can load any .tor files from anywhere else**: from a Public Test Server (PTS) install, from a backup before the recent character modernization, from an old copy of the 32-bits versions… It doesn't even have to be a whole set.
 
 **To load them, we use the Archives tab's `Add .tor files` button**. It lets us add one, several, or all .tor files, in one go or in successive ones.
 
@@ -169,7 +169,7 @@ File reader lets us export a node's information as a JSON file, to facilitate fu
   
   ![alt text](images/file_reader_gral_093.png)
 
-  Depending on how many nodes the branch or sub-branch has, File Reader will take its time gathering the nodes, converting them to JSON files, and compressing them as a single .zip. As there is no visible feedback, we have to wait until a standard file dialog window appears letting us select where to download it.
+  Depending on how many nodes the branch or sub-branch has, File Reader will take its time gathering the nodes, converting them to JSON files, and compressing them as a single .zip. As there is no visible feedback, we have to wait until a standard file dialog window appears letting us select where to download it. We can do other things while we wait, even launch more JSON exports.
 
 Something to take into account about these JSON files is that their data will show objects' names as their numerical IDs instead of their developer-friendly ones ("4611686029591500087" instead of "spnMaxLivePerGroupSize"). A quick and dirty way to identify what's what is, while in the Item information Area, by twirling the **Toggle Field ID Column** widget to show a **Field ID column**, making them easy to copy-paste.
   
