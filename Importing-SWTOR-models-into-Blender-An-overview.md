@@ -2,7 +2,9 @@ This is just an overview of the current state of SWTOR "slicing" 😛 as it rega
 
 - [Extracting the game's assets first.](#extracting-the-games-assets-first)
 - [What's easy to do? What's harder?](#whats-easy-to-do-whats-harder)
-    - [Recreating Player Characters and companions? Automated and super-easy!](#recreating-player-characters-and-companions-automated-and-super-easy)
+    - [Recreating Player Characters and companions? Automated and super-easy!](#recreating-player-characters-and-companions-automated-and-super-easy)  
+      (**…or not**. Check our **[State of Play September 2026](https://github.com/SWTOR-Slicers/WikiPedia/wiki/state-of-play)** page to see how TORCommunity.com's technical issues affects Player Character and NPC assembling. This wiki will have to be updated to reflect the new situation)
+  
     - [Rigging and animating: super-easy, too… but there are issues.](#rigging-and-animating-super-easy-too-but-there-are-issues)
     - [Weapons and the like mean manual work.](#weapons-and-the-like-mean-manual-work)
     - [Recreating game locations: automated and easy, if imperfect.](#recreating-game-locations-automated-and-easy-if-imperfect)
@@ -31,6 +33,11 @@ Once with them at hand, we can automate the gathering of assets for a given mode
 # What's easy to do? What's harder?
 
 ### Recreating Player Characters and companions? Automated and super-easy!
+
+---
+**BAD NEWS: TORCommunity.com is mostly down these days, and when it's not its Character Designer tool is either unresponsive or too slow to be usable.** Check our [**State of Play September 2026**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/state-of-play) page to see how that affects Player Character and NPC assembling (there are provisional solutions for PCs, and NPCs are solved via jedipedia.net). This wiki will have to be updated to reflect the new situation.
+
+---
 
 We just use **TORCommunity.com's Character Designer** (which imitates both SWTOR's Character Creator and Outfitter) to visually build our characters' looks and armor gear, export that as a .zipped data folder, and process it with the relevant Blender add-on. **Single click auto-assembling and texturing!**
 

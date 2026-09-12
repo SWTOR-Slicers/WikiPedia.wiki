@@ -21,6 +21,11 @@ As usual, if you meet any unsurmountable difficulties, you can join our [**Disco
 
 2. [**Using TORCommunity's Character Designer to reproduce our character and their gear**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Using-TORCommunity-Character-Designer):
 
+    ---
+    **BAD NEWS: TORCommunity.com is mostly down these days, and when it's not its Character Designer tool is either unresponsive or too slow to be usable.** Check our [**State of Play September 2026**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/state-of-play) page to see how that affects Player Character and NPC assembling (there are provisional solutions for PCs, and NPCs are solved via jedipedia.net). This wiki will have to be updated to reflect the new situation.
+
+    ---
+
     There is an online tool, **TORCommunity.com's Character Designer**, that simulates both SWTOR's Character Creator screen and the Outfit Designer panel, allowing us to build our **player characters** with their gear in a 3D view quite faithful to the game's own. This tool is able to export (and import, too) a .zip file with information about the character.
 
     Then we decompress the .zip file and place the resulting folder wherever we like. It contains an empty hierarchy of subfolders and .json files (human-readable text files) describing what game assets (objects, textures, etc.) they should be filled with. **We don't need to read it: our tools will do it for us**.
