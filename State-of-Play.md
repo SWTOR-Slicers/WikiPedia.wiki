@@ -14,7 +14,7 @@ Lately, TORCommunity.com has been constantly down, and, in the few occasions it'
 
       It provides a PC Designer tool with sliders that replicate the game's Appearance Booth's ones, plus armor, dyes, and NPC importers. It's been recently updated to be up to date with the game's latest gear offerings.
   
-      **Its only limitation is that it has to run on Blender 3.6 LTS only**. That's not that terrible an issue: we can install several Blender versions at once (I have seven, because *reasons* 😭), and each keeps its own preferences and add-ons. So, one could assemble a PC in 3.6.23 LTS, save the project, and open it or append it to a 4.5 LTS one.
+      **Its only limitation is that it has to run on[ Blender 3.6 LTS](https://www.blender.org/download/lts/3-6/) only**. That's not that terrible an issue: we can install several Blender versions at once (I have seven, because *reasons* 😭), and each keeps its own preferences and add-ons. So, one could assemble a PC in 3.6.23 LTS, save the project, and open it or append it to a 4.5 LTS one.
 
       (Note that **it requires to install the [ZG SWTOR Tools and .gr2 Importer Add-ons](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest), too**)
 
