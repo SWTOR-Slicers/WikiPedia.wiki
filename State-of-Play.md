@@ -18,7 +18,7 @@ Lately, TORCommunity.com has been constantly down, and, in the few occasions it'
 
       (Note that **it requires to install the [ZG SWTOR Tools and .gr2 Importer Add-ons](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest), too**)
 
-  2. Then there's **the manual route**, using guides such as [**Understanding In-Game Head Slider Values**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Understanding-In-Game-Head-Slider-Values), or learning to use **Jedipedia's [File Reader](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Jedipedia-File-Reader)** (Why Not Both:tm:😏, et cetera).
+  2. Then there's **the manual route**, using guides such as [**Understanding In-Game Head Slider Values**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Understanding-In-Game-Head-Slider-Values), or learning to use **Jedipedia's [File Reader](https://github.com/SWTOR-Slicers/WikiPedia/wiki/Jedipedia-File-Reader)** (Why Not Both&trade;😏, et cetera).
 
 * **Non Player Characters (NPC)**:  
   Fortunately, **the NPC situation is mostly solved: through Jedipedia.net**.  
