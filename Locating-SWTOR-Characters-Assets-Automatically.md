@@ -1,9 +1,11 @@
 # THE COMPLETE GUIDE TO AUTO-EXTRACTING AND ASSEMBLING PLAYER CHARACTERS AND NPCs
 
 ---
+
 **BAD NEWS: TORCommunity.com is mostly down these days, and when it's not its Character Designer tool is either unresponsive or too slow to be usable.** Check our [**State of Play September 2026**](https://github.com/SWTOR-Slicers/WikiPedia/wiki/state-of-play) page to see how that affects Player Character and NPC assembling (there are provisional solutions for PCs, and NPCs are solved via jedipedia.net). This wiki will have to be updated to reflect the new situation.
 
-For the Step 2 listed below (and Step 3 as it regards PCs), refer to the aforementioned State of Play. This guide will be updated to reflect the new situation as soon as possible.
+**For the Step 2 listed below (and Step 3 as it regards PCs), refer to the aforementioned State of Play**. This guide will be updated to reflect the new situation as soon as possible.
+
 ---
 
 
