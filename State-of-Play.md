@@ -1,14 +1,37 @@
-# State of Play September 2026
+# State of Play November 2026
 ## New
-###  TORCommunity .com is mostly dead 😐
-Lately, TORCommunity.com has been constantly down, and, in the few occasions it's been up, its Character Designer tool hasn't been responsive enough to be workable.
 
-**This is a bit of a showstopper**.
+* ### New SWTOR IO Tools Blender add-on. Test the Beta release!
+  **[SWTOR IO Tools](https://github.com/UnconventionalError/SWTOR-Import-Export-Tools/releases)** is a new Blender add-on that puts under a single umbrella vastly improved versions of our tools. We expect it to replace both **Darth Atroxa's** [**.gr2 importer add-on**](https://github.com/SWTOR-Slicers/Granny2-Plug-In-Blender-2.8x) and separate tools like the [**ZG SWTOR Tools**](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools)' **Area and Character Assemblers**.
 
-* **Player Characters (PC)**:  
-  TORC's Character Designer tool was our most user-friendly means to replicate our SWTOR PCs and generate assets lists (the usual paths.json files) that our Blender tools can use, even if it was stuck in the SWTOR game update 7.0 era.
+  This new add-on provides:
+  * Improved .gr2 object and skeletons import.
+  * **Cloth physics!**
+  * **64 bit animations!**
+  * Conventional SWTOR materials (no custom panels, .blend template file-based for easy maintenance) that are far easier to modify and customize. Smart to conventional materials converter. The old smart materials are still available. New supported materials!
+  * **Character Assembler** that grabs the assets directly from a game asset extraction. 
+  * **Area Assembler** that imports and textures terrain patches, scatters objects (grass, rocks, etc.), and many other improvements.
+  * fxspec-defined objects import (decorations, etc.).
+  * Etc.
 
-  There are two solutions to this:
+    (.gr2 export for modding isn't tested yet, specially because it intends to support attachments)
+
+  **Fellow Slicer Crunch (AKA [UnconventionalError](https://github.com/UnconventionalError)) has been working on this for months**, with help from Jedipedia.net developer **C-3PO**, contributions by **Captn. Koda**, and others. We hope to be able to deprecate the older tools (which we'll keep around for those who still need them: people who have built their own tools around them, modders, and those that can't run Blender 4.5 and higher), and create new ones around this add-on.
+
+  You can download the latest versions [here](https://github.com/UnconventionalError/SWTOR-Import-Export-Tools/releases). It can coexist with the .gr2 Importer and with the ZG Tools in a same Blender installation, but only one of the two sets can be enabled at once to avoid issues. Please disregard the new add-on's ReadMe, as for now it is a copy of the original one and needs a full rewrite.
+
+* ### About TORCommunity.com and its Character Designer.
+  Its owner transplanted the site to a new server, so, TORC is now downraight zippy 🙂. BUT:
+  * **The Character Designer didn't survive the move**.
+  * **The site's data is still stuck in Game Update 7 or older**.
+
+  The NPC database's exporters still work, but at this moment it's better to use Jedipedia.net's ones: they are up-to-date and compatible with both the ZG SWTOR Tools' Character Assembler and the new SWTOR IO Tools' one.
+
+  There is hope that TORC can eventually be updated, but it would involve a considerable amount of work. So, for the time being and the foreseeable future, we must live without its Character Designer.
+
+  There are two provisional solutions to this:
+
+* **Player Characters (PC)**:
   
   1. **The next most user-friendly tool is fellow slicer [jecand1mixer's JC SWTOR Tools Blender Add-on](https://github.com/jecandone/JC-SWTOR-Tools)**.  
 
@@ -23,11 +46,11 @@ Lately, TORCommunity.com has been constantly down, and, in the few occasions it'
 * **Non Player Characters (NPC)**:  
   Fortunately, **the NPC situation is mostly solved: through Jedipedia.net**.  
   
-  Fellow slicer **Crunch**, with the guidance of **C-3PO** (Jedipedia.net's owner), has been working on improving the site's export features. We now have, in Jedipedia's NPCs pages, a button in their Appearance panels (next to its "3D Model Viewer" title) that exports JSON data in the same format that TORC used for exporting PCs and NPCs.  
+  Fellow slicer **Crunch**, with help from **C-3PO** (Jedipedia.net's owner), has been working on improving the site's export features. We now have, in Jedipedia's NPCs pages, a button in their Appearance panels (next to its "3D Model Viewer" title) that exports JSON data compatible with our Character Assemblers.  
   
   **The ZG SWTOR Tools and .gr2 Import Add-ons have been updated to accept these Jedipedia JSON files, too. Please [download their latest versions](https://github.com/SWTOR-Slicers/ZG-SWTOR-Tools/releases/latest)**.
 
-We know that we will need a better Player Character export and assembling solution, able to keep pace with the game's updates. Crunch is working on revamping and consolidating our importers. A PC designer and exporter tool should follow.
+We know that we will need a better Player Character export and assembling solution, able to keep pace with the game's updates. We are looking at options.
 
 
 ### Custom shaders showing up as black in Blender 5.x:
